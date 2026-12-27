@@ -4,7 +4,7 @@
   "counts": {
     "ingested": 0,
     "article-created": 2,
-    "routed": 0
+    "routed": 2
   },
   "routes": {
     "articles": "rmesa19/articles"
@@ -108,6 +108,111 @@
       ],
       "routed": [],
       "pass_through": false
+    },
+    {
+      "intake_id": "20261227-003",
+      "title": "12 GitHub Repos for Motion Design with Opus 5.6",
+      "slug": "0xpromptz-12-github-repos-motion-design-opus-5-6",
+      "path": "intake/2026/12/20261227-003-0xpromptz-12-github-repos-motion-design-opus-5-6",
+      "media_type": "video",
+      "status": "routed",
+      "ingested_at": "2026-12-27T20:33:06Z",
+      "source": {
+        "url": "https://x.com/0xPromptz/status/2137271574348624255",
+        "author": "@0xPromptz",
+        "published": "2026-12-27",
+        "platform": "X"
+      },
+      "content_hash": "sha256:f1497126b44846549ef9942fb2bce02abb078306c0213b277650c876b56ac92f",
+      "analysis": "intake/2026/12/20261227-003-0xpromptz-12-github-repos-motion-design-opus-5-6/analysis.md",
+      "article": "intake/2026/12/20261227-003-0xpromptz-12-github-repos-motion-design-opus-5-6/article.md",
+      "subject": "ai-agents",
+      "tags": [
+        "claude-opus-5-6",
+        "motion-design",
+        "github-repos",
+        "three-js",
+        "remotion",
+        "blender-mcp",
+        "hyperframes"
+      ],
+      "raw_files": [
+        "intake/2026/12/20261227-003-0xpromptz-12-github-repos-motion-design-opus-5-6/raw/post-2137271574348624255-full.md",
+        "intake/2026/12/20261227-003-0xpromptz-12-github-repos-motion-design-opus-5-6/raw/post-2137271574348624255-note-tweet.json",
+        "intake/2026/12/20261227-003-0xpromptz-12-github-repos-motion-design-opus-5-6/raw/post-2137271574348624255.json",
+        "intake/2026/12/20261227-003-0xpromptz-12-github-repos-motion-design-opus-5-6/raw/video-13_2137270001346170880-thumb.jpg",
+        "intake/2026/12/20261227-003-0xpromptz-12-github-repos-motion-design-opus-5-6/raw/video-13_2137270001346170880.mp4",
+        "intake/2026/12/20261227-003-0xpromptz-12-github-repos-motion-design-opus-5-6/raw/video-analysis.md"
+      ],
+      "packed_media": [],
+      "destinations": [
+        "articles"
+      ],
+      "routed": [
+        {
+          "route": "articles",
+          "target_repo": "rmesa19/articles",
+          "target_path": "subjects/ai-agents/0xpromptz-12-github-repos-motion-design-opus-5-6.md",
+          "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/ai-agents/0xpromptz-12-github-repos-motion-design-opus-5-6.md",
+          "commit_url": "https://github.com/rmesa19/articles/commit/60be4b808e2026d5567b0e105dc2dbe8cc61713e",
+          "pr_url": "https://github.com/rmesa19/articles/pull/6",
+          "routed_at": "2026-12-27"
+        }
+      ],
+      "pass_through": false
+    },
+    {
+      "intake_id": "20261227-004",
+      "title": "How to Build a Motion Design Studio with Opus 5.6 (Full Guide)",
+      "slug": "build-motion-design-studio-opus-5-6",
+      "path": "intake/2026/12/20261227-004-build-motion-design-studio-opus-5-6",
+      "media_type": "mixed",
+      "status": "routed",
+      "ingested_at": "2026-12-27T20:33:07Z",
+      "source": {
+        "url": "https://x.com/woodxbt/status/2135151437453631831",
+        "author": "@woodxbt",
+        "published": "2026-12-21",
+        "platform": "X"
+      },
+      "content_hash": "sha256:afc51d10d09b04772023d7702ae1dd75883a1a5f5cb4415d653b1ad8eafbbff9",
+      "analysis": "intake/2026/12/20261227-004-build-motion-design-studio-opus-5-6/analysis.md",
+      "article": null,
+      "subject": null,
+      "tags": [],
+      "raw_files": [
+        "intake/2026/12/20261227-004-build-motion-design-studio-opus-5-6/raw/article-2135151437453631831-complete.md",
+        "intake/2026/12/20261227-004-build-motion-design-studio-opus-5-6/raw/article-2135151437453631831.json",
+        "intake/2026/12/20261227-004-build-motion-design-studio-opus-5-6/raw/media-01-3_2135146670392324096.jpg",
+        "intake/2026/12/20261227-004-build-motion-design-studio-opus-5-6/raw/media-02-13_2135148418901176320-thumb.jpg",
+        "intake/2026/12/20261227-004-build-motion-design-studio-opus-5-6/raw/media-03-3_2135147205602238464.jpg",
+        "intake/2026/12/20261227-004-build-motion-design-studio-opus-5-6/raw/media-04-3_2135147048550744065.jpg",
+        "intake/2026/12/20261227-004-build-motion-design-studio-opus-5-6/raw/media-05-3_2135147392626257920.jpg",
+        "intake/2026/12/20261227-004-build-motion-design-studio-opus-5-6/raw/media-06-3_2135147252322545664.jpg",
+        "intake/2026/12/20261227-004-build-motion-design-studio-opus-5-6/raw/media-07-3_2135147298682200064.jpg",
+        "intake/2026/12/20261227-004-build-motion-design-studio-opus-5-6/raw/media-08-3_2135147001444487168.jpg",
+        "intake/2026/12/20261227-004-build-motion-design-studio-opus-5-6/raw/media-09-13_2135148096795324416-thumb.jpg",
+        "intake/2026/12/20261227-004-build-motion-design-studio-opus-5-6/raw/media-10-3_2135147346296012800.jpg",
+        "intake/2026/12/20261227-004-build-motion-design-studio-opus-5-6/raw/media-11-13_2135147899608580096-thumb.jpg",
+        "intake/2026/12/20261227-004-build-motion-design-studio-opus-5-6/raw/media-12-3_2135146914194526208.jpg",
+        "intake/2026/12/20261227-004-build-motion-design-studio-opus-5-6/raw/quoted-article-plain.md"
+      ],
+      "packed_media": [],
+      "destinations": [
+        "articles"
+      ],
+      "routed": [
+        {
+          "route": "articles",
+          "target_repo": "rmesa19/articles",
+          "target_path": "subjects/ai-agents/build-motion-design-studio-opus-5-6.md",
+          "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/ai-agents/build-motion-design-studio-opus-5-6.md",
+          "commit_url": "https://github.com/rmesa19/articles/commit/b561e37be2240e89f5e87be01cf62d1efcddc630",
+          "pr_url": "https://github.com/rmesa19/articles/pull/6",
+          "routed_at": "2026-12-27"
+        }
+      ],
+      "pass_through": true
     }
   ]
 }

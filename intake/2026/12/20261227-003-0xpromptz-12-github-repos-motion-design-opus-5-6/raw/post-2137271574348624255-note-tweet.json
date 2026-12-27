@@ -1,0 +1,139 @@
+{
+  "attachments": {
+    "media_keys": [
+      "13_2137270001346170880"
+    ]
+  },
+  "author_id": "2116247620276367360",
+  "created_at": "2026-12-27T19:37:06.000Z",
+  "edit_history_tweet_ids": [
+    "2137271574348624255"
+  ],
+  "entities": {
+    "urls": [
+      {
+        "display_url": "pic.x.com/mEe7efFSN0",
+        "end": 303,
+        "expanded_url": "https://x.com/0xPromptz/status/2137271574348624255/video/1",
+        "media_key": "13_2137270001346170880",
+        "start": 280,
+        "url": "https://t.co/mEe7efFSN0"
+      },
+      {
+        "display_url": "x.com/woodxbt/status\u2026",
+        "end": 327,
+        "expanded_url": "https://twitter.com/woodxbt/status/2135151437453631831",
+        "start": 304,
+        "url": "https://t.co/IRaYZfHT6b"
+      }
+    ]
+  },
+  "id": "2137271574348624255",
+  "note_tweet": {
+    "entities": {
+      "urls": [
+        {
+          "display_url": "github.com/heygen-com/hyp\u2026",
+          "end": 383,
+          "expanded_url": "http://github.com/heygen-com/hyperframes",
+          "start": 360,
+          "url": "https://t.co/GKKNcD2j8e"
+        },
+        {
+          "display_url": "github.com/remotion-dev/r\u2026",
+          "end": 495,
+          "expanded_url": "http://github.com/remotion-dev/remotion",
+          "start": 472,
+          "url": "https://t.co/YT8JZHNrGU"
+        },
+        {
+          "display_url": "github.com/3b1b/manim",
+          "end": 593,
+          "expanded_url": "http://github.com/3b1b/manim",
+          "start": 570,
+          "url": "https://t.co/nxjCQK3EMl"
+        },
+        {
+          "display_url": "github.com/motion-canvas/\u2026",
+          "end": 694,
+          "expanded_url": "http://github.com/motion-canvas/motion-canvas",
+          "start": 671,
+          "url": "https://t.co/GaCbKK0TEN"
+        },
+        {
+          "display_url": "github.com/mrdoob/three.js",
+          "end": 817,
+          "expanded_url": "http://github.com/mrdoob/three.js",
+          "start": 794,
+          "url": "https://t.co/YH8ifZSDhX"
+        },
+        {
+          "display_url": "github.com/ahujasid/mcp-f\u2026",
+          "end": 922,
+          "expanded_url": "http://github.com/ahujasid/mcp-for-blender",
+          "start": 899,
+          "url": "https://t.co/qs97U4ltjI"
+        },
+        {
+          "display_url": "github.com/pmndrs/react-t\u2026",
+          "end": 1032,
+          "expanded_url": "http://github.com/pmndrs/react-three-rapier",
+          "start": 1009,
+          "url": "https://t.co/xpOeWsf5Bz"
+        },
+        {
+          "display_url": "github.com/greensock/GSAP",
+          "end": 1153,
+          "expanded_url": "http://github.com/greensock/GSAP",
+          "start": 1130,
+          "url": "https://t.co/9CiJYfG4hc"
+        },
+        {
+          "display_url": "github.com/juliangarnier/\u2026",
+          "end": 1251,
+          "expanded_url": "http://github.com/juliangarnier/anime",
+          "start": 1228,
+          "url": "https://t.co/sGn0V4KJSV"
+        },
+        {
+          "display_url": "github.com/danielgatis/re\u2026",
+          "end": 1372,
+          "expanded_url": "http://github.com/danielgatis/rembg",
+          "start": 1349,
+          "url": "https://t.co/ruUg17FAio"
+        },
+        {
+          "display_url": "github.com/PavelDoGreat/W\u2026",
+          "end": 1474,
+          "expanded_url": "http://github.com/PavelDoGreat/WebGL-Fluid-Simulation",
+          "start": 1451,
+          "url": "https://t.co/W2Blgqb4Bh"
+        },
+        {
+          "display_url": "github.com/pmndrs/react-p\u2026",
+          "end": 1582,
+          "expanded_url": "http://github.com/pmndrs/react-postprocessing",
+          "start": 1559,
+          "url": "https://t.co/rRqaV07bcu"
+        }
+      ]
+    },
+    "text": "FORGET about AI videos until you send this post to Opus 5.6\n\nyou'll be f*cking shocked by what it makes with these 12 GitHub repos\n\n639K+ GitHub stars and all 12 are free, save this so you don't lose it\n\nOpus 5.6 writes the code, these repos make it look expensive\n\n> make the video:\n\n1. HyperFrames \u2192 describe any video and Claude makes it for you (114.9K \u2605)\nhttps://t.co/GKKNcD2j8e\n\n2. Remotion \u2192 make one video, then swap the text, photos or product any time (81.9K \u2605)\nhttps://t.co/YT8JZHNrGU\n\n3. Manim \u2192 the tool 3Blue1Brown built for animated math videos (98.2K \u2605)\nhttps://t.co/nxjCQK3EMl\n\n4. Motion Canvas \u2192 make animated explainer videos about any topic (21.7K \u2605)\nhttps://t.co/GaCbKK0TEN\n\n> make it 3D:\n\n5. Three.js \u2192 make 3D products, worlds and games that run in your browser (123K \u2605)\nhttps://t.co/YH8ifZSDhX\n\n6. Blender MCP \u2192 ask for any 3D model and Claude builds it in Blender (41.9K \u2605)\nhttps://t.co/qs97U4ltjI\n\n7. React Three Rapier \u2192 3D objects fall, bounce and crash like in real life (2.5K \u2605)\nhttps://t.co/xpOeWsf5Bz\n\n> make everything move:\n\n8. GSAP \u2192 animate titles, logos and buttons any way you want (33.2K \u2605)\nhttps://t.co/9CiJYfG4hc\n\n9. Anime.js \u2192 make icons, shapes and lines move along any path (76.6K \u2605)\nhttps://t.co/sGn0V4KJSV\n\n> make it look expensive:\n\n10. rembg \u2192 removes the background from any photo for free (26.4K \u2605)\nhttps://t.co/ruUg17FAio\n\n11. WebGL Fluid \u2192 colorful liquid and smoke that follow your mouse (17.1K \u2605)\nhttps://t.co/W2Blgqb4Bh\n\n12. React Postprocessing \u2192 adds glow, blur and film effects to any 3D scene (2K \u2605)\nhttps://t.co/rRqaV07bcu\n\nstart with these 3: HyperFrames, Blender MCP, GSAP\n\nsend this post to Claude Code and tell it what video you want\n\nthen read the article below and build your own motion design studio with Opus 5.6 \u2193"
+  },
+  "public_metrics": {
+    "bookmark_count": 21,
+    "impression_count": 1018,
+    "like_count": 13,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+  },
+  "referenced_tweets": [
+    {
+      "id": "2135151437453631831",
+      "type": "quoted"
+    }
+  ],
+  "text": "FORGET about AI videos until you send this post to Opus 5.6\n\nyou'll be f*cking shocked by what it makes with these 12 GitHub repos\n\n639K+ GitHub stars and all 12 are free, save this so you don't lose it\n\nOpus 5.6 writes the code, these repos make it look expensive\n\n&gt; make the https://t.co/mEe7efFSN0 https://t.co/IRaYZfHT6b",
+  "url": "https://x.com/0xPromptz/status/2137271574348624255"
+}
