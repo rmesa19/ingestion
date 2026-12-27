@@ -1,0 +1,38 @@
+{
+  "intake_id": "20261227-006",
+  "slug": "karpathy-second-brain-web-blind-spot-claude-code",
+  "title": "Karpathy's Second Brain Has One Blind Spot: The Web. I Fixed Mine in Claude Code With One API Key",
+  "ingested_at": "2026-12-27T20:42:45Z",
+  "media_type": "mixed",
+  "source": {
+    "url": "https://x.com/Mr_Buzzoni/status/2134983041005101518",
+    "author": "@Mr_Buzzoni",
+    "published": "2026-12-21",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://x.com/Mr_Buzzoni/status/2137064936627212626",
+      "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f",
+      "https://ateve.ai",
+      "https://docs.ateve.ai/overview"
+    ]
+  },
+  "content_hash": "sha256:348b80f738c410c9f27be6f125120213e979274fde47792234bbef0bbfd92d6f",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/ai-agents/karpathy-second-brain-web-blind-spot-claude-code.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/ai-agents/karpathy-second-brain-web-blind-spot-claude-code.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/f7a3297fea585580dab873c2f3093cd1e2d6c7d0",
+      "pr_url": "https://github.com/rmesa19/articles/pull/7",
+      "routed_at": "2026-12-27"
+    }
+  ],
+  "notes": "Already an article; pass through to rmesa19/articles for processing. Quoted by @Mr_Buzzoni intake 20261227-005. Intended articles path: subjects/ai-agents/karpathy-second-brain-web-blind-spot-claude-code.md.",
+  "pass_through": true
+}

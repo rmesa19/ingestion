@@ -4,7 +4,7 @@
   "counts": {
     "ingested": 0,
     "article-created": 2,
-    "routed": 2
+    "routed": 4
   },
   "routes": {
     "articles": "rmesa19/articles"
@@ -209,6 +209,117 @@
           "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/ai-agents/build-motion-design-studio-opus-5-6.md",
           "commit_url": "https://github.com/rmesa19/articles/commit/b561e37be2240e89f5e87be01cf62d1efcddc630",
           "pr_url": "https://github.com/rmesa19/articles/pull/6",
+          "routed_at": "2026-12-27"
+        }
+      ],
+      "pass_through": true
+    },
+    {
+      "intake_id": "20261227-005",
+      "title": "Claude Opus 5.6 Builds a Second Brain in 14 Minutes",
+      "slug": "opus-5-6-obsidian-second-brain-karpathy-repos",
+      "path": "intake/2026/12/20261227-005-opus-5-6-obsidian-second-brain-karpathy-repos",
+      "media_type": "video",
+      "status": "routed",
+      "ingested_at": "2026-12-27T20:42:44Z",
+      "source": {
+        "url": "https://x.com/Mr_Buzzoni/status/2137064936627212626",
+        "author": "@Mr_Buzzoni",
+        "published": "2026-12-27",
+        "platform": "X"
+      },
+      "content_hash": "sha256:392dd8e41c6e4d37601281631baa542bc8336e5e7ae51e535e5b64153c1bc529",
+      "analysis": "intake/2026/12/20261227-005-opus-5-6-obsidian-second-brain-karpathy-repos/analysis.md",
+      "article": "intake/2026/12/20261227-005-opus-5-6-obsidian-second-brain-karpathy-repos/article.md",
+      "subject": "ai-agents",
+      "tags": [
+        "claude-opus-5-6",
+        "obsidian",
+        "second-brain",
+        "karpathy",
+        "llm-wiki",
+        "github-repos",
+        "claude-code"
+      ],
+      "raw_files": [
+        "intake/2026/12/20261227-005-opus-5-6-obsidian-second-brain-karpathy-repos/raw/post-2137064936627212626-full.md",
+        "intake/2026/12/20261227-005-opus-5-6-obsidian-second-brain-karpathy-repos/raw/video-13_2137028334844301312-thumb.jpg",
+        "intake/2026/12/20261227-005-opus-5-6-obsidian-second-brain-karpathy-repos/raw/video-analysis.md"
+      ],
+      "packed_media": [
+        {
+          "original_path": "intake/2026/12/20261227-005-opus-5-6-obsidian-second-brain-karpathy-repos/raw/video-13_2137028334844301312.mp4",
+          "mime_type": "video/mp4",
+          "size_bytes": 37844527,
+          "sha256": "941fc9559bc26ffb040927248c26b41a5fd2fe12af737132b973a0f9c0191c8b",
+          "method": "gzip+binary",
+          "parts": [
+            "intake/2026/12/20261227-005-opus-5-6-obsidian-second-brain-karpathy-repos/raw/encoded/video-13_2137028334844301312.mp4.part001",
+            "intake/2026/12/20261227-005-opus-5-6-obsidian-second-brain-karpathy-repos/raw/encoded/video-13_2137028334844301312.mp4.part002"
+          ]
+        }
+      ],
+      "destinations": [
+        "articles"
+      ],
+      "routed": [
+        {
+          "route": "articles",
+          "target_repo": "rmesa19/articles",
+          "target_path": "subjects/ai-agents/opus-5-6-obsidian-second-brain-karpathy-repos.md",
+          "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/ai-agents/opus-5-6-obsidian-second-brain-karpathy-repos.md",
+          "commit_url": "https://github.com/rmesa19/articles/commit/f7a3297fea585580dab873c2f3093cd1e2d6c7d0",
+          "pr_url": "https://github.com/rmesa19/articles/pull/7",
+          "routed_at": "2026-12-27"
+        }
+      ],
+      "pass_through": false
+    },
+    {
+      "intake_id": "20261227-006",
+      "title": "Karpathy's Second Brain Has One Blind Spot: The Web. I Fixed Mine in Claude Code With One API Key",
+      "slug": "karpathy-second-brain-web-blind-spot-claude-code",
+      "path": "intake/2026/12/20261227-006-karpathy-second-brain-web-blind-spot-claude-code",
+      "media_type": "mixed",
+      "status": "routed",
+      "ingested_at": "2026-12-27T20:42:45Z",
+      "source": {
+        "url": "https://x.com/Mr_Buzzoni/status/2134983041005101518",
+        "author": "@Mr_Buzzoni",
+        "published": "2026-12-21",
+        "platform": "X"
+      },
+      "content_hash": "sha256:348b80f738c410c9f27be6f125120213e979274fde47792234bbef0bbfd92d6f",
+      "analysis": "intake/2026/12/20261227-006-karpathy-second-brain-web-blind-spot-claude-code/analysis.md",
+      "article": null,
+      "subject": null,
+      "tags": [],
+      "raw_files": [
+        "intake/2026/12/20261227-006-karpathy-second-brain-web-blind-spot-claude-code/raw/article-2134983041005101518-complete.md",
+        "intake/2026/12/20261227-006-karpathy-second-brain-web-blind-spot-claude-code/raw/media-01-3_2134833818209030144.jpg",
+        "intake/2026/12/20261227-006-karpathy-second-brain-web-blind-spot-claude-code/raw/media-02-3_2133684827115188225.jpg",
+        "intake/2026/12/20261227-006-karpathy-second-brain-web-blind-spot-claude-code/raw/media-03-3_2134981638681395200.jpg",
+        "intake/2026/12/20261227-006-karpathy-second-brain-web-blind-spot-claude-code/raw/media-04-3_2133684883302105089.jpg",
+        "intake/2026/12/20261227-006-karpathy-second-brain-web-blind-spot-claude-code/raw/media-05-3_2134981757946482688.jpg",
+        "intake/2026/12/20261227-006-karpathy-second-brain-web-blind-spot-claude-code/raw/media-06-3_2134773483028500480.jpg",
+        "intake/2026/12/20261227-006-karpathy-second-brain-web-blind-spot-claude-code/raw/media-07-3_2133684869150433280.jpg",
+        "intake/2026/12/20261227-006-karpathy-second-brain-web-blind-spot-claude-code/raw/media-08-3_2133684813429108736.jpg",
+        "intake/2026/12/20261227-006-karpathy-second-brain-web-blind-spot-claude-code/raw/media-09-3_2134774510381379584.jpg",
+        "intake/2026/12/20261227-006-karpathy-second-brain-web-blind-spot-claude-code/raw/media-10-3_2133684855078535168.jpg",
+        "intake/2026/12/20261227-006-karpathy-second-brain-web-blind-spot-claude-code/raw/media-11-3_2133684841497366528.jpg"
+      ],
+      "packed_media": [],
+      "destinations": [
+        "articles"
+      ],
+      "routed": [
+        {
+          "route": "articles",
+          "target_repo": "rmesa19/articles",
+          "target_path": "subjects/ai-agents/karpathy-second-brain-web-blind-spot-claude-code.md",
+          "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/ai-agents/karpathy-second-brain-web-blind-spot-claude-code.md",
+          "commit_url": "https://github.com/rmesa19/articles/commit/f7a3297fea585580dab873c2f3093cd1e2d6c7d0",
+          "pr_url": "https://github.com/rmesa19/articles/pull/7",
           "routed_at": "2026-12-27"
         }
       ],
