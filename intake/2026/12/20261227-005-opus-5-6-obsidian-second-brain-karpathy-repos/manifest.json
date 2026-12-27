@@ -1,0 +1,43 @@
+{
+  "intake_id": "20261227-005",
+  "slug": "opus-5-6-obsidian-second-brain-karpathy-repos",
+  "title": "Claude Opus 5.6 Builds a Second Brain in 14 Minutes",
+  "ingested_at": "2026-12-27T20:42:44Z",
+  "media_type": "video",
+  "source": {
+    "url": "https://x.com/Mr_Buzzoni/status/2137064936627212626",
+    "author": "@Mr_Buzzoni",
+    "published": "2026-12-27",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://x.com/Mr_Buzzoni/status/2134983041005101518",
+      "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f",
+      "https://github.com/karpathy/autoresearch",
+      "https://github.com/karpathy/nanoGPT",
+      "https://github.com/karpathy/nanochat",
+      "https://github.com/karpathy/llm.c",
+      "https://github.com/karpathy/nn-zero-to-hero",
+      "https://github.com/karpathy/micrograd",
+      "https://github.com/karpathy/minbpe"
+    ]
+  },
+  "content_hash": "sha256:392dd8e41c6e4d37601281631baa542bc8336e5e7ae51e535e5b64153c1bc529",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/ai-agents/opus-5-6-obsidian-second-brain-karpathy-repos.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/ai-agents/opus-5-6-obsidian-second-brain-karpathy-repos.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/f7a3297fea585580dab873c2f3093cd1e2d6c7d0",
+      "pr_url": "https://github.com/rmesa19/articles/pull/7",
+      "routed_at": "2026-12-27"
+    }
+  ],
+  "notes": "24.9-second dashboard video plus a 7-repo Obsidian prompt. Quoted X Article by @Mr_Buzzoni is intake 20261227-006. Author-claimed star counts were not independently verified. Submitted video analysis recorded a learning-rate alert of 0.1 vs 0.6; frames from the archived MP4 show 0.3 vs 0.6, matching the post text.",
+  "pass_through": false
+}
