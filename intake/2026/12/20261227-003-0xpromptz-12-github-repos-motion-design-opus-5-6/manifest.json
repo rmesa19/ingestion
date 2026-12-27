@@ -1,0 +1,48 @@
+{
+  "intake_id": "20261227-003",
+  "slug": "0xpromptz-12-github-repos-motion-design-opus-5-6",
+  "title": "12 GitHub Repos for Motion Design with Opus 5.6",
+  "ingested_at": "2026-12-27T20:33:06Z",
+  "media_type": "video",
+  "source": {
+    "url": "https://x.com/0xPromptz/status/2137271574348624255",
+    "author": "@0xPromptz",
+    "published": "2026-12-27",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://x.com/woodxbt/status/2135151437453631831",
+      "https://x.com/Argona0x/status/2136899853435199710",
+      "https://github.com/heygen-com/hyperframes",
+      "https://github.com/remotion-dev/remotion",
+      "https://github.com/3b1b/manim",
+      "https://github.com/motion-canvas/motion-canvas",
+      "https://github.com/mrdoob/three.js",
+      "https://github.com/ahujasid/mcp-for-blender",
+      "https://github.com/pmndrs/react-three-rapier",
+      "https://github.com/greensock/GSAP",
+      "https://github.com/juliangarnier/anime",
+      "https://github.com/danielgatis/rembg",
+      "https://github.com/PavelDoGreat/WebGL-Fluid-Simulation",
+      "https://github.com/pmndrs/react-postprocessing"
+    ]
+  },
+  "content_hash": "sha256:f1497126b44846549ef9942fb2bce02abb078306c0213b277650c876b56ac92f",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/ai-agents/0xpromptz-12-github-repos-motion-design-opus-5-6.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/ai-agents/0xpromptz-12-github-repos-motion-design-opus-5-6.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/60be4b808e2026d5567b0e105dc2dbe8cc61713e",
+      "pr_url": "https://github.com/rmesa19/articles/pull/6",
+      "routed_at": "2026-12-27"
+    }
+  ],
+  "notes": "36-second video plus a 12-repo post. Quoted X Article by @woodxbt is intake 20261227-004. Author-claimed star counts were not independently verified. Ending screen at 00:32 reads ahujasid/mcp-for-blender, matching the post URL.",
+  "pass_through": false
+}
