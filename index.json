@@ -63,7 +63,8 @@
       "destinations": [
         "articles"
       ],
-      "routed": []
+      "routed": [],
+      "pass_through": false
     }
   ]
 }

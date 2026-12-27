@@ -20,5 +20,6 @@
     "articles"
   ],
   "routed": [],
-  "notes": "Quoted X Article by @itsbramo. Video frames label the Hyperliquid perps session as simulated, not real fills."
+  "notes": "Quoted X Article by @itsbramo. Video frames label the Hyperliquid perps session as simulated, not real fills.",
+  "pass_through": false
 }
