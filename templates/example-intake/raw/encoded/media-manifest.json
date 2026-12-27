@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "original_filename": "three-pass-review-clip.mp4",
+      "original_path": "video/three-pass-review-clip.mp4",
+      "mime_type": "video/mp4",
+      "size_bytes": 38423,
+      "sha256": "e0b4b8643dfce6c5acb1de7b8510669c8f3a0ba9d6d8e728ac2aaf4774c695a5",
+      "compression": "gzip",
+      "compression_level": 9,
+      "encoding": "binary",
+      "packed_size_bytes": 29665,
+      "part_size_bytes": 24000000,
+      "part_count": 1,
+      "parts": [
+        {
+          "index": 1,
+          "file": "three-pass-review-clip.mp4.part001",
+          "size_bytes": 29665,
+          "sha256": "44bab412a51487497a5b090dce002a8df3bfd0221de89442878bfd93594d2540"
+        }
+      ],
+      "packed_at": "2026-12-27T15:32:33+00:00",
+      "tool": "scripts/pack_media.py v1"
+    }
+  ]
+}

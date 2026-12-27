@@ -1,0 +1,10 @@
+EXAMPLE TRANSCRIPT (fictional, for the ingestion template only)
+Video: "Stop asking for one code review" by @example-creator
+URL: https://example.com/videos/three-pass-code-review
+Published: 2026-12-20. Length: 0:36.
+
+[00:00] Most people paste a diff into an AI, say "review this", and take whatever comes back. Do three passes instead.
+[00:06] Pass one is correctness only. Paste the diff and say: "List only bugs that would cause wrong behavior. For each one, give the file, the line and an input that fails. No style comments."
+[00:15] Pass two is tests. Say: "For each bug you listed, write the smallest test that fails now and passes after the fix."
+[00:22] Pass three is cleanup. Say: "Ignoring the bugs, list at most five changes that would make this code easier to read. Rank them, most useful first."
+[00:30] Keeping the passes separate stops the model from burying one real bug under twenty style nits.

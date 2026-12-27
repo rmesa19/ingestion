@@ -1,0 +1,22 @@
+{
+  "intake_id": "20261227-001",
+  "slug": "three-pass-code-review-prompts",
+  "title": "Three-Pass Code Review Prompts for AI Coding Agents",
+  "ingested_at": "2026-12-27T15:30:00Z",
+  "media_type": "video",
+  "source": {
+    "url": "https://example.com/videos/three-pass-code-review",
+    "author": "@example-creator",
+    "published": "2026-12-20",
+    "platform": "Example Video (fictional)",
+    "description": null,
+    "related_links": []
+  },
+  "content_hash": "sha256:d54614a235fe3fac083349e8fa8c7b48d71ef9550137f840f3fbffd9958a6325",
+  "status": "article-created",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [],
+  "notes": "Fictional example for templates/. Not a real source."
+}
