@@ -22,7 +22,8 @@ What it checks (see AGENTS.md for the reasons):
     packed part, and every part is under 25 MB
   * raw/encoded/media-manifest.json is complete and every part's size and
     SHA-256 match (--deep also rebuilds the original and checks its SHA-256)
-  * article.md (required from status article-created on) has the frontmatter
+  * article.md (required from status article-created on, unless the item is a
+    pass-through that was already an article) has the frontmatter
     rmesa19/articles needs plus the intake fields, a '# Title' that matches,
     '## Context', '## Content' and '## Sources' sections in that order, a
     Context of at least 30 words, Sources that name the original URL and link
@@ -57,6 +58,9 @@ MANIFEST_FIELDS = {
     "intake_id": str, "slug": str, "title": str, "ingested_at": str, "media_type": str,
     "source": dict, "content_hash": (str, type(None)), "status": str,
     "destinations": list, "routed": list,
+}
+OPTIONAL_MANIFEST_FIELDS = {
+    "notes": str, "pass_through": bool,
 }
 SOURCE_FIELDS = ["url", "author", "published"]
 ROUTED_FIELDS = ["route", "target_repo", "target_path", "routed_at"]
@@ -292,6 +296,10 @@ def check_intake(folder, rel, routing, deep, rehash, is_template, articles_subje
             errors.append(f"{rel}/manifest.json: '{key}' has the wrong type")
     if errors:
         return errors, None
+    for key, typ in OPTIONAL_MANIFEST_FIELDS.items():
+        if key in m and m[key] is not None and not isinstance(m[key], typ):
+            errors.append(f"{rel}/manifest.json: '{key}' has the wrong type")
+    pass_through = bool(m.get("pass_through"))
     iid = INTAKE_ID.match(m["intake_id"])
     if not iid:
         errors.append(f"{rel}/manifest.json: intake_id must look like YYYYMMDD-NNN")
@@ -364,7 +372,12 @@ def check_intake(folder, rel, routing, deep, rehash, is_template, articles_subje
 
     article = None
     art_path = folder / "article.md"
-    if m["status"] in ("article-created", "routed") or art_path.exists():
+    if pass_through and m["status"] == "article-created":
+        errors.append(f"{rel}/manifest.json: pass-through items skip synthesis here; leave status as ingested until routed")
+    if pass_through and art_path.exists():
+        errors.append(f"{rel}: pass-through items must not include a synthesized article.md; process the original in rmesa19/articles")
+    needs_article = (not pass_through) and (m["status"] in ("article-created", "routed") or art_path.exists())
+    if needs_article:
         if not art_path.exists():
             errors.append(f"{rel}: status is {m['status']} but article.md is missing")
         else:
@@ -390,6 +403,7 @@ def check_intake(folder, rel, routing, deep, rehash, is_template, articles_subje
         "packed_media": [dict(pm, original_path=f"{rel}/{pm['original_path']}", parts=[f"{rel}/{x}" for x in pm["parts"]]) for pm in packed],
         "destinations": m["destinations"],
         "routed": m["routed"],
+        "pass_through": pass_through,
     }
     return errors, (m, entry)
 
@@ -483,6 +497,9 @@ def main():
     routing = load_routing()
     if routing.get("default_route") not in routing.get("routes", {}):
         sys.exit("routing.json: default_route is not one of the routes")
+    pt = routing.get("pass_through") or {}
+    if pt.get("action") != "pass-through" or pt.get("send_to") != "rmesa19/articles" or pt.get("route") != "articles":
+        sys.exit("routing.json: pass_through must send already-article items straight to rmesa19/articles")
     articles_subjects = None
     if args.articles_repo:
         articles_subjects = set(read_json(Path(args.articles_repo) / "subjects.json"))

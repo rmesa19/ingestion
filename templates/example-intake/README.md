@@ -1,8 +1,11 @@
 # Example intake folder
 
-This folder shows one complete, valid intake item. A real one lives at
-`intake/<YYYY>/<MM>/<intake-id>-<slug>/`; this one would be
+This folder shows one complete, valid intake item synthesized from raw video.
+A real one lives at `intake/<YYYY>/<MM>/<intake-id>-<slug>/`; this one would be
 `intake/2026/12/20261227-001-three-pass-code-review-prompts/`.
+If the incoming item is already an article, do not follow this synthesis
+example: archive the original and send it straight to `rmesa19/articles`
+for processing (see `AGENTS.md`).
 
 ```
 example-intake/

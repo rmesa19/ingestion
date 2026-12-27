@@ -10,7 +10,10 @@ Usage:
 It creates intake/<YYYY>/<MM>/<YYYYMMDD-NNN>-<slug>/ with manifest.json
 (status 'ingested'), an analysis.md to fill in, and raw/ holding copies of any
 --add files. The date is today's date in UTC, the same clock as ingested_at.
-Then follow the checklist in AGENTS.md. Standard library only.
+Pass --already-article when the incoming item is already an article: the
+folder is archived here, synthesis is skipped, and the article is sent to
+rmesa19/articles for processing. Otherwise follow the checklist in AGENTS.md.
+Standard library only.
 """
 import argparse
 import datetime as dt
@@ -54,6 +57,8 @@ def main():
     ap.add_argument("--published", help="original publication date YYYY-MM-DD, if known")
     ap.add_argument("--platform", help="where it was published (YouTube, X, a blog...)")
     ap.add_argument("--destination", action="append", help="route id from routing.json (default: the default route)")
+    ap.add_argument("--already-article", action="store_true",
+                    help="the incoming item is already an article: archive it, skip synthesis, pass through to rmesa19/articles")
     ap.add_argument("--add", action="append", default=[], help="copy this file into raw/; may be repeated")
     args = ap.parse_args()
 
@@ -101,14 +106,24 @@ def main():
         "status": "ingested",
         "destinations": dests,
         "routed": [],
-        "notes": "",
+        "notes": "Already an article; pass through to rmesa19/articles for processing." if args.already_article else "",
+        "pass_through": bool(args.already_article),
     }
     write_json(folder / "manifest.json", manifest)
     (folder / "analysis.md").write_text(ANALYSIS.format(title=args.title), encoding="utf-8")
     rel = folder.relative_to(ROOT).as_posix()
     print(f"Created {rel}")
-    print("Next: put the original files in raw/, fill in analysis.md, run "
-          f"python3 scripts/pack_media.py {rel}, write article.md, then python3 scripts/build_index.py")
+    if args.already_article:
+        print("Next: put the original article in raw/, fill in analysis.md, run "
+              f"python3 scripts/pack_media.py {rel}, then python3 scripts/build_index.py. "
+              "Do not synthesize article.md here; send the article straight to "
+              "rmesa19/articles for processing (see AGENTS.md).")
+    else:
+        print("Next: put the original files in raw/, fill in analysis.md, run "
+              f"python3 scripts/pack_media.py {rel}. If this item is already an article, "
+              "do not synthesize article.md here; send it straight to rmesa19/articles "
+              "for processing (see AGENTS.md). Otherwise write article.md, then "
+              "python3 scripts/build_index.py")
 
 
 if __name__ == "__main__":
