@@ -1,0 +1,11 @@
+# Rebuilt media (scripts/unpack_media.py output). Never commit these.
+intake/**/raw/_restored/
+templates/**/raw/_restored/
+*.unpacking
+raw/encoded/.tmp-pack-*/
+**/raw/encoded/.tmp-pack-*/
+
+# Python and editor clutter
+__pycache__/
+*.pyc
+.DS_Store

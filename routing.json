@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "description": "Where synthesized material goes after intake. Read ROUTES.md for the rules. Add a new collection point by adding an entry under routes; every intake's manifest.json lists route ids from here in 'destinations'.",
+  "ingestion_repo": "rmesa19/ingestion",
+  "ingestion_branch": "main",
+  "default_route": "articles",
+  "routes": {
+    "articles": {
+      "repo": "rmesa19/articles",
+      "branch": "main",
+      "status": "active",
+      "description": "Every synthesized article. The articles repo files it by subject and keeps its own index.",
+      "artifact": "article",
+      "source_file": "article.md",
+      "media_types": ["video", "image", "text", "audio", "mixed"],
+      "target_path": "subjects/{subject}/{slug}.md",
+      "image_path": "images/{slug}-{name}{ext}",
+      "image_embed_prefix": "../../",
+      "rules_file": "AGENTS.md",
+      "subjects_file": "subjects.json",
+      "handoff": {
+        "method": "direct-commit",
+        "note": "rmesa19/articles' own AGENTS.md says to commit straight to main. Switch to 'pull-request' here if you want routed articles reviewed first.",
+        "before_commit": [
+          "python3 scripts/build_index.py",
+          "python3 scripts/build_index.py --check"
+        ],
+        "commit_message": "Add {title} ({subject})"
+      },
+      "required_frontmatter": ["title", "subject", "subjects", "tags", "summary", "idea_type", "source", "added"],
+      "downstream": [
+        {
+          "repo": "rmesa19/skills-registry",
+          "relationship": "Skills, agents and tools named in articles may later be catalogued in the skills registry.",
+          "automatic": false,
+          "note": "As of 2026-12-27 neither rmesa19/articles nor rmesa19/skills-registry has a written rule for this handoff. Ingestion does not write to skills-registry. When articles gains such a rule, follow it there."
+        }
+      ]
+    }
+  }
+}
