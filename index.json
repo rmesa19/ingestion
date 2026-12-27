@@ -3,7 +3,7 @@
   "updated": "2026-12-27",
   "counts": {
     "ingested": 0,
-    "article-created": 1,
+    "article-created": 2,
     "routed": 0
   },
   "routes": {
@@ -60,6 +60,49 @@
           ]
         }
       ],
+      "destinations": [
+        "articles"
+      ],
+      "routed": [],
+      "pass_through": false
+    },
+    {
+      "intake_id": "20261227-002",
+      "title": "Independent Film Crew Prompts for Claude Code Motion Design",
+      "slug": "claude-code-film-crew-prompts",
+      "path": "intake/2026/12/20261227-002-claude-code-film-crew-prompts",
+      "media_type": "mixed",
+      "status": "article-created",
+      "ingested_at": "2026-12-27T20:14:17Z",
+      "source": {
+        "url": "https://x.com/4rblaber/status/2136936801822744687",
+        "author": "@4rblaber",
+        "published": "2026-12-26",
+        "platform": "X"
+      },
+      "content_hash": "sha256:02585c6ac8e7b3776e78023fd2d05e91b062da9c97910abe611c63f6dd014aa2",
+      "analysis": "intake/2026/12/20261227-002-claude-code-film-crew-prompts/analysis.md",
+      "article": "intake/2026/12/20261227-002-claude-code-film-crew-prompts/article.md",
+      "subject": "ai-agents",
+      "tags": [
+        "claude-code",
+        "claude-opus-5.6",
+        "prompting",
+        "motion-design",
+        "film-crew",
+        "blender"
+      ],
+      "raw_files": [
+        "intake/2026/12/20261227-002-claude-code-film-crew-prompts/raw/img-01.jpg",
+        "intake/2026/12/20261227-002-claude-code-film-crew-prompts/raw/img-02.jpg",
+        "intake/2026/12/20261227-002-claude-code-film-crew-prompts/raw/img-03.jpg",
+        "intake/2026/12/20261227-002-claude-code-film-crew-prompts/raw/img-04.jpg",
+        "intake/2026/12/20261227-002-claude-code-film-crew-prompts/raw/img-05.jpg",
+        "intake/2026/12/20261227-002-claude-code-film-crew-prompts/raw/img-06.jpg",
+        "intake/2026/12/20261227-002-claude-code-film-crew-prompts/raw/post-2136936801822744687.json",
+        "intake/2026/12/20261227-002-claude-code-film-crew-prompts/raw/prompts-verbatim.md"
+      ],
+      "packed_media": [],
       "destinations": [
         "articles"
       ],

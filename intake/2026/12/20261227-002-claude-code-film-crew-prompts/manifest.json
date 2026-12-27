@@ -1,0 +1,30 @@
+{
+  "intake_id": "20261227-002",
+  "slug": "claude-code-film-crew-prompts",
+  "title": "Independent Film Crew Prompts for Claude Code Motion Design",
+  "ingested_at": "2026-12-27T20:14:17Z",
+  "media_type": "mixed",
+  "source": {
+    "url": "https://x.com/4rblaber/status/2136936801822744687",
+    "author": "@4rblaber",
+    "published": "2026-12-26",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://pbs.twimg.com/media/HafZdeYW0AEI8IE.jpg",
+      "https://pbs.twimg.com/media/HafZdebXEAAtigz.jpg",
+      "https://pbs.twimg.com/media/HafZdeWXkAAvXPc.jpg",
+      "https://pbs.twimg.com/media/HafZdeVWkAAmUs_.jpg",
+      "https://pbs.twimg.com/media/HafZdeVXgAIsIdy.jpg",
+      "https://pbs.twimg.com/media/HafZdehWIAE6XyE.jpg"
+    ]
+  },
+  "content_hash": "sha256:02585c6ac8e7b3776e78023fd2d05e91b062da9c97910abe611c63f6dd014aa2",
+  "status": "article-created",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [],
+  "notes": "Raw images synthesized into an article (pass_through: false). Intended articles path: subjects/ai-agents/claude-code-film-crew-prompts.md. Post text claims Anthropic dropped the prompts; every card footer reads Independent prompt by @4rblaber. Cards 01/07-06/07 are attached; card 07/07 is not.",
+  "pass_through": false
+}

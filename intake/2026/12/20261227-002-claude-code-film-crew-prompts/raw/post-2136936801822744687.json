@@ -1,0 +1,29 @@
+{
+  "id": "2136936801822744687",
+  "url": "https://x.com/4rblaber/status/2136936801822744687",
+  "author": {
+    "id": "1756030798619140096",
+    "name": "Blaber",
+    "username": "4rblaber",
+    "verified": true,
+    "verified_type": "blue"
+  },
+  "created_at": "2026-12-26T21:26:50.000Z",
+  "text": "HOLY F*CK… Anthropic just dropped prompts that turn your Opus 5.6 into an entire movie crew\n\nThis is f*cking genius…\n\nDrop them into Claude Code & watch it direct films, create motion graphics, control cinematic cameras, animate 3D scenes & edit everything frame by frame\n\nsave it rn.",
+  "public_metrics": {
+    "bookmark_count": 4125,
+    "impression_count": 131992,
+    "like_count": 1554,
+    "quote_count": 10,
+    "reply_count": 42,
+    "retweet_count": 171
+  },
+  "media": [
+    {"file": "img-01.jpg", "media_key": "3_2136915648605245441", "url": "https://pbs.twimg.com/media/HafZdeYW0AEI8IE.jpg"},
+    {"file": "img-02.jpg", "media_key": "3_2136915648617844736", "url": "https://pbs.twimg.com/media/HafZdebXEAAtigz.jpg"},
+    {"file": "img-03.jpg", "media_key": "3_2136915648596905984", "url": "https://pbs.twimg.com/media/HafZdeWXkAAvXPc.jpg"},
+    {"file": "img-04.jpg", "media_key": "3_2136915648592646144", "url": "https://pbs.twimg.com/media/HafZdeVWkAAmUs_.jpg"},
+    {"file": "img-05.jpg", "media_key": "3_2136915648592707586", "url": "https://pbs.twimg.com/media/HafZdeVXgAIsIdy.jpg"},
+    {"file": "img-06.jpg", "media_key": "3_2136915648642949121", "url": "https://pbs.twimg.com/media/HafZdehWIAE6XyE.jpg"}
+  ]
+}
