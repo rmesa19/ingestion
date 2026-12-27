@@ -1,0 +1,24 @@
+{
+  "intake_id": "20261227-001",
+  "slug": "simulated-dual-agent-grok-opus-perps-desk",
+  "title": "Simulated Dual-Agent Grok Bot and Claude Opus 5.6 Perps Desk",
+  "ingested_at": "2026-12-27T16:09:44Z",
+  "media_type": "video",
+  "source": {
+    "url": "https://x.com/0xNevsky/status/2137146183369781516",
+    "author": "@0xNevsky",
+    "published": "2026-12-27",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://x.com/itsbramo/status/2136484672708260274"
+    ]
+  },
+  "content_hash": "sha256:d02af2ed59497434951b5d75efbaf0ea20415ffaf20204c34574a43e3762dbdd",
+  "status": "article-created",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [],
+  "notes": "Quoted X Article by @itsbramo. Video frames label the Hyperliquid perps session as simulated, not real fills."
+}

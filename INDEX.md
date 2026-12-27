@@ -4,11 +4,13 @@
 
 Every item that has come into this repo, where its archived material is, and where it was routed. A machine-readable copy is in [`index.json`](index.json). To add an item, follow [`AGENTS.md`](AGENTS.md).
 
-**Items:** 0 · **Ingested:** 0 · **Article created:** 0 · **Routed:** 0 · **Last ingested:** n/a
+**Items:** 1 · **Ingested:** 0 · **Article created:** 1 · **Routed:** 0 · **Last ingested:** 2026-12-27
 
 ## Items
 
-Nothing has been ingested yet. See [`templates/example-intake/`](templates/example-intake/) for what a complete item looks like.
+| ID | Title | Media | Status | Article | Archived media | Routed to |
+|---|---|---|---|---|---|---|
+| `20261227-001` | [Simulated Dual-Agent Grok Bot and Claude Opus 5.6 Perps Desk](intake/2026/12/20261227-001-simulated-dual-agent-grok-opus-perps-desk/) | video | article-created | [article](intake/2026/12/20261227-001-simulated-dual-agent-grok-opus-perps-desk/article.md) | [0000-desk-start-150.jpg](intake/2026/12/20261227-001-simulated-dual-agent-grok-opus-perps-desk/raw/keyframes/0000-desk-start-150.jpg)<br>[0005-veto-xrp-models-disagree.jpg](intake/2026/12/20261227-001-simulated-dual-agent-grok-opus-perps-desk/raw/keyframes/0005-veto-xrp-models-disagree.jpg)<br>[0010-mid-run-902-doge-tp.jpg](intake/2026/12/20261227-001-simulated-dual-agent-grok-opus-perps-desk/raw/keyframes/0010-mid-run-902-doge-tp.jpg)<br>[0015-mid-run-1826-xrp-tp.jpg](intake/2026/12/20261227-001-simulated-dual-agent-grok-opus-perps-desk/raw/keyframes/0015-mid-run-1826-xrp-tp.jpg)<br>[0020-mid-run-3119-xrp-tp.jpg](intake/2026/12/20261227-001-simulated-dual-agent-grok-opus-perps-desk/raw/keyframes/0020-mid-run-3119-xrp-tp.jpg)<br>[0025-late-run-3875-hype-agree.jpg](intake/2026/12/20261227-001-simulated-dual-agent-grok-opus-perps-desk/raw/keyframes/0025-late-run-3875-hype-agree.jpg)<br>[0028-end-run-4592-hype-tp.jpg](intake/2026/12/20261227-001-simulated-dual-agent-grok-opus-perps-desk/raw/keyframes/0028-end-run-4592-hype-tp.jpg)<br>[post-2137146183369781516.json](intake/2026/12/20261227-001-simulated-dual-agent-grok-opus-perps-desk/raw/post-2137146183369781516.json)<br>[video-thumb.jpg](intake/2026/12/20261227-001-simulated-dual-agent-grok-opus-perps-desk/raw/video-thumb.jpg)<br>x-13_2137146056391491584.mp4 (packed, 2 part(s), [manifest](intake/2026/12/20261227-001-simulated-dual-agent-grok-opus-perps-desk/raw/encoded/media-manifest.json)) | rmesa19/articles (pending) |
 
 ## Routes
 
