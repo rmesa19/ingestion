@@ -1,15 +1,26 @@
 {
   "version": 1,
-  "description": "Where synthesized material goes after intake. Read ROUTES.md for the rules. Add a new collection point by adding an entry under routes; every intake's manifest.json lists route ids from here in 'destinations'.",
+  "description": "Where material goes after intake. Read ROUTES.md for the rules. Add a new collection point by adding an entry under routes; every intake's manifest.json lists route ids from here in 'destinations'. If the incoming item is already an article, follow pass_through and send it straight to rmesa19/articles for processing.",
   "ingestion_repo": "rmesa19/ingestion",
   "ingestion_branch": "main",
   "default_route": "articles",
+  "pass_through": {
+    "when": "The incoming item is already an article: a finished written piece such as a Markdown article, blog post, newsletter, paper, or pasted article with a title and body. Not raw video, images, audio, transcripts, notes, or other unprocessed material.",
+    "action": "pass-through",
+    "skip": "full article synthesis in rmesa19/ingestion",
+    "archive_original_here": true,
+    "send_to": "rmesa19/articles",
+    "route": "articles",
+    "process_with": "rmesa19/articles AGENTS.md",
+    "prepare_with_route_article": false,
+    "note": "Archive the original in this repo, do not synthesize article.md here, and process the article in rmesa19/articles. Record the handoff with scripts/route_article.py record after it is filed there."
+  },
   "routes": {
     "articles": {
       "repo": "rmesa19/articles",
       "branch": "main",
       "status": "active",
-      "description": "Every synthesized article. The articles repo files it by subject and keeps its own index.",
+      "description": "Every synthesized article, and every incoming item that is already an article (pass-through). The articles repo files it by subject and keeps its own index.",
       "artifact": "article",
       "source_file": "article.md",
       "media_types": ["video", "image", "text", "audio", "mixed"],

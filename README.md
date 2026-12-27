@@ -3,8 +3,10 @@
 The single intake point for raw material (video, images, text, audio) and the context and analysis that comes with it. Every item that arrives here is:
 
 1. **Archived** in its own folder, originals untouched, so nothing is lost.
-2. **Turned into an article**: a well-titled Markdown article with full Context and Sources.
+2. **Turned into an article** when the item is raw material: a well-titled Markdown article with full Context and Sources.
 3. **Routed** to the right collection repo, starting with [`rmesa19/articles`](https://github.com/rmesa19/articles). The routing table is built to take more collection points later.
+
+**Already an article?** If the incoming item is already a finished written article (Markdown, blog post, newsletter, paper, or pasted article), skip step 2. Archive the original here, then send it straight to [`rmesa19/articles`](https://github.com/rmesa19/articles) for processing under that repo's rules. Do not synthesize a new article in this repo. See the intake decision in [`AGENTS.md`](AGENTS.md) and the pass-through rule in [`ROUTES.md`](ROUTES.md).
 
 **Start with [`INDEX.md`](INDEX.md)**: every item, its status, its archived files and where it was routed. [`index.json`](index.json) holds the same data for scripts and agents. Agents and people adding material follow [`AGENTS.md`](AGENTS.md).
 
@@ -16,7 +18,7 @@ intake/<YYYY>/<MM>/<intake-id>-<slug>/
     analysis.md        the submitted context and analysis, transcripts, keyframe notes, commentary
     raw/               the original files; small ones stay readable here
     raw/encoded/       large media packed into numbered parts under 25 MB, with media-manifest.json
-    article.md         the article, ready for rmesa19/articles
+    article.md         the synthesized article, ready for rmesa19/articles (omit when the item was already an article)
 INDEX.md, index.json   generated index (never edit by hand)
 ROUTES.md, routing.json  collection points and handoff rules
 templates/example-intake/  one complete example item
@@ -27,11 +29,11 @@ scripts/               the tools below
 
 | Script | What it does |
 |---|---|
-| `scripts/new_intake.py` | Creates the next intake folder with its manifest and an analysis skeleton, and copies in original files |
+| `scripts/new_intake.py` | Creates the next intake folder with its manifest and an analysis skeleton, and copies in original files. Use `--already-article` when the incoming item is already an article |
 | `scripts/pack_media.py` | Losslessly packs files over 25 MB into parts under 25 MB, with SHA-256 for the original and every part, and verifies the round trip before deleting the original |
 | `scripts/unpack_media.py` | Rebuilds the exact original files and checks their SHA-256 |
 | `scripts/build_index.py` | Validates every intake folder and rebuilds `INDEX.md` and `index.json`; `--check` for CI, `--deep` to rebuild packed media too |
-| `scripts/route_article.py` | Prepares an article for a collection repo (paths, images, links) and records the handoff |
+| `scripts/route_article.py` | Prepares a synthesized `article.md` for a collection repo (paths, images, links) and records the handoff. Pass-through articles are processed in `rmesa19/articles`; use `record` after that handoff |
 
 ## Why large media is packed
 

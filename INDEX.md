@@ -14,4 +14,4 @@ Nothing has been ingested yet. See [`templates/example-intake/`](templates/examp
 
 Defined in [`routing.json`](routing.json); rules in [`ROUTES.md`](ROUTES.md).
 
-- **articles** → `rmesa19/articles` (active): Every synthesized article. The articles repo files it by subject and keeps its own index.
+- **articles** → `rmesa19/articles` (active): Every synthesized article, and every incoming item that is already an article (pass-through). The articles repo files it by subject and keeps its own index.
