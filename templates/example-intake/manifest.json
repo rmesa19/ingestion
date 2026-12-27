@@ -18,5 +18,6 @@
     "articles"
   ],
   "routed": [],
-  "notes": "Fictional example for templates/. Not a real source."
+  "notes": "Fictional example for templates/. Not a real source.",
+  "pass_through": false
 }

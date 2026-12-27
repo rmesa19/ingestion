@@ -49,6 +49,10 @@ def prepare(args, routing):
     manifest = read_json(intake / "manifest.json")
     if args.route not in manifest["destinations"]:
         sys.exit(f"'{args.route}' is not in this intake's destinations {manifest['destinations']}")
+    if manifest.get("pass_through") and not (intake / route["source_file"]).exists():
+        sys.exit("this intake is a pass-through article: process the original in "
+                 f"{route['repo']} under its own rules, then run 'record'. "
+                 "Do not run 'prepare' without a synthesized article.md")
     text = (intake / route["source_file"]).read_text(encoding="utf-8")
     fm, _ = split_frontmatter(text, f"{rel}/{route['source_file']}")
     dest = Path(args.dest).resolve()
