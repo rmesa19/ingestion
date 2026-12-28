@@ -4,7 +4,7 @@
   "counts": {
     "ingested": 0,
     "article-created": 0,
-    "routed": 17
+    "routed": 18
   },
   "routes": {
     "articles": "rmesa19/articles"
@@ -944,6 +944,64 @@
         }
       ],
       "pass_through": false
+    },
+    {
+      "intake_id": "20261228-012",
+      "title": "How to grow on X when nobody knows you exist",
+      "slug": "maximlevoshin-how-to-grow-on-x",
+      "path": "intake/2026/12/20261228-012-maximlevoshin-how-to-grow-on-x",
+      "media_type": "mixed",
+      "status": "routed",
+      "ingested_at": "2026-12-28T21:00:22Z",
+      "source": {
+        "url": "https://x.com/MaximLevoshin/status/2134111191274328459",
+        "author": "@MaximLevoshin",
+        "published": "2026-12-18",
+        "platform": "X"
+      },
+      "content_hash": "sha256:18f28d7effe48ef0b857f1960c5f8f38c947fc8f6e700cacc9af419181d06274",
+      "analysis": "intake/2026/12/20261228-012-maximlevoshin-how-to-grow-on-x/analysis.md",
+      "article": null,
+      "subject": null,
+      "tags": [],
+      "raw_files": [
+        "intake/2026/12/20261228-012-maximlevoshin-how-to-grow-on-x/raw/article-plain-text.txt",
+        "intake/2026/12/20261228-012-maximlevoshin-how-to-grow-on-x/raw/cover-00-HZ3hHMmWQAAMZAz.jpg",
+        "intake/2026/12/20261228-012-maximlevoshin-how-to-grow-on-x/raw/img-01-HZ3g1KQXgAAGvmK.png",
+        "intake/2026/12/20261228-012-maximlevoshin-how-to-grow-on-x/raw/img-02-HZ3gxmwWkAAjaNU.png",
+        "intake/2026/12/20261228-012-maximlevoshin-how-to-grow-on-x/raw/img-03-HZ3g145XYAAWr-w.png",
+        "intake/2026/12/20261228-012-maximlevoshin-how-to-grow-on-x/raw/img-04-HZ3g0c-XoAA1kun.png",
+        "intake/2026/12/20261228-012-maximlevoshin-how-to-grow-on-x/raw/img-05-HZ3guBBW0AActux.png",
+        "intake/2026/12/20261228-012-maximlevoshin-how-to-grow-on-x/raw/img-06-HaMlu5yWgAAbZnz.jpg",
+        "intake/2026/12/20261228-012-maximlevoshin-how-to-grow-on-x/raw/img-07-HZ3gw5NW0AAiZvd.png",
+        "intake/2026/12/20261228-012-maximlevoshin-how-to-grow-on-x/raw/img-08-HZ3gzv6WYAADAXa.png",
+        "intake/2026/12/20261228-012-maximlevoshin-how-to-grow-on-x/raw/img-09-HZ3gyVKXQAAQV9Q.png",
+        "intake/2026/12/20261228-012-maximlevoshin-how-to-grow-on-x/raw/img-10-HZ3g2moXMAAlIBu.png",
+        "intake/2026/12/20261228-012-maximlevoshin-how-to-grow-on-x/raw/img-11-HZ3g3TAXIAATkCM.png",
+        "intake/2026/12/20261228-012-maximlevoshin-how-to-grow-on-x/raw/img-12-HZ3gzB4W4AE8WD6.png",
+        "intake/2026/12/20261228-012-maximlevoshin-how-to-grow-on-x/raw/img-13-HZ3gwLsXcAAyKpZ.png",
+        "intake/2026/12/20261228-012-maximlevoshin-how-to-grow-on-x/raw/img-14-HZ3gvejXQAAMUH9.png",
+        "intake/2026/12/20261228-012-maximlevoshin-how-to-grow-on-x/raw/img-15-HZ3guuTXsAAbKN1.png",
+        "intake/2026/12/20261228-012-maximlevoshin-how-to-grow-on-x/raw/img-16-HZ3g4AiX0AEYciv.png",
+        "intake/2026/12/20261228-012-maximlevoshin-how-to-grow-on-x/raw/media-transcription.md",
+        "intake/2026/12/20261228-012-maximlevoshin-how-to-grow-on-x/raw/post-metadata.json"
+      ],
+      "packed_media": [],
+      "destinations": [
+        "articles"
+      ],
+      "routed": [
+        {
+          "route": "articles",
+          "target_repo": "rmesa19/articles",
+          "target_path": "subjects/marketing/how-to-grow-on-x-when-nobody-knows-you-exist.md",
+          "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/marketing/how-to-grow-on-x-when-nobody-knows-you-exist.md",
+          "commit_url": "https://github.com/rmesa19/articles/commit/4da397ddc03292ec4647e7bc83dddc3683d3c69f",
+          "pr_url": "https://github.com/rmesa19/articles/pull/16",
+          "routed_at": "2026-12-28"
+        }
+      ],
+      "pass_through": true
     }
   ]
 }
