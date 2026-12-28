@@ -1,0 +1,43 @@
+{
+  "intake_id": "20261228-003",
+  "slug": "harness-memory-loops-graphs",
+  "title": "Harness, Memory, Loops & Graphs: The Architecture of Reliable AI Agents",
+  "ingested_at": "2026-12-28T15:59:53Z",
+  "media_type": "mixed",
+  "source": {
+    "url": "https://x.com/bubbubbdex/status/2129596721445454323",
+    "author": "@bubbubbdex",
+    "published": "2026-12-06",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://x.com/0xsylla/status/2137277407333670920",
+      "https://x.com/i/article/2129562293901889536",
+      "https://pbs.twimg.com/media/HY3PxONXsAAgWEK.jpg",
+      "https://pbs.twimg.com/media/HY2_0yGWIAAQUrt.jpg",
+      "https://pbs.twimg.com/media/HY3NcMeWsAA3iVq.png",
+      "https://pbs.twimg.com/media/HY3Ne3wXsAAXQX5.jpg",
+      "https://video.twimg.com/amplify_video/2129577051694694400/vid/avc1/1280x720/r4r1TPANaOIyWHub.mp4",
+      "https://video.twimg.com/amplify_video/2129582299603689472/vid/avc1/1280x720/FRzsR5CU0S8HDyLo.mp4",
+      "https://video.twimg.com/amplify_video/2129583888242515969/vid/avc1/1280x720/xo3qW-1-b__5Qc3n.mp4"
+    ]
+  },
+  "content_hash": "sha256:c9118e7fe1bec1ea90de5554c6e972b51d5889aac3282004cee3079a8308e15e",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/ai-agents/harness-memory-loops-graphs.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/ai-agents/harness-memory-loops-graphs.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/9ac89b3ea9725e1801601269e2130bd30d59f95a",
+      "pr_url": "https://github.com/rmesa19/articles/pull/10",
+      "routed_at": "2026-12-28"
+    }
+  ],
+  "notes": "Already an article; pass through to rmesa19/articles for processing. [article quoted in post] by intake 20261228-002. Intended articles path: subjects/ai-agents/harness-memory-loops-graphs.md. Downstream routing was already completed before this intake was archived: rmesa19/articles PR #10 merged as 9ac89b3ea9725e1801601269e2130bd30d59f95a; rmesa19/skills-registry PR #10 merged as f4327e57dbbfb00bdc9aa735b362830412a03517 (master-ai-skills-registry.md section 20.1-20.4 plus fortified 11.2, 11.6, 11.8, 11.9, 11.10). routing.json currently defines only the articles route, so the skills-registry handoff is recorded in notes rather than as a routed entry. Three embedded videos and three embedded posts listed in post-metadata.json were not in the source files.",
+  "pass_through": true
+}

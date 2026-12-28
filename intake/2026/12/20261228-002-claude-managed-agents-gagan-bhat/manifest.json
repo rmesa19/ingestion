@@ -1,0 +1,39 @@
+{
+  "intake_id": "20261228-002",
+  "slug": "claude-managed-agents-gagan-bhat",
+  "title": "Claude Managed Agents: Gagan Bhat on Decoupling the Brain from the Hands",
+  "ingested_at": "2026-12-28T15:57:58Z",
+  "media_type": "video",
+  "source": {
+    "url": "https://x.com/0xsylla/status/2137277407333670920",
+    "author": "@0xsylla",
+    "published": "2026-12-27",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://x.com/bubbubbdex/status/2129596721445454323",
+      "https://x.com/i/article/2129562293901889536",
+      "https://video.twimg.com/amplify_video/2137275701778653184/vid/avc1/1280x720/gPbWd1EU2noAjcr6.mp4",
+      "https://video.twimg.com/amplify_video/2137275701778653184/vid/avc1/1920x1080/XwuQ5Na-XqdqLKHe.mp4",
+      "https://pbs.twimg.com/amplify_video_thumb/2137275701778653184/img/xRXwO8wyUCaYB8Xp.jpg"
+    ]
+  },
+  "content_hash": "sha256:b884e00f0b37d47c78734426b199707f8b1a5e5bac994c4ef26e0d39d60b0633",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/ai-agents/claude-managed-agents-gagan-bhat.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/ai-agents/claude-managed-agents-gagan-bhat.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/9ac89b3ea9725e1801601269e2130bd30d59f95a",
+      "pr_url": "https://github.com/rmesa19/articles/pull/10",
+      "routed_at": "2026-12-28"
+    }
+  ],
+  "notes": "Raw video of Gagan Bhat's Claude Managed Agents talk, posted by @0xsylla (pass_through: false). Quoted article archived as pass-through intake 20261228-003. Intended articles path: subjects/ai-agents/claude-managed-agents-gagan-bhat.md. Downstream routing was already completed before this intake was archived: rmesa19/articles PR #10 merged as 9ac89b3ea9725e1801601269e2130bd30d59f95a; rmesa19/skills-registry PR #10 merged as f4327e57dbbfb00bdc9aa735b362830412a03517 (master-ai-skills-registry.md section 20.1-20.4 plus fortified 11.2, 11.6, 11.8, 11.9, 11.10). routing.json currently defines only the articles route, so the skills-registry handoff is recorded in notes rather than as a routed entry. The post caption's salary range, Opus 5.6, 60% faster first token, and live-coding workshop are marked false or misleading against the talk in the submitted fact-check.",
+  "pass_through": false
+}

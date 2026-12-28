@@ -4,7 +4,7 @@
   "counts": {
     "ingested": 0,
     "article-created": 0,
-    "routed": 7
+    "routed": 9
   },
   "routes": {
     "articles": "rmesa19/articles"
@@ -403,6 +403,111 @@
         }
       ],
       "pass_through": false
+    },
+    {
+      "intake_id": "20261228-002",
+      "title": "Claude Managed Agents: Gagan Bhat on Decoupling the Brain from the Hands",
+      "slug": "claude-managed-agents-gagan-bhat",
+      "path": "intake/2026/12/20261228-002-claude-managed-agents-gagan-bhat",
+      "media_type": "video",
+      "status": "routed",
+      "ingested_at": "2026-12-28T15:57:58Z",
+      "source": {
+        "url": "https://x.com/0xsylla/status/2137277407333670920",
+        "author": "@0xsylla",
+        "published": "2026-12-27",
+        "platform": "X"
+      },
+      "content_hash": "sha256:b884e00f0b37d47c78734426b199707f8b1a5e5bac994c4ef26e0d39d60b0633",
+      "analysis": "intake/2026/12/20261228-002-claude-managed-agents-gagan-bhat/analysis.md",
+      "article": "intake/2026/12/20261228-002-claude-managed-agents-gagan-bhat/article.md",
+      "subject": "ai-agents",
+      "tags": [
+        "claude-managed-agents",
+        "claude-agent-sdk",
+        "anthropic",
+        "agent-harness",
+        "dreaming",
+        "sre-agent"
+      ],
+      "raw_files": [
+        "intake/2026/12/20261228-002-claude-managed-agents-gagan-bhat/raw/post-metadata.json",
+        "intake/2026/12/20261228-002-claude-managed-agents-gagan-bhat/raw/video-analysis.md",
+        "intake/2026/12/20261228-002-claude-managed-agents-gagan-bhat/raw/video-thumb.jpg"
+      ],
+      "packed_media": [
+        {
+          "original_path": "intake/2026/12/20261228-002-claude-managed-agents-gagan-bhat/raw/0xsylla-workshop-720p.mp4",
+          "mime_type": "video/mp4",
+          "size_bytes": 51591499,
+          "sha256": "3fd9eeb07232d74627eb56054070ce3d5a7bf9d3c2f3cc6899d170b36f43bc22",
+          "method": "gzip+binary",
+          "parts": [
+            "intake/2026/12/20261228-002-claude-managed-agents-gagan-bhat/raw/encoded/0xsylla-workshop-720p.mp4.part001",
+            "intake/2026/12/20261228-002-claude-managed-agents-gagan-bhat/raw/encoded/0xsylla-workshop-720p.mp4.part002",
+            "intake/2026/12/20261228-002-claude-managed-agents-gagan-bhat/raw/encoded/0xsylla-workshop-720p.mp4.part003"
+          ]
+        }
+      ],
+      "destinations": [
+        "articles"
+      ],
+      "routed": [
+        {
+          "route": "articles",
+          "target_repo": "rmesa19/articles",
+          "target_path": "subjects/ai-agents/claude-managed-agents-gagan-bhat.md",
+          "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/ai-agents/claude-managed-agents-gagan-bhat.md",
+          "commit_url": "https://github.com/rmesa19/articles/commit/9ac89b3ea9725e1801601269e2130bd30d59f95a",
+          "pr_url": "https://github.com/rmesa19/articles/pull/10",
+          "routed_at": "2026-12-28"
+        }
+      ],
+      "pass_through": false
+    },
+    {
+      "intake_id": "20261228-003",
+      "title": "Harness, Memory, Loops & Graphs: The Architecture of Reliable AI Agents",
+      "slug": "harness-memory-loops-graphs",
+      "path": "intake/2026/12/20261228-003-harness-memory-loops-graphs",
+      "media_type": "mixed",
+      "status": "routed",
+      "ingested_at": "2026-12-28T15:59:53Z",
+      "source": {
+        "url": "https://x.com/bubbubbdex/status/2129596721445454323",
+        "author": "@bubbubbdex",
+        "published": "2026-12-06",
+        "platform": "X"
+      },
+      "content_hash": "sha256:c9118e7fe1bec1ea90de5554c6e972b51d5889aac3282004cee3079a8308e15e",
+      "analysis": "intake/2026/12/20261228-003-harness-memory-loops-graphs/analysis.md",
+      "article": null,
+      "subject": null,
+      "tags": [],
+      "raw_files": [
+        "intake/2026/12/20261228-003-harness-memory-loops-graphs/raw/01-cover-HY3PxONXsAAgWEK.jpg",
+        "intake/2026/12/20261228-003-harness-memory-loops-graphs/raw/02-HY2_0yGWIAAQUrt.jpg",
+        "intake/2026/12/20261228-003-harness-memory-loops-graphs/raw/03-HY3NcMeWsAA3iVq.png",
+        "intake/2026/12/20261228-003-harness-memory-loops-graphs/raw/04-HY3Ne3wXsAAXQX5.jpg",
+        "intake/2026/12/20261228-003-harness-memory-loops-graphs/raw/bubbubbdex-article.md",
+        "intake/2026/12/20261228-003-harness-memory-loops-graphs/raw/post-metadata.json"
+      ],
+      "packed_media": [],
+      "destinations": [
+        "articles"
+      ],
+      "routed": [
+        {
+          "route": "articles",
+          "target_repo": "rmesa19/articles",
+          "target_path": "subjects/ai-agents/harness-memory-loops-graphs.md",
+          "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/ai-agents/harness-memory-loops-graphs.md",
+          "commit_url": "https://github.com/rmesa19/articles/commit/9ac89b3ea9725e1801601269e2130bd30d59f95a",
+          "pr_url": "https://github.com/rmesa19/articles/pull/10",
+          "routed_at": "2026-12-28"
+        }
+      ],
+      "pass_through": true
     }
   ]
 }

@@ -1,0 +1,60 @@
+{
+  "captured_at": "2026-12-28T15:42:00Z",
+  "primary_post": {
+    "id": "2137277407333670920",
+    "url": "https://x.com/0xsylla/status/2137277407333670920",
+    "author_id": "1767036588767563776",
+    "author_username": "0xsylla",
+    "author_name": "Sylla",
+    "author_bio": "team lead @Microsoft\n\ncuriosity keeps me up. AI keeps me busy.",
+    "created_at": "2026-12-27T20:00:17.000Z",
+    "public_metrics": {
+      "impression_count": 55822,
+      "bookmark_count": 721,
+      "like_count": 228,
+      "retweet_count": 18,
+      "quote_count": 5,
+      "reply_count": 4
+    },
+    "note_tweet_text": "This is f*cking wild. An Anthropic engineer puts it bluntly\n\n\"Anthropic hired me at $350K–$950K because I know how to build harnesses.\n\n99% of people still hand-roll multi-agent systems and wonder why they break.\n\nI build systems that run loops + sandbox tools + turn yesterday's logs into new skills same model, 10x more reliable agents that keep improving overnight\"\n\nOpus 5.6 → Agents → Harness → Loops → Graphs\n\nIn a short workshop, he builds the complete setup from scratch\n\nstep 1 → the harness runs the loops, loads context and sandboxes tools\n\nstep 2 → separate the brain from the hands → 60% faster to first token\n\nstep 3 → run it server-side so it can recover from the log after a crash\n\nstep 4 → keep failures cheap with retries and replay\n\nstep 5 → transform yesterday's logs into memory the agents can use tomorrow\n\nAnthropic calls this \"dreaming\"\n\nMost people spend weeks assembling this by hand. You can skip that\n\nSave it and watch it today\n\nThen read the full Opus 5.6 harness engineering guide below ↓",
+    "video": {
+      "media_key": "13_2137275701778653184",
+      "duration_ms": 728000,
+      "archived_variant": "1280x720 (51,591,499 bytes)",
+      "archived_file": "0xsylla-workshop-720p.mp4",
+      "url_720p": "https://video.twimg.com/amplify_video/2137275701778653184/vid/avc1/1280x720/gPbWd1EU2noAjcr6.mp4",
+      "url_1080p": "https://video.twimg.com/amplify_video/2137275701778653184/vid/avc1/1920x1080/XwuQ5Na-XqdqLKHe.mp4",
+      "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2137275701778653184/img/xRXwO8wyUCaYB8Xp.jpg"
+    }
+  },
+  "quoted_article_post": {
+    "relationship": "[article quoted in post]",
+    "id": "2129596721445454323",
+    "url": "https://x.com/bubbubbdex/status/2129596721445454323",
+    "article_url": "https://x.com/i/article/2129562293901889536",
+    "author_id": "2085439193396756481",
+    "author_username": "bubbubbdex",
+    "author_name": "bubbdex",
+    "created_at": "2026-12-06T15:19:59.000Z",
+    "title": "Harness, Memory, Loops & Graphs: The Architecture of Reliable AI Agents",
+    "public_metrics": {
+      "impression_count": 2770433,
+      "bookmark_count": 6288,
+      "like_count": 1897,
+      "retweet_count": 200,
+      "quote_count": 51,
+      "reply_count": 92
+    },
+    "tweet_text": "Your AI agents still need a babysitter?\n\n• 11 architecture lessons\n• Memory, loops & graphs\n• Recovery & verification\n\nA practical guide to reliable workflows with ChatGPT, Claude & Grok Bot.\n\nBuild agents you can actually delegate to ↓ https://t.co/lj72k4s0wM",
+    "embedded_media": [
+      {"media_key": "3_2129586643350827008", "role": "cover", "file": "article-media/01-cover-HY3PxONXsAAgWEK.jpg", "url": "https://pbs.twimg.com/media/HY3PxONXsAAgWEK.jpg"},
+      {"media_key": "3_2129569112338604032", "role": "figure", "file": "article-media/02-HY2_0yGWIAAQUrt.jpg", "url": "https://pbs.twimg.com/media/HY2_0yGWIAAQUrt.jpg"},
+      {"media_key": "3_2129584083084685312", "role": "figure", "file": "article-media/03-HY3NcMeWsAA3iVq.png", "url": "https://pbs.twimg.com/media/HY3NcMeWsAA3iVq.png"},
+      {"media_key": "3_2129584129062711296", "role": "figure", "file": "article-media/04-HY3Ne3wXsAAXQX5.jpg", "url": "https://pbs.twimg.com/media/HY3Ne3wXsAAXQX5.jpg"},
+      {"media_key": "13_2129577051694694400", "role": "embedded_video_44s", "url": "https://video.twimg.com/amplify_video/2129577051694694400/vid/avc1/1280x720/r4r1TPANaOIyWHub.mp4"},
+      {"media_key": "13_2129582299603689472", "role": "embedded_video_78s", "url": "https://video.twimg.com/amplify_video/2129582299603689472/vid/avc1/1280x720/FRzsR5CU0S8HDyLo.mp4"},
+      {"media_key": "13_2129583888242515969", "role": "embedded_video_44s", "url": "https://video.twimg.com/amplify_video/2129583888242515969/vid/avc1/1280x720/xo3qW-1-b__5Qc3n.mp4"}
+    ],
+    "embedded_tweets": ["2128724609763877013", "2128638993021710526", "1937902205765607626"]
+  }
+}
