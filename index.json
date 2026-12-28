@@ -4,7 +4,7 @@
   "counts": {
     "ingested": 0,
     "article-created": 0,
-    "routed": 9
+    "routed": 10
   },
   "routes": {
     "articles": "rmesa19/articles"
@@ -508,6 +508,60 @@
         }
       ],
       "pass_through": true
+    },
+    {
+      "intake_id": "20261228-004",
+      "title": "Reverse Engineering Content Formats from Public Evidence",
+      "slug": "reverse-engineering-content-formats",
+      "path": "intake/2026/12/20261228-004-reverse-engineering-content-formats",
+      "media_type": "mixed",
+      "status": "routed",
+      "ingested_at": "2026-12-28T16:08:42Z",
+      "source": {
+        "url": "https://x.com/Tristanrhee3/status/2137393234909233548",
+        "author": "@Tristanrhee3",
+        "published": "2026-12-28",
+        "platform": "X"
+      },
+      "content_hash": "sha256:7ff3e6e593d301c9209be74628d13633a04fffae00c3b8bbe7462672665a1ec9",
+      "analysis": "intake/2026/12/20261228-004-reverse-engineering-content-formats/analysis.md",
+      "article": "intake/2026/12/20261228-004-reverse-engineering-content-formats/article.md",
+      "subject": "marketing",
+      "tags": [
+        "content-formats",
+        "reverse-engineering",
+        "seen-inferred",
+        "fisher-exact-test",
+        "launchpoint",
+        "creative-testing",
+        "greg-isenberg",
+        "short-form-video",
+        "selection-bias"
+      ],
+      "raw_files": [
+        "intake/2026/12/20261228-004-reverse-engineering-content-formats/raw/01-HamIX9iWYAEdn5v.png",
+        "intake/2026/12/20261228-004-reverse-engineering-content-formats/raw/02-HamIYPKX0AAc45Q.png",
+        "intake/2026/12/20261228-004-reverse-engineering-content-formats/raw/03-HamIYlVXMAAHLO_.png",
+        "intake/2026/12/20261228-004-reverse-engineering-content-formats/raw/04-HamIY9AXsAACLpL.jpg",
+        "intake/2026/12/20261228-004-reverse-engineering-content-formats/raw/image-analysis.md",
+        "intake/2026/12/20261228-004-reverse-engineering-content-formats/raw/post-metadata.json"
+      ],
+      "packed_media": [],
+      "destinations": [
+        "articles"
+      ],
+      "routed": [
+        {
+          "route": "articles",
+          "target_repo": "rmesa19/articles",
+          "target_path": "subjects/marketing/reverse-engineering-content-formats.md",
+          "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/marketing/reverse-engineering-content-formats.md",
+          "commit_url": "https://github.com/rmesa19/articles/commit/de1e413a89c41dd31cab3b243f6aa8ec2e8db583",
+          "pr_url": "https://github.com/rmesa19/articles/pull/11",
+          "routed_at": "2026-12-28"
+        }
+      ],
+      "pass_through": false
     }
   ]
 }

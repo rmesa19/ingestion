@@ -1,0 +1,41 @@
+{
+  "intake_id": "20261228-004",
+  "slug": "reverse-engineering-content-formats",
+  "title": "Reverse Engineering Content Formats from Public Evidence",
+  "ingested_at": "2026-12-28T16:08:42Z",
+  "media_type": "mixed",
+  "source": {
+    "url": "https://x.com/Tristanrhee3/status/2137393234909233548",
+    "author": "@Tristanrhee3",
+    "published": "2026-12-28",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://pbs.twimg.com/media/HamIX9iWYAEdn5v.png",
+      "https://pbs.twimg.com/media/HamIYPKX0AAc45Q.png",
+      "https://pbs.twimg.com/media/HamIYlVXMAAHLO_.png",
+      "https://pbs.twimg.com/media/HamIY9AXsAACLpL.jpg",
+      "https://x.com/gregisenberg/status/2136204093592920465",
+      "https://doi.org/10.1093/pan/2.1.131",
+      "https://github.com/morluto/rea"
+    ]
+  },
+  "content_hash": "sha256:7ff3e6e593d301c9209be74628d13633a04fffae00c3b8bbe7462672665a1ec9",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/marketing/reverse-engineering-content-formats.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/marketing/reverse-engineering-content-formats.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/de1e413a89c41dd31cab3b243f6aa8ec2e8db583",
+      "pr_url": "https://github.com/rmesa19/articles/pull/11",
+      "routed_at": "2026-12-28"
+    }
+  ],
+  "notes": "Raw 4-page working paper synthesized into an article (pass_through: false). Intended articles path: subjects/marketing/reverse-engineering-content-formats.md. Downstream routing was already completed before this intake was archived: rmesa19/articles PR #11 merged as de1e413a89c41dd31cab3b243f6aa8ec2e8db583; rmesa19/skills-registry PR #11 merged as 7e4844f0fd1d5cbf17be204571f4a55bedf1b699 (master-ai-skills-registry.md section 21, 21.1-21.5, plus fortified 5.1, 7.1, 7.5, 13.1, 13.2, 13.6, 19.2, 19.4, 19.6). routing.json currently defines only the articles route, so the skills-registry handoff is recorded in notes rather than as a routed entry. The paper says the case study has no comparison group and the 12-post test has not been run. Figure 1 counts are company-reported.",
+  "pass_through": false
+}

@@ -1,0 +1,56 @@
+{
+  "post_id": "2137393234909233548",
+  "url": "https://x.com/Tristanrhee3/status/2137393234909233548",
+  "created_at": "2026-12-28T03:40:32.000Z",
+  "author": {
+    "id": "1791507963456221184",
+    "name": "Tristan Rhee",
+    "username": "Tristanrhee3",
+    "description": "I just want to be great.\n\nCEO @launchpoint | Distribution for hypergrowth companies",
+    "affiliation": "Launchpoint",
+    "followers_count": 7473
+  },
+  "text": "how to reverse engineer any content format:\n\nevery format that CAN be reverse engineered WILL be reverse engineered.\n\nbreak each post into hook, promise, sequence, proof, turn, and response.\n\ncompare 10 high performers with 10 average posts from the same accounts to find real differences (only about one in 1,200 posts reaches 1M views).\n\nrebuild promising patterns with original content and test one variable at a time across creators before scaling.",
+  "public_metrics": {
+    "impression_count": 18256,
+    "bookmark_count": 403,
+    "like_count": 193,
+    "reply_count": 25,
+    "retweet_count": 17,
+    "quote_count": 7
+  },
+  "media": [
+    {
+      "page": 1,
+      "file": "01-HamIX9iWYAEdn5v.png",
+      "media_key": "3_2137389443401015297",
+      "url": "https://pbs.twimg.com/media/HamIX9iWYAEdn5v.png",
+      "width": 1082,
+      "height": 1408
+    },
+    {
+      "page": 2,
+      "file": "02-HamIYPKX0AAc45Q.png",
+      "media_key": "3_2137389448132284416",
+      "url": "https://pbs.twimg.com/media/HamIYPKX0AAc45Q.png",
+      "width": 1078,
+      "height": 1404
+    },
+    {
+      "page": 3,
+      "file": "03-HamIYlVXMAAHLO_.png",
+      "media_key": "3_2137389454083960832",
+      "url": "https://pbs.twimg.com/media/HamIYlVXMAAHLO_.png",
+      "width": 1090,
+      "height": 1394
+    },
+    {
+      "page": 4,
+      "file": "04-HamIY9AXsAACLpL.jpg",
+      "media_key": "3_2137389460438364160",
+      "url": "https://pbs.twimg.com/media/HamIY9AXsAACLpL.jpg",
+      "width": 1082,
+      "height": 1414
+    }
+  ]
+}
