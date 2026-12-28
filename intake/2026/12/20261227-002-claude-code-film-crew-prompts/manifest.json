@@ -20,11 +20,21 @@
     ]
   },
   "content_hash": "sha256:02585c6ac8e7b3776e78023fd2d05e91b062da9c97910abe611c63f6dd014aa2",
-  "status": "article-created",
+  "status": "routed",
   "destinations": [
     "articles"
   ],
-  "routed": [],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/ai-agents/claude-code-film-crew-prompts.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/ai-agents/claude-code-film-crew-prompts.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/1f50d60f9ead7ffd2bfe1208ed071db9d633d10d",
+      "pr_url": "https://github.com/rmesa19/articles/pull/5",
+      "routed_at": "2026-12-27"
+    }
+  ],
   "notes": "Raw images synthesized into an article (pass_through: false). Intended articles path: subjects/ai-agents/claude-code-film-crew-prompts.md. Post text claims Anthropic dropped the prompts; every card footer reads Independent prompt by @4rblaber. Cards 01/07-06/07 are attached; card 07/07 is not.",
   "pass_through": false
 }

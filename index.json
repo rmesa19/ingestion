@@ -3,8 +3,8 @@
   "updated": "2026-12-27",
   "counts": {
     "ingested": 0,
-    "article-created": 2,
-    "routed": 4
+    "article-created": 0,
+    "routed": 6
   },
   "routes": {
     "articles": "rmesa19/articles"
@@ -16,7 +16,7 @@
       "slug": "simulated-dual-agent-grok-opus-perps-desk",
       "path": "intake/2026/12/20261227-001-simulated-dual-agent-grok-opus-perps-desk",
       "media_type": "video",
-      "status": "article-created",
+      "status": "routed",
       "ingested_at": "2026-12-27T16:09:44Z",
       "source": {
         "url": "https://x.com/0xNevsky/status/2137146183369781516",
@@ -63,7 +63,17 @@
       "destinations": [
         "articles"
       ],
-      "routed": [],
+      "routed": [
+        {
+          "route": "articles",
+          "target_repo": "rmesa19/articles",
+          "target_path": "subjects/ai-agents/grok-bot-claude-opus-ai-trading-desk.md",
+          "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/ai-agents/grok-bot-claude-opus-ai-trading-desk.md",
+          "commit_url": "https://github.com/rmesa19/articles/commit/1de8497ab084fe06745d5f96236087dc6d4e964f",
+          "pr_url": "https://github.com/rmesa19/articles/pull/3",
+          "routed_at": "2026-12-27"
+        }
+      ],
       "pass_through": false
     },
     {
@@ -72,7 +82,7 @@
       "slug": "claude-code-film-crew-prompts",
       "path": "intake/2026/12/20261227-002-claude-code-film-crew-prompts",
       "media_type": "mixed",
-      "status": "article-created",
+      "status": "routed",
       "ingested_at": "2026-12-27T20:14:17Z",
       "source": {
         "url": "https://x.com/4rblaber/status/2136936801822744687",
@@ -106,7 +116,17 @@
       "destinations": [
         "articles"
       ],
-      "routed": [],
+      "routed": [
+        {
+          "route": "articles",
+          "target_repo": "rmesa19/articles",
+          "target_path": "subjects/ai-agents/claude-code-film-crew-prompts.md",
+          "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/ai-agents/claude-code-film-crew-prompts.md",
+          "commit_url": "https://github.com/rmesa19/articles/commit/1f50d60f9ead7ffd2bfe1208ed071db9d633d10d",
+          "pr_url": "https://github.com/rmesa19/articles/pull/5",
+          "routed_at": "2026-12-27"
+        }
+      ],
       "pass_through": false
     },
     {
