@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "original_filename": "jakecoppen-2127046675814310216-720p.mp4",
+      "original_path": "jakecoppen-2127046675814310216-720p.mp4",
+      "mime_type": "video/mp4",
+      "size_bytes": 136183801,
+      "sha256": "e5c4b977bf896fd22c18cf5da5f213a42e2d4e82f1767b293ed31cbcc0cfb21c",
+      "compression": "gzip",
+      "compression_level": 9,
+      "encoding": "binary",
+      "packed_size_bytes": 135331048,
+      "part_size_bytes": 24000000,
+      "part_count": 6,
+      "parts": [
+        {
+          "index": 1,
+          "file": "jakecoppen-2127046675814310216-720p.mp4.part001",
+          "size_bytes": 24000000,
+          "sha256": "764d5dd37f3cda2091e406fce3427b139bfd3bbec909f9f704118dede87fbacb"
+        },
+        {
+          "index": 2,
+          "file": "jakecoppen-2127046675814310216-720p.mp4.part002",
+          "size_bytes": 24000000,
+          "sha256": "0b25edda431027970cec1262f4132e895a3f037d089fb69c446560a37451d97f"
+        },
+        {
+          "index": 3,
+          "file": "jakecoppen-2127046675814310216-720p.mp4.part003",
+          "size_bytes": 24000000,
+          "sha256": "f8096c415e603e52a287293d4fcd8e37d1771389696f2f87449e853af6aa2179"
+        },
+        {
+          "index": 4,
+          "file": "jakecoppen-2127046675814310216-720p.mp4.part004",
+          "size_bytes": 24000000,
+          "sha256": "51ad4ff7cfd863d700fc61a20430858bfc007b5d3b47bea202c50d38fe0b688d"
+        },
+        {
+          "index": 5,
+          "file": "jakecoppen-2127046675814310216-720p.mp4.part005",
+          "size_bytes": 24000000,
+          "sha256": "e93475da016bdad220280a7b88f7a2ded46dce1e72791683818357e28156100c"
+        },
+        {
+          "index": 6,
+          "file": "jakecoppen-2127046675814310216-720p.mp4.part006",
+          "size_bytes": 15331048,
+          "sha256": "93777220357430f9d093bfc0f519fdecc6e627d4e54d83285ace9a8bf933f502"
+        }
+      ],
+      "packed_at": "2026-12-28T23:40:22+00:00",
+      "tool": "scripts/pack_media.py v1"
+    }
+  ]
+}

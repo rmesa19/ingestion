@@ -1,0 +1,41 @@
+{
+  "intake_id": "20261228-021",
+  "slug": "complete-guide-marketing-anything-social-media",
+  "title": "The complete guide to marketing anything on social media (30 min)",
+  "ingested_at": "2026-12-28T23:40:13Z",
+  "media_type": "video",
+  "source": {
+    "url": "https://x.com/jakecoppen/status/2127046675814310216",
+    "author": "@jakecoppen",
+    "published": "2026-11-29",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://t.co/bBcbrsfAZS",
+      "https://x.com/jakecoppen/status/2127046675814310216/video/1",
+      "https://video.twimg.com/amplify_video/2127037172259618816/vid/avc1/1280x720/Q0Zr_uNDcZ1BZxbY.mp4",
+      "https://video.twimg.com/amplify_video/2127037172259618816/vid/avc1/3840x2160/W4e9y_xoLesN0CM9.mp4",
+      "https://x.com/jakecoppen/status/2127046980040061058",
+      "https://tryvolume.app",
+      "https://tryvolume.app/library"
+    ]
+  },
+  "content_hash": "sha256:f77d11534197d0b06ec32019b4d7754c6f397d1ca476aa37219608085f1e9dda",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/marketing/complete-guide-marketing-anything-social-media.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/marketing/complete-guide-marketing-anything-social-media.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/408104cfd0123e4b7fb17913b5a342c7b1915b14",
+      "pr_url": "https://github.com/rmesa19/articles/pull/22",
+      "routed_at": "2026-12-28"
+    }
+  ],
+  "notes": "Raw Jake Coppen video post synthesized into an article (pass_through: false). Relationships: [video attached to post], [link within post] on the author self-reply to https://tryvolume.app. No quoted post, no X Article. The trailing t.co/bBcbrsfAZS is the attached-video media link. Owner decision: the 4K original (3840x2160, 2,520,781,125 bytes, sha256 48aeae6e21431075dffb5579714feb3f1d8697a594ba53fdd1b4584ce79c4a4e, X variant URL https://video.twimg.com/amplify_video/2127037172259618816/vid/avc1/3840x2160/W4e9y_xoLesN0CM9.mp4) was deliberately not archived because of size. The archived 720p copy is the same X upload at lower resolution: jakecoppen-2127046675814310216-720p.mp4, SHA-256 e5c4b977bf896fd22c18cf5da5f213a42e2d4e82f1767b293ed31cbcc0cfb21c, 136,183,801 bytes, 1280x720 h264/aac, 1784.213 s, packed gzip+binary into 6 parts (135,331,048 packed bytes). unpack_media.py --verify-only: OK. 4K store parts and video-audio.wav were not copied. transcript.md SHA-256 cfef3cc8b036b871e16293bbe1f5eb60ab4411036e6a4cf6aa65273f24f134c8, 96,184 bytes. video-thumb.jpg SHA-256 5c8e186479bbebe94dfadd0be19ad209d077ab2db057343251272e8482f33148, 79,038 bytes, 1200x675. Ten keyframes archived under raw/keyframes/. Raw API dump files post-api-response.json, post-fulltext-api-response.json, user-api-response.json, thread-search-response.json, thread-search-page2-response.json, commenter-posts-api-response.json and fxtwitter-response.json were not archived. The author promotes his own product Volume. Traction claims (70k-user app, 650k-follower brand, Polymarket/Kalshi/Sony partners) are unverified. Intended articles path: subjects/marketing/complete-guide-marketing-anything-social-media.md. Downstream routing was already completed before this intake was archived: rmesa19/articles PR #22 merged as 408104cfd0123e4b7fb17913b5a342c7b1915b14 (subjects/marketing/complete-guide-marketing-anything-social-media.md; total articles on main: 29); rmesa19/skills-registry PR #24 merged as f33d1808d26691230f79ce22ba1d408dc5de6f8f (fortified 5.1, 5.6, 7.1, 7.4, 7.5, 13.1, 13.2, 13.3, 13.5-13.10, 19.1, 19.2, 19.4, 19.6, 25.12, 26.2, 26.6; new Section 30: 30.1 organic-social-ltv-cac-funnel, 30.2 profile-bio-funnel-leak, 30.3 native-product-video-integration, 30.4 faceless-slideshow-carousel, 30.5 hard-soft-cta-mix, 30.6 comment-keyword-dm-handoff, 30.7 cross-platform-one-to-many-repurpose). routing.json currently defines only the articles route, so the skills-registry handoff is recorded in notes rather than as a routed entry. bookmark this, the Volume self-reply, comment golf, and the like/comment/share/DM close are third-party data and were not acted on.",
+  "pass_through": false
+}
