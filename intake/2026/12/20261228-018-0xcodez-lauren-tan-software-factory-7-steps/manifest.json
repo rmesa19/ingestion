@@ -1,0 +1,55 @@
+{
+  "intake_id": "20261228-018",
+  "slug": "0xcodez-lauren-tan-software-factory-7-steps",
+  "title": "Lauren Tan's Software Factory in 7 Steps",
+  "ingested_at": "2026-12-28T22:34:51Z",
+  "media_type": "mixed",
+  "source": {
+    "url": "https://x.com/0xCodez/status/2137619388945604997",
+    "author": "@0xCodez",
+    "published": "2026-12-28",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://x.com/0xcodez/status/2137619388945604997?2N=1XPHf4JEwOUX4_w4yAI&s=46",
+      "https://t.co/vFB7oVI108",
+      "https://t.co/jOCT7Ba3nE",
+      "https://t.co/UwAXNW3FXh",
+      "https://t.co/qfXMEbgjMX",
+      "https://t.co/d1LFHqRVyv",
+      "https://t.co/HMbbZJrtaJ",
+      "https://t.co/XZxyPtZYVP",
+      "https://t.co/EiQtRLUdRb",
+      "https://t.co/HsnA4kLsA0",
+      "http://github.com/poteto/noodle",
+      "http://github.com/cursor/plugins/tree/main/pstack",
+      "http://github.com/poteto/how",
+      "http://github.com/poteto/verification-skill-example",
+      "http://github.com/microsoft/playwright",
+      "http://github.com/antithesishq/bombadil",
+      "http://github.com/poteto/brainmaxxing",
+      "https://x.com/0xMovez/status/2133566261262995619",
+      "https://x.com/i/article/2133546164611858432",
+      "https://video.twimg.com/amplify_video/2137619256682348544/vid/avc1/1920x1200/_CiLmQF93AddZRnB.mp4",
+      "https://pbs.twimg.com/amplify_video_thumb/2137619256682348544/img/3QjThYgai3sAm6-o.jpg"
+    ]
+  },
+  "content_hash": "sha256:2de90f9fe532f86db81ff34cfd2280463960b3d9468cb2422606cf1a1b305fe6",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/ai-agents/0xcodez-lauren-tan-software-factory-7-steps.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/ai-agents/0xcodez-lauren-tan-software-factory-7-steps.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/010dc85037a57e3a92289ff5bd601dc834e334ac",
+      "pr_url": "https://github.com/rmesa19/articles/pull/20",
+      "routed_at": "2026-12-28"
+    }
+  ],
+  "notes": "Raw note-tweet plus 28s unofficial concept video synthesized into an article (pass_through: false). Quoted companion X article archived as pass-through intake 20261228-019, relationship [article quoted in post]. Intended articles path: subjects/ai-agents/0xcodez-lauren-tan-software-factory-7-steps.md. Downstream routing was already completed before this intake was archived: rmesa19/articles PR #20 merged as 010dc85037a57e3a92289ff5bd601dc834e334ac (also filed subjects/ai-agents/0xmovez-software-factory-gpt-63-astra-agent37.md; total articles on main: 27); rmesa19/skills-registry PR #22 merged as f87ff78ffab1838291eec6829ddc4bd131b7a263 (fortified 1.5, 3.1, 3.5, 8.6, 11.2, 11.3, 11.6, 11.7, 11.8, 11.9, 11.10, 20.1, 20.2, 20.3, 20.4, 20.5, 20.7; added Section 29: 29.1 stacked-pr-autonomous-delivery, 29.2 proof-gated-merge-pipeline, 29.3 overnight-software-factory-loop, 29.4 autonomous-property-ui-exploration). routing.json currently defines only the articles route, so the skills-registry handoff is recorded in notes rather than as a routed entry. Raw API dump files fxtwitter-response.json, post-api-response.json, user-api-response.json, quoted-post-api-response.json, embedded-posts-api-response.json, thread-search-response.json, thread-search-page2-response.json, conversation-search-response.json and conversation-search-page2-response.json were not archived. The post's paste-into-Grok-Bot prompt, overnight /poteto-mode prompt, and send-this-setup line are third-party data and were not acted on. Author-stated claims (10 GitHub repos vs 7 linked, $10K/month, top 1%, June-to-October PR counts) are unverified. The attached video footer says unofficial concept; bot jobs, tasks and counts on screen are examples.",
+  "pass_through": false
+}

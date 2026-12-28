@@ -1,0 +1,552 @@
+{
+  "bundle": "/cursor/stores/store-75895537-d462-4043-bc10-532b465d8882/intake-2137619388945604997/",
+  "prepared_at": "2026-12-28",
+  "post_id": "2137619388945604997",
+  "post_url": "https://x.com/0xCodez/status/2137619388945604997",
+  "submitted_url": "https://x.com/0xcodez/status/2137619388945604997?2N=1XPHf4JEwOUX4_w4yAI&s=46",
+  "author": {
+    "id": "2054190711243710464",
+    "name": "Codez",
+    "username": "0xCodez",
+    "description": "Content creator | AI researcher & builder | AI insights from 2030 | @beyond_xai",
+    "location": "Contact me →",
+    "profile_url": "https://beyond-media.ai/",
+    "verified": true,
+    "verified_type": "blue",
+    "followers_count": 71349,
+    "following_count": 100,
+    "tweet_count": 2635,
+    "created_at": "2026-05-12T13:23:44.000Z"
+  },
+  "created_at_utc": "2026-12-28T18:39:12.000Z",
+  "created_at_america_new_york": "2026-12-28 13:39:12 ET (EST, UTC-5)",
+  "lang": "en",
+  "public_metrics": {
+    "bookmark_count": 186,
+    "impression_count": 9350,
+    "like_count": 108,
+    "quote_count": 0,
+    "reply_count": 10,
+    "retweet_count": 5
+  },
+  "fxtwitter_views": 9350,
+  "post_text": "i swear, if you apply this setup to your Software Factory before 2027, you will become the top 1% of AI devs\n\nLauren Tan just leaked her personal setup and 10 GitHub repos for building software factories overnight\n\nit's a 7-setps system that sets you up with a fully autonomous team of agents and saves $10K/month:\n\n• STEP 1 → UNDERSTAND THE PROBLEM:\n\n→ you explain the task - then explain it again tomorrow\n→ you review the code - the next five PRs are already waiting\n→ you test by hand - the agent said \"done\", the button is dead\n→ you close the laptop - the work stops\nthe agents aren't slow. everything waits for you\n\n• STEP 2 → DRAW YOUR MAP:\n\nopen your Grok Bot and paste:\n\n\"Help me plan a software factory for my GitHub repo. First say my goal back in your own words. Then draw a map with one lead bot that writes no code and one bot for each job: listen to users, build, prove, clean up. \n\nFor each bot list what it may do alone and what needs my yes. Don't create anything until I approve the map.\"\n\n→ you at the top - you set the goal and have the last word\n→ Matcha under you - Lauren's real lead bot, splits work and writes zero code\n→ one bot, one job - easy to see who broke what\n\nwant the same thing from your terminal?\n→ http://github.com/poteto/noodle\n\n• STEP 3 → GIVE THEM HER BRAIN:\n\npstack is all 60 of her skills, free\n→ http://github.com/cursor/plugins/tree/main/pstack\n\nstart with these:\n→ /setup-pstack - pick your models and budget\n→ /poteto-mode - her way of working, 22 playbooks inside\n→ /make-bot-ui - a page with buttons that wake your Grok Bot\n\nand one for old code nobody remembers:\n\n→ how - explains it before anyone touches it\nhttp://github.com/poteto/how\n\n• STEP 4 → NO PROOF, NO MERGE:\n\nevery card on the board goes Planned → Building → Proving → Needs you → Merged\n\nmost people skip Proving. Lauren spends most of her tokens there\n\n→ write down everything a user can do in your app\nhttp://github.com/poteto/verification-skill-example\n\n→ let an agent click through it and record a video\nhttp://github.com/microsoft/playwright\n\n→ let another one try to break it\nhttp://github.com/antithesishq/bombadil\n\nthen you watch a short clip instead of reading every line\n\n• STEP 5 → MAKE EVERY MISTAKE ONCE:\n\nat Cursor one timer fix got copied into 183 timers in about 5 weeks. agents copy whatever they see\n\n→ fix the mistake\n→ delete every old example of it\n→ add a rule so it can't come back\n\nher team went from 7 lint rules to 167, and from 65,824 code comments to 1,227\n\nfor lessons that don't fit in a rule:\n→ http://github.com/poteto/brainmaxxing\n\n• STEP 6 → START THE NIGHT SHIFT:\n\nthis prompt is from her own README:\n\n\"/poteto-mode i'm going to bed. land the stack even if ci flakes. i want everything merged by morning.\"\n\nbefore you send it:\n→ login and payments wait for your yes\n→ one bug, one PR\n→ no video, no merge\n\ndon't start here. without steps 4 and 5 you wake up to a pile of slop\n\n• STEP 7 → THE RESULTS:\n\nJune to October, on the Grok Bot team:\n809 → 10,926 merged PRs a month\n15 → 227 people shipping code\n685 → 3,127 PRs a month from Lauren herself\nabout 1 in 200 rolled back\n\nsend this setup to any agentic system you are working with and ask it to build your own Software Factory\n\nthen read the full setup for running Software Factories in the article below ↓",
+  "post_text_raw": "i swear, if you apply this setup to your Software Factory before 2027, you will become the top 1% of AI devs\n\nLauren Tan just leaked her personal setup and 10 GitHub repos for building software factories overnight\n\nit's a 7-setps system that sets you up with a fully autonomous team of agents and saves $10K/month:\n\n• STEP 1 → UNDERSTAND THE PROBLEM:\n\n→ you explain the task - then explain it again tomorrow\n→ you review the code - the next five PRs are already waiting\n→ you test by hand - the agent said \"done\", the button is dead\n→ you close the laptop - the work stops\nthe agents aren't slow. everything waits for you\n\n• STEP 2 → DRAW YOUR MAP:\n\nopen your Grok Bot and paste:\n\n\"Help me plan a software factory for my GitHub repo. First say my goal back in your own words. Then draw a map with one lead bot that writes no code and one bot for each job: listen to users, build, prove, clean up. \n\nFor each bot list what it may do alone and what needs my yes. Don't create anything until I approve the map.\"\n\n→ you at the top - you set the goal and have the last word\n→ Matcha under you - Lauren's real lead bot, splits work and writes zero code\n→ one bot, one job - easy to see who broke what\n\nwant the same thing from your terminal?\n→ https://t.co/vFB7oVI108\n\n• STEP 3 → GIVE THEM HER BRAIN:\n\npstack is all 60 of her skills, free\n→ https://t.co/jOCT7Ba3nE\n\nstart with these:\n→ /setup-pstack - pick your models and budget\n→ /poteto-mode - her way of working, 22 playbooks inside\n→ /make-bot-ui - a page with buttons that wake your Grok Bot\n\nand one for old code nobody remembers:\n\n→ how - explains it before anyone touches it\nhttps://t.co/UwAXNW3FXh\n\n• STEP 4 → NO PROOF, NO MERGE:\n\nevery card on the board goes Planned → Building → Proving → Needs you → Merged\n\nmost people skip Proving. Lauren spends most of her tokens there\n\n→ write down everything a user can do in your app\nhttps://t.co/qfXMEbgjMX\n\n→ let an agent click through it and record a video\nhttps://t.co/d1LFHqRVyv\n\n→ let another one try to break it\nhttps://t.co/HMbbZJrtaJ\n\nthen you watch a short clip instead of reading every line\n\n• STEP 5 → MAKE EVERY MISTAKE ONCE:\n\nat Cursor one timer fix got copied into 183 timers in about 5 weeks. agents copy whatever they see\n\n→ fix the mistake\n→ delete every old example of it\n→ add a rule so it can't come back\n\nher team went from 7 lint rules to 167, and from 65,824 code comments to 1,227\n\nfor lessons that don't fit in a rule:\n→ https://t.co/XZxyPtZYVP\n\n• STEP 6 → START THE NIGHT SHIFT:\n\nthis prompt is from her own README:\n\n\"/poteto-mode i'm going to bed. land the stack even if ci flakes. i want everything merged by morning.\"\n\nbefore you send it:\n→ login and payments wait for your yes\n→ one bug, one PR\n→ no video, no merge\n\ndon't start here. without steps 4 and 5 you wake up to a pile of slop\n\n• STEP 7 → THE RESULTS:\n\nJune to October, on the Grok Bot team:\n809 → 10,926 merged PRs a month\n15 → 227 people shipping code\n685 → 3,127 PRs a month from Lauren herself\nabout 1 in 200 rolled back\n\nsend this setup to any agentic system you are working with and ask it to build your own Software Factory\n\nthen read the full setup for running Software Factories in the article below ↓",
+  "post_text_note": "post_text is the full note-tweet text with t.co links expanded; post_text_raw keeps the t.co links. The seven step headings are bold in the original.",
+  "bold_step_headings": [
+    "• STEP 1 → UNDERSTAND THE PROBLEM:",
+    "• STEP 2 → DRAW YOUR MAP:",
+    "• STEP 3 → GIVE THEM HER BRAIN:",
+    "• STEP 4 → NO PROOF, NO MERGE:",
+    "• STEP 5 → MAKE EVERY MISTAKE ONCE:",
+    "• STEP 6 → START THE NIGHT SHIFT:",
+    "• STEP 7 → THE RESULTS:"
+  ],
+  "is_x_article": false,
+  "is_note_tweet": true,
+  "post_kind": "note-tweet quote post with 1 attached video; the quoted post is an X Article by @0xMovez",
+  "pass_through": true,
+  "pass_through_reason": "The submitted post quotes @0xMovez's X Article \"How to Build a Software Factory with GPT-6.3 Astra and agent37 overnight ( Full-course )\" (article 2133546164611858432), relationship [article quoted in post]. Under the standing rule that article material goes straight to rmesa19/articles, the quoted article is article material (pass_through: true). @0xCodez's own 7-step note tweet and its attached video are separate substantive content about Lauren Tan's software-factory setup and should be kept as their own content alongside the article, not discarded.",
+  "own_content": {
+    "description": "@0xCodez 7-step note tweet on Lauren Tan's software factory setup (understand the problem, draw your map, give them her brain, no proof no merge, make every mistake once, start the night shift, the results) plus a 28 s concept video of a 'Lauren Tan Software Factory' UI.",
+    "claims_in_post": "The post says 'Lauren Tan just leaked her personal setup and 10 GitHub repos', but the text contains 7 GitHub repo links.",
+    "file": "post-text.md"
+  },
+  "attached_media": [
+    {
+      "order": 1,
+      "media_key": "13_2137619256682348544",
+      "type": "video",
+      "duration_ms": 28080,
+      "width": 1920,
+      "height": 1200,
+      "frame_rate": "60 fps",
+      "view_count": 3213,
+      "url": "https://video.twimg.com/amplify_video/2137619256682348544/vid/avc1/1920x1200/_CiLmQF93AddZRnB.mp4",
+      "file": "post-media/video-13_2137619256682348544.mp4",
+      "bytes": 9802853,
+      "sha256": "d4e112c0afcb55a230999e6281b956e45c90111b6ebb01275f8a04365bcf3b1e",
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2137619256682348544/img/3QjThYgai3sAm6-o.jpg",
+        "file": "post-media/video-13_2137619256682348544-thumb.jpg",
+        "width": 1200,
+        "height": 750,
+        "bytes": 142316,
+        "sha256": "889c12845d3739b9ce3af5cd61eb52eb578e730c3f21ca5a2f133a6869ad8460"
+      }
+    }
+  ],
+  "video": {
+    "file": "post-media/video-13_2137619256682348544.mp4",
+    "bytes": 9802853,
+    "sha256": "d4e112c0afcb55a230999e6281b956e45c90111b6ebb01275f8a04365bcf3b1e",
+    "duration_seconds": 28.08,
+    "analysis_file": "media-transcription.md",
+    "analysis_source": "verified watchVideo output supplied for this bundle"
+  },
+  "quoted_article": {
+    "relationship": "[article quoted in post]",
+    "post_id": "2133566261262995619",
+    "post_url": "https://x.com/0xMovez/status/2133566261262995619",
+    "article_id": "2133546164611858432",
+    "article_url": "https://x.com/i/article/2133546164611858432",
+    "created_at_utc": "2026-12-17T14:13:31.000Z",
+    "created_at_america_new_york": "2026-12-17 09:13:31 ET (EST, UTC-5)",
+    "article_created_at_utc": "2026-12-17T14:13:30.000Z",
+    "article_modified_at_utc": "2026-12-17T14:13:30.000Z",
+    "title": "How to Build a Software Factory with GPT-6.3 Astra and agent37 overnight ( Full-course )",
+    "title_raw": "How to Build a Software Factory with GPT-6.3 Astra and agent37 overnight ( Full-course ) ",
+    "author": {
+      "id": "1432153372363218948",
+      "name": "Movez",
+      "username": "0xMovez",
+      "description": "Content creator | AI researcher & agentic builder | CEO @beyond_xai",
+      "followers_count": 60698,
+      "verified": true
+    },
+    "quoted_post_text": "GPT-6.3 Astra is the most powerful model for building autonomous Software Factories, and 99% of people still babysit every prompt\n\nAGENTS.md + a ticket queue + Persistent mode = PRs while you sleep\n\nin this prompt course, i show you how in 8 steps: https://x.com/i/article/2133546164611858432",
+    "public_metrics": {
+      "bookmark_count": 1261,
+      "impression_count": 480684,
+      "like_count": 405,
+      "quote_count": 17,
+      "reply_count": 27,
+      "retweet_count": 34
+    },
+    "fxtwitter_views": 480656,
+    "api_plain_text_chars": 22676,
+    "api_plain_text_note": "The X API plain_text omits code-block contents and embedded posts. article-plain-text.txt is rebuilt from the Draft.js blocks and includes all code/markdown blocks, image markers and resolved embedded posts.",
+    "plain_text_file": "article-plain-text.txt",
+    "reconstructed_file": "article-reconstructed.md",
+    "draftjs_block_count": 349,
+    "code_block_count": 35,
+    "code_block_note": "All 35 MARKDOWN entities are counted. Block 180 is a stray python-fenced duplicate of the section 07 heading, its intro sentence and the 'On Agent37 · run verify from outside the worker:' label; it is represented by a one-line note in the reconstruction so the heading and intro are not duplicated. Most blocks are labeled ```python by the source even when the content is prose, shell, JSON or JavaScript; the labels are kept as published.",
+    "divider_count": 13,
+    "embedded_post_count": 13,
+    "embedded_posts": [
+      {
+        "order": 1,
+        "id": "2131466959531442389",
+        "url": "https://x.com/OpenAI/status/2131466959531442389",
+        "author": "OpenAI",
+        "name": "OpenAI",
+        "created_at_utc": "2026-12-11T19:11:38.000Z",
+        "article_title": null
+      },
+      {
+        "order": 2,
+        "id": "2131469859150270801",
+        "url": "https://x.com/theo/status/2131469859150270801",
+        "author": "theo",
+        "name": "Theo - t3.gg",
+        "created_at_utc": "2026-12-11T19:23:09.000Z",
+        "article_title": null
+      },
+      {
+        "order": 3,
+        "id": "2131489547473310050",
+        "url": "https://x.com/clairevo/status/2131489547473310050",
+        "author": "clairevo",
+        "name": "claire vo 🖤",
+        "created_at_utc": "2026-12-11T20:41:23.000Z",
+        "article_title": null
+      },
+      {
+        "order": 4,
+        "id": "2131467829304320247",
+        "url": "https://x.com/OpenAIDevs/status/2131467829304320247",
+        "author": "OpenAIDevs",
+        "name": "OpenAI Developers",
+        "created_at_utc": "2026-12-11T19:15:05.000Z",
+        "article_title": null
+      },
+      {
+        "order": 5,
+        "id": "2131470647322911217",
+        "url": "https://x.com/pvncher/status/2131470647322911217",
+        "author": "pvncher",
+        "name": "eric provencher",
+        "created_at_utc": "2026-12-11T19:26:17.000Z",
+        "article_title": null
+      },
+      {
+        "order": 6,
+        "id": "2131480908460957867",
+        "url": "https://x.com/Dimillian/status/2131480908460957867",
+        "author": "Dimillian",
+        "name": "Thomas Ricouard",
+        "created_at_utc": "2026-12-11T20:07:04.000Z",
+        "article_title": null
+      },
+      {
+        "order": 7,
+        "id": "2131482141611753870",
+        "url": "https://x.com/davis7/status/2131482141611753870",
+        "author": "davis7",
+        "name": "Ben Davis",
+        "created_at_utc": "2026-12-11T20:11:58.000Z",
+        "article_title": null
+      },
+      {
+        "order": 8,
+        "id": "2131515954270236760",
+        "url": "https://x.com/ericlim/status/2131515954270236760",
+        "author": "ericlim",
+        "name": "eric",
+        "created_at_utc": "2026-12-11T22:26:19.000Z",
+        "article_title": null
+      },
+      {
+        "order": 9,
+        "id": "2131539538401255699",
+        "url": "https://x.com/Voxyz_ai/status/2131539538401255699",
+        "author": "Voxyz_ai",
+        "name": "Vox",
+        "created_at_utc": "2026-12-12T00:00:02.000Z",
+        "article_title": null
+      },
+      {
+        "order": 10,
+        "id": "2131634402371518654",
+        "url": "https://x.com/thsottiaux/status/2131634402371518654",
+        "author": "thsottiaux",
+        "name": "Tibo",
+        "created_at_utc": "2026-12-12T06:17:00.000Z",
+        "article_title": null
+      },
+      {
+        "order": 11,
+        "id": "2131537806073684464",
+        "url": "https://x.com/dkundel/status/2131537806073684464",
+        "author": "dkundel",
+        "name": "dominik kundel",
+        "created_at_utc": "2026-12-11T23:53:09.000Z",
+        "article_title": null
+      },
+      {
+        "order": 12,
+        "id": "2131522632688291959",
+        "url": "https://x.com/dkundel/status/2131522632688291959",
+        "author": "dkundel",
+        "name": "dominik kundel",
+        "created_at_utc": "2026-12-11T22:52:52.000Z",
+        "article_title": {
+          "title": "What it’s like to direct a launch video with GPT-6.3 Astra"
+        }
+      },
+      {
+        "order": 13,
+        "id": "2131467510889447474",
+        "url": "https://x.com/jxnlco/status/2131467510889447474",
+        "author": "jxnlco",
+        "name": "jason",
+        "created_at_utc": "2026-12-11T19:13:50.000Z",
+        "article_title": null
+      }
+    ],
+    "inline_links": [
+      {
+        "text": "substack.com/@0xmovez",
+        "url": "https://substack.com/@0xmovez"
+      },
+      {
+        "text": "Agent37",
+        "url": "https://www.agent37.com/solutions/codex-hosting",
+        "occurrences": 2
+      },
+      {
+        "text": "Agent37",
+        "url": "https://www.agent37.com/docs/agents-api/codex.md"
+      },
+      {
+        "text": "Agent37",
+        "url": "https://www.agent37.com/"
+      },
+      {
+        "text": "Agent37",
+        "url": "https://www.agent37.com/docs/agents-api/crons.md"
+      }
+    ],
+    "inline_media_count": 16,
+    "cover_media": {
+      "media_id": "2133564477131968512",
+      "file": "article-media/cover-HZvxlnzX0AACsMZ.jpg",
+      "url": "https://pbs.twimg.com/media/HZvxlnzX0AACsMZ.jpg?name=orig",
+      "width": 3000,
+      "height": 1200,
+      "bytes": 401730,
+      "sha256": "1e5d5f52aca11ca1c341dfe0ed258129a6c4d1a1286c008264fdf9fb6f6bc2d3"
+    },
+    "article_media": [
+      {
+        "reading_order": 1,
+        "media_id": "2133546921213992960",
+        "file": "article-media/01-HZvhnu6WoAAyzJo.jpg",
+        "url": "https://pbs.twimg.com/media/HZvhnu6WoAAyzJo.jpg?name=orig",
+        "width": 1200,
+        "height": 864,
+        "bytes": 149247,
+        "sha256": "3c4d5aabdc22a55c9618dd2daa777de3fc65d7fe13e153fe0d8e7cdf57fc7607"
+      },
+      {
+        "reading_order": 2,
+        "media_id": "2133547341407809536",
+        "file": "article-media/02-HZviAMQXcAA9TAQ.jpg",
+        "url": "https://pbs.twimg.com/media/HZviAMQXcAA9TAQ.jpg?name=orig",
+        "width": 2400,
+        "height": 1536,
+        "bytes": 213328,
+        "sha256": "4aad9b80c456fa1d3df21cdc95b86e3bed25d77e8d6b0e049a46584c51a7451c"
+      },
+      {
+        "reading_order": 3,
+        "media_id": "2133547603920830464",
+        "file": "article-media/03-HZviPeMWQAAtdP6.jpg",
+        "url": "https://pbs.twimg.com/media/HZviPeMWQAAtdP6.jpg?name=orig",
+        "width": 2400,
+        "height": 1440,
+        "bytes": 220418,
+        "sha256": "996cd1723227247aac5734938f7b663bc5286091e838c5154baa68357c05fb43"
+      },
+      {
+        "reading_order": 4,
+        "media_id": "2133547742295195648",
+        "file": "article-media/04-HZviXhrXgAAiBiD.jpg",
+        "url": "https://pbs.twimg.com/media/HZviXhrXgAAiBiD.jpg?name=orig",
+        "width": 1281,
+        "height": 632,
+        "bytes": 62197,
+        "sha256": "8c995aad55943a8703f62b6d0b569e517b88b190c276e9f6f6319ed8220a0e80"
+      },
+      {
+        "reading_order": 5,
+        "media_id": "2133547954048774144",
+        "file": "article-media/05-HZvij2hWsAAne6s.png",
+        "url": "https://pbs.twimg.com/media/HZvij2hWsAAne6s.png?name=orig",
+        "width": 766,
+        "height": 766,
+        "bytes": 284894,
+        "sha256": "e97f8f37c7a81b88f3981e21f9d5b153bc2de5f75e3e4cbd7efac593e6215e3a"
+      },
+      {
+        "reading_order": 6,
+        "media_id": "2133548529884831744",
+        "file": "article-media/06-HZvjFXrXoAAZTfp.jpg",
+        "url": "https://pbs.twimg.com/media/HZvjFXrXoAAZTfp.jpg?name=orig",
+        "width": 2400,
+        "height": 1344,
+        "bytes": 299959,
+        "sha256": "d3b4d876701e6ada0fba56f4ef661f8207c7f3ba80118ce99edc3e9622529980"
+      },
+      {
+        "reading_order": 7,
+        "media_id": "2133548606078480385",
+        "file": "article-media/07-HZvjJzhWcAEmQFS.jpg",
+        "url": "https://pbs.twimg.com/media/HZvjJzhWcAEmQFS.jpg?name=orig",
+        "width": 1165,
+        "height": 799,
+        "bytes": 78209,
+        "sha256": "fe68379c240d0461fc92ee6b5ed77668f07d7227cfb6f47326d9798547378458"
+      },
+      {
+        "reading_order": 8,
+        "media_id": "2133548907544076289",
+        "file": "article-media/08-HZvjbWkWYAEW718.jpg",
+        "url": "https://pbs.twimg.com/media/HZvjbWkWYAEW718.jpg?name=orig",
+        "width": 1600,
+        "height": 988,
+        "bytes": 159919,
+        "sha256": "7e99a1b1956c43907f4653cf323efabe9f1cc8793720045b9a6bb2f0857b6073"
+      },
+      {
+        "reading_order": 9,
+        "media_id": "2133549783033790464",
+        "file": "article-media/09-HZvkOUBXQAA98Qb.jpg",
+        "url": "https://pbs.twimg.com/media/HZvkOUBXQAA98Qb.jpg?name=orig",
+        "width": 1600,
+        "height": 785,
+        "bytes": 123636,
+        "sha256": "704e71d9f12dc54e6b6a24178ffec447a874ff75e2592824b4162be3d90b5b01"
+      },
+      {
+        "reading_order": 10,
+        "media_id": "2133550141281869824",
+        "file": "article-media/10-HZvkjKmXIAAYTB8.jpg",
+        "url": "https://pbs.twimg.com/media/HZvkjKmXIAAYTB8.jpg?name=orig",
+        "width": 1165,
+        "height": 632,
+        "bytes": 70367,
+        "sha256": "828ef3e96ad111f92ae93b0f2ad1c5e0cfd82ad905b40f5e28e63d642475fa61"
+      },
+      {
+        "reading_order": 11,
+        "media_id": "2133551677697413120",
+        "file": "article-media/11-HZvl8mMX0AAgiQN.jpg",
+        "url": "https://pbs.twimg.com/media/HZvl8mMX0AAgiQN.jpg?name=orig",
+        "width": 2400,
+        "height": 1632,
+        "bytes": 268265,
+        "sha256": "7cf896123198b448cdeb6888ceec4eb0148d5a2c62fa09c7808ef51c2b706850"
+      },
+      {
+        "reading_order": 12,
+        "media_id": "2133552076378554368",
+        "file": "article-media/12-HZvmTzZXQAA2WjY.jpg",
+        "url": "https://pbs.twimg.com/media/HZvmTzZXQAA2WjY.jpg?name=orig",
+        "width": 1165,
+        "height": 732,
+        "bytes": 66800,
+        "sha256": "b31ddfe1cc11cd55f63f4fda68e0044a15b4b901edcd99255334997cc02c52c6"
+      },
+      {
+        "reading_order": 13,
+        "media_id": "2133552323603439616",
+        "file": "article-media/13-HZvmiMYXoAAqO8P.jpg",
+        "url": "https://pbs.twimg.com/media/HZvmiMYXoAAqO8P.jpg?name=orig",
+        "width": 2400,
+        "height": 1440,
+        "bytes": 236839,
+        "sha256": "6b878603eb5fabaa213639190a402647f797a1e54ccbccd43fd0eeb05bc10aa9"
+      },
+      {
+        "reading_order": 14,
+        "media_id": "2133552607985569792",
+        "file": "article-media/14-HZvmyvyWkAAtR0i.jpg",
+        "url": "https://pbs.twimg.com/media/HZvmyvyWkAAtR0i.jpg?name=orig",
+        "width": 2400,
+        "height": 1488,
+        "bytes": 218266,
+        "sha256": "32bb4817dd0e918db4fe41f8f51da6142fad91a616f34fc729d376cc7e91ccc0"
+      },
+      {
+        "reading_order": 15,
+        "media_id": "2133553375270637568",
+        "file": "article-media/15-HZvnfaJXkAAgpRw.jpg",
+        "url": "https://pbs.twimg.com/media/HZvnfaJXkAAgpRw.jpg?name=orig",
+        "width": 1600,
+        "height": 730,
+        "bytes": 114532,
+        "sha256": "0166f774ece4feb6e4c536ba0a6c33c8b7f23d7e1163c82be030afbb5bb19d76"
+      },
+      {
+        "reading_order": 16,
+        "media_id": "2133553466668662784",
+        "file": "article-media/16-HZvnkuoWwAAQBLi.jpg",
+        "url": "https://pbs.twimg.com/media/HZvnkuoWwAAQBLi.jpg?name=orig",
+        "width": 2400,
+        "height": 1128,
+        "bytes": 176157,
+        "sha256": "6dc84ec7fb571a762c2c9bc7f064980a8463a2981f6b48ba2ccb71016945e3d1"
+      }
+    ],
+    "source_oddity": "Block 210 ends with the leftover placeholder 'Insert image: fig-morning.png' appended to the foreman bullet; kept verbatim."
+  },
+  "parent_post": null,
+  "thread": {
+    "self_reply_thread": false,
+    "note": "search_posts_all conversation_id:2137619388945604997 from:0xCodez returned the post plus 5 @0xCodez replies, each replying to another account's comment (@0xMovez, @gippp69, @Av1dlive, @Mahaximus_, @eng_khairallah1), not continuing the post. Page 2 returned 0. Conversation search returned 17 posts, page 2 returned 0. Not a reply."
+  },
+  "external_links": [
+    {
+      "relationship": "[link within post]",
+      "url": "http://github.com/poteto/noodle",
+      "https_url": "https://github.com/poteto/noodle",
+      "tco": "https://t.co/vFB7oVI108",
+      "display": "github.com/poteto/noodle",
+      "step": "STEP 2"
+    },
+    {
+      "relationship": "[link within post]",
+      "url": "http://github.com/cursor/plugins/tree/main/pstack",
+      "https_url": "https://github.com/cursor/plugins/tree/main/pstack",
+      "tco": "https://t.co/jOCT7Ba3nE",
+      "display": "github.com/cursor/plugins…",
+      "step": "STEP 3"
+    },
+    {
+      "relationship": "[link within post]",
+      "url": "http://github.com/poteto/how",
+      "https_url": "https://github.com/poteto/how",
+      "tco": "https://t.co/UwAXNW3FXh",
+      "display": "github.com/poteto/how",
+      "step": "STEP 3"
+    },
+    {
+      "relationship": "[link within post]",
+      "url": "http://github.com/poteto/verification-skill-example",
+      "https_url": "https://github.com/poteto/verification-skill-example",
+      "tco": "https://t.co/qfXMEbgjMX",
+      "display": "github.com/poteto/verific…",
+      "step": "STEP 4"
+    },
+    {
+      "relationship": "[link within post]",
+      "url": "http://github.com/microsoft/playwright",
+      "https_url": "https://github.com/microsoft/playwright",
+      "tco": "https://t.co/d1LFHqRVyv",
+      "display": "github.com/microsoft/play…",
+      "step": "STEP 4"
+    },
+    {
+      "relationship": "[link within post]",
+      "url": "http://github.com/antithesishq/bombadil",
+      "https_url": "https://github.com/antithesishq/bombadil",
+      "tco": "https://t.co/HMbbZJrtaJ",
+      "display": "github.com/antithesishq/b…",
+      "step": "STEP 4"
+    },
+    {
+      "relationship": "[link within post]",
+      "url": "http://github.com/poteto/brainmaxxing",
+      "https_url": "https://github.com/poteto/brainmaxxing",
+      "tco": "https://t.co/XZxyPtZYVP",
+      "display": "github.com/poteto/brainma…",
+      "step": "STEP 5"
+    }
+  ],
+  "article_external_links_fetched": [
+    "https://www.agent37.com/",
+    "https://www.agent37.com/solutions/codex-hosting",
+    "https://www.agent37.com/docs/agents-api/codex.md",
+    "https://www.agent37.com/docs/agents-api/crons.md",
+    "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "https://learn.chatgpt.com/docs/long-running-work",
+    "https://developers.openai.com/api/docs/guides/latest-model",
+    "https://substack.com/@0xmovez"
+  ],
+  "external_links_summary_file": "external-links-summary.md",
+  "duplicate_check": {
+    "articles_index": "No match for 0xMovez, 0xCodez, article 2133546164611858432, post 2133566261262995619, post 2137619388945604997, 'software factory', Astra, Agent37, pstack, poteto or Lauren Tan in dup-articles-index.json.src.",
+    "ingestion_index": "No match for the same terms in dup-ingestion-index.json.src.",
+    "skills_registry": "One incidental 'astra' mention in dup-skills-registry-master-ai-skills-registry.md.src (embedded-post claims about other Astra demos); no existing software-factory, pstack or Agent37 skill entry found by these terms."
+  },
+  "media_totals": {
+    "post_media_files": 2,
+    "article_media_files": 17,
+    "total_media_files": 19
+  },
+  "raw_response_files_exclude_from_ingestion_raw": [
+    "fxtwitter-response.json",
+    "post-api-response.json",
+    "user-api-response.json",
+    "quoted-post-api-response.json",
+    "embedded-posts-api-response.json",
+    "thread-search-response.json",
+    "thread-search-page2-response.json",
+    "conversation-search-response.json",
+    "conversation-search-page2-response.json",
+    "dup-articles-index.json.src",
+    "dup-ingestion-index.json.src",
+    "dup-skills-registry-master-ai-skills-registry.md.src"
+  ],
+  "files": [
+    "post-text.md",
+    "post-metadata.json",
+    "article-reconstructed.md",
+    "article-plain-text.txt",
+    "media-transcription.md",
+    "external-links-summary.md",
+    "post-media/",
+    "article-media/"
+  ]
+}
