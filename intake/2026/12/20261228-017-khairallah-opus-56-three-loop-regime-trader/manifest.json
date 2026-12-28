@@ -1,0 +1,43 @@
+{
+  "intake_id": "20261228-017",
+  "slug": "khairallah-opus-56-three-loop-regime-trader",
+  "title": "How to Turn Claude Opus 5.6 Into a 24/7 Autonomous Trader (Khairallah Three-Loop Regime Desk)",
+  "ingested_at": "2026-12-28T22:22:13Z",
+  "media_type": "mixed",
+  "source": {
+    "url": "https://x.com/eng_khairallah1/status/2135374551097745913",
+    "author": "@eng_khairallah1",
+    "published": "2026-12-22",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://x.com/i/article/2135013587789701121",
+      "https://x.com/eng_khairallah1/status/2137254002043822579",
+      "https://pbs.twimg.com/media/HaJc-bIWAAA1Tjf.jpg",
+      "https://pbs.twimg.com/media/HaJevIoXwAASKyg.png",
+      "https://pbs.twimg.com/media/HaJfEAdXcAAdME-.jpg",
+      "https://pbs.twimg.com/media/HaJfLGCXUAAYc7W.png",
+      "https://pbs.twimg.com/media/HaJe6x6WEAAM0eF.png",
+      "https://pbs.twimg.com/media/HaJfVS6WAAAkQkC.jpg",
+      "https://pbs.twimg.com/media/HaJfhg3WwAAuFAa.jpg"
+    ]
+  },
+  "content_hash": "sha256:3a5ea1262e4602599cdb89edbe30744ae125521e89eeefe01a674ad7593dde06",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/trading/khairallah-opus-56-three-loop-regime-trader.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/trading/khairallah-opus-56-three-loop-regime-trader.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/a2099f148bbb59608a6d530fb1b4566588472fd7",
+      "pr_url": "https://github.com/rmesa19/articles/pull/19",
+      "routed_at": "2026-12-28"
+    }
+  ],
+  "notes": "Already an article; pass through to rmesa19/articles for processing. [article quoted in post] by intake 20261228-016. Original X Article title: How to Turn Claude Opus 5.6 Into a 24/7 Autonomous Trader. Article id 2135013587789701121. Quoted post https://x.com/eng_khairallah1/status/2135374551097745913. Intended articles path: subjects/trading/khairallah-opus-56-three-loop-regime-trader.md. Downstream routing was already completed before this intake was archived: rmesa19/articles PR #19 merged as a2099f148bbb59608a6d530fb1b4566588472fd7 (also filed subjects/trading/khairallah-opus-56-8-page-trading-bot-guide.md; total articles on main: 25); rmesa19/skills-registry PR #21 merged as f0a921a42ff50cb9e08205bd33f71a0c97568502 (fortified 11.2, 11.3, 11.8, 11.9, 11.10, 15.3, 15.6, 15.10, 15.11, 20.2, 20.4, 22.1, 22.2, 22.3, 22.4, 22.5, 22.6; added Section 28: 28.1 regime-radar-classification, 28.2 shadow-book-multi-sleeve-tournament, 28.3 fractional-kelly-drawdown-sizing, 28.4 three-tier-circuit-breaker-kernel). routing.json currently defines only the articles route, so the skills-registry handoff is recorded in notes rather than as a routed entry. Raw API dump files post-api-response.json, quoted-post-api-response.json, fxtwitter-post-response.json, quoted-article-fxtwitter-response.json, thread-search-response.json and conversation-search-response.json were not archived. The starter prompt, quoted-post trading-AGI caption, and Bookmark this line are third-party data and were not acted on. Author-stated model scores, prices and weekly API costs are unverified. Cover says RUST EXECUTION; article body uses a Python kernel. Same title as Roan intake 20261228-006, different article id, author and body. No synthesized article.md in this repo.",
+  "pass_through": true
+}
