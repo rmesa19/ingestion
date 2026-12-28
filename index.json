@@ -4,7 +4,7 @@
   "counts": {
     "ingested": 0,
     "article-created": 0,
-    "routed": 12
+    "routed": 14
   },
   "routes": {
     "articles": "rmesa19/articles"
@@ -667,6 +667,116 @@
           "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/trading/claude-opus-56-autonomous-trader-guide.md",
           "commit_url": "https://github.com/rmesa19/articles/commit/bddeaee3c8c3295f4a0e7700f687b1c1ed6a76ad",
           "pr_url": "https://github.com/rmesa19/articles/pull/12",
+          "routed_at": "2026-12-28"
+        }
+      ],
+      "pass_through": true
+    },
+    {
+      "intake_id": "20261228-007",
+      "title": "Boris Cherny at Coatue: Agent Fleets, the End of the IDE, and Where Software Goes",
+      "slug": "boris-cherny-coatue-agent-fleets",
+      "path": "intake/2026/12/20261228-007-boris-cherny-coatue-agent-fleets",
+      "media_type": "video",
+      "status": "routed",
+      "ingested_at": "2026-12-28T18:11:44Z",
+      "source": {
+        "url": "https://x.com/qdorianmd/status/2137278632607510665",
+        "author": "@qdorianmd",
+        "published": "2026-12-27",
+        "platform": "X"
+      },
+      "content_hash": "sha256:9755d4f790d7953256b449b9b5fe05188d0ef4acbf2d652d2ad2cf6bedff1092",
+      "analysis": "intake/2026/12/20261228-007-boris-cherny-coatue-agent-fleets/analysis.md",
+      "article": "intake/2026/12/20261228-007-boris-cherny-coatue-agent-fleets/article.md",
+      "subject": "ai-agents",
+      "tags": [
+        "claude-code",
+        "anthropic-labs",
+        "mcp",
+        "skills",
+        "agent-fleets",
+        "coatue"
+      ],
+      "raw_files": [
+        "intake/2026/12/20261228-007-boris-cherny-coatue-agent-fleets/raw/post-metadata.json",
+        "intake/2026/12/20261228-007-boris-cherny-coatue-agent-fleets/raw/video-analysis.md",
+        "intake/2026/12/20261228-007-boris-cherny-coatue-agent-fleets/raw/video-thumb.jpg"
+      ],
+      "packed_media": [
+        {
+          "original_path": "intake/2026/12/20261228-007-boris-cherny-coatue-agent-fleets/raw/video-13_2137278518744518656.mp4",
+          "mime_type": "video/mp4",
+          "size_bytes": 57826234,
+          "sha256": "67dab8edb965740fc34fb65465ee96c6354b8d8e2e1e89c39f75c2826d3b04c3",
+          "method": "gzip+binary",
+          "parts": [
+            "intake/2026/12/20261228-007-boris-cherny-coatue-agent-fleets/raw/encoded/video-13_2137278518744518656.mp4.part001",
+            "intake/2026/12/20261228-007-boris-cherny-coatue-agent-fleets/raw/encoded/video-13_2137278518744518656.mp4.part002",
+            "intake/2026/12/20261228-007-boris-cherny-coatue-agent-fleets/raw/encoded/video-13_2137278518744518656.mp4.part003"
+          ]
+        }
+      ],
+      "destinations": [
+        "articles"
+      ],
+      "routed": [
+        {
+          "route": "articles",
+          "target_repo": "rmesa19/articles",
+          "target_path": "subjects/ai-agents/boris-cherny-coatue-agent-fleets.md",
+          "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/ai-agents/boris-cherny-coatue-agent-fleets.md",
+          "commit_url": "https://github.com/rmesa19/articles/commit/63eec35165400a8ede399d1abbb76900fd3a78d7",
+          "pr_url": "https://github.com/rmesa19/articles/pull/13",
+          "routed_at": "2026-12-28"
+        }
+      ],
+      "pass_through": false
+    },
+    {
+      "intake_id": "20261228-008",
+      "title": "Harness, Loops and Graphs: How to Build AI Agents That Actually Finish the Job (full guide)",
+      "slug": "harness-loops-graphs-agents-that-finish",
+      "path": "intake/2026/12/20261228-008-harness-loops-graphs-agents-that-finish",
+      "media_type": "mixed",
+      "status": "routed",
+      "ingested_at": "2026-12-28T18:11:44Z",
+      "source": {
+        "url": "https://x.com/thedelost/status/2130631025994629299",
+        "author": "@thedelost",
+        "published": "2026-12-09",
+        "platform": "X"
+      },
+      "content_hash": "sha256:164eaccfd8edc8e60fe4cc62742c59ceaa34a68ec1371abf93d6e5bf06d17d80",
+      "analysis": "intake/2026/12/20261228-008-harness-loops-graphs-agents-that-finish/analysis.md",
+      "article": null,
+      "subject": null,
+      "tags": [],
+      "raw_files": [
+        "intake/2026/12/20261228-008-harness-loops-graphs-agents-that-finish/raw/article-media/01-HZFjv4XWcAArcVb.png",
+        "intake/2026/12/20261228-008-harness-loops-graphs-agents-that-finish/raw/article-media/02-HZFkrjaWkAAZOsJ.png",
+        "intake/2026/12/20261228-008-harness-loops-graphs-agents-that-finish/raw/article-media/03-HZFuOU0WAAAHkON.png",
+        "intake/2026/12/20261228-008-harness-loops-graphs-agents-that-finish/raw/article-media/04-HZFuc8RWEAAxKYU.png",
+        "intake/2026/12/20261228-008-harness-loops-graphs-agents-that-finish/raw/article-media/05-HZFujthWkAANxDg.png",
+        "intake/2026/12/20261228-008-harness-loops-graphs-agents-that-finish/raw/article-media/06-HZFu766WAAAGb00.png",
+        "intake/2026/12/20261228-008-harness-loops-graphs-agents-that-finish/raw/article-media/07-HZFvkAkWAAAhjho.png",
+        "intake/2026/12/20261228-008-harness-loops-graphs-agents-that-finish/raw/article-media/08-HZFv2WMXAAAK6h1.png",
+        "intake/2026/12/20261228-008-harness-loops-graphs-agents-that-finish/raw/article-media/cover-HZGCusHW8AAVCuR.jpg",
+        "intake/2026/12/20261228-008-harness-loops-graphs-agents-that-finish/raw/post-metadata.json",
+        "intake/2026/12/20261228-008-harness-loops-graphs-agents-that-finish/raw/quoted-article.md"
+      ],
+      "packed_media": [],
+      "destinations": [
+        "articles"
+      ],
+      "routed": [
+        {
+          "route": "articles",
+          "target_repo": "rmesa19/articles",
+          "target_path": "subjects/ai-agents/harness-loops-graphs-agents-that-finish.md",
+          "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/ai-agents/harness-loops-graphs-agents-that-finish.md",
+          "commit_url": "https://github.com/rmesa19/articles/commit/63eec35165400a8ede399d1abbb76900fd3a78d7",
+          "pr_url": "https://github.com/rmesa19/articles/pull/13",
           "routed_at": "2026-12-28"
         }
       ],

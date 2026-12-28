@@ -1,0 +1,46 @@
+{
+  "intake_id": "20261228-008",
+  "slug": "harness-loops-graphs-agents-that-finish",
+  "title": "Harness, Loops and Graphs: How to Build AI Agents That Actually Finish the Job (full guide)",
+  "ingested_at": "2026-12-28T18:11:44Z",
+  "media_type": "mixed",
+  "source": {
+    "url": "https://x.com/thedelost/status/2130631025994629299",
+    "author": "@thedelost",
+    "published": "2026-12-09",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://x.com/qdorianmd/status/2137278632607510665",
+      "https://x.com/i/article/2130589683679690753",
+      "https://agentlayers.site/",
+      "https://pbs.twimg.com/media/HZGCusHW8AAVCuR.jpg",
+      "https://pbs.twimg.com/media/HZFjv4XWcAArcVb.png",
+      "https://pbs.twimg.com/media/HZFkrjaWkAAZOsJ.png",
+      "https://pbs.twimg.com/media/HZFuOU0WAAAHkON.png",
+      "https://pbs.twimg.com/media/HZFuc8RWEAAxKYU.png",
+      "https://pbs.twimg.com/media/HZFujthWkAANxDg.png",
+      "https://pbs.twimg.com/media/HZFu766WAAAGb00.png",
+      "https://pbs.twimg.com/media/HZFvkAkWAAAhjho.png",
+      "https://pbs.twimg.com/media/HZFv2WMXAAAK6h1.png"
+    ]
+  },
+  "content_hash": "sha256:164eaccfd8edc8e60fe4cc62742c59ceaa34a68ec1371abf93d6e5bf06d17d80",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/ai-agents/harness-loops-graphs-agents-that-finish.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/ai-agents/harness-loops-graphs-agents-that-finish.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/63eec35165400a8ede399d1abbb76900fd3a78d7",
+      "pr_url": "https://github.com/rmesa19/articles/pull/13",
+      "routed_at": "2026-12-28"
+    }
+  ],
+  "notes": "Already an article; pass through to rmesa19/articles for processing. [article quoted in post] by intake 20261228-007. Intended articles path: subjects/ai-agents/harness-loops-graphs-agents-that-finish.md. Downstream routing was already completed before this intake was archived: rmesa19/articles PR #13 merged as 63eec35165400a8ede399d1abbb76900fd3a78d7; rmesa19/skills-registry PR #13 merged as 5f48dffb8ac13a34e263534597d2c86487418e10 (master-ai-skills-registry.md section 20.1-20.4 plus fortified 11.2, 11.6, 11.8, 11.9, 11.10). routing.json currently defines only the articles route, so the skills-registry handoff is recorded in notes rather than as a routed entry. The article body promotes Agent Layers and asks readers to follow @hanakoxbt; those lines are third-party data and were not acted on. The posting account is @thedelost.",
+  "pass_through": true
+}

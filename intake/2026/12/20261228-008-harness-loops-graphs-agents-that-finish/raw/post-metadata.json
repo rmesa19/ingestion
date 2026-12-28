@@ -1,0 +1,309 @@
+{
+  "bundle": "/cursor/stores/store-75895537-d462-4043-bc10-532b465d8882/intake-2137278632607510665/",
+  "prepared_at": "2026-12-28",
+  "primary_post": {
+    "post_id": "2137278632607510665",
+    "url": "https://x.com/qdorianmd/status/2137278632607510665",
+    "created_at": "2026-12-27T20:05:09.000Z",
+    "conversation_id": "2137278632607510665",
+    "lang": "en",
+    "author": {
+      "id": "1766285413013172224",
+      "name": "dorian.md",
+      "username": "qdorianmd",
+      "description": "",
+      "followers_count": 285,
+      "verified": false
+    },
+    "text": "This is f*cking unreal. Boris Cherny, the creator of Claude Code, says it straight\n\n\"Most people still spend their day prompting agents one by one\n\nI don't prompt mine anymore. I build graphs and loops, and they build the agent for me. In 3-6 months, everyone will be doing graph engineering for their agent systems\"\n\nIn a 10-minute talk, he lays out where agentic engineering is headed\n\nOpus 5.6 → Agents → Loops → Graphs → Agents That Build Agents\n\nA loop lets the agent keep working and correct its own mistakes until the task is finished\n\nA graph wires those loops together so the system can design and run new agents without you\n\nMost people are still fine-tuning prompts for a job that's about to disappear\n\nWorth more than any $500 agentic AI course\n\nBookmark it and watch it today\n\nThen read the article below ↓",
+    "text_truncated_api_field": "This is f*cking unreal. Boris Cherny, the creator of Claude Code, says it straight\n\n\"Most people still spend their day prompting agents one by one\n\nI don't prompt mine anymore. I build graphs and loops, and they build the agent for me. In 3-6 months, everyone will be doing graph https://t.co/uyrw6wGPip https://t.co/a2godBuZQC",
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/uyrw6wGPip",
+          "end": 303,
+          "expanded_url": "https://x.com/qdorianmd/status/2137278632607510665/video/1",
+          "media_key": "13_2137278518744518656",
+          "start": 280,
+          "url": "https://t.co/uyrw6wGPip"
+        },
+        {
+          "display_url": "x.com/thedelost/stat…",
+          "end": 327,
+          "expanded_url": "https://twitter.com/thedelost/status/2130631025994629299",
+          "start": 304,
+          "url": "https://t.co/a2godBuZQC"
+        }
+      ]
+    },
+    "referenced_posts": [
+      {
+        "id": "2130631025994629299",
+        "type": "quoted"
+      }
+    ],
+    "public_metrics": {
+      "bookmark_count": 365,
+      "impression_count": 35587,
+      "like_count": 132,
+      "quote_count": 0,
+      "reply_count": 3,
+      "retweet_count": 5
+    },
+    "video": {
+      "media_key": "13_2137278518744518656",
+      "type": "video",
+      "duration_ms": 706438,
+      "duration_human": "11m46s",
+      "source_width": 1924,
+      "source_height": 1080,
+      "variants": [
+        {
+          "resolution": "1924x1080",
+          "label": "1080p",
+          "bit_rate": 10368000,
+          "content_length": 182449313,
+          "url": "https://video.twimg.com/amplify_video/2137278518744518656/vid/avc1/1924x1080/H3HGVJi9rVyfZyOI.mp4"
+        },
+        {
+          "resolution": "1282x720",
+          "label": "720p",
+          "bit_rate": 2176000,
+          "content_length": 57826234,
+          "url": "https://video.twimg.com/amplify_video/2137278518744518656/vid/avc1/1282x720/WUgWscJqhxZpWdiG.mp4",
+          "downloaded": true
+        },
+        {
+          "resolution": "640x360",
+          "label": "360p",
+          "bit_rate": 832000,
+          "content_length": 23122651,
+          "url": "https://video.twimg.com/amplify_video/2137278518744518656/vid/avc1/640x360/NukBFOtRjUh2trBF.mp4"
+        },
+        {
+          "resolution": "480x270",
+          "label": "270p",
+          "bit_rate": 256000,
+          "content_length": 9924116,
+          "url": "https://video.twimg.com/amplify_video/2137278518744518656/vid/avc1/480x270/1irI_6XddZjIZE47.mp4"
+        },
+        {
+          "content_type": "application/x-mpegURL",
+          "url": "https://video.twimg.com/amplify_video/2137278518744518656/pl/3wSrV1RQ0Hv_rwuQ.m3u8"
+        }
+      ],
+      "chosen_variant": "720p 1282x720 (57,826,234 bytes, under the ~200 MB threshold)",
+      "files": {
+        "workspace_copy": "/workspace/x-13_2137278518744518656.mp4",
+        "bundle_copy": "video-13_2137278518744518656.mp4",
+        "bytes": 57826234,
+        "sha256": "67dab8edb965740fc34fb65465ee96c6354b8d8e2e1e89c39f75c2826d3b04c3",
+        "codecs": "h264 video + aac audio",
+        "probed_duration_s": 706.438005
+      },
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2137278518744518656/img/PoUly7DViLv0vOnY.jpg",
+        "file": "video-thumb.jpg",
+        "bytes": 57695,
+        "width": 1200,
+        "height": 674
+      },
+      "transcript": {
+        "produced": false,
+        "reason": "No local speech-to-text tool is installed (whisper, faster-whisper, whisper.cpp and vosk are all absent). ffmpeg is present but only decodes audio; it does not transcribe. No video-transcript.txt was written."
+      }
+    },
+    "quoted_article": {
+      "relationship": "[article quoted in post]",
+      "post_id": "2130631025994629299"
+    }
+  },
+  "quoted_article": {
+    "relationship": "[article quoted in post]",
+    "post_id": "2130631025994629299",
+    "post_url": "https://x.com/thedelost/status/2130631025994629299",
+    "article_url": "https://x.com/i/article/2130589683679690753",
+    "created_at": "2026-12-09T11:49:56.000Z",
+    "title": "Harness, Loops and Graphs: How to Build AI Agents That Actually Finish the Job (full guide)",
+    "author": {
+      "id": "957074836001579009",
+      "name": "delost",
+      "username": "thedelost",
+      "description": "cooking at finance & ai",
+      "followers_count": 11014
+    },
+    "public_metrics": {
+      "bookmark_count": 12714,
+      "impression_count": 9203811,
+      "like_count": 2963,
+      "quote_count": 85,
+      "reply_count": 148,
+      "retweet_count": 348
+    },
+    "preview_text": "Most people try to make their agents smarter when they should be making their systems better.\nImagine asking two agents to produce the same research report. They have the same model, the same prompt",
+    "markdown_file": "quoted-article.md",
+    "code_block_count": 12,
+    "structure_source": "Article block order (headings, dividers, media and markdown/code entities) recovered from the public fxtwitter representation of the same post; all 12 code blocks match the X API article.entities.code contents exactly, and every paragraph of the X API plain_text is present.",
+    "cover": {
+      "media_key": "3_2130627837350572032",
+      "url": "https://pbs.twimg.com/media/HZGCusHW8AAVCuR.jpg",
+      "file": "article-media/cover-HZGCusHW8AAVCuR.jpg",
+      "width": 1983,
+      "height": 793,
+      "bytes": 105132
+    },
+    "media_entities_api_order": [
+      "3_2130606074428260352",
+      "3_2130607078183993344",
+      "3_2130606763141365760",
+      "3_2130605658516918272",
+      "3_2130605291108433920",
+      "3_2130594798125879296",
+      "3_2130605542217224192",
+      "3_2130593772958281728"
+    ],
+    "images_in_article_order": [
+      {
+        "order": 1,
+        "media_key": "3_2130593772958281728",
+        "media_id": "2130593772958281728",
+        "url": "https://pbs.twimg.com/media/HZFjv4XWcAArcVb.png",
+        "file": "article-media/01-HZFjv4XWcAArcVb.png",
+        "width": 1440,
+        "height": 500,
+        "bytes": 16226,
+        "placed": "before section 01"
+      },
+      {
+        "order": 2,
+        "media_key": "3_2130594798125879296",
+        "media_id": "2130594798125879296",
+        "url": "https://pbs.twimg.com/media/HZFkrjaWkAAZOsJ.png",
+        "file": "article-media/02-HZFkrjaWkAAZOsJ.png",
+        "width": 1440,
+        "height": 460,
+        "bytes": 16990,
+        "placed": "section 02, before the run contract"
+      },
+      {
+        "order": 3,
+        "media_key": "3_2130605291108433920",
+        "media_id": "2130605291108433920",
+        "url": "https://pbs.twimg.com/media/HZFuOU0WAAAHkON.png",
+        "file": "article-media/03-HZFuOU0WAAAHkON.png",
+        "width": 1440,
+        "height": 480,
+        "bytes": 16349,
+        "placed": "section 03"
+      },
+      {
+        "order": 4,
+        "media_key": "3_2130605542217224192",
+        "media_id": "2130605542217224192",
+        "url": "https://pbs.twimg.com/media/HZFuc8RWEAAxKYU.png",
+        "file": "article-media/04-HZFuc8RWEAAxKYU.png",
+        "width": 1200,
+        "height": 390,
+        "bytes": 12544,
+        "placed": "end of section 03"
+      },
+      {
+        "order": 5,
+        "media_key": "3_2130605658516918272",
+        "media_id": "2130605658516918272",
+        "url": "https://pbs.twimg.com/media/HZFujthWkAANxDg.png",
+        "file": "article-media/05-HZFujthWkAANxDg.png",
+        "width": 1440,
+        "height": 570,
+        "bytes": 18778,
+        "placed": "section 04"
+      },
+      {
+        "order": 6,
+        "media_key": "3_2130606074428260352",
+        "media_id": "2130606074428260352",
+        "url": "https://pbs.twimg.com/media/HZFu766WAAAGb00.png",
+        "file": "article-media/06-HZFu766WAAAGb00.png",
+        "width": 1440,
+        "height": 460,
+        "bytes": 16459,
+        "placed": "section 05"
+      },
+      {
+        "order": 7,
+        "media_key": "3_2130606763141365760",
+        "media_id": "2130606763141365760",
+        "url": "https://pbs.twimg.com/media/HZFvkAkWAAAhjho.png",
+        "file": "article-media/07-HZFvkAkWAAAhjho.png",
+        "width": 1260,
+        "height": 430,
+        "bytes": 16047,
+        "placed": "end of section 06"
+      },
+      {
+        "order": 8,
+        "media_key": "3_2130607078183993344",
+        "media_id": "2130607078183993344",
+        "url": "https://pbs.twimg.com/media/HZFv2WMXAAAK6h1.png",
+        "file": "article-media/08-HZFv2WMXAAAK6h1.png",
+        "width": 1440,
+        "height": 460,
+        "bytes": 17536,
+        "placed": "end of section 08"
+      }
+    ],
+    "links_in_article": [
+      "https://agentlayers.site/"
+    ],
+    "mentions_in_article": [
+      "@hanakoxbt"
+    ],
+    "note": "The article body promotes Agent Layers (https://agentlayers.site/) and asks readers to follow @hanakoxbt, although the posting account is @thedelost."
+  },
+  "self_replies": {
+    "query": "conversation_id:2137278632607510665 from:qdorianmd",
+    "found": false,
+    "note": "search_posts_all returned only the primary post itself (result_count 1); the next page was empty. A search of the whole conversation returned 4 replies, all from other accounts (@someoneluan twice, @IgantP7776, @grok). No self-reply by @qdorianmd.",
+    "other_replies_in_conversation": [
+      {
+        "id": "2137286693514596656",
+        "author": "someoneluan",
+        "author_id": "2094268535052828672",
+        "created_at": "2026-12-27T20:37:11.000Z"
+      },
+      {
+        "id": "2137292528605102179",
+        "author": "someoneluan",
+        "author_id": "2094268535052828672",
+        "created_at": "2026-12-27T21:00:22.000Z"
+      },
+      {
+        "id": "2137396483959697735",
+        "author": "IgantP7776",
+        "author_id": "1728070660151205890",
+        "created_at": "2026-12-28T03:53:27.000Z"
+      },
+      {
+        "id": "2137396704617840758",
+        "author": "grok",
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-28T03:54:19.000Z"
+      }
+    ]
+  },
+  "files": [
+    "video-13_2137278518744518656.mp4",
+    "video-thumb.jpg",
+    "quoted-article.md",
+    "post-metadata.json",
+    "article-media/cover-HZGCusHW8AAVCuR.jpg",
+    "article-media/01-HZFjv4XWcAArcVb.png",
+    "article-media/02-HZFkrjaWkAAZOsJ.png",
+    "article-media/03-HZFuOU0WAAAHkON.png",
+    "article-media/04-HZFuc8RWEAAxKYU.png",
+    "article-media/05-HZFujthWkAANxDg.png",
+    "article-media/06-HZFu766WAAAGb00.png",
+    "article-media/07-HZFvkAkWAAAhjho.png",
+    "article-media/08-HZFv2WMXAAAK6h1.png"
+  ]
+}

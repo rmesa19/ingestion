@@ -1,0 +1,39 @@
+{
+  "intake_id": "20261228-007",
+  "slug": "boris-cherny-coatue-agent-fleets",
+  "title": "Boris Cherny at Coatue: Agent Fleets, the End of the IDE, and Where Software Goes",
+  "ingested_at": "2026-12-28T18:11:44Z",
+  "media_type": "video",
+  "source": {
+    "url": "https://x.com/qdorianmd/status/2137278632607510665",
+    "author": "@qdorianmd",
+    "published": "2026-12-27",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://x.com/thedelost/status/2130631025994629299",
+      "https://x.com/i/article/2130589683679690753",
+      "https://video.twimg.com/amplify_video/2137278518744518656/vid/avc1/1282x720/WUgWscJqhxZpWdiG.mp4",
+      "https://video.twimg.com/amplify_video/2137278518744518656/vid/avc1/1924x1080/H3HGVJi9rVyfZyOI.mp4",
+      "https://pbs.twimg.com/amplify_video_thumb/2137278518744518656/img/PoUly7DViLv0vOnY.jpg"
+    ]
+  },
+  "content_hash": "sha256:9755d4f790d7953256b449b9b5fe05188d0ef4acbf2d652d2ad2cf6bedff1092",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/ai-agents/boris-cherny-coatue-agent-fleets.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/ai-agents/boris-cherny-coatue-agent-fleets.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/63eec35165400a8ede399d1abbb76900fd3a78d7",
+      "pr_url": "https://github.com/rmesa19/articles/pull/13",
+      "routed_at": "2026-12-28"
+    }
+  ],
+  "notes": "Raw video of Boris Cherny's Coatue investor briefing, posted by @qdorianmd (pass_through: false). Quoted article archived as pass-through intake 20261228-008. Intended articles path: subjects/ai-agents/boris-cherny-coatue-agent-fleets.md. Downstream routing was already completed before this intake was archived: rmesa19/articles PR #13 merged as 63eec35165400a8ede399d1abbb76900fd3a78d7; rmesa19/skills-registry PR #13 merged as 5f48dffb8ac13a34e263534597d2c86487418e10 (master-ai-skills-registry.md section 20.1-20.4 plus fortified 11.2, 11.6, 11.8, 11.9, 11.10). routing.json currently defines only the articles route, so the skills-registry handoff is recorded in notes rather than as a routed entry. The post caption's graphs-and-loops quote, graph-engineering forecast, Opus 5.6 sequence, and 10-minute duration are marked false or misleading against the video in the submitted fact-check.",
+  "pass_through": false
+}
