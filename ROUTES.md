@@ -2,6 +2,8 @@
 
 This repo is the intake point. After an item is archived, it is handed to one or more **collection repos**. [`routing.json`](routing.json) is the machine-readable table; this file explains it. Every intake's `manifest.json` names its routes in `destinations`, and records each handoff in `routed`.
 
+Posts waiting in [`ingestion-queue/`](ingestion-queue/) are not routed yet. Emptying the queue processes every queued item through intake first, then applies the routing rules in this file. Pass-through to `rmesa19/articles` is required for already-article items. For a synthesized article, emptying the queue is the standing request to route it. See [`ingestion-queue/README.md`](ingestion-queue/README.md) and [`AGENTS.md`](AGENTS.md).
+
 ## Pass-through: already an article
 
 If the incoming item is **already an article**, send it straight to `rmesa19/articles` for processing. Do not write a synthesized `article.md` in this repo first.
@@ -14,7 +16,7 @@ Pass-through steps:
 2. In `rmesa19/articles`, process the original article with that repo's [`AGENTS.md`](https://github.com/rmesa19/articles/blob/main/AGENTS.md): subjects, frontmatter, filing, images, index.
 3. Record the handoff here with `scripts/route_article.py record`. Do not run `prepare` on a pass-through item: that command expects a synthesized `article.md`.
 
-This pass-through is required for already-article items. Other routing still happens only when the person asks.
+This pass-through is required for already-article items. Emptying the ingestion queue is also a standing request to route the items it processes. Other routing still happens only when the person asks.
 
 ## Current routes
 
@@ -55,7 +57,7 @@ For a **synthesized** article (`article.md` written in this repo):
    ```
    (use `--pr-url` for a pull request). This adds the entry to the item's `manifest.json`, sets its status to `routed`, and rebuilds `INDEX.md` and `index.json`. Commit those here.
 
-Routing writes to another repo. Only do it when the person asks for that item to be routed, **except** when the incoming item is already an article: that pass-through to `rmesa19/articles` is the standing rule.
+Routing writes to another repo. Only do it when the person asks for that item to be routed, **except** when the incoming item is already an article (that pass-through to `rmesa19/articles` is the standing rule) and **except** when emptying the ingestion queue (that is the standing request to process and route every item currently in [`ingestion-queue/`](ingestion-queue/)).
 
 ## A routed entry
 
