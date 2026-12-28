@@ -1,0 +1,710 @@
+{
+  "post_id": "2134111191274328459",
+  "post_url": "https://x.com/MaximLevoshin/status/2134111191274328459",
+  "author": {
+    "id": "1553503975",
+    "name": "Max | Lifemaxxing",
+    "username": "MaximLevoshin",
+    "verified": true,
+    "verified_type": "blue",
+    "followers_count": 183744,
+    "description": "Co-founder & CEO at Tatako: learning app for kids & teens • Founder @ Murblz • GP @ Fanaura VC • 2x exits • Dad of 4 • 248K+ miles on the road with kids"
+  },
+  "created_at_utc": "2026-12-19T02:18:52.000Z",
+  "created_at_america_new_york": "2026-12-18 21:18:52 ET",
+  "conversation_id": "2134111191274328459",
+  "conversation_id_note": "conversation_id was not returned on the single-post lookup; the author-conversation search used conversation_id:2134111191274328459 and returned this post plus later posts by the author in the same conversation.",
+  "public_metrics": {
+    "bookmark_count": 33521,
+    "impression_count": 5757305,
+    "like_count": 8475,
+    "quote_count": 1193,
+    "reply_count": 910,
+    "retweet_count": 780
+  },
+  "post_text": "13 years on X: 100 followers.\nThe next 9 weeks: 136,000. And $16,127.90 from X.\n\nI went back through all 1,722 posts and wrote down what worked, what flopped, and how I'd start again from zero.\n\nBookmark it, it's a 43-minute read 👇 https://t.co/ZLoiRYN8qm",
+  "is_x_article": true,
+  "article": {
+    "title": "How to grow on X when nobody knows you exist",
+    "preview_text": "Español · Français · Deutsch · Português · Italiano · Nederlands · Türkçe · Tiếng Việt · Bahasa Indonesia · Filipino · 日本語 · 中文 · 한국어 · العربية\nOn October 17, I posted four lines about",
+    "plain_text_chars": 52665,
+    "plain_text_file": "article-plain-text.txt",
+    "cover_media": "3_2134109312200884224",
+    "media_entity_count": 16
+  },
+  "quoted_post": null,
+  "quoted_post_note": "The root post does not quote another post.",
+  "pass_through": true,
+  "pass_through_reason": "The material is an X Article. Standing rule: if the material being passed is an article, send it straight to rmesa19/articles and mark pass_through: true in rmesa19/ingestion.",
+  "thread_self_replies": {
+    "search_query": "conversation_id:2134111191274328459 from:MaximLevoshin",
+    "author_posts_in_conversation": 370,
+    "direct_replies_to_root": [
+      {
+        "id": "2137600555522375691",
+        "url": "https://x.com/MaximLevoshin/status/2137600555522375691",
+        "created_at": "2026-12-28T17:24:21.000Z",
+        "text": "https://t.co/FRkEP11Bwd https://t.co/8gfpZRP8Bv",
+        "referenced_tweets": [
+          {
+            "id": "2137600446931825037",
+            "type": "quoted"
+          },
+          {
+            "id": "2134111191274328459",
+            "type": "replied_to"
+          }
+        ],
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 712,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "kind": "link-only self-reply quoting a later article by the same author; not a content continuation"
+      },
+      {
+        "id": "2136660401253122213",
+        "url": "https://x.com/MaximLevoshin/status/2136660401253122213",
+        "created_at": "2026-12-26T03:08:31.000Z",
+        "text": "https://t.co/pa3xZJ5Ga5 https://t.co/MKsFhf3wW4",
+        "referenced_tweets": [
+          {
+            "id": "2136654899140046984",
+            "type": "quoted"
+          },
+          {
+            "id": "2134111191274328459",
+            "type": "replied_to"
+          }
+        ],
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 3516,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "kind": "link-only self-reply quoting a later article by the same author; not a content continuation"
+      }
+    ],
+    "other_author_posts_in_conversation": "The remaining author posts in the conversation are replies to other people's comments. None continues the article.",
+    "quoted_later_articles": [
+      {
+        "id": "2136654899140046984",
+        "url": "https://x.com/MaximLevoshin/status/2136654899140046984",
+        "author": "@MaximLevoshin",
+        "created_at": "2026-12-26T02:46:39.000Z",
+        "is_x_article": true,
+        "article_title": "17 things I'd tell my 20-year-old self at 40",
+        "post_text": "17 things i'd tell my 20-year-old self at 40\n\nif your 20s were the best years of your life, something went badly wrong later\n\n18-minute read. bookmark it so you don't lose it https://t.co/Nm2bqSLI36",
+        "preview_text": "日本語 · 中文 · 한국어\nIf your 20s are the best years of your life, something went badly wrong later.\nYou'll hear it at a wedding, from somebody's uncle. \"Enjoy it, kid, it's all downhill from here.\"",
+        "article_plain_text_chars": 22335,
+        "public_metrics": {
+          "bookmark_count": 55,
+          "impression_count": 38122,
+          "like_count": 32,
+          "quote_count": 3,
+          "reply_count": 1,
+          "repost_count": 6
+        },
+        "note": "Later article by the same author, promoted by a link-only self-reply under the original article. Not part of the original article body."
+      },
+      {
+        "id": "2137600446931825037",
+        "url": "https://x.com/MaximLevoshin/status/2137600446931825037",
+        "author": "@MaximLevoshin",
+        "created_at": "2026-12-28T17:23:55.000Z",
+        "is_x_article": true,
+        "article_title": "How to make viral content that gets millions of views in a day",
+        "post_text": "How to make viral content that gets millions of views in a day https://t.co/pwSN2WV9jJ",
+        "preview_text": "You can go viral today. It takes zero luck and zero followers, just the right posting strategy. Read this, apply right now and bookmark it before you lose it\nI had plenty of illusions about going",
+        "article_plain_text_chars": 46662,
+        "public_metrics": {
+          "bookmark_count": 21,
+          "impression_count": 19698,
+          "like_count": 7,
+          "quote_count": 5,
+          "reply_count": 3,
+          "repost_count": 0
+        },
+        "note": "Later article by the same author, promoted by a link-only self-reply under the original article. Not part of the original article body."
+      }
+    ]
+  },
+  "external_links": [
+    {
+      "label": "How I gained 49K followers in 48 hours",
+      "url": "https://levoshin.com/en/how-to-grow-on-x/?utm_source=x&utm_medium=article&utm_campaign=grow-on-x&utm_content=end-48-hours",
+      "fetched": true,
+      "summary": "levoshin.com article 'How to grow on X' (Dec 2, 2026, updated Dec 27). Case study of the 'How cooked is your…' chart experiment and the 48-hour burst, plus a step-by-step growth playbook."
+    },
+    {
+      "label": "How to grow a small account: my first 40 days",
+      "url": "https://levoshin.com/en/small-account-growth-on-x/?utm_source=x&utm_medium=article&utm_campaign=grow-on-x&utm_content=end-small-account",
+      "fetched": true,
+      "summary": "levoshin.com article 'Small account growth on X'. What the intro post did in the first 40 days, which of 21 steps matter under 1,000 followers, and when a small account starts earning."
+    },
+    {
+      "label": "This article as 19 simple steps, by my daughter",
+      "url": "https://levoshin.com/en/x-growth-checklist/?utm_source=x&utm_medium=article&utm_campaign=grow-on-x&utm_content=end-checklist",
+      "fetched": true,
+      "summary": "Short checklist page. Daughter's 19-step distillation. The fetched markdown starts at step 2 (recognizable profile picture) and runs through step 19 (update pinned post); step 1 was not in the extracted text, possibly an image."
+    },
+    {
+      "label": "How to check if you're shadowbanned and fix it",
+      "url": "https://levoshin.com/en/twitter-shadowban/?utm_source=x&utm_medium=article&utm_campaign=grow-on-x&utm_content=end-shadowban",
+      "fetched": true,
+      "summary": "levoshin.com article 'Twitter shadowban': what a shadowban is, types, how to check, how long it lasts, how to remove it, effect on payouts."
+    },
+    {
+      "label": "Check the health of your X account in 5 numbers",
+      "url": "https://levoshin.com/en/x-account-health-check/?utm_source=x&utm_medium=article&utm_campaign=grow-on-x&utm_content=end-health-check",
+      "fetched": true,
+      "summary": "levoshin.com article 'X account health check': ratios from analytics, normal views per post, restricted vs not landing, how often to check."
+    },
+    {
+      "label": "How often to post on X, LinkedIn, a blog and by email",
+      "url": "https://levoshin.com/en/how-often-to-post-online/?utm_source=x&utm_medium=article&utm_campaign=grow-on-x&utm_content=end-how-often",
+      "fetched": true,
+      "summary": "levoshin.com article 'How often to post online': posting frequency across X, LinkedIn, blogs and email, and whether more posts make each one worse."
+    },
+    {
+      "label": "course on how to make money on X",
+      "url": "https://levoshin.com/course/",
+      "fetched": true,
+      "summary": "Paid course sales page 'How to make money on X': 10 modules, 40 lessons, $199 (listed from $300) until 31 December. Promotional."
+    },
+    {
+      "label": "Get my next article by email",
+      "url": "https://levoshin.com/newsletter/?utm_source=x&utm_medium=article&utm_campaign=grow-on-x&utm_content=end-newsletter",
+      "fetched": true,
+      "summary": "Newsletter signup: one useful idea a week on life, work, family and growing on X."
+    },
+    {
+      "label": "levoshin.com signature",
+      "url": "https://levoshin.com/en/?utm_source=x&utm_medium=article&utm_campaign=grow-on-x&utm_content=signature",
+      "fetched": false,
+      "summary": "Author site homepage link."
+    }
+  ],
+  "linked_x_posts_inside_article": [
+    {
+      "id": "2134848697192108396",
+      "url": "https://x.com/MaximLevoshin/status/2134848697192108396",
+      "created_at": "2026-12-21T03:09:27.000Z",
+      "article_title": "아무도 당신을 모를 때 X에서 성장하는 법",
+      "text": "https://t.co/oq6Io4Nbvg",
+      "public_metrics": {
+        "bookmark_count": 14,
+        "impression_count": 5478,
+        "like_count": 6,
+        "quote_count": 3,
+        "reply_count": 1,
+        "repost_count": 2
+      }
+    },
+    {
+      "id": "2134848168927821978",
+      "url": "https://x.com/MaximLevoshin/status/2134848168927821978",
+      "created_at": "2026-12-21T03:07:21.000Z",
+      "article_title": "Cara tumbuh di X saat tidak ada yang tahu kamu ada",
+      "text": "https://t.co/lH4x3IOw8l",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 4906,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "repost_count": 0
+      }
+    },
+    {
+      "id": "2134848780096753891",
+      "url": "https://x.com/MaximLevoshin/status/2134848780096753891",
+      "created_at": "2026-12-21T03:09:47.000Z",
+      "article_title": "Come crescere su X quando nessuno sa che esisti",
+      "text": "https://t.co/loJwMP58F0",
+      "public_metrics": {
+        "bookmark_count": 5,
+        "impression_count": 3551,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "repost_count": 0
+      }
+    },
+    {
+      "id": "2134526484324745605",
+      "url": "https://x.com/MaximLevoshin/status/2134526484324745605",
+      "created_at": "2026-12-20T05:49:06.000Z",
+      "article_title": "在没人认识你的时候，如何在 X 上成长",
+      "text": "在 X 上 13 年：100 个粉丝。\n接下来的 9 周：136,000 个。另外 X 给我付了 $16,127.90。\n\n我把全部 1,722 条帖子重新看了一遍，写下了什么有效、什么失败，以及如果从零开始我会怎么做。\n\n英文原文的中文翻译。先收藏，读完要 43 分钟 👇 https://t.co/mbZ4shbWnh",
+      "public_metrics": {
+        "bookmark_count": 846,
+        "impression_count": 78485,
+        "like_count": 356,
+        "quote_count": 75,
+        "reply_count": 67,
+        "repost_count": 53
+      }
+    },
+    {
+      "id": "2134848862825099667",
+      "url": "https://x.com/MaximLevoshin/status/2134848862825099667",
+      "created_at": "2026-12-21T03:10:07.000Z",
+      "article_title": "Paano lumago sa X kapag walang nakakakilala sa iyo",
+      "text": "https://t.co/pOmY3YyEsS",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 3679,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 1,
+        "repost_count": 0
+      }
+    },
+    {
+      "id": "2135423849323774079",
+      "url": "https://x.com/MaximLevoshin/status/2135423849323774079",
+      "created_at": "2026-12-22T17:14:54.000Z",
+      "article_title": "How to rebuild your entire life in 13 hours",
+      "text": "https://t.co/51HnbxASJl",
+      "public_metrics": {
+        "bookmark_count": 649,
+        "impression_count": 462940,
+        "like_count": 321,
+        "quote_count": 18,
+        "reply_count": 18,
+        "repost_count": 40
+      }
+    },
+    {
+      "id": "2134848359194071077",
+      "url": "https://x.com/MaximLevoshin/status/2134848359194071077",
+      "created_at": "2026-12-21T03:08:07.000Z",
+      "article_title": "كيف تنمو على X عندما لا يعرف أحد بوجودك",
+      "text": "https://t.co/vdw0KPDTHM",
+      "public_metrics": {
+        "bookmark_count": 3,
+        "impression_count": 13534,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 2,
+        "repost_count": 0
+      }
+    },
+    {
+      "id": "2134848938897256652",
+      "url": "https://x.com/MaximLevoshin/status/2134848938897256652",
+      "created_at": "2026-12-21T03:10:25.000Z",
+      "article_title": "Zo groei je op X als niemand weet dat je bestaat",
+      "text": "https://t.co/M6Cijh9UxY",
+      "public_metrics": {
+        "bookmark_count": 2,
+        "impression_count": 3164,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "repost_count": 0
+      }
+    },
+    {
+      "id": "2134527099234865417",
+      "url": "https://x.com/MaximLevoshin/status/2134527099234865417",
+      "created_at": "2026-12-20T05:51:32.000Z",
+      "article_title": "誰にも知られていないときにXで伸びる方法",
+      "text": "Xを13年続けて、フォロワーは100人。\nその後の9週間で13万6,000人。Xからの収益は16,127.90ドル。\n\n1,722件の投稿を全部見直し、うまくいったことと失敗したことをまとめました。\n\n英語原文の日本語訳です。43分で読めます 👇 https://t.co/9l8XXETWkH",
+      "public_metrics": {
+        "bookmark_count": 4235,
+        "impression_count": 640340,
+        "like_count": 1118,
+        "quote_count": 114,
+        "reply_count": 34,
+        "repost_count": 80
+      }
+    },
+    {
+      "id": "2134848612144210405",
+      "url": "https://x.com/MaximLevoshin/status/2134848612144210405",
+      "created_at": "2026-12-21T03:09:07.000Z",
+      "article_title": "Kimse seni tanımazken X'te nasıl büyünür",
+      "text": "https://t.co/aznpDN40Xf",
+      "public_metrics": {
+        "bookmark_count": 17,
+        "impression_count": 6389,
+        "like_count": 13,
+        "quote_count": 1,
+        "reply_count": 0,
+        "repost_count": 0
+      }
+    },
+    {
+      "id": "2134848090515394840",
+      "url": "https://x.com/MaximLevoshin/status/2134848090515394840",
+      "created_at": "2026-12-21T03:07:02.000Z",
+      "article_title": "Comment grandir sur X quand personne ne sait que vous existez",
+      "text": "https://t.co/UwvxdEjIF4",
+      "public_metrics": {
+        "bookmark_count": 7,
+        "impression_count": 3530,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "repost_count": 0
+      }
+    },
+    {
+      "id": "2134847885330035022",
+      "url": "https://x.com/MaximLevoshin/status/2134847885330035022",
+      "created_at": "2026-12-21T03:06:14.000Z",
+      "article_title": "Cómo crecer en X cuando nadie sabe que existes",
+      "text": "https://t.co/Hkvg4VZrpj",
+      "public_metrics": {
+        "bookmark_count": 12,
+        "impression_count": 6311,
+        "like_count": 9,
+        "quote_count": 0,
+        "reply_count": 1,
+        "repost_count": 1
+      }
+    },
+    {
+      "id": "2134848528832733449",
+      "url": "https://x.com/MaximLevoshin/status/2134848528832733449",
+      "created_at": "2026-12-21T03:08:47.000Z",
+      "article_title": "Wie du auf X wächst, wenn dich niemand kennt",
+      "text": "https://t.co/jazEJKFUjI",
+      "public_metrics": {
+        "bookmark_count": 7,
+        "impression_count": 2981,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 0,
+        "repost_count": 0
+      }
+    },
+    {
+      "id": "2134848263920447888",
+      "url": "https://x.com/MaximLevoshin/status/2134848263920447888",
+      "created_at": "2026-12-21T03:07:44.000Z",
+      "article_title": "Cách phát triển trên X khi chưa ai biết bạn là ai",
+      "text": "https://t.co/joEZgGJw7g",
+      "public_metrics": {
+        "bookmark_count": 3,
+        "impression_count": 4966,
+        "like_count": 3,
+        "quote_count": 1,
+        "reply_count": 0,
+        "repost_count": 0
+      }
+    },
+    {
+      "id": "2134848445949030903",
+      "url": "https://x.com/MaximLevoshin/status/2134848445949030903",
+      "created_at": "2026-12-21T03:08:27.000Z",
+      "article_title": "Como crescer no X quando ninguém sabe que você existe",
+      "text": "https://t.co/jAsQKbP34b",
+      "public_metrics": {
+        "bookmark_count": 7,
+        "impression_count": 7645,
+        "like_count": 8,
+        "quote_count": 0,
+        "reply_count": 0,
+        "repost_count": 0
+      }
+    }
+  ],
+  "media": {
+    "count": 17,
+    "images": 17,
+    "videos": 0,
+    "total_bytes": 1618868,
+    "inventory": [
+      {
+        "filename": "cover-00-HZ3hHMmWQAAMZAz.jpg",
+        "role": "cover",
+        "media_key": "3_2134109312200884224",
+        "type": "photo",
+        "mime_type": "image/jpeg",
+        "bytes": 767934,
+        "width": 2000,
+        "height": 800,
+        "api_width": 2000,
+        "api_height": 800,
+        "sha256": "1ef8fcce6a98eceb12307c0ca050fef3b263b74d8765eb2fe5be73faa4cd7d8b",
+        "source_url": "https://pbs.twimg.com/media/HZ3hHMmWQAAMZAz.jpg?name=orig",
+        "description": "Cover: engraving of an empty theater, a figure with a lantern on stage",
+        "duration": null
+      },
+      {
+        "filename": "img-01-HZ3g1KQXgAAGvmK.png",
+        "role": "article",
+        "media_key": "3_2134109002334175232",
+        "type": "photo",
+        "mime_type": "image/png",
+        "bytes": 37409,
+        "width": 1440,
+        "height": 750,
+        "api_width": 1440,
+        "api_height": 750,
+        "sha256": "579d23e77fd52493c0b1f661687888f64e1820dd8f210356bf5ccf94151f2d50",
+        "source_url": "https://pbs.twimg.com/media/HZ3g1KQXgAAGvmK.png?name=orig",
+        "description": "Chapter 12 table: one idea is five posts",
+        "duration": null
+      },
+      {
+        "filename": "img-02-HZ3gxmwWkAAjaNU.png",
+        "role": "article",
+        "media_key": "3_2134108941265047552",
+        "type": "photo",
+        "mime_type": "image/png",
+        "bytes": 28825,
+        "width": 2400,
+        "height": 840,
+        "api_width": 2400,
+        "api_height": 840,
+        "sha256": "015770e188a8e7262e9b98358a2178137825942c06e0e7208ab2a6a4bcd1ad4f",
+        "source_url": "https://pbs.twimg.com/media/HZ3gxmwWkAAjaNU.png?name=orig",
+        "description": "Part two divider: Your first thousand",
+        "duration": null
+      },
+      {
+        "filename": "img-03-HZ3g145XYAAWr-w.png",
+        "role": "article",
+        "media_key": "3_2134109014854164480",
+        "type": "photo",
+        "mime_type": "image/png",
+        "bytes": 56555,
+        "width": 1440,
+        "height": 966,
+        "api_width": 1440,
+        "api_height": 966,
+        "sha256": "d7b9ff6b0a18cc24086afdbdda07dfdf0bf9cde43e8491f4a30f38643dcdc31c",
+        "source_url": "https://pbs.twimg.com/media/HZ3g145XYAAWr-w.png?name=orig",
+        "description": "Chapter 17 table: creator payout requirements",
+        "duration": null
+      },
+      {
+        "filename": "img-04-HZ3g0c-XoAA1kun.png",
+        "role": "article",
+        "media_key": "3_2134108990179090432",
+        "type": "photo",
+        "mime_type": "image/png",
+        "bytes": 39162,
+        "width": 2400,
+        "height": 840,
+        "api_width": 2400,
+        "api_height": 840,
+        "sha256": "b8dbdbf56469c53b9d478989f9e5f7766627b836043346b73c933a546cc3d255",
+        "source_url": "https://pbs.twimg.com/media/HZ3g0c-XoAA1kun.png?name=orig",
+        "description": "Part four divider: What to do when something hits",
+        "duration": null
+      },
+      {
+        "filename": "img-05-HZ3guBBW0AActux.png",
+        "role": "article",
+        "media_key": "3_2134108879596212224",
+        "type": "photo",
+        "mime_type": "image/png",
+        "bytes": 35990,
+        "width": 1880,
+        "height": 1126,
+        "api_width": 1880,
+        "api_height": 1126,
+        "sha256": "63d4eaf019ad3a0b1abcff337bfffb9158b78017ca73d65893cf22d6429174cc",
+        "source_url": "https://pbs.twimg.com/media/HZ3guBBW0AActux.png?name=orig",
+        "description": "Follower chart: 13 years for 100 followers, nine weeks for the rest",
+        "duration": null
+      },
+      {
+        "filename": "img-06-HaMlu5yWgAAbZnz.jpg",
+        "role": "article",
+        "media_key": "3_2135592136019968000",
+        "type": "photo",
+        "mime_type": "image/jpeg",
+        "bytes": 83707,
+        "width": 2000,
+        "height": 1120,
+        "api_width": 2000,
+        "api_height": 1120,
+        "sha256": "38f30e97bed5716441a0ac46bba21d3509fb883d900f27300300f530a124eea3",
+        "source_url": "https://pbs.twimg.com/media/HaMlu5yWgAAbZnz.jpg?name=orig",
+        "description": "Author follow card: Max Levoshin, Follow / More Articles, Join 153K followers",
+        "duration": null
+      },
+      {
+        "filename": "img-07-HZ3gw5NW0AAiZvd.png",
+        "role": "article",
+        "media_key": "3_2134108929038667776",
+        "type": "photo",
+        "mime_type": "image/png",
+        "bytes": 65715,
+        "width": 1440,
+        "height": 1448,
+        "api_width": 1440,
+        "api_height": 1448,
+        "sha256": "106907400947cda8ed9e27f3b01e552d477e65230019b90c060fc56f376cdb8c",
+        "source_url": "https://pbs.twimg.com/media/HZ3gw5NW0AAiZvd.png?name=orig",
+        "description": "Chapter 3 table: engagement weights",
+        "duration": null
+      },
+      {
+        "filename": "img-08-HZ3gzv6WYAADAXa.png",
+        "role": "article",
+        "media_key": "3_2134108978082635776",
+        "type": "photo",
+        "mime_type": "image/png",
+        "bytes": 62636,
+        "width": 1440,
+        "height": 1078,
+        "api_width": 1440,
+        "api_height": 1078,
+        "sha256": "4839e43cadeaf33c7e619958d9e29b76304c35d07a77016616ebdab9b88f7eee",
+        "source_url": "https://pbs.twimg.com/media/HZ3gzv6WYAADAXa.png?name=orig",
+        "description": "Chapter 7 table: a post about me vs the same thing about you",
+        "duration": null
+      },
+      {
+        "filename": "img-09-HZ3gyVKXQAAQV9Q.png",
+        "role": "article",
+        "media_key": "3_2134108953722175488",
+        "type": "photo",
+        "mime_type": "image/png",
+        "bytes": 43245,
+        "width": 1440,
+        "height": 806,
+        "api_width": 1440,
+        "api_height": 806,
+        "sha256": "c1d741b6c1e95dd818be59018004cf5ac389d68fe082b6b181ce912830a7dc54",
+        "source_url": "https://pbs.twimg.com/media/HZ3gyVKXQAAQV9Q.png?name=orig",
+        "description": "Chapter 4 table: five runs of the four lines",
+        "duration": null
+      },
+      {
+        "filename": "img-10-HZ3g2moXMAAlIBu.png",
+        "role": "article",
+        "media_key": "3_2134109027130880000",
+        "type": "photo",
+        "mime_type": "image/png",
+        "bytes": 17851,
+        "width": 2400,
+        "height": 840,
+        "api_width": 2400,
+        "api_height": 840,
+        "sha256": "a36a9a9d85df4c4bd4834ad10914db4e73614e6a3860c75362e02326fe47d1a6",
+        "source_url": "https://pbs.twimg.com/media/HZ3g2moXMAAlIBu.png?name=orig",
+        "description": "Part five divider: Your plan",
+        "duration": null
+      },
+      {
+        "filename": "img-11-HZ3g3TAXIAATkCM.png",
+        "role": "article",
+        "media_key": "3_2134109039042699264",
+        "type": "photo",
+        "mime_type": "image/png",
+        "bytes": 89661,
+        "width": 1440,
+        "height": 1466,
+        "api_width": 1440,
+        "api_height": 1466,
+        "sha256": "911febdd8facfd0db5dac70bdab031554562dd9e3d1276a35235f97b5fa16a3e",
+        "source_url": "https://pbs.twimg.com/media/HZ3g3TAXIAATkCM.png?name=orig",
+        "description": "Chapter 19 table: one hour a day",
+        "duration": null
+      },
+      {
+        "filename": "img-12-HZ3gzB4W4AE8WD6.png",
+        "role": "article",
+        "media_key": "3_2134108965726248961",
+        "type": "photo",
+        "mime_type": "image/png",
+        "bytes": 23900,
+        "width": 2400,
+        "height": 840,
+        "api_width": 2400,
+        "api_height": 840,
+        "sha256": "10886408d8c7c931840304c2fbd521b8e07ae4f1c8095a67b9e820f99212f9e5",
+        "source_url": "https://pbs.twimg.com/media/HZ3gzB4W4AE8WD6.png?name=orig",
+        "description": "Part three divider: Posts that travel",
+        "duration": null
+      },
+      {
+        "filename": "img-13-HZ3gwLsXcAAyKpZ.png",
+        "role": "article",
+        "media_key": "3_2134108916820701184",
+        "type": "photo",
+        "mime_type": "image/png",
+        "bytes": 41906,
+        "width": 1880,
+        "height": 1178,
+        "api_width": 1880,
+        "api_height": 1178,
+        "sha256": "3631f5715614ea713d90a7b2c3cf47658ffdb336993b4befd7a8f3ace3bf92cf",
+        "source_url": "https://pbs.twimg.com/media/HZ3gwLsXcAAyKpZ.png?name=orig",
+        "description": "Chapter 2 chart: chance of at least one hit",
+        "duration": null
+      },
+      {
+        "filename": "img-14-HZ3gvejXQAAMUH9.png",
+        "role": "article",
+        "media_key": "3_2134108904703344640",
+        "type": "photo",
+        "mime_type": "image/png",
+        "bytes": 55363,
+        "width": 1440,
+        "height": 1230,
+        "api_width": 1440,
+        "api_height": 1230,
+        "sha256": "cee7197c3107e8597bdc9c867dcdc5753ded51f6a6fb017b3de19adddfc5b222",
+        "source_url": "https://pbs.twimg.com/media/HZ3gvejXQAAMUH9.png?name=orig",
+        "description": "Chapter 2 table: weekly posts and views",
+        "duration": null
+      },
+      {
+        "filename": "img-15-HZ3guuTXsAAbKN1.png",
+        "role": "article",
+        "media_key": "3_2134108891751362560",
+        "type": "photo",
+        "mime_type": "image/png",
+        "bytes": 32177,
+        "width": 2400,
+        "height": 840,
+        "api_width": 2400,
+        "api_height": 840,
+        "sha256": "2ba4d0bfacb0eb82255cd099985da536da342ee28ea3ac7b6af082d41e3d5636",
+        "source_url": "https://pbs.twimg.com/media/HZ3guuTXsAAbKN1.png?name=orig",
+        "description": "Part one divider: Why nobody sees you",
+        "duration": null
+      },
+      {
+        "filename": "img-16-HZ3g4AiX0AEYciv.png",
+        "role": "article",
+        "media_key": "3_2134109051264946177",
+        "type": "photo",
+        "mime_type": "image/png",
+        "bytes": 136832,
+        "width": 1440,
+        "height": 1900,
+        "api_width": 1440,
+        "api_height": 1900,
+        "sha256": "fa465e638ce120c1de034922660f3d0c084d571ef6231727eef2c5493381b0fa",
+        "source_url": "https://pbs.twimg.com/media/HZ3g4AiX0AEYciv.png?name=orig",
+        "description": "Chapter 22 repair table",
+        "duration": null
+      }
+    ]
+  },
+  "files": {
+    "raw_api": "post-api-response.json",
+    "article_text": "article-plain-text.txt",
+    "thread_search": "thread-search-response.json",
+    "self_replies_and_quoted": "self-replies-and-quoted-api-response.json",
+    "linked_posts": "linked-posts-api-response.json",
+    "external_links": "external-links-fetched.json",
+    "media_transcription": "media-transcription.md"
+  }
+}
