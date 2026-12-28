@@ -1,0 +1,148 @@
+{
+  "bundle": "/cursor/stores/bot/intake-2127046675814310216/",
+  "prepared_at": "2026-12-28",
+  "captured_at_note": "Retrieved Dec 28, 2026, around 6:20 PM ET",
+  "post_id": "2127046675814310216",
+  "post_url": "https://x.com/jakecoppen/status/2127046675814310216",
+  "author": {
+    "id": "1691603124564172800",
+    "name": "Jake Coppen",
+    "username": "jakecoppen",
+    "description": "Founder: @usevolume, Scratch AI, prev. NOW (acq by LineLeap)\n\nTry Volume👇",
+    "location": "NYC",
+    "profile_url": "https://tryvolume.app/library",
+    "profile_url_redirects_to": "https://tryvolume.app",
+    "verified": true,
+    "verified_type": "blue",
+    "followers_count": 1546,
+    "following_count": 90,
+    "tweet_count": 1182,
+    "created_at_note": "2023-08-15 8:09:55 PM ET (UTC 2023-08-16T00:09:55Z)"
+  },
+  "created_at_utc": "2026-11-29T14:27:00.000Z",
+  "created_at_america_new_york": "2026-11-29 9:27:00 AM ET",
+  "lang": "en",
+  "public_metrics": {
+    "bookmark_count": 503,
+    "impression_count": 36921,
+    "like_count": 215,
+    "quote_count": 6,
+    "reply_count": 24,
+    "retweet_count": 13
+  },
+  "video_view_count": 7146,
+  "video_view_count_later_read": 7148,
+  "post_text": "the complete guide to marketing anything on social media (30 min):\n\ni've built:\n→ an app with 70,000 users (95% organic)\n→ a 650k follower media brand that's worked with polymarket, kalshi, & sony.\n\n1:03 the only 2 things that matter in marketing\n3:24 how the algorithm actually decides who sees your post\n3:56 the funnel leak killing your conversions\n5:25 the bio mistake almost everyone makes\n8:20 how to sell a product in a video (without it feeling like an ad)\n10:31 the slideshow format that got Scratch AI to 70K users\n13:46 the only CTA you should be using\n14:55 how to get more views (what actually moves the needle)\n18:58 how social media is like the stock market\n19:39 trial reels: the most underused growth hack right now\n\nbookmark this.",
+  "post_text_note": "Full note_tweet body. The live truncated text ends in the attached-video t.co link. That t.co URL is the attached video, not an outside link.",
+  "media_tco": {
+    "short_url": "https://t.co/bBcbrsfAZS",
+    "display": "pic.x.com/bBcbrsfAZS",
+    "expanded": "https://x.com/jakecoppen/status/2127046675814310216/video/1",
+    "relationship": "[video attached to post]"
+  },
+  "is_x_article": false,
+  "is_note_tweet": true,
+  "is_reply": false,
+  "quoted_post": null,
+  "quoted_article": null,
+  "outside_links_in_original_post": [],
+  "self_thread": [
+    {
+      "url": "https://x.com/jakecoppen/status/2127046980040061058",
+      "created_at_utc": "2026-11-29T14:28:13.000Z",
+      "created_at_america_new_york": "2026-11-29 9:28:13 AM ET",
+      "relationship": "[reply in thread]",
+      "text": "bonus: the marketing tool I built and use daily: https://t.co/3n5M0btto7",
+      "expanded_text": "bonus: the marketing tool I built and use daily: https://tryvolume.app",
+      "link": {
+        "short_url": "https://t.co/3n5M0btto7",
+        "expanded": "https://tryvolume.app",
+        "relationship": "[link within post]"
+      }
+    }
+  ],
+  "post_kind": "long note-tweet with 1 attached video; no quote, no reply, no outside links in the original text; author self-reply links Volume",
+  "pass_through": false,
+  "pass_through_reason": "The incoming item is a video post, not a finished written article. Synthesize article.md in this repo.",
+  "attached_media": [
+    {
+      "order": 1,
+      "media_key": "13_2127037172259618816",
+      "type": "video",
+      "relationship": "[video attached to post]",
+      "duration_ms": 1784157,
+      "duration_display": "29:44.2",
+      "duration_s": 1784.213333,
+      "original_width": 3840,
+      "original_height": 2160,
+      "archived_width": 1280,
+      "archived_height": 720,
+      "frame_rate": "23.976 fps (24000/1001)",
+      "view_count": 7146,
+      "highest_bitrate_bps": 25128000,
+      "original_4k_url": "https://video.twimg.com/amplify_video/2127037172259618816/vid/avc1/3840x2160/W4e9y_xoLesN0CM9.mp4",
+      "archived_720p_url": "https://video.twimg.com/amplify_video/2127037172259618816/vid/avc1/1280x720/Q0Zr_uNDcZ1BZxbY.mp4",
+      "archived_file": "jakecoppen-2127046675814310216-720p.mp4",
+      "archived_bytes": 136183801,
+      "archived_sha256": "e5c4b977bf896fd22c18cf5da5f213a42e2d4e82f1767b293ed31cbcc0cfb21c",
+      "archived_codecs": "H.264 + AAC stereo 48 kHz",
+      "original_4k_bytes": 2520781125,
+      "original_4k_sha256": "48aeae6e21431075dffb5579714feb3f1d8697a594ba53fdd1b4584ce79c4a4e",
+      "original_4k_archived": false,
+      "original_4k_not_archived_reason": "Owner decision: 4K original deliberately not archived because of size. The 720p archived copy is the same X upload at lower resolution.",
+      "thumbnail": {
+        "file": "video-thumb.jpg",
+        "width": 1200,
+        "height": 675,
+        "bytes": 79038,
+        "sha256": "5c8e186479bbebe94dfadd0be19ad209d077ab2db057343251272e8482f33148",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2127037172259618816/img/jyCSwEjYDUCGXXeS.jpg"
+      }
+    }
+  ],
+  "transcript": {
+    "file": "transcript.md",
+    "relationship": "[transcript of attached video]",
+    "bytes": 96184,
+    "sha256": "cfef3cc8b036b871e16293bbe1f5eb60ab4411036e6a4cf6aa65273f24f134c8",
+    "method": "automatic speech recognition, faster-whisper small.en, CPU float32; not human-verified; about 96.8% of X auto-subtitle words match exactly in sequence"
+  },
+  "subtitles": {
+    "vtt": "x-auto-subtitles.vtt",
+    "readable": "x-auto-subtitles.md",
+    "note": "Original English auto-generated subtitle track published with the video on X"
+  },
+  "keyframes": [
+    {"file": "keyframes/keyframe-01-01m15s.jpg", "time": "01:15", "bytes": 149615, "sha256": "053d5c20e40d39af96dfa8c812ea925b11a7a4afe7ef4a7f1bd2c25419a8142b", "width": 1920, "height": 1080, "shows": "Short-form basics; handwritten overlay 1. FIND"},
+    {"file": "keyframes/keyframe-02-05m20s.jpg", "time": "05:20", "bytes": 157498, "sha256": "17d67aa3e790e3c3994c261b17fcaf5805b7ec9f384915e009fa10d38f60d63a", "width": 1920, "height": 1080, "shows": "The funnel; V-shaped diagram labeled VIEWS and RESULTS"},
+    {"file": "keyframes/keyframe-03-06m20s.jpg", "time": "06:20", "bytes": 214049, "sha256": "9ba4a4bad4e4ca894ce575a87733a457a68ee1ee3abe2b60a3f75b9d950cd6e7", "width": 1920, "height": 1080, "shows": "Scratch AI Instagram profile scratchaiapp, 17.6K followers, bio Play better golf with Scratch Ai, Download today"},
+    {"file": "keyframes/keyframe-04-09m20s.jpg", "time": "09:20", "bytes": 203214, "sha256": "35bac39b8a68b971b7fa14e0028c6e77f049e940f704f9170ccefb7fa00829dc", "width": 1920, "height": 1080, "shows": "Content breakdowns; Scratch AI golf app on a phone, caption about choosing the perfect club"},
+    {"file": "keyframes/keyframe-05-12m00s.jpg", "time": "12:00", "bytes": 184588, "sha256": "0ead99c255d96d3c75a4736eb4bdf20de6024adda8bc5e6108597358d612774d", "width": 1920, "height": 1080, "shows": "Handwritten 1 HOOK, 2 MIDDLE, 3 CTA; slideshow slide #1 AI golf caddy with Link in bio"},
+    {"file": "keyframes/keyframe-06-16m40s.jpg", "time": "16:40", "bytes": 236374, "sha256": "2f78c7029d38612a918ad8ee5c02c24bb4eda64a4b014a211da55fd7ecd2a167", "width": 1920, "height": 1080, "shows": "Volume library showing organic posts, filters, and example slideshows"},
+    {"file": "keyframes/keyframe-07-19m20s.jpg", "time": "19:20", "bytes": 172586, "sha256": "ce442b727ab7d1d52f151582a78fffeef462dd489e60d4a3f6d44e3e58facd82", "width": 1920, "height": 1080, "shows": "Overlapping circles labeled S and D, with FORMAT underneath"},
+    {"file": "keyframes/keyframe-08-23m20s.jpg", "time": "23:20", "bytes": 166672, "sha256": "d96ae3805a967d89833b60f2cccd3faeafed1557ba7ea15e6ebde5ebcea3a761", "width": 1920, "height": 1080, "shows": "Handwritten VOLUME and a partially written word starting POS"},
+    {"file": "keyframes/keyframe-09-26m00s.jpg", "time": "26:00", "bytes": 150602, "sha256": "2380d5d0b9a0d3a6ce3771fbace699ba686d835d81a748dc3e596f7dd9052fdc", "width": 1920, "height": 1080, "shows": "Views to results; speaker talking"},
+    {"file": "keyframes/keyframe-10-28m20s.jpg", "time": "28:20", "bytes": 150968, "sha256": "6ee73c6f84c64e7fa343e01ea5db47142b4abab3b9cb711529a390828a753da4", "width": 1920, "height": 1080, "shows": "Overlay One Video, 500 Posts and handwritten DIVERSITY"}
+  ],
+  "author_profile_link_not_in_post": {
+    "url": "https://tryvolume.app/library",
+    "redirects_to": "https://tryvolume.app",
+    "note": "Not linked from the original post text. The library URL redirects to the Volume homepage. Homepage capture archived as external/tryvolume-homepage.md. Library redirect capture archived as external/tryvolume-library.md."
+  },
+  "raw_response_files_exclude_from_ingestion_raw": [
+    "post-api-response.json",
+    "post-fulltext-api-response.json",
+    "user-api-response.json",
+    "thread-search-response.json",
+    "thread-search-page2-response.json",
+    "commenter-posts-api-response.json",
+    "fxtwitter-response.json"
+  ],
+  "not_archived": [
+    "4K original MP4 (3840x2160, 2520781125 bytes, sha256 48aeae6e21431075dffb5579714feb3f1d8697a594ba53fdd1b4584ce79c4a4e) — owner decision, size",
+    "video-audio.wav (extracted mono 16 kHz audio used for transcription)",
+    "transcript-segments.json",
+    "4K store parts post-media/jakecoppen-2127046675814310216.mp4.part-00 through part-26"
+  ],
+  "rebuild_note": "The store copy of the 720p MP4 was split as post-media/jakecoppen-2127046675814310216-720p.mp4.part-00 .. part-02. Rebuilt with cat of those three parts; size 136183801 bytes; sha256 e5c4b977bf896fd22c18cf5da5f213a42e2d4e82f1767b293ed31cbcc0cfb21c; 1280x720 h264/aac; duration 1784.213333 s."
+}

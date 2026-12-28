@@ -4,7 +4,7 @@
   "counts": {
     "ingested": 0,
     "article-created": 1,
-    "routed": 25
+    "routed": 26
   },
   "routes": {
     "articles": "rmesa19/articles"
@@ -1436,6 +1436,98 @@
           "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/marketing/everygen-clipping-retainers-10k-month.md",
           "commit_url": "https://github.com/rmesa19/articles/commit/66240d8c882d735ad7d3ba49282be6ab17652db6",
           "pr_url": "https://github.com/rmesa19/articles/pull/21",
+          "routed_at": "2026-12-28"
+        }
+      ],
+      "pass_through": false
+    },
+    {
+      "intake_id": "20261228-021",
+      "title": "The complete guide to marketing anything on social media (30 min)",
+      "slug": "complete-guide-marketing-anything-social-media",
+      "path": "intake/2026/12/20261228-021-complete-guide-marketing-anything-social-media",
+      "media_type": "video",
+      "status": "routed",
+      "ingested_at": "2026-12-28T23:40:13Z",
+      "source": {
+        "url": "https://x.com/jakecoppen/status/2127046675814310216",
+        "author": "@jakecoppen",
+        "published": "2026-11-29",
+        "platform": "X"
+      },
+      "content_hash": "sha256:f77d11534197d0b06ec32019b4d7754c6f397d1ca476aa37219608085f1e9dda",
+      "analysis": "intake/2026/12/20261228-021-complete-guide-marketing-anything-social-media/analysis.md",
+      "article": "intake/2026/12/20261228-021-complete-guide-marketing-anything-social-media/article.md",
+      "subject": "marketing",
+      "tags": [
+        "short-form-video",
+        "instagram",
+        "tiktok",
+        "youtube-shorts",
+        "trial-reels",
+        "hooks",
+        "slideshows",
+        "scratch-ai",
+        "bogey-boys",
+        "volume",
+        "comment-to-dm",
+        "jakecoppen"
+      ],
+      "raw_files": [
+        "intake/2026/12/20261228-021-complete-guide-marketing-anything-social-media/raw/external/tryvolume-homepage.md",
+        "intake/2026/12/20261228-021-complete-guide-marketing-anything-social-media/raw/external/tryvolume-library.md",
+        "intake/2026/12/20261228-021-complete-guide-marketing-anything-social-media/raw/keyframes/README.md",
+        "intake/2026/12/20261228-021-complete-guide-marketing-anything-social-media/raw/keyframes/keyframe-01-01m15s.jpg",
+        "intake/2026/12/20261228-021-complete-guide-marketing-anything-social-media/raw/keyframes/keyframe-02-05m20s.jpg",
+        "intake/2026/12/20261228-021-complete-guide-marketing-anything-social-media/raw/keyframes/keyframe-03-06m20s.jpg",
+        "intake/2026/12/20261228-021-complete-guide-marketing-anything-social-media/raw/keyframes/keyframe-04-09m20s.jpg",
+        "intake/2026/12/20261228-021-complete-guide-marketing-anything-social-media/raw/keyframes/keyframe-05-12m00s.jpg",
+        "intake/2026/12/20261228-021-complete-guide-marketing-anything-social-media/raw/keyframes/keyframe-06-16m40s.jpg",
+        "intake/2026/12/20261228-021-complete-guide-marketing-anything-social-media/raw/keyframes/keyframe-07-19m20s.jpg",
+        "intake/2026/12/20261228-021-complete-guide-marketing-anything-social-media/raw/keyframes/keyframe-08-23m20s.jpg",
+        "intake/2026/12/20261228-021-complete-guide-marketing-anything-social-media/raw/keyframes/keyframe-09-26m00s.jpg",
+        "intake/2026/12/20261228-021-complete-guide-marketing-anything-social-media/raw/keyframes/keyframe-10-28m20s.jpg",
+        "intake/2026/12/20261228-021-complete-guide-marketing-anything-social-media/raw/post-metadata.json",
+        "intake/2026/12/20261228-021-complete-guide-marketing-anything-social-media/raw/post-text.md",
+        "intake/2026/12/20261228-021-complete-guide-marketing-anything-social-media/raw/post-text.txt",
+        "intake/2026/12/20261228-021-complete-guide-marketing-anything-social-media/raw/thread.md",
+        "intake/2026/12/20261228-021-complete-guide-marketing-anything-social-media/raw/transcript.md",
+        "intake/2026/12/20261228-021-complete-guide-marketing-anything-social-media/raw/video-720p-ffprobe.json",
+        "intake/2026/12/20261228-021-complete-guide-marketing-anything-social-media/raw/video-720p-sha256.txt",
+        "intake/2026/12/20261228-021-complete-guide-marketing-anything-social-media/raw/video-ffprobe.json",
+        "intake/2026/12/20261228-021-complete-guide-marketing-anything-social-media/raw/video-sha256.txt",
+        "intake/2026/12/20261228-021-complete-guide-marketing-anything-social-media/raw/video-thumb.jpg",
+        "intake/2026/12/20261228-021-complete-guide-marketing-anything-social-media/raw/x-auto-subtitles.md",
+        "intake/2026/12/20261228-021-complete-guide-marketing-anything-social-media/raw/x-auto-subtitles.vtt"
+      ],
+      "packed_media": [
+        {
+          "original_path": "intake/2026/12/20261228-021-complete-guide-marketing-anything-social-media/raw/jakecoppen-2127046675814310216-720p.mp4",
+          "mime_type": "video/mp4",
+          "size_bytes": 136183801,
+          "sha256": "e5c4b977bf896fd22c18cf5da5f213a42e2d4e82f1767b293ed31cbcc0cfb21c",
+          "method": "gzip+binary",
+          "parts": [
+            "intake/2026/12/20261228-021-complete-guide-marketing-anything-social-media/raw/encoded/jakecoppen-2127046675814310216-720p.mp4.part001",
+            "intake/2026/12/20261228-021-complete-guide-marketing-anything-social-media/raw/encoded/jakecoppen-2127046675814310216-720p.mp4.part002",
+            "intake/2026/12/20261228-021-complete-guide-marketing-anything-social-media/raw/encoded/jakecoppen-2127046675814310216-720p.mp4.part003",
+            "intake/2026/12/20261228-021-complete-guide-marketing-anything-social-media/raw/encoded/jakecoppen-2127046675814310216-720p.mp4.part004",
+            "intake/2026/12/20261228-021-complete-guide-marketing-anything-social-media/raw/encoded/jakecoppen-2127046675814310216-720p.mp4.part005",
+            "intake/2026/12/20261228-021-complete-guide-marketing-anything-social-media/raw/encoded/jakecoppen-2127046675814310216-720p.mp4.part006"
+          ]
+        }
+      ],
+      "destinations": [
+        "articles"
+      ],
+      "routed": [
+        {
+          "route": "articles",
+          "target_repo": "rmesa19/articles",
+          "target_path": "subjects/marketing/complete-guide-marketing-anything-social-media.md",
+          "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/marketing/complete-guide-marketing-anything-social-media.md",
+          "commit_url": "https://github.com/rmesa19/articles/commit/408104cfd0123e4b7fb17913b5a342c7b1915b14",
+          "pr_url": "https://github.com/rmesa19/articles/pull/22",
           "routed_at": "2026-12-28"
         }
       ],
