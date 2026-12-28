@@ -1,0 +1,590 @@
+{
+  "bundle": "/cursor/stores/store-75895537-d462-4043-bc10-532b465d8882/intake-2137302400721379668/",
+  "prepared_at": "2026-12-28",
+  "primary_post": {
+    "post_id": "2137302400721379668",
+    "url": "https://x.com/de1lymoon/status/2137302400721379668",
+    "created_at": "2026-12-27T21:39:36.000Z",
+    "conversation_id": "2137302400721379668",
+    "lang": "en",
+    "author": {
+      "id": "962314221211062273",
+      "name": "Alex",
+      "username": "de1lymoon",
+      "description": "Building AI agents in public 🛠 @claudeai\n\nDMs open for collabs",
+      "followers_count": 5612,
+      "verified": false
+    },
+    "text": "i don't think people realize how good Opus 5.6 is for creating anime\n\ngive Claude the right 12 GitHub repos and you've got the foundation for your own f*cking anime studio\n\nhere's the full repo: \n\nstoryboard\n1. https://github.com/wonderunit/storyboarder - draw the storyboard\n2. https://github.com/tencent-ailab/IP-Adapter - keep one character from a single reference image\n3. https://github.com/Comfy-Org/ComfyUI - connect image and video models with nodes\n\nkeyframes\n4. https://github.com/Doubiiu/ToonCrafter - make the frames between two drawings\n5. https://github.com/lllyasviel/FramePack - turn one image into a long video on a home GPU\n6. https://github.com/hzwer/Practical-RIFE - make motion smooth\n\nink and color\n7. https://github.com/opentoonz/opentoonz - draw 2D animation like a studio\n8. https://github.com/SkyTNT/anime-segmentation - cut a character out of the background\n9. https://github.com/yihao-meng/AniDoc - color line art from one reference\n\ncomposite\n10. https://github.com/NatronGitHub/Natron - layer and composite the final shots\n11. https://github.com/nagadomi/waifu2x - upscale anime art\n12. https://github.com/Lightricks/LTX-Video - generate video shots fast\n\nsave this and build one 30 second cut this weekend",
+    "text_as_posted_with_tco": "i don't think people realize how good Opus 5.6 is for creating anime\n\ngive Claude the right 12 GitHub repos and you've got the foundation for your own f*cking anime studio\n\nhere's the full repo: \n\nstoryboard\n1. https://t.co/mOrwrLKvVI - draw the storyboard\n2. https://t.co/g4nFBni1pz - keep one character from a single reference image\n3. https://t.co/en4fKKRwUv - connect image and video models with nodes\n\nkeyframes\n4. https://t.co/8tGM2Ihk0r - make the frames between two drawings\n5. https://t.co/Vkg5ifY2UV - turn one image into a long video on a home GPU\n6. https://t.co/KozC0D6s0Q - make motion smooth\n\nink and color\n7. https://t.co/3nbzLTHo7T - draw 2D animation like a studio\n8. https://t.co/K3MX5MV6w6 - cut a character out of the background\n9. https://t.co/kuQjpHt2PQ - color line art from one reference\n\ncomposite\n10. https://t.co/5qtq7CyCva - layer and composite the final shots\n11. https://t.co/foqYiUQ0pN - upscale anime art\n12. https://t.co/VbIlJW1Bh8 - generate video shots fast\n\nsave this and build one 30 second cut this weekend",
+    "text_truncated_api_field": "i don't think people realize how good Opus 5.6 is for creating anime\n\ngive Claude the right 12 GitHub repos and you've got the foundation for your own f*cking anime studio\n\nhere's the full repo: \n\nstoryboard\n1. https://t.co/gP6p1mQFAc - draw the storyboard\n2. https://t.co/sEX980roer https://t.co/C4K1HM62aE",
+    "entities": {
+      "urls": [
+        {
+          "description": "✏️ Storyboarder makes it easy to visualize a story as fast you can draw stick figures. - wonderunit/storyboarder",
+          "display_url": "github.com/wonderunit/sto…",
+          "end": 234,
+          "expanded_url": "https://github.com/wonderunit/storyboarder",
+          "images": [
+            {
+              "height": 600,
+              "url": "https://pbs.twimg.com/news_img/2137544481998082048/3wBh5yki?format=jpg&name=orig",
+              "width": 1200
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2137544481998082048/3wBh5yki?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 211,
+          "status": 200,
+          "title": "GitHub - wonderunit/storyboarder: ✏️ Storyboarder makes it easy to visualize a story as fast you can draw stick figures.",
+          "unwound_url": "https://github.com/wonderunit/storyboarder",
+          "url": "https://t.co/gP6p1mQFAc"
+        },
+        {
+          "display_url": "pic.x.com/sEX980roer",
+          "end": 283,
+          "expanded_url": "https://x.com/de1lymoon/status/2137302400721379668/video/1",
+          "media_key": "13_2137302226666188800",
+          "start": 260,
+          "url": "https://t.co/sEX980roer"
+        },
+        {
+          "display_url": "x.com/de1lymoon/stat…",
+          "end": 307,
+          "expanded_url": "https://twitter.com/de1lymoon/status/2135367377093050517",
+          "start": 284,
+          "url": "https://t.co/C4K1HM62aE"
+        }
+      ]
+    },
+    "note_tweet_entities": {
+      "urls": [
+        {
+          "display_url": "github.com/wonderunit/sto…",
+          "end": 234,
+          "expanded_url": "http://github.com/wonderunit/storyboarder",
+          "start": 211,
+          "url": "https://t.co/mOrwrLKvVI"
+        },
+        {
+          "display_url": "github.com/tencent-ailab/…",
+          "end": 283,
+          "expanded_url": "http://github.com/tencent-ailab/IP-Adapter",
+          "start": 260,
+          "url": "https://t.co/g4nFBni1pz"
+        },
+        {
+          "display_url": "github.com/Comfy-Org/Comf…",
+          "end": 361,
+          "expanded_url": "http://github.com/Comfy-Org/ComfyUI",
+          "start": 338,
+          "url": "https://t.co/en4fKKRwUv"
+        },
+        {
+          "display_url": "github.com/Doubiiu/ToonCr…",
+          "end": 443,
+          "expanded_url": "http://github.com/Doubiiu/ToonCrafter",
+          "start": 420,
+          "url": "https://t.co/8tGM2Ihk0r"
+        },
+        {
+          "display_url": "github.com/lllyasviel/Fra…",
+          "end": 509,
+          "expanded_url": "http://github.com/lllyasviel/FramePack",
+          "start": 486,
+          "url": "https://t.co/Vkg5ifY2UV"
+        },
+        {
+          "display_url": "github.com/hzwer/Practica…",
+          "end": 585,
+          "expanded_url": "http://github.com/hzwer/Practical-RIFE",
+          "start": 562,
+          "url": "https://t.co/KozC0D6s0Q"
+        },
+        {
+          "display_url": "github.com/opentoonz/open…",
+          "end": 648,
+          "expanded_url": "http://github.com/opentoonz/opentoonz",
+          "start": 625,
+          "url": "https://t.co/3nbzLTHo7T"
+        },
+        {
+          "display_url": "github.com/SkyTNT/anime-s…",
+          "end": 709,
+          "expanded_url": "http://github.com/SkyTNT/anime-segmentation",
+          "start": 686,
+          "url": "https://t.co/K3MX5MV6w6"
+        },
+        {
+          "display_url": "github.com/yihao-meng/Ani…",
+          "end": 776,
+          "expanded_url": "http://github.com/yihao-meng/AniDoc",
+          "start": 753,
+          "url": "https://t.co/kuQjpHt2PQ"
+        },
+        {
+          "display_url": "github.com/NatronGitHub/N…",
+          "end": 851,
+          "expanded_url": "http://github.com/NatronGitHub/Natron",
+          "start": 828,
+          "url": "https://t.co/5qtq7CyCva"
+        },
+        {
+          "display_url": "github.com/nagadomi/waifu…",
+          "end": 917,
+          "expanded_url": "http://github.com/nagadomi/waifu2x",
+          "start": 894,
+          "url": "https://t.co/foqYiUQ0pN"
+        },
+        {
+          "display_url": "github.com/Lightricks/LTX…",
+          "end": 965,
+          "expanded_url": "http://github.com/Lightricks/LTX-Video",
+          "start": 942,
+          "url": "https://t.co/VbIlJW1Bh8"
+        }
+      ]
+    },
+    "github_repos_in_post": [
+      {
+        "n": 1,
+        "stage": "storyboard",
+        "description": "draw the storyboard",
+        "tco": "https://t.co/mOrwrLKvVI",
+        "expanded_url": "https://github.com/wonderunit/storyboarder",
+        "relationship": "[link within post]"
+      },
+      {
+        "n": 2,
+        "stage": "storyboard",
+        "description": "keep one character from a single reference image",
+        "tco": "https://t.co/g4nFBni1pz",
+        "expanded_url": "https://github.com/tencent-ailab/IP-Adapter",
+        "relationship": "[link within post]"
+      },
+      {
+        "n": 3,
+        "stage": "storyboard",
+        "description": "connect image and video models with nodes",
+        "tco": "https://t.co/en4fKKRwUv",
+        "expanded_url": "https://github.com/Comfy-Org/ComfyUI",
+        "relationship": "[link within post]"
+      },
+      {
+        "n": 4,
+        "stage": "keyframes",
+        "description": "make the frames between two drawings",
+        "tco": "https://t.co/8tGM2Ihk0r",
+        "expanded_url": "https://github.com/Doubiiu/ToonCrafter",
+        "relationship": "[link within post]"
+      },
+      {
+        "n": 5,
+        "stage": "keyframes",
+        "description": "turn one image into a long video on a home GPU",
+        "tco": "https://t.co/Vkg5ifY2UV",
+        "expanded_url": "https://github.com/lllyasviel/FramePack",
+        "relationship": "[link within post]"
+      },
+      {
+        "n": 6,
+        "stage": "keyframes",
+        "description": "make motion smooth",
+        "tco": "https://t.co/KozC0D6s0Q",
+        "expanded_url": "https://github.com/hzwer/Practical-RIFE",
+        "relationship": "[link within post]"
+      },
+      {
+        "n": 7,
+        "stage": "ink and color",
+        "description": "draw 2D animation like a studio",
+        "tco": "https://t.co/3nbzLTHo7T",
+        "expanded_url": "https://github.com/opentoonz/opentoonz",
+        "relationship": "[link within post]"
+      },
+      {
+        "n": 8,
+        "stage": "ink and color",
+        "description": "cut a character out of the background",
+        "tco": "https://t.co/K3MX5MV6w6",
+        "expanded_url": "https://github.com/SkyTNT/anime-segmentation",
+        "relationship": "[link within post]"
+      },
+      {
+        "n": 9,
+        "stage": "ink and color",
+        "description": "color line art from one reference",
+        "tco": "https://t.co/kuQjpHt2PQ",
+        "expanded_url": "https://github.com/yihao-meng/AniDoc",
+        "relationship": "[link within post]"
+      },
+      {
+        "n": 10,
+        "stage": "composite",
+        "description": "layer and composite the final shots",
+        "tco": "https://t.co/5qtq7CyCva",
+        "expanded_url": "https://github.com/NatronGitHub/Natron",
+        "relationship": "[link within post]"
+      },
+      {
+        "n": 11,
+        "stage": "composite",
+        "description": "upscale anime art",
+        "tco": "https://t.co/foqYiUQ0pN",
+        "expanded_url": "https://github.com/nagadomi/waifu2x",
+        "relationship": "[link within post]"
+      },
+      {
+        "n": 12,
+        "stage": "composite",
+        "description": "generate video shots fast",
+        "tco": "https://t.co/VbIlJW1Bh8",
+        "expanded_url": "https://github.com/Lightricks/LTX-Video",
+        "relationship": "[link within post]"
+      }
+    ],
+    "referenced_posts": [
+      {
+        "id": "2135367377093050517",
+        "type": "quoted",
+        "relationship": "[article quoted in post]"
+      }
+    ],
+    "public_metrics": {
+      "bookmark_count": 1688,
+      "impression_count": 87456,
+      "like_count": 836,
+      "quote_count": 4,
+      "reply_count": 30,
+      "retweet_count": 98
+    },
+    "public_metrics_note": "Counts fetched 2026-12-28. Earlier known counts were 87,368 impressions, 1,684 bookmarks and 836 likes; impressions and bookmarks have since increased.",
+    "video": {
+      "media_key": "13_2137302226666188800",
+      "type": "video",
+      "duration_ms": 30000,
+      "duration_human": "30s",
+      "source_width": 1080,
+      "source_height": 1350,
+      "variants": [
+        {
+          "resolution": "1080x1350",
+          "bit_rate": 10368000,
+          "content_length": 12676338,
+          "url": "https://video.twimg.com/amplify_video/2137302226666188800/vid/avc1/1080x1350/WfahTxho1anrkNzp.mp4",
+          "downloaded": true
+        },
+        {
+          "resolution": "720x900",
+          "bit_rate": 2176000,
+          "content_length": 4051444,
+          "url": "https://video.twimg.com/amplify_video/2137302226666188800/vid/avc1/720x900/Q05ay0SsrLmMtryi.mp4"
+        },
+        {
+          "resolution": "480x600",
+          "bit_rate": 950000,
+          "content_length": 2160238,
+          "url": "https://video.twimg.com/amplify_video/2137302226666188800/vid/avc1/480x600/ewbX59Ytr79l80E7.mp4"
+        },
+        {
+          "resolution": "320x400",
+          "bit_rate": 632000,
+          "content_length": 1116125,
+          "url": "https://video.twimg.com/amplify_video/2137302226666188800/vid/avc1/320x400/iakt1RsT4F4D_hLe.mp4"
+        },
+        {
+          "resolution": "hls",
+          "content_type": "application/x-mpegURL",
+          "url": "https://video.twimg.com/amplify_video/2137302226666188800/pl/mb0vjlULAEPPInhi.m3u8?v=cfc"
+        }
+      ],
+      "chosen_variant": "1080x1350 (12,676,338 bytes, under 25 MB)",
+      "files": {
+        "workspace_copy": "/workspace/x-13_2137302226666188800.mp4",
+        "bundle_copy": "video-13_2137302226666188800.mp4",
+        "bytes": 12676338,
+        "sha256": "8355b8b5d8bdbd78d5c81abed28a8c3f57f54f0fa58f43797d05410fe74d81b3",
+        "bundle_sha256": "8355b8b5d8bdbd78d5c81abed28a8c3f57f54f0fa58f43797d05410fe74d81b3",
+        "codecs": "h264 video + aac audio",
+        "probed_duration_s": 30.0,
+        "probed_resolution": "1080x1350"
+      },
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2137302226666188800/img/wjgCcv8CEmFNv0QL.jpg",
+        "file": "video-thumb.jpg",
+        "bytes": 150471,
+        "width": 960,
+        "height": 1200
+      }
+    }
+  },
+  "quoted_article": {
+    "relationship": "[article quoted in post]",
+    "post_id": "2135367377093050517",
+    "post_url": "https://x.com/de1lymoon/status/2135367377093050517",
+    "article_url": "https://x.com/i/article/2131342090516766720",
+    "article_id": "2131342090516766720",
+    "created_at": "2026-12-22T13:30:30.000Z",
+    "title": "Opus 5.6: How to Build a 3D Motion Factory (Full Course)",
+    "author": {
+      "id": "962314221211062273",
+      "name": "Alex",
+      "username": "de1lymoon"
+    },
+    "post_text": "The biggest mistake in 3D right now:\n\nprompting Opus 5.6 like an image model and getting plastic renders...\n\ngive it a brief, a reference and a way to check its own render\n\nI'll show you how, with 20 ready prompts inside: https://t.co/i91Z7jTlzO",
+    "public_metrics": {
+      "bookmark_count": 981,
+      "impression_count": 387322,
+      "like_count": 377,
+      "quote_count": 3,
+      "reply_count": 18,
+      "retweet_count": 34
+    },
+    "preview_text": "Opus 5.6 came out on December 21, 2026, and Anthropic says its biggest gains are in vision and spatial work, 3D models included (launch post). \nThis course is my full 3D pipeline retuned for it: 7",
+    "markdown_file": "quoted-article.md",
+    "code_block_count": 21,
+    "table_block_count": 2,
+    "code_and_table_block_count": 23,
+    "embedded_post_count": 11,
+    "embedded_post_markers_in_markdown": 11,
+    "code_and_table_blocks_match_x_api": true,
+    "structure_source": "Article block order (headings, lists, blockquotes, links, markdown/code/table entities and embedded posts) recovered from the public fxtwitter representation of the same post. All 23 code/table blocks match the X API article.entities.code content exactly. The 11 embedded post IDs match the X API article.entities.tweets set; they are placed in fxtwitter article order, which differs from the API entity-list order.",
+    "cover": {
+      "media_key": "3_2135365806850461696",
+      "url": "https://pbs.twimg.com/media/HaJX4z7WUAA3ryR.jpg",
+      "file": "article-media/cover-HaJX4z7WUAA3ryR.jpg",
+      "width": 1983,
+      "height": 793,
+      "bytes": 290875
+    },
+    "media_entities": [],
+    "media_note": "The quoted article has a cover image and no additional article media entities. Embedded posts contain their own videos, which were not downloaded because they are references inside the quoted article rather than media of the primary post.",
+    "links_in_article": [
+      {
+        "text": "launch post",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      },
+      {
+        "text": "mcp-for-blender",
+        "url": "https://raw.githubusercontent.com/ahujasid/mcp-for-blender/HEAD/README.md"
+      }
+    ],
+    "mentions_in_article": [
+      "@ClaudeDevs"
+    ],
+    "embedded_posts_in_article_order": [
+      {
+        "order": 1,
+        "post_id": "2135097185549070631",
+        "author_username": "claudeai",
+        "author_name": "Claude",
+        "author_id": "1943306828697550848",
+        "created_at": "2026-12-21T19:36:51.000Z",
+        "url": "https://x.com/claudeai/status/2135097185549070631",
+        "text": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas. https://t.co/tNNnjtIR6m",
+        "relationship": "[embedded post in quoted article]"
+      },
+      {
+        "order": 2,
+        "post_id": "2135097194029949001",
+        "author_username": "claudeai",
+        "author_name": "Claude",
+        "author_id": "1943306828697550848",
+        "created_at": "2026-12-21T19:36:53.000Z",
+        "url": "https://x.com/claudeai/status/2135097194029949001",
+        "text": "Opus 5.6 is much better than Opus 5.5 at building simulations and visualizations.\n\nHere, it used code to build one continuous zoom from a redwood forest down to the atoms, with a scale bar showing the zoom level. https://t.co/YEJS7F7eEh",
+        "relationship": "[embedded post in quoted article]"
+      },
+      {
+        "order": 3,
+        "post_id": "2135115179168072052",
+        "author_username": "alexalbert__",
+        "author_name": "Alex Albert",
+        "author_id": "1380719534970040322",
+        "created_at": "2026-12-21T20:48:21.000Z",
+        "url": "https://x.com/alexalbert__/status/2135115179168072052",
+        "text": "Racing sim Opus 5.6 one shot entirely in code is looking pretty good https://t.co/f0BGJHRsRW",
+        "relationship": "[embedded post in quoted article]"
+      },
+      {
+        "order": 4,
+        "post_id": "2135116570699657491",
+        "author_username": "ClaudeDevs",
+        "author_name": "ClaudeDevs",
+        "author_id": "2024518793679294464",
+        "created_at": "2026-12-21T20:53:53.000Z",
+        "url": "https://x.com/ClaudeDevs/status/2135116570699657491",
+        "text": "You can hand Opus 5.6 bigger jobs once you give it the full problem and a way to check its own work.\n\nWe wrote a guide that runs the same prompts on Opus 5.5 and 5.6 side by side, with what we learned about getting the most out of it.\n\nhttps://t.co/9F1I1HM9NF",
+        "relationship": "[embedded post in quoted article]"
+      },
+      {
+        "order": 5,
+        "post_id": "2126661127535050983",
+        "author_username": "SahilExec",
+        "author_name": "Edgex",
+        "author_id": "1974811278758563840",
+        "created_at": "2026-11-28T12:54:58.000Z",
+        "url": "https://x.com/SahilExec/status/2126661127535050983",
+        "text": "Opus 5.6 is looking seriously impressive.\n\nSame astronaut reference, same Blender workflow, but the difference in actual 3D reconstruction is massive.\n\nThe level of detail, shape preservation and textures Opus achieved here is on another level.\n\nThis is a huge leap for Al-powered 3D creation.👀 https://t.co/qYEAydzzeY",
+        "relationship": "[embedded post in quoted article]"
+      },
+      {
+        "order": 6,
+        "post_id": "2127024932995391777",
+        "author_username": "0xCodder",
+        "author_name": "coder",
+        "author_id": "1955514638981795840",
+        "created_at": "2026-11-29T13:00:36.000Z",
+        "url": "https://x.com/0xCodder/status/2127024932995391777",
+        "text": "got early access to opus 5.6 before anyone else\n\nthrew it against astra 6.2 on a t-rex\n\ntop held the shape and the animation\nbottom turned into plastic\n\nsame reference. blender doesn’t lie\n\nwhich one do you think is 5.6?",
+        "relationship": "[embedded post in quoted article]"
+      },
+      {
+        "order": 7,
+        "post_id": "2135126951614689371",
+        "author_username": "higgsfield_ai",
+        "author_name": "Higgsfield AI 🧩",
+        "author_id": "1712267009483022336",
+        "created_at": "2026-12-21T21:35:08.000Z",
+        "url": "https://x.com/higgsfield_ai/status/2135126951614689371",
+        "text": "Claude Opus 5.6 + Higgsfield MCP + Blender + Unreal Engine = AAA-level open-world game\n\n> Connected Higgsfield MCP to Claude to generate characters, vehicles and environmental assets\n> Had Opus 5.6 reconstruct the assets as detailed 3D models in Blender\n> Assembled the full game in Unreal Engine with 6,580 objects, 779 NPCs and custom vehicle physics\n\n8 hours of work and 171 million tokens from initial concept to final build.",
+        "relationship": "[embedded post in quoted article]"
+      },
+      {
+        "order": 8,
+        "post_id": "2126381294569292123",
+        "author_username": "noclipepe",
+        "author_name": "noclipepe",
+        "author_id": "2077842106450587648",
+        "created_at": "2026-11-27T18:23:01.000Z",
+        "url": "https://x.com/noclipepe/status/2126381294569292123",
+        "text": "Opus 5.6 vs GPT-6.2 Astra built a DeLorean in Blender\n\nNo 3D assets. Nobody touched Blender. Just Python\n\nOpus 5.6: 21 min, routing\nGPT-6.2 Astra: 11 min, $1.08\n\nHow it works:\n· the model writes a Python script, Blender runs it in the background\n· after every stage it renders a snapshot, checks it and fixes what's off\n· the right side of the video is exactly those snapshots\n\nFree template + prompt in the reply",
+        "relationship": "[embedded post in quoted article]"
+      },
+      {
+        "order": 9,
+        "post_id": "2135114351392731250",
+        "author_username": "gota_bara",
+        "author_name": "Gota",
+        "author_id": "1650151592614838273",
+        "created_at": "2026-12-21T20:45:04.000Z",
+        "url": "https://x.com/gota_bara/status/2135114351392731250",
+        "text": "Claude 3D Builds、かなり面白いな！\n\n3Dモデリングやその検証を勝手にやってくれて、なおかつ完成したシミュレーション、作り方までアニメーションつきで懇切丁寧に教えてくれる！\n\n限りなく物理世界のハードウェア設計の障壁を下げてくれていて、あとは手を動かすかどうか！ https://t.co/YKO00X0mtC https://t.co/MEB8Qkdsga",
+        "relationship": "[embedded post in quoted article]"
+      },
+      {
+        "order": 10,
+        "post_id": "2135157560034595317",
+        "author_username": "0xaneri",
+        "author_name": "aneri",
+        "author_id": "918340444710363136",
+        "created_at": "2026-12-21T23:36:46.000Z",
+        "url": "https://x.com/0xaneri/status/2135157560034595317",
+        "text": "The coolest feature in Claude 3D Builds is \"Try it.\" \n\nIt puts your design in a real environment with the exact objects needed to test for it.\n\nFor my laptop stand, it docked my three devices and ran a nudge test to make sure nothing would tip over.\n\nFor my chess book, I can play a game and see the special Trojan horse knights I designed on the board.\n\nFor a plant I'm designing where every leaf is a coaster, it added a mug so I can simulate placement. \n\nFor a sweater ornament, it showed how it would hang on a Christmas tree. \n\nSo good.",
+        "relationship": "[embedded post in quoted article]"
+      },
+      {
+        "order": 11,
+        "post_id": "2126074296279699733",
+        "author_username": "ChrisGPT",
+        "author_name": "Chris",
+        "author_id": "1613004034096381952",
+        "created_at": "2026-11-26T22:03:07.000Z",
+        "url": "https://x.com/ChrisGPT/status/2126074296279699733",
+        "text": "Opus 5.6 (next) / Sonnet (next) blender output test. The reason I think this could be a Sonnet model is because it shares the same personality, and the quality of outputs is not as good as Fable 5.2 when I really push it. \n\nI am being routed to a separate model and the results from this few-shot are still pretty good. \n\nEven with the same prompts as other creators the routed version is coming up with subpar results. If this was a sonnet model id be quite happy with the quality.",
+        "relationship": "[embedded post in quoted article]"
+      }
+    ]
+  },
+  "self_replies": {
+    "query": "conversation_id:2137302400721379668 from:de1lymoon",
+    "found": true,
+    "count": 4,
+    "note": "search_posts_all returned the primary post plus 4 replies by @de1lymoon. The next page was empty. These are replies to other accounts in the thread, not standalone follow-up posts by the author.",
+    "replies": [
+      {
+        "id": "2137303670232629734",
+        "url": "https://x.com/de1lymoon/status/2137303670232629734",
+        "created_at": "2026-12-27T21:44:38.000Z",
+        "text": "@RichBoomJa exactly, just make the next episode yourself",
+        "in_reply_to_post_id": "2137302974741483958",
+        "in_reply_to_user_id": "2130763095337316352",
+        "in_reply_to_username": "RichBoomJa",
+        "parent_text": "@de1lymoon no need to wait for a new season of your favorite anime",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 989,
+          "like_count": 27,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        }
+      },
+      {
+        "id": "2137308241243591099",
+        "url": "https://x.com/de1lymoon/status/2137308241243591099",
+        "created_at": "2026-12-27T22:02:48.000Z",
+        "text": "@insanity_case glad it helps, tell me which stage you try first",
+        "in_reply_to_post_id": "2137304375571988710",
+        "in_reply_to_user_id": "1781742695829950464",
+        "in_reply_to_username": "insanity_case",
+        "parent_text": "@de1lymoon Thanks for breaking the whole process down",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1102,
+          "like_count": 27,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        }
+      },
+      {
+        "id": "2137308467169759409",
+        "url": "https://x.com/de1lymoon/status/2137308467169759409",
+        "created_at": "2026-12-27T22:03:42.000Z",
+        "text": "@_BercusSoft agreed, a flat list of 12 is hard to use",
+        "in_reply_to_post_id": "2137306986941149596",
+        "in_reply_to_user_id": "2110645372347371520",
+        "in_reply_to_username": "_BercusSoft",
+        "parent_text": "@de1lymoon Grouping them by stage makes this so much easier to use than a flat list.",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 672,
+          "like_count": 20,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        }
+      },
+      {
+        "id": "2137319907108720961",
+        "url": "https://x.com/de1lymoon/status/2137319907108720961",
+        "created_at": "2026-12-27T22:49:09.000Z",
+        "text": "@0xMorlex find some time bro",
+        "in_reply_to_post_id": "2137309756473721050",
+        "in_reply_to_user_id": "2060652518481235970",
+        "in_reply_to_username": "0xMorlex",
+        "parent_text": "@de1lymoon i am must try it today, thanks for sharing",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 643,
+          "like_count": 20,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        }
+      }
+    ]
+  },
+  "files": [
+    "video-13_2137302226666188800.mp4",
+    "video-thumb.jpg",
+    "quoted-article.md",
+    "post-metadata.json",
+    "article-media/cover-HaJX4z7WUAA3ryR.jpg"
+  ],
+  "workspace_video": "/workspace/x-13_2137302226666188800.mp4"
+}

@@ -4,7 +4,7 @@
   "counts": {
     "ingested": 0,
     "article-created": 0,
-    "routed": 14
+    "routed": 16
   },
   "routes": {
     "articles": "rmesa19/articles"
@@ -777,6 +777,99 @@
           "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/ai-agents/harness-loops-graphs-agents-that-finish.md",
           "commit_url": "https://github.com/rmesa19/articles/commit/63eec35165400a8ede399d1abbb76900fd3a78d7",
           "pr_url": "https://github.com/rmesa19/articles/pull/13",
+          "routed_at": "2026-12-28"
+        }
+      ],
+      "pass_through": true
+    },
+    {
+      "intake_id": "20261228-009",
+      "title": "12 GitHub Repos for an AI Anime Studio with Opus 5.6",
+      "slug": "de1lymoon-12-repos-anime-studio",
+      "path": "intake/2026/12/20261228-009-de1lymoon-12-repos-anime-studio",
+      "media_type": "video",
+      "status": "routed",
+      "ingested_at": "2026-12-28T18:46:45Z",
+      "source": {
+        "url": "https://x.com/de1lymoon/status/2137302400721379668",
+        "author": "@de1lymoon",
+        "published": "2026-12-27",
+        "platform": "X"
+      },
+      "content_hash": "sha256:6a635976ae9c6ee79c679717e4faca27af39a06613ca99aa8b76ab936dc09c41",
+      "analysis": "intake/2026/12/20261228-009-de1lymoon-12-repos-anime-studio/analysis.md",
+      "article": "intake/2026/12/20261228-009-de1lymoon-12-repos-anime-studio/article.md",
+      "subject": "ai-agents",
+      "tags": [
+        "claude-opus-5-6",
+        "anime",
+        "github-repos",
+        "storyboarder",
+        "comfyui",
+        "tooncrafter",
+        "framepack",
+        "opentoonz",
+        "ltx-video"
+      ],
+      "raw_files": [
+        "intake/2026/12/20261228-009-de1lymoon-12-repos-anime-studio/raw/post-metadata.json",
+        "intake/2026/12/20261228-009-de1lymoon-12-repos-anime-studio/raw/video-13_2137302226666188800.mp4",
+        "intake/2026/12/20261228-009-de1lymoon-12-repos-anime-studio/raw/video-analysis.md",
+        "intake/2026/12/20261228-009-de1lymoon-12-repos-anime-studio/raw/video-thumb.jpg"
+      ],
+      "packed_media": [],
+      "destinations": [
+        "articles"
+      ],
+      "routed": [
+        {
+          "route": "articles",
+          "target_repo": "rmesa19/articles",
+          "target_path": "subjects/ai-agents/de1lymoon-12-github-repos-anime-studio-opus-5-6.md",
+          "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/ai-agents/de1lymoon-12-github-repos-anime-studio-opus-5-6.md",
+          "commit_url": "https://github.com/rmesa19/articles/commit/8822fd8a7938fb5838cd75760ab25e1fb5acd34e",
+          "pr_url": "https://github.com/rmesa19/articles/pull/14",
+          "routed_at": "2026-12-28"
+        }
+      ],
+      "pass_through": false
+    },
+    {
+      "intake_id": "20261228-010",
+      "title": "Opus 5.6: How to Build a 3D Motion Factory (Full Course)",
+      "slug": "opus-5-6-3d-motion-factory-course",
+      "path": "intake/2026/12/20261228-010-opus-5-6-3d-motion-factory-course",
+      "media_type": "mixed",
+      "status": "routed",
+      "ingested_at": "2026-12-28T18:46:45Z",
+      "source": {
+        "url": "https://x.com/de1lymoon/status/2135367377093050517",
+        "author": "@de1lymoon",
+        "published": "2026-12-22",
+        "platform": "X"
+      },
+      "content_hash": "sha256:cf134eaf1db65335d8f46eeec2b8f6a0ced49125f5239d726f27456428a56145",
+      "analysis": "intake/2026/12/20261228-010-opus-5-6-3d-motion-factory-course/analysis.md",
+      "article": null,
+      "subject": null,
+      "tags": [],
+      "raw_files": [
+        "intake/2026/12/20261228-010-opus-5-6-3d-motion-factory-course/raw/article-media/cover-HaJX4z7WUAA3ryR.jpg",
+        "intake/2026/12/20261228-010-opus-5-6-3d-motion-factory-course/raw/post-metadata.json",
+        "intake/2026/12/20261228-010-opus-5-6-3d-motion-factory-course/raw/quoted-article.md"
+      ],
+      "packed_media": [],
+      "destinations": [
+        "articles"
+      ],
+      "routed": [
+        {
+          "route": "articles",
+          "target_repo": "rmesa19/articles",
+          "target_path": "subjects/ai-agents/opus-5-6-3d-motion-factory-full-course.md",
+          "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/ai-agents/opus-5-6-3d-motion-factory-full-course.md",
+          "commit_url": "https://github.com/rmesa19/articles/commit/8822fd8a7938fb5838cd75760ab25e1fb5acd34e",
+          "pr_url": "https://github.com/rmesa19/articles/pull/14",
           "routed_at": "2026-12-28"
         }
       ],

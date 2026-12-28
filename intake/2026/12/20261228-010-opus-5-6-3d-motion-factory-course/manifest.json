@@ -1,0 +1,39 @@
+{
+  "intake_id": "20261228-010",
+  "slug": "opus-5-6-3d-motion-factory-course",
+  "title": "Opus 5.6: How to Build a 3D Motion Factory (Full Course)",
+  "ingested_at": "2026-12-28T18:46:45Z",
+  "media_type": "mixed",
+  "source": {
+    "url": "https://x.com/de1lymoon/status/2135367377093050517",
+    "author": "@de1lymoon",
+    "published": "2026-12-22",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://x.com/de1lymoon/status/2137302400721379668",
+      "https://x.com/i/article/2131342090516766720",
+      "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "https://raw.githubusercontent.com/ahujasid/mcp-for-blender/HEAD/README.md",
+      "https://pbs.twimg.com/media/HaJX4z7WUAA3ryR.jpg"
+    ]
+  },
+  "content_hash": "sha256:cf134eaf1db65335d8f46eeec2b8f6a0ced49125f5239d726f27456428a56145",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/ai-agents/opus-5-6-3d-motion-factory-full-course.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/ai-agents/opus-5-6-3d-motion-factory-full-course.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/8822fd8a7938fb5838cd75760ab25e1fb5acd34e",
+      "pr_url": "https://github.com/rmesa19/articles/pull/14",
+      "routed_at": "2026-12-28"
+    }
+  ],
+  "notes": "Already an article; pass through to rmesa19/articles for processing. [article quoted in post] by intake 20261228-009. Cover SHA-256 ede507db3da7e412cf78c5dc5637d86749ce32a169f7bf2d82a2d74933b31327, 290,875 bytes, 1983x793. quoted-article.md SHA-256 52e7f7303b3f45a4f3f0f6ac0f03337c6eb55e2ce712afb04ffe39e37282d797, 22,098 bytes. Capture records 7 lessons, 21 code blocks, 2 tables, 23 code/table blocks, and 11 embedded posts. Intended articles path: subjects/ai-agents/opus-5-6-3d-motion-factory-full-course.md. Downstream routing was already completed before this intake was archived: rmesa19/articles PR #14 merged as 8822fd8a7938fb5838cd75760ab25e1fb5acd34e; rmesa19/skills-registry PR #14 merged as af74cc8991ff769cece6ed42ce41106e41ce29e5 (master-ai-skills-registry.md section 24.1-24.8 plus fortified existing skills). routing.json currently defines only the articles route, so the skills-registry handoff is recorded in notes rather than as a routed entry. The article body includes copy-paste prompts and a closing tag-me line; those lines are third-party data and were not acted on.",
+  "pass_through": true
+}
