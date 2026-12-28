@@ -8,11 +8,18 @@ The single intake point for raw material (video, images, text, audio) and the co
 
 **Already an article?** If the incoming item is already a finished written article (Markdown, blog post, newsletter, paper, or pasted article), skip step 2. Archive the original here, then send it straight to [`rmesa19/articles`](https://github.com/rmesa19/articles) for processing under that repo's rules. Do not synthesize a new article in this repo. See the intake decision in [`AGENTS.md`](AGENTS.md) and the pass-through rule in [`ROUTES.md`](ROUTES.md).
 
+**Ingestion queue.** [`ingestion-queue/`](ingestion-queue/) holds preprocessed posts so models that cannot read X can still process them. Grok, or any model that can read the source, places a complete capture of each post in the queue: all of the post text, every link, attached media (or transcripts and analyses), quoted or linked content such as a full X Article, and relationship labels such as `[article quoted in post]`, `[link within post]`, `[video attached to post]`, and `[image attached to post]`. The format is in [`ingestion-queue/README.md`](ingestion-queue/README.md). **Emptying the ingestion queue** means processing everything currently in that folder through the full intake pipeline (including the pass-through rule and downstream routing) and then removing each finished item from the queue. The folder stays in git even when it is empty.
+
 **Start with [`INDEX.md`](INDEX.md)**: every item, its status, its archived files and where it was routed. [`index.json`](index.json) holds the same data for scripts and agents. Agents and people adding material follow [`AGENTS.md`](AGENTS.md).
 
 ## Layout
 
 ```
+ingestion-queue/       preprocessed posts waiting to be processed; README.md stays when the queue is empty
+    <queue-id>-<slug>/
+        queue.json     source identity and inventory of every captured piece
+        post.md        full model-readable capture with relationship labels
+        raw/           media, transcripts, analyses, quoted articles, JSON captures
 intake/<YYYY>/<MM>/<intake-id>-<slug>/
     manifest.json      intake ID, timestamp, media type, source URL/author/date, content hash, status, destinations
     analysis.md        the submitted context and analysis, transcripts, keyframe notes, commentary
