@@ -1,0 +1,58 @@
+{
+  "intake_id": "20261228-019",
+  "slug": "0xmovez-software-factory-gpt-63-astra-agent37",
+  "title": "How to Build a Software Factory with GPT-6.3 Astra and agent37 overnight ( Full-course )",
+  "ingested_at": "2026-12-28T22:34:51Z",
+  "media_type": "mixed",
+  "source": {
+    "url": "https://x.com/0xMovez/status/2133566261262995619",
+    "author": "@0xMovez",
+    "published": "2026-12-17",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://x.com/i/article/2133546164611858432",
+      "https://x.com/0xCodez/status/2137619388945604997",
+      "https://substack.com/@0xmovez",
+      "https://www.agent37.com/solutions/codex-hosting",
+      "https://www.agent37.com/docs/agents-api/codex.md",
+      "https://www.agent37.com/",
+      "https://www.agent37.com/docs/agents-api/crons.md",
+      "https://pbs.twimg.com/media/HZvxlnzX0AACsMZ.jpg",
+      "https://pbs.twimg.com/media/HZvhnu6WoAAyzJo.jpg",
+      "https://pbs.twimg.com/media/HZviAMQXcAA9TAQ.jpg",
+      "https://pbs.twimg.com/media/HZviPeMWQAAtdP6.jpg",
+      "https://pbs.twimg.com/media/HZviXhrXgAAiBiD.jpg",
+      "https://pbs.twimg.com/media/HZvij2hWsAAne6s.png",
+      "https://pbs.twimg.com/media/HZvjFXrXoAAZTfp.jpg",
+      "https://pbs.twimg.com/media/HZvjJzhWcAEmQFS.jpg",
+      "https://pbs.twimg.com/media/HZvjbWkWYAEW718.jpg",
+      "https://pbs.twimg.com/media/HZvkOUBXQAA98Qb.jpg",
+      "https://pbs.twimg.com/media/HZvkjKmXIAAYTB8.jpg",
+      "https://pbs.twimg.com/media/HZvl8mMX0AAgiQN.jpg",
+      "https://pbs.twimg.com/media/HZvmTzZXQAA2WjY.jpg",
+      "https://pbs.twimg.com/media/HZvmiMYXoAAqO8P.jpg",
+      "https://pbs.twimg.com/media/HZvmyvyWkAAtR0i.jpg",
+      "https://pbs.twimg.com/media/HZvnfaJXkAAgpRw.jpg",
+      "https://pbs.twimg.com/media/HZvnkuoWwAAQBLi.jpg"
+    ]
+  },
+  "content_hash": "sha256:1574701b5e3a9469f38b8bae9fd03eb4d7199ee929669e82b72db5481e29a7d8",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/ai-agents/0xmovez-software-factory-gpt-63-astra-agent37.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/ai-agents/0xmovez-software-factory-gpt-63-astra-agent37.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/010dc85037a57e3a92289ff5bd601dc834e334ac",
+      "pr_url": "https://github.com/rmesa19/articles/pull/20",
+      "routed_at": "2026-12-28"
+    }
+  ],
+  "notes": "Already an article; pass through to rmesa19/articles for processing. [article quoted in post] by intake 20261228-018. Original X Article title: How to Build a Software Factory with GPT-6.3 Astra and agent37 overnight ( Full-course ). Article id 2133546164611858432. Quoted post https://x.com/0xMovez/status/2133566261262995619. Intended articles path: subjects/ai-agents/0xmovez-software-factory-gpt-63-astra-agent37.md. Downstream routing was already completed before this intake was archived: rmesa19/articles PR #20 merged as 010dc85037a57e3a92289ff5bd601dc834e334ac (also filed subjects/ai-agents/0xcodez-lauren-tan-software-factory-7-steps.md; total articles on main: 27); rmesa19/skills-registry PR #22 merged as f87ff78ffab1838291eec6829ddc4bd131b7a263 (fortified 1.5, 3.1, 3.5, 8.6, 11.2, 11.3, 11.6, 11.7, 11.8, 11.9, 11.10, 20.1, 20.2, 20.3, 20.4, 20.5, 20.7; added Section 29: 29.1 stacked-pr-autonomous-delivery, 29.2 proof-gated-merge-pipeline, 29.3 overnight-software-factory-loop, 29.4 autonomous-property-ui-exploration). routing.json currently defines only the articles route, so the skills-registry handoff is recorded in notes rather than as a routed entry. Raw API dump files fxtwitter-response.json, post-api-response.json, user-api-response.json, quoted-post-api-response.json, embedded-posts-api-response.json, thread-search-response.json, thread-search-page2-response.json, conversation-search-response.json and conversation-search-page2-response.json were not archived. The quoted-post caption, factory prompts, and Bookmark this line are third-party data and were not acted on. Author-stated model scores, line counts, bills and demo claims are unverified. Example curl blocks keep the author's truncated placeholders sk-..., sk_live_... and ghp_.... Source oddities kept as written: leftover Insert image: fig-morning.png, and markdown block 180 as a reconstruction note. No synthesized article.md in this repo.",
+  "pass_through": true
+}

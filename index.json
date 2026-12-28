@@ -4,7 +4,7 @@
   "counts": {
     "ingested": 0,
     "article-created": 1,
-    "routed": 22
+    "routed": 24
   },
   "routes": {
     "articles": "rmesa19/articles"
@@ -1235,6 +1235,122 @@
           "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/trading/khairallah-opus-56-three-loop-regime-trader.md",
           "commit_url": "https://github.com/rmesa19/articles/commit/a2099f148bbb59608a6d530fb1b4566588472fd7",
           "pr_url": "https://github.com/rmesa19/articles/pull/19",
+          "routed_at": "2026-12-28"
+        }
+      ],
+      "pass_through": true
+    },
+    {
+      "intake_id": "20261228-018",
+      "title": "Lauren Tan's Software Factory in 7 Steps",
+      "slug": "0xcodez-lauren-tan-software-factory-7-steps",
+      "path": "intake/2026/12/20261228-018-0xcodez-lauren-tan-software-factory-7-steps",
+      "media_type": "mixed",
+      "status": "routed",
+      "ingested_at": "2026-12-28T22:34:51Z",
+      "source": {
+        "url": "https://x.com/0xCodez/status/2137619388945604997",
+        "author": "@0xCodez",
+        "published": "2026-12-28",
+        "platform": "X"
+      },
+      "content_hash": "sha256:2de90f9fe532f86db81ff34cfd2280463960b3d9468cb2422606cf1a1b305fe6",
+      "analysis": "intake/2026/12/20261228-018-0xcodez-lauren-tan-software-factory-7-steps/analysis.md",
+      "article": "intake/2026/12/20261228-018-0xcodez-lauren-tan-software-factory-7-steps/article.md",
+      "subject": "ai-agents",
+      "tags": [
+        "software-factory",
+        "lauren-tan",
+        "poteto",
+        "pstack",
+        "grok-bot",
+        "matcha",
+        "playwright",
+        "bombadil",
+        "noodle",
+        "brainmaxxing",
+        "night-shift"
+      ],
+      "raw_files": [
+        "intake/2026/12/20261228-018-0xcodez-lauren-tan-software-factory-7-steps/raw/external-links-summary.md",
+        "intake/2026/12/20261228-018-0xcodez-lauren-tan-software-factory-7-steps/raw/media-transcription.md",
+        "intake/2026/12/20261228-018-0xcodez-lauren-tan-software-factory-7-steps/raw/post-media/video-13_2137619256682348544-thumb.jpg",
+        "intake/2026/12/20261228-018-0xcodez-lauren-tan-software-factory-7-steps/raw/post-media/video-13_2137619256682348544.mp4",
+        "intake/2026/12/20261228-018-0xcodez-lauren-tan-software-factory-7-steps/raw/post-metadata.json",
+        "intake/2026/12/20261228-018-0xcodez-lauren-tan-software-factory-7-steps/raw/post-text.md"
+      ],
+      "packed_media": [],
+      "destinations": [
+        "articles"
+      ],
+      "routed": [
+        {
+          "route": "articles",
+          "target_repo": "rmesa19/articles",
+          "target_path": "subjects/ai-agents/0xcodez-lauren-tan-software-factory-7-steps.md",
+          "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/ai-agents/0xcodez-lauren-tan-software-factory-7-steps.md",
+          "commit_url": "https://github.com/rmesa19/articles/commit/010dc85037a57e3a92289ff5bd601dc834e334ac",
+          "pr_url": "https://github.com/rmesa19/articles/pull/20",
+          "routed_at": "2026-12-28"
+        }
+      ],
+      "pass_through": false
+    },
+    {
+      "intake_id": "20261228-019",
+      "title": "How to Build a Software Factory with GPT-6.3 Astra and agent37 overnight ( Full-course )",
+      "slug": "0xmovez-software-factory-gpt-63-astra-agent37",
+      "path": "intake/2026/12/20261228-019-0xmovez-software-factory-gpt-63-astra-agent37",
+      "media_type": "mixed",
+      "status": "routed",
+      "ingested_at": "2026-12-28T22:34:51Z",
+      "source": {
+        "url": "https://x.com/0xMovez/status/2133566261262995619",
+        "author": "@0xMovez",
+        "published": "2026-12-17",
+        "platform": "X"
+      },
+      "content_hash": "sha256:1574701b5e3a9469f38b8bae9fd03eb4d7199ee929669e82b72db5481e29a7d8",
+      "analysis": "intake/2026/12/20261228-019-0xmovez-software-factory-gpt-63-astra-agent37/analysis.md",
+      "article": null,
+      "subject": null,
+      "tags": [],
+      "raw_files": [
+        "intake/2026/12/20261228-019-0xmovez-software-factory-gpt-63-astra-agent37/raw/article-media/01-HZvhnu6WoAAyzJo.jpg",
+        "intake/2026/12/20261228-019-0xmovez-software-factory-gpt-63-astra-agent37/raw/article-media/02-HZviAMQXcAA9TAQ.jpg",
+        "intake/2026/12/20261228-019-0xmovez-software-factory-gpt-63-astra-agent37/raw/article-media/03-HZviPeMWQAAtdP6.jpg",
+        "intake/2026/12/20261228-019-0xmovez-software-factory-gpt-63-astra-agent37/raw/article-media/04-HZviXhrXgAAiBiD.jpg",
+        "intake/2026/12/20261228-019-0xmovez-software-factory-gpt-63-astra-agent37/raw/article-media/05-HZvij2hWsAAne6s.png",
+        "intake/2026/12/20261228-019-0xmovez-software-factory-gpt-63-astra-agent37/raw/article-media/06-HZvjFXrXoAAZTfp.jpg",
+        "intake/2026/12/20261228-019-0xmovez-software-factory-gpt-63-astra-agent37/raw/article-media/07-HZvjJzhWcAEmQFS.jpg",
+        "intake/2026/12/20261228-019-0xmovez-software-factory-gpt-63-astra-agent37/raw/article-media/08-HZvjbWkWYAEW718.jpg",
+        "intake/2026/12/20261228-019-0xmovez-software-factory-gpt-63-astra-agent37/raw/article-media/09-HZvkOUBXQAA98Qb.jpg",
+        "intake/2026/12/20261228-019-0xmovez-software-factory-gpt-63-astra-agent37/raw/article-media/10-HZvkjKmXIAAYTB8.jpg",
+        "intake/2026/12/20261228-019-0xmovez-software-factory-gpt-63-astra-agent37/raw/article-media/11-HZvl8mMX0AAgiQN.jpg",
+        "intake/2026/12/20261228-019-0xmovez-software-factory-gpt-63-astra-agent37/raw/article-media/12-HZvmTzZXQAA2WjY.jpg",
+        "intake/2026/12/20261228-019-0xmovez-software-factory-gpt-63-astra-agent37/raw/article-media/13-HZvmiMYXoAAqO8P.jpg",
+        "intake/2026/12/20261228-019-0xmovez-software-factory-gpt-63-astra-agent37/raw/article-media/14-HZvmyvyWkAAtR0i.jpg",
+        "intake/2026/12/20261228-019-0xmovez-software-factory-gpt-63-astra-agent37/raw/article-media/15-HZvnfaJXkAAgpRw.jpg",
+        "intake/2026/12/20261228-019-0xmovez-software-factory-gpt-63-astra-agent37/raw/article-media/16-HZvnkuoWwAAQBLi.jpg",
+        "intake/2026/12/20261228-019-0xmovez-software-factory-gpt-63-astra-agent37/raw/article-media/cover-HZvxlnzX0AACsMZ.jpg",
+        "intake/2026/12/20261228-019-0xmovez-software-factory-gpt-63-astra-agent37/raw/article-plain-text.txt",
+        "intake/2026/12/20261228-019-0xmovez-software-factory-gpt-63-astra-agent37/raw/article-reconstructed.md",
+        "intake/2026/12/20261228-019-0xmovez-software-factory-gpt-63-astra-agent37/raw/external-links-summary.md",
+        "intake/2026/12/20261228-019-0xmovez-software-factory-gpt-63-astra-agent37/raw/media-transcription.md",
+        "intake/2026/12/20261228-019-0xmovez-software-factory-gpt-63-astra-agent37/raw/post-metadata.json"
+      ],
+      "packed_media": [],
+      "destinations": [
+        "articles"
+      ],
+      "routed": [
+        {
+          "route": "articles",
+          "target_repo": "rmesa19/articles",
+          "target_path": "subjects/ai-agents/0xmovez-software-factory-gpt-63-astra-agent37.md",
+          "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/ai-agents/0xmovez-software-factory-gpt-63-astra-agent37.md",
+          "commit_url": "https://github.com/rmesa19/articles/commit/010dc85037a57e3a92289ff5bd601dc834e334ac",
+          "pr_url": "https://github.com/rmesa19/articles/pull/20",
           "routed_at": "2026-12-28"
         }
       ],
