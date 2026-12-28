@@ -1,0 +1,54 @@
+{
+  "intake_id": "20261228-009",
+  "slug": "de1lymoon-12-repos-anime-studio",
+  "title": "12 GitHub Repos for an AI Anime Studio with Opus 5.6",
+  "ingested_at": "2026-12-28T18:46:45Z",
+  "media_type": "video",
+  "source": {
+    "url": "https://x.com/de1lymoon/status/2137302400721379668",
+    "author": "@de1lymoon",
+    "published": "2026-12-27",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://x.com/de1lymoon/status/2135367377093050517",
+      "https://x.com/i/article/2131342090516766720",
+      "https://github.com/wonderunit/storyboarder",
+      "https://github.com/tencent-ailab/IP-Adapter",
+      "https://github.com/Comfy-Org/ComfyUI",
+      "https://github.com/Doubiiu/ToonCrafter",
+      "https://github.com/lllyasviel/FramePack",
+      "https://github.com/hzwer/Practical-RIFE",
+      "https://github.com/opentoonz/opentoonz",
+      "https://github.com/SkyTNT/anime-segmentation",
+      "https://github.com/yihao-meng/AniDoc",
+      "https://github.com/NatronGitHub/Natron",
+      "https://github.com/nagadomi/waifu2x",
+      "https://github.com/Lightricks/LTX-Video",
+      "https://video.twimg.com/amplify_video/2137302226666188800/vid/avc1/1080x1350/WfahTxho1anrkNzp.mp4",
+      "https://pbs.twimg.com/amplify_video_thumb/2137302226666188800/img/wjgCcv8CEmFNv0QL.jpg",
+      "https://x.com/de1lymoon/status/2137303670232629734",
+      "https://x.com/de1lymoon/status/2137308241243591099",
+      "https://x.com/de1lymoon/status/2137308467169759409",
+      "https://x.com/de1lymoon/status/2137319907108720961"
+    ]
+  },
+  "content_hash": "sha256:6a635976ae9c6ee79c679717e4faca27af39a06613ca99aa8b76ab936dc09c41",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/ai-agents/de1lymoon-12-github-repos-anime-studio-opus-5-6.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/ai-agents/de1lymoon-12-github-repos-anime-studio-opus-5-6.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/8822fd8a7938fb5838cd75760ab25e1fb5acd34e",
+      "pr_url": "https://github.com/rmesa19/articles/pull/14",
+      "routed_at": "2026-12-28"
+    }
+  ],
+  "notes": "Raw 12-repo anime-studio post plus a 30s mock-UI video by @de1lymoon (pass_through: false). Quoted article archived as pass-through intake 20261228-010. Video SHA-256 8355b8b5d8bdbd78d5c81abed28a8c3f57f54f0fa58f43797d05410fe74d81b3, 12,676,338 bytes, stored unpacked. Frame-verified watermark BY @SENDZIKAS; 12th mock-timeline tool Wan2.2. Six of 12 mock-timeline names differ from the post's GitHub repos. Intended articles path: subjects/ai-agents/de1lymoon-12-github-repos-anime-studio-opus-5-6.md. Downstream routing was already completed before this intake was archived: rmesa19/articles PR #14 merged as 8822fd8a7938fb5838cd75760ab25e1fb5acd34e; rmesa19/skills-registry PR #14 merged as af74cc8991ff769cece6ed42ce41106e41ce29e5 (master-ai-skills-registry.md section 23.1-23.17 plus fortified existing skills). routing.json currently defines only the articles route, so the skills-registry handoff is recorded in notes rather than as a routed entry.",
+  "pass_through": false
+}
