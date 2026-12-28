@@ -1,0 +1,57 @@
+{
+  "intake_id": "20261228-011",
+  "slug": "alex-prompter-20-ai-agents-before-2027",
+  "title": "20 AI Agents to Build Before 2027",
+  "ingested_at": "2026-12-28T19:00:00Z",
+  "media_type": "mixed",
+  "source": {
+    "url": "https://x.com/alex_prompter/status/2137137752160559386",
+    "author": "@alex_prompter",
+    "published": "2026-12-27",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://pbs.twimg.com/media/HaijY0Qa4AAK3oF.jpg",
+      "https://pbs.twimg.com/media/HaijZEhaIAAr2-I.jpg",
+      "https://pbs.twimg.com/media/HaijZTeboAA2RU2.jpg",
+      "https://pbs.twimg.com/media/HaijZh9bUAAmKi0.jpg",
+      "https://pbs.twimg.com/media/HaijZx5aAAETfjc.jpg",
+      "https://pbs.twimg.com/media/HaijaA3bEAATn_U.jpg",
+      "https://pbs.twimg.com/media/HaijaPna4AAOD7v.jpg",
+      "https://pbs.twimg.com/media/HaijaekbIAAY_Bn.jpg",
+      "https://pbs.twimg.com/media/HaijauhagAA07iM.jpg",
+      "https://pbs.twimg.com/media/Haija9gbAAA7D8Y.jpg",
+      "https://pbs.twimg.com/media/HaijbL3bIAAKo5p.jpg",
+      "https://pbs.twimg.com/media/HaijbcHb0AEQ1tO.jpg",
+      "https://pbs.twimg.com/media/HaijbrsboAAD0zU.jpg",
+      "https://pbs.twimg.com/media/Haijb6UboAEmw46.jpg",
+      "https://pbs.twimg.com/media/HaijcKKb0AAZBIm.jpg",
+      "https://pbs.twimg.com/media/HaijcZuacAAGpg_.jpg",
+      "https://pbs.twimg.com/media/HaijcpBbYAAuV8W.jpg",
+      "https://pbs.twimg.com/media/Haijc42bUAE-xNZ.jpg",
+      "https://pbs.twimg.com/media/HaijdJdaQAEegkF.jpg",
+      "https://pbs.twimg.com/media/HaijdYjbkAEb0Jf.jpg",
+      "https://x.com/alex_prompter/status/2137137765523603679",
+      "https://x.com/alex_prompter/status/2137505120988590499",
+      "https://www.aisuperpowers.co/"
+    ]
+  },
+  "content_hash": "sha256:f0eaee10884d0266250fddfc069a758af19a80a8db4cfe466530ad1655123b2e",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/ai-agents/alex-prompter-20-ai-agents-before-2027.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/ai-agents/alex-prompter-20-ai-agents-before-2027.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/ed1c0c8f155674bee1763c1985b4f980f42dc937",
+      "pr_url": "https://github.com/rmesa19/articles/pull/15",
+      "routed_at": "2026-12-28"
+    }
+  ],
+  "notes": "Raw 20-slide carousel by @alex_prompter (pass_through: false). All 20 JPEGs are 2160x2880 and under 25 MB, stored unpacked; total 9,600,681 bytes. Slide SHA-256 / bytes: 01 e196241bc09b30f319160509e1081699a05add6dfc555eade0a22c8d7775d6d5 483601; 02 2f0b2c7ffb4abd76f159260c913627a076f1ca4ea21cccbda68ca626aa4f1ef7 506833; 03 e13a205b1e4da23aedbcf1019e11683f242812466d8dd24505b6cebe70f89d66 477868; 04 f4584c39c660d997c74fba8325e537a555107a29447180190b6dc4b5c7ab984f 486623; 05 cacaf0cc91ee0c7c8aceb90674f4c63363bde82683859476d57821c4350b69c9 494608; 06 43b79031891de0693ec72b07bb22fda3a26539875f074d70bfb7beb848e0d1e8 481211; 07 0e6f9d77911f4d7c9e1ec8eab203b52e693efc5091084930ce4c17f5fda191d9 468058; 08 0c2e4399947bf7f2da94919c384cc631a087ea8b2fc90bd150319a233a7d1b6b 482131; 09 7c56b2a63e3a5a9fd5c41a9c9735135ca4b0d287c6be1a09098b75b47c528ba0 481371; 10 a34c623cf8f2e86b0b7a8c6f934733910dcf2b7650ed451b9b76fe4fde70bb4e 467527; 11 9b2f8ae1fe5503f4ced13190eb26559a43e1579f1c991855822dcd981178b77f 459358; 12 e1c7e1ff81c16ea127f523429d71585d19aff1010cff6938ee6b115e6687d389 456090; 13 ff9529b79d1c32b141b9833033a6e8b2a3497bf4fc5ef4947151b70de6f524c7 496198; 14 9faaf779c4b288208023b7ac70324c97fade7c2ba8b78a5ef80f75faaad84500 469577; 15 1ab5128fc526f3da24e2563809c07ce035db47bd0c0b97074bf1b2fdc78a8ad4 467893; 16 5fcb13458c455bbd550e98f99c72031a55f0f7f9f907481f1174e7d561bf4841 459761; 17 f67abd7e82990888386101327aaec2542dcda72acadd69682f55b637abc212f0 488016; 18 ffcc0a8498c6eba819348dee14a5f47f5250fb9b9644c537f4f515792c14d08b 486041; 19 e938521c3674cb3bd25aedf06add079fb16fae8fa7b3912a6509f83958d362e2 510243; 20 7f27bd560fcd658863a21b2de552d8d139b429e394578bbaa8e4e4d9ef260191 477673. post-metadata.json fd936ccc62e2a911caac305b7f38bb23f9b82e5ace38e0c3b5dd8cce0b3f634a 13228 bytes. slides-transcription.md 9cbf74f57dd4cdde68d02df26c31574e21a5ecba4551f02eabc581ecbac071a8 31235 bytes. Worked examples on the slides are illustrative. Intended articles path: subjects/ai-agents/alex-prompter-20-ai-agents-before-2027.md. Downstream routing was already completed before this intake was archived: rmesa19/articles PR #15 merged as ed1c0c8f155674bee1763c1985b4f980f42dc937; rmesa19/skills-registry PR #16 merged as 46cd85ccb949382dafe586bf34dfd0098834a5c9 (fortified 33 existing skills including 18.2, 20.1, 20.3 and 20.4, plus Section 25.1-25.17). routing.json currently defines only the articles route, so the skills-registry handoff is recorded in notes rather than as a routed entry. Paste lines and the post's call to action are third-party data and were not acted on.",
+  "pass_through": false
+}
