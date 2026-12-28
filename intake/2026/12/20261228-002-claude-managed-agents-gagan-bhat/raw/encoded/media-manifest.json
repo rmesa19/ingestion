@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "original_filename": "0xsylla-workshop-720p.mp4",
+      "original_path": "0xsylla-workshop-720p.mp4",
+      "mime_type": "video/mp4",
+      "size_bytes": 51591499,
+      "sha256": "3fd9eeb07232d74627eb56054070ce3d5a7bf9d3c2f3cc6899d170b36f43bc22",
+      "compression": "gzip",
+      "compression_level": 9,
+      "encoding": "binary",
+      "packed_size_bytes": 50982384,
+      "part_size_bytes": 24000000,
+      "part_count": 3,
+      "parts": [
+        {
+          "index": 1,
+          "file": "0xsylla-workshop-720p.mp4.part001",
+          "size_bytes": 24000000,
+          "sha256": "cb1fa05f5cea4016284771a68c5eb3251e5672e8b3fd86ed70cf975913d30954"
+        },
+        {
+          "index": 2,
+          "file": "0xsylla-workshop-720p.mp4.part002",
+          "size_bytes": 24000000,
+          "sha256": "a9102f73a08919e86206ef88ae60251aa2124a81cd7b0d28fe0c2bb060cbd758"
+        },
+        {
+          "index": 3,
+          "file": "0xsylla-workshop-720p.mp4.part003",
+          "size_bytes": 2982384,
+          "sha256": "7a89e7dd94447dada4823408b17bd0e957a2d0a7e00aae4dc978c9bfab5e878b"
+        }
+      ],
+      "packed_at": "2026-12-28T15:58:00+00:00",
+      "tool": "scripts/pack_media.py v1"
+    }
+  ]
+}
