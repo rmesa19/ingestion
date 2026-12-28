@@ -1,0 +1,58 @@
+{
+  "primary_post": {
+    "post_id": "2137220992040829414",
+    "url": "https://x.com/RohOnChain/status/2137220992040829414",
+    "created_at": "2026-12-27T16:16:06.000Z",
+    "author": {
+      "id": "1970191005510180866",
+      "name": "Roan",
+      "username": "RohOnChain",
+      "description": "building my life around AI agents, LLMs & quant systems for prediction markets + crypto",
+      "followers_count": 103062
+    },
+    "text": "AI trading is probably the fastest way to make MILLIONS in 2027\n\ni wrote a 6-page research paper on exactly how to turn Opus 5.6 into a TRADING BOT that finds profitable strategies 24/7\n\ni am begging you to send this to Claude & it instantly builds AI trading team:",
+    "public_metrics": {
+      "impression_count": 41438,
+      "bookmark_count": 482,
+      "like_count": 251,
+      "reply_count": 31,
+      "retweet_count": 40,
+      "quote_count": 1
+    },
+    "attached_image": {
+      "file": "01-post-HaiqgBdbEAABPYs.jpg",
+      "media_key": "3_2137145490311680000",
+      "url": "https://pbs.twimg.com/media/HaiqgBdbEAABPYs.jpg",
+      "width": 1252,
+      "height": 1820
+    },
+    "self_reply_paper_link": {
+      "relationship": "[link in author self-reply]",
+      "reply_post_id": "2137221303543476455",
+      "reply_url": "https://x.com/RohOnChain/status/2137221303543476455",
+      "short_url": "https://t.co/IPuiXFPTyJ",
+      "resolved_url": "https://drive.google.com/file/d/1ajpG66-9BrYvTEqATvNW6B1bqFdjnwxM/view?usp=sharing",
+      "file": "rohonchain-6page-paper.pdf",
+      "pages": 6,
+      "size_bytes": 1517791
+    }
+  },
+  "quoted_article": {
+    "relationship": "[article quoted in post]",
+    "post_id": "2135396213910581658",
+    "post_url": "https://x.com/RohOnChain/status/2135396213910581658",
+    "article_url": "https://x.com/i/article/2135338892026839040",
+    "created_at": "2026-12-22T15:25:05.000Z",
+    "title": "How to Turn Claude Opus 5.6 Into a 24/7 Autonomous Trader",
+    "public_metrics": {
+      "impression_count": 1185352,
+      "bookmark_count": 2431,
+      "like_count": 699,
+      "reply_count": 54,
+      "retweet_count": 92,
+      "quote_count": 28
+    },
+    "media_count": 10,
+    "code_block_count": 35
+  }
+}
