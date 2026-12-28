@@ -4,7 +4,7 @@
   "counts": {
     "ingested": 0,
     "article-created": 0,
-    "routed": 10
+    "routed": 12
   },
   "routes": {
     "articles": "rmesa19/articles"
@@ -562,6 +562,115 @@
         }
       ],
       "pass_through": false
+    },
+    {
+      "intake_id": "20261228-005",
+      "title": "How to Build a One-Person Hedge Fund on Claude Opus 5.6 That Autonomously Discovers Profitable Strategies 24/7",
+      "slug": "one-person-hedge-fund-opus-56-paper",
+      "path": "intake/2026/12/20261228-005-one-person-hedge-fund-opus-56-paper",
+      "media_type": "mixed",
+      "status": "routed",
+      "ingested_at": "2026-12-28T17:24:58Z",
+      "source": {
+        "url": "https://x.com/RohOnChain/status/2137220992040829414",
+        "author": "@RohOnChain",
+        "published": "2026-12-27",
+        "platform": "X"
+      },
+      "content_hash": "sha256:f1001945cc8739c3185c9a0749a3c3594ead16446042cee129ab397e6bf2f664",
+      "analysis": "intake/2026/12/20261228-005-one-person-hedge-fund-opus-56-paper/analysis.md",
+      "article": "intake/2026/12/20261228-005-one-person-hedge-fund-opus-56-paper/article.md",
+      "subject": "trading",
+      "tags": [
+        "claude-opus-5-6",
+        "one-person-hedge-fund",
+        "luck-bar",
+        "thompson-sampling",
+        "microprice",
+        "rust",
+        "skeptic",
+        "memorization-safe-exam",
+        "paper-trading",
+        "risk-gate"
+      ],
+      "raw_files": [
+        "intake/2026/12/20261228-005-one-person-hedge-fund-opus-56-paper/raw/01-post-HaiqgBdbEAABPYs.jpg",
+        "intake/2026/12/20261228-005-one-person-hedge-fund-opus-56-paper/raw/paper-analysis.md",
+        "intake/2026/12/20261228-005-one-person-hedge-fund-opus-56-paper/raw/paper-pages/page-1.png",
+        "intake/2026/12/20261228-005-one-person-hedge-fund-opus-56-paper/raw/paper-pages/page-2.png",
+        "intake/2026/12/20261228-005-one-person-hedge-fund-opus-56-paper/raw/paper-pages/page-3.png",
+        "intake/2026/12/20261228-005-one-person-hedge-fund-opus-56-paper/raw/paper-pages/page-4.png",
+        "intake/2026/12/20261228-005-one-person-hedge-fund-opus-56-paper/raw/paper-pages/page-5.png",
+        "intake/2026/12/20261228-005-one-person-hedge-fund-opus-56-paper/raw/paper-pages/page-6.png",
+        "intake/2026/12/20261228-005-one-person-hedge-fund-opus-56-paper/raw/post-metadata.json",
+        "intake/2026/12/20261228-005-one-person-hedge-fund-opus-56-paper/raw/rohonchain-6page-paper.pdf"
+      ],
+      "packed_media": [],
+      "destinations": [
+        "articles"
+      ],
+      "routed": [
+        {
+          "route": "articles",
+          "target_repo": "rmesa19/articles",
+          "target_path": "subjects/trading/one-person-hedge-fund-opus-56-paper.md",
+          "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/trading/one-person-hedge-fund-opus-56-paper.md",
+          "commit_url": "https://github.com/rmesa19/articles/commit/bddeaee3c8c3295f4a0e7700f687b1c1ed6a76ad",
+          "pr_url": "https://github.com/rmesa19/articles/pull/12",
+          "routed_at": "2026-12-28"
+        }
+      ],
+      "pass_through": false
+    },
+    {
+      "intake_id": "20261228-006",
+      "title": "How to Turn Claude Opus 5.6 Into a 24/7 Autonomous Trader",
+      "slug": "claude-opus-56-autonomous-trader-guide",
+      "path": "intake/2026/12/20261228-006-claude-opus-56-autonomous-trader-guide",
+      "media_type": "mixed",
+      "status": "routed",
+      "ingested_at": "2026-12-28T17:24:58Z",
+      "source": {
+        "url": "https://x.com/RohOnChain/status/2135396213910581658",
+        "author": "@RohOnChain",
+        "published": "2026-12-22",
+        "platform": "X"
+      },
+      "content_hash": "sha256:00ea7c21127a0b59f01ecde6571d9ad5287853f7268fa24409764e8a59c475e8",
+      "analysis": "intake/2026/12/20261228-006-claude-opus-56-autonomous-trader-guide/analysis.md",
+      "article": null,
+      "subject": null,
+      "tags": [],
+      "raw_files": [
+        "intake/2026/12/20261228-006-claude-opus-56-autonomous-trader-guide/raw/article-media/01-HaJ0iYlagAArFkb.jpg",
+        "intake/2026/12/20261228-006-claude-opus-56-autonomous-trader-guide/raw/article-media/02-HaJbiLPbwAELi4b.png",
+        "intake/2026/12/20261228-006-claude-opus-56-autonomous-trader-guide/raw/article-media/03-HaJgRdga0AABFX9.jpg",
+        "intake/2026/12/20261228-006-claude-opus-56-autonomous-trader-guide/raw/article-media/04-HaJx5AOaIAEPcE6.jpg",
+        "intake/2026/12/20261228-006-claude-opus-56-autonomous-trader-guide/raw/article-media/05-HaJyBC9a8AEfd04.jpg",
+        "intake/2026/12/20261228-006-claude-opus-56-autonomous-trader-guide/raw/article-media/06-HaJe_RTa0AAsV3D.jpg",
+        "intake/2026/12/20261228-006-claude-opus-56-autonomous-trader-guide/raw/article-media/07-HaJyKCBbYAAflxH.jpg",
+        "intake/2026/12/20261228-006-claude-opus-56-autonomous-trader-guide/raw/article-media/08-HaJxutnbcAA4fBa.jpg",
+        "intake/2026/12/20261228-006-claude-opus-56-autonomous-trader-guide/raw/article-media/09-HaJyjvmaoAA5T0Y.jpg",
+        "intake/2026/12/20261228-006-claude-opus-56-autonomous-trader-guide/raw/article-media/10-HaJyTx9boAAgofq.jpg",
+        "intake/2026/12/20261228-006-claude-opus-56-autonomous-trader-guide/raw/post-metadata.json",
+        "intake/2026/12/20261228-006-claude-opus-56-autonomous-trader-guide/raw/rohonchain-article.md"
+      ],
+      "packed_media": [],
+      "destinations": [
+        "articles"
+      ],
+      "routed": [
+        {
+          "route": "articles",
+          "target_repo": "rmesa19/articles",
+          "target_path": "subjects/trading/claude-opus-56-autonomous-trader-guide.md",
+          "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/trading/claude-opus-56-autonomous-trader-guide.md",
+          "commit_url": "https://github.com/rmesa19/articles/commit/bddeaee3c8c3295f4a0e7700f687b1c1ed6a76ad",
+          "pr_url": "https://github.com/rmesa19/articles/pull/12",
+          "routed_at": "2026-12-28"
+        }
+      ],
+      "pass_through": true
     }
   ]
 }

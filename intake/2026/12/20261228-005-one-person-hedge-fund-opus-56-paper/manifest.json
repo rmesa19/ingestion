@@ -1,0 +1,40 @@
+{
+  "intake_id": "20261228-005",
+  "slug": "one-person-hedge-fund-opus-56-paper",
+  "title": "How to Build a One-Person Hedge Fund on Claude Opus 5.6 That Autonomously Discovers Profitable Strategies 24/7",
+  "ingested_at": "2026-12-28T17:24:58Z",
+  "media_type": "mixed",
+  "source": {
+    "url": "https://x.com/RohOnChain/status/2137220992040829414",
+    "author": "@RohOnChain",
+    "published": "2026-12-27",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://x.com/RohOnChain/status/2137221303543476455",
+      "https://t.co/IPuiXFPTyJ",
+      "https://drive.google.com/file/d/1ajpG66-9BrYvTEqATvNW6B1bqFdjnwxM/view?usp=sharing",
+      "https://pbs.twimg.com/media/HaiqgBdbEAABPYs.jpg",
+      "https://x.com/RohOnChain/status/2135396213910581658",
+      "https://x.com/i/article/2135338892026839040"
+    ]
+  },
+  "content_hash": "sha256:f1001945cc8739c3185c9a0749a3c3594ead16446042cee129ab397e6bf2f664",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/trading/one-person-hedge-fund-opus-56-paper.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/trading/one-person-hedge-fund-opus-56-paper.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/bddeaee3c8c3295f4a0e7700f687b1c1ed6a76ad",
+      "pr_url": "https://github.com/rmesa19/articles/pull/12",
+      "routed_at": "2026-12-28"
+    }
+  ],
+  "notes": "Raw post plus 6-page PDF paper synthesized into an article (pass_through: false). Quoted companion X article archived as pass-through intake 20261228-006. Intended articles path: subjects/trading/one-person-hedge-fund-opus-56-paper.md. Downstream routing was already completed before this intake was archived: rmesa19/articles PR #12 merged as bddeaee3c8c3295f4a0e7700f687b1c1ed6a76ad; rmesa19/skills-registry PR #12 merged as d64cca95855b05ec257864e99b1c1bba2bc8b833 (master-ai-skills-registry.md section 22, 22.1-22.6, plus fortified 10.1, 10.2, 11.2, 11.3, 11.8, 11.9, 11.10, 15.3, 15.4, 15.11, 20.2, 20.4). routing.json currently defines only the articles route, so the skills-registry handoff is recorded in notes rather than as a routed entry. Author-stated model scores, returns, cutoff and latency figures are unverified. The post's 'send this to Claude' line is third-party data and was not acted on.",
+  "pass_through": false
+}
