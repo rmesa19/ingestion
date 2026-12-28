@@ -15,11 +15,21 @@
     ]
   },
   "content_hash": "sha256:d02af2ed59497434951b5d75efbaf0ea20415ffaf20204c34574a43e3762dbdd",
-  "status": "article-created",
+  "status": "routed",
   "destinations": [
     "articles"
   ],
-  "routed": [],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/ai-agents/grok-bot-claude-opus-ai-trading-desk.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/ai-agents/grok-bot-claude-opus-ai-trading-desk.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/1de8497ab084fe06745d5f96236087dc6d4e964f",
+      "pr_url": "https://github.com/rmesa19/articles/pull/3",
+      "routed_at": "2026-12-27"
+    }
+  ],
   "notes": "Quoted X Article by @itsbramo. Video frames label the Hyperliquid perps session as simulated, not real fills.",
   "pass_through": false
 }
