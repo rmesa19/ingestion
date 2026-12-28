@@ -1,0 +1,25 @@
+{
+  "intake_id": "20261228-014",
+  "slug": "10-recurring-small-business-grants-to-apply-for-monthly",
+  "title": "10 Recurring Small-Business Grants to Apply for Monthly",
+  "ingested_at": "2026-12-28T21:23:07Z",
+  "media_type": "video",
+  "source": {
+    "url": "https://www.instagram.com/reel/DhfisW9Cxg1/",
+    "author": "@shanecodes.mp4",
+    "published": "2026-12-28",
+    "platform": "Instagram",
+    "description": null,
+    "related_links": [
+      "https://www.instagram.com/reel/DhfisW9Cxg1/?avpt=MW5wbXJmeDV3amF4aA=="
+    ]
+  },
+  "content_hash": "sha256:4afe0ed8340c8bdf4cb61ea9c0ee535d3c9eb9165d3dc5e497d77829479c640d",
+  "status": "article-created",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [],
+  "notes": "Original video file was not returned by the Instagram connector; archived capture is metadata, transcript summary, and video analysis. Pushed via GitHub connector without cloning, per Rudy's instruction.",
+  "pass_through": false
+}

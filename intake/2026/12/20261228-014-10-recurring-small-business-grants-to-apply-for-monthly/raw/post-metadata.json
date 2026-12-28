@@ -1,0 +1,79 @@
+{
+  "platform": "Instagram",
+  "post_type": "reel",
+  "url": "https://www.instagram.com/reel/DhfisW9Cxg1/",
+  "submitted_url": "https://www.instagram.com/reel/DhfisW9Cxg1/?avpt=MW5wbXJmeDV3amF4aA==",
+  "shortcode": "DhfisW9Cxg1",
+  "author": {
+    "username": "shanecodes.mp4",
+    "name": "Shanecodes AI"
+  },
+  "published_reported_by_instagram": "2026-12-28",
+  "duration_seconds": 43,
+  "media_type": "video",
+  "caption_summary": "The caption presents 10 grants described as recurring monthly opportunities for a business or idea, stresses that grants are not loans, and lists the same 10 grants and amounts named in the narration.",
+  "grants_named_in_caption_and_narration": [
+    {
+      "number": 1,
+      "name": "Galaxy Grant",
+      "amount_as_stated": "$2,500"
+    },
+    {
+      "number": 2,
+      "name": "Atomic Grant",
+      "amount_as_stated": "$1,500"
+    },
+    {
+      "number": 3,
+      "name": "Amber Grant",
+      "amount_as_stated": "$10,000"
+    },
+    {
+      "number": 4,
+      "name": "Sky's the Limit Grant",
+      "amount_as_stated": "$2,500"
+    },
+    {
+      "number": 5,
+      "name": "Hello Skip Grant",
+      "amount_as_stated": "$1,000"
+    },
+    {
+      "number": 6,
+      "name": "Legacy Grant",
+      "amount_as_stated": "$1,000"
+    },
+    {
+      "number": 7,
+      "name": "Greatness Grant",
+      "amount_as_stated": "$2,500"
+    },
+    {
+      "number": 8,
+      "name": "Awesome Grant",
+      "amount_as_stated": "$1,000"
+    },
+    {
+      "number": 9,
+      "name": "Wish Local Grant",
+      "amount_as_stated": "$2,000"
+    },
+    {
+      "number": 10,
+      "name": "Start. Pivot. Grow. Grant",
+      "amount_as_stated": "$2,500"
+    }
+  ],
+  "hashtags": [
+    "SmallBusinessGrants",
+    "BusinessFunding",
+    "Entrepreneur",
+    "StartupFunding",
+    "FreeMoney"
+  ],
+  "capture_notes": [
+    "Captured via the Instagram connector on 2026-12-28; no direct video file URL was returned, so the original MP4 is not archived here.",
+    "Thumbnail was retrieved locally during capture but is not included in this text-only connector push.",
+    "On-screen text returned by media understanding included cautionary overlays not present in the narration, e.g. that some grants have closed since and amounts/rounds should be checked first."
+  ]
+}

@@ -3,7 +3,7 @@
   "updated": "2026-12-28",
   "counts": {
     "ingested": 0,
-    "article-created": 0,
+    "article-created": 1,
     "routed": 19
   },
   "routes": {
@@ -1050,6 +1050,41 @@
         }
       ],
       "pass_through": true
+    },
+    {
+      "intake_id": "20261228-014",
+      "title": "10 Recurring Small-Business Grants to Apply for Monthly",
+      "slug": "10-recurring-small-business-grants-to-apply-for-monthly",
+      "path": "intake/2026/12/20261228-014-10-recurring-small-business-grants-to-apply-for-monthly",
+      "media_type": "video",
+      "status": "article-created",
+      "ingested_at": "2026-12-28T21:23:07Z",
+      "source": {
+        "url": "https://www.instagram.com/reel/DhfisW9Cxg1/",
+        "author": "@shanecodes.mp4",
+        "published": "2026-12-28",
+        "platform": "Instagram"
+      },
+      "content_hash": "sha256:4afe0ed8340c8bdf4cb61ea9c0ee535d3c9eb9165d3dc5e497d77829479c640d",
+      "analysis": "intake/2026/12/20261228-014-10-recurring-small-business-grants-to-apply-for-monthly/analysis.md",
+      "article": "intake/2026/12/20261228-014-10-recurring-small-business-grants-to-apply-for-monthly/article.md",
+      "subject": "startups",
+      "tags": [
+        "small-business-grants",
+        "business-funding",
+        "grants"
+      ],
+      "raw_files": [
+        "intake/2026/12/20261228-014-10-recurring-small-business-grants-to-apply-for-monthly/raw/post-metadata.json",
+        "intake/2026/12/20261228-014-10-recurring-small-business-grants-to-apply-for-monthly/raw/transcript-summary.md",
+        "intake/2026/12/20261228-014-10-recurring-small-business-grants-to-apply-for-monthly/raw/video-analysis.md"
+      ],
+      "packed_media": [],
+      "destinations": [
+        "articles"
+      ],
+      "routed": [],
+      "pass_through": false
     }
   ]
 }
