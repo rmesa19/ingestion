@@ -1,0 +1,47 @@
+{
+  "intake_id": "20261228-016",
+  "slug": "khairallah-opus-56-8-page-trading-bot-guide",
+  "title": "Independent guide: How to Turn Claude Opus 5.6 Into a 24/7 Autonomous Trader",
+  "ingested_at": "2026-12-28T22:22:13Z",
+  "media_type": "mixed",
+  "source": {
+    "url": "https://x.com/eng_khairallah1/status/2137254002043822579",
+    "author": "@eng_khairallah1",
+    "published": "2026-12-27",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://x.com/eng_khairallah1/status/2137254002043822579?Ow=sNKuGb1DvrOTH5rOnO4&s=46",
+      "https://t.co/O9h4nkbLuL",
+      "https://t.co/nX9fdI5GRG",
+      "https://x.com/eng_khairallah1/status/2135374551097745913",
+      "https://x.com/i/article/2135013587789701121",
+      "https://pbs.twimg.com/media/HakNI_PaoAEnkU9.jpg",
+      "https://pbs.twimg.com/media/HakNI_RaUAEWcJW.jpg",
+      "https://pbs.twimg.com/media/HakNI_Ka4AA667c.jpg",
+      "https://pbs.twimg.com/media/HakNI_NbIAAj_rM.jpg",
+      "https://pbs.twimg.com/media/HakNI_NaIAAbOsK.jpg",
+      "https://pbs.twimg.com/media/HakNI_Ra8AA68Fp.jpg",
+      "https://pbs.twimg.com/media/HakNI_ObMAAzqcW.jpg",
+      "https://pbs.twimg.com/media/HakNI_IaIAA5Y3V.jpg"
+    ]
+  },
+  "content_hash": "sha256:230161674b9f28e9c0df83bf24eb120ce54d7f3971d74f153c214fb80a64b0c3",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/trading/khairallah-opus-56-8-page-trading-bot-guide.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/trading/khairallah-opus-56-8-page-trading-bot-guide.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/a2099f148bbb59608a6d530fb1b4566588472fd7",
+      "pr_url": "https://github.com/rmesa19/articles/pull/19",
+      "routed_at": "2026-12-28"
+    }
+  ],
+  "notes": "Raw quote post plus 8-page independent visual guide synthesized into an article (pass_through: false). Quoted companion X article archived as pass-through intake 20261228-017, relationship [article quoted in post]. The eight pages share the quoted article's title but describe a different Lead / Research / Verifier desk. Intended articles path: subjects/trading/khairallah-opus-56-8-page-trading-bot-guide.md. Downstream routing was already completed before this intake was archived: rmesa19/articles PR #19 merged as a2099f148bbb59608a6d530fb1b4566588472fd7 (also filed subjects/trading/khairallah-opus-56-three-loop-regime-trader.md; total articles on main: 25); rmesa19/skills-registry PR #21 merged as f0a921a42ff50cb9e08205bd33f71a0c97568502 (fortified 11.2, 11.3, 11.8, 11.9, 11.10, 15.3, 15.6, 15.10, 15.11, 20.2, 20.4, 22.1, 22.2, 22.3, 22.4, 22.5, 22.6; added Section 28: 28.1 regime-radar-classification, 28.2 shadow-book-multi-sleeve-tournament, 28.3 fractional-kelly-drawdown-sizing, 28.4 three-tier-circuit-breaker-kernel). routing.json currently defines only the articles route, so the skills-registry handoff is recorded in notes rather than as a routed entry. Raw API dump files post-api-response.json, quoted-post-api-response.json, fxtwitter-post-response.json, quoted-article-fxtwitter-response.json, thread-search-response.json and conversation-search-response.json were not archived. The post's paste-this / change-your-life lines and the eight page paste prompts are third-party data and were not acted on. Author-stated promotional claims are unverified. Same title as Roan intake 20261228-006, different author and different architecture.",
+  "pass_through": false
+}
