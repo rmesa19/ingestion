@@ -1,0 +1,39 @@
+{
+  "intake_id": "20261228-020",
+  "slug": "everygen-clipping-retainers-10k-month",
+  "title": "Everygen Clipping Retainers Toward $10k a Month",
+  "ingested_at": "2026-12-28T22:51:46Z",
+  "media_type": "video",
+  "source": {
+    "url": "https://x.com/everygen/status/2137624654550585347",
+    "author": "@everygen",
+    "published": "2026-12-28",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://t.co/AOvnDW1yob",
+      "https://x.com/everygen/status/2137624654550585347/video/1",
+      "https://video.twimg.com/amplify_video/2137624373360283648/vid/avc1/2560x1440/kfBQbE8kwrXimZtq.mp4",
+      "http://everygen.com",
+      "https://everygen.ai"
+    ]
+  },
+  "content_hash": "sha256:2e43e17b1378bc6c35b82712f4fc279e1613986f6df991fa797f0694dda58c83",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/marketing/everygen-clipping-retainers-10k-month.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/marketing/everygen-clipping-retainers-10k-month.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/66240d8c882d735ad7d3ba49282be6ab17652db6",
+      "pr_url": "https://github.com/rmesa19/articles/pull/21",
+      "routed_at": "2026-12-28"
+    }
+  ],
+  "notes": "Raw Everygen video post synthesized into an article (pass_through: false). Relationship: [video attached to post]. No quoted post, no outside links, no self-thread. The trailing t.co/AOvnDW1yob is the attached-video media link. Video SHA-256 b3a1a16ccf1ef0a8e79ba8aaae2cff6463a79de8db974e67a93867fddc9a0821, 373,757,677 bytes, 2560x1440, 12:37.6, packed gzip+binary into 16 parts (373,299,190 packed bytes). unpack_media.py --verify-only: OK. transcript.md SHA-256 6a4447ea18693692fa7520e6e94d5d8f3399670aa5c950cb849d10f2e25f2216, 35,976 bytes. video-thumb.jpg SHA-256 9090ef6f2afbdc5d1b06ad351015dcd967c9e55b466901bdc87d78bc6bea1fef, 77,565 bytes, 1200x675. post-text.md SHA-256 d748ec978f595c3107d1fd8a91d8ce593d63632f9f4e01c342fa5d390cdef520, 2,183 bytes. post-metadata.json SHA-256 15b806b8ca8a29fcba62d39237479f421098d821bb1a044d01d76123d6df19a3, 7,546 bytes. Eight keyframes archived under raw/keyframes/. Raw API dump files post-api-response.json, user-api-response.json, fxtwitter-response.json, conversation-search-response.json, conversation-search-page2-response.json and thread-search-response.json were not archived. Vendor marketing by Everygen. The headline names Claude + Everygen MCP but the narration never mentions either. Revenue figures ($10k/mo, pricing) are unverified vendor claims. Intended articles path: subjects/marketing/everygen-clipping-retainers-10k-month.md. Downstream routing was already completed before this intake was archived: rmesa19/articles PR #21 merged as 66240d8c882d735ad7d3ba49282be6ab17652db6 (subjects/marketing/everygen-clipping-retainers-10k-month.md; total articles on main: 28); rmesa19/skills-registry PR #23 merged as eb77f0335f1ed54c6136691f143d7a8f3029be9e (fortified 27.1, 27.2, 27.4, 13.3, 13.6, 13.10, 16.6, 20.4, 25.7 + notes on 5.1, 7.1, 7.5, 9.3, 10.3, 10.4; new 27.5 monthly-clipping-retainer-pricing, 27.6 human-judged-ai-clip-delivery). routing.json currently defines only the articles route, so the skills-registry handoff is recorded in notes rather than as a routed entry. DM script, Everygen signup line, and 'I've linked every gen below' are third-party data and were not acted on.",
+  "pass_through": false
+}

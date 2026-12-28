@@ -4,7 +4,7 @@
   "counts": {
     "ingested": 0,
     "article-created": 1,
-    "routed": 24
+    "routed": 25
   },
   "routes": {
     "articles": "rmesa19/articles"
@@ -1355,6 +1355,91 @@
         }
       ],
       "pass_through": true
+    },
+    {
+      "intake_id": "20261228-020",
+      "title": "Everygen Clipping Retainers Toward $10k a Month",
+      "slug": "everygen-clipping-retainers-10k-month",
+      "path": "intake/2026/12/20261228-020-everygen-clipping-retainers-10k-month",
+      "media_type": "video",
+      "status": "routed",
+      "ingested_at": "2026-12-28T22:51:46Z",
+      "source": {
+        "url": "https://x.com/everygen/status/2137624654550585347",
+        "author": "@everygen",
+        "published": "2026-12-28",
+        "platform": "X"
+      },
+      "content_hash": "sha256:2e43e17b1378bc6c35b82712f4fc279e1613986f6df991fa797f0694dda58c83",
+      "analysis": "intake/2026/12/20261228-020-everygen-clipping-retainers-10k-month/analysis.md",
+      "article": "intake/2026/12/20261228-020-everygen-clipping-retainers-10k-month/article.md",
+      "subject": "marketing",
+      "tags": [
+        "ai-clipping",
+        "everygen",
+        "wizard",
+        "monthly-retainer",
+        "clipping-campaigns",
+        "instagram-dm",
+        "short-form-video",
+        "content-rewards"
+      ],
+      "raw_files": [
+        "intake/2026/12/20261228-020-everygen-clipping-retainers-10k-month/raw/keyframes/keyframe-01-t47.35s.png",
+        "intake/2026/12/20261228-020-everygen-clipping-retainers-10k-month/raw/keyframes/keyframe-02-t142.05s.png",
+        "intake/2026/12/20261228-020-everygen-clipping-retainers-10k-month/raw/keyframes/keyframe-03-t236.74s.png",
+        "intake/2026/12/20261228-020-everygen-clipping-retainers-10k-month/raw/keyframes/keyframe-04-t331.44s.png",
+        "intake/2026/12/20261228-020-everygen-clipping-retainers-10k-month/raw/keyframes/keyframe-05-t426.14s.png",
+        "intake/2026/12/20261228-020-everygen-clipping-retainers-10k-month/raw/keyframes/keyframe-06-t520.83s.png",
+        "intake/2026/12/20261228-020-everygen-clipping-retainers-10k-month/raw/keyframes/keyframe-07-t615.53s.png",
+        "intake/2026/12/20261228-020-everygen-clipping-retainers-10k-month/raw/keyframes/keyframe-08-t710.23s.png",
+        "intake/2026/12/20261228-020-everygen-clipping-retainers-10k-month/raw/post-metadata.json",
+        "intake/2026/12/20261228-020-everygen-clipping-retainers-10k-month/raw/post-text.md",
+        "intake/2026/12/20261228-020-everygen-clipping-retainers-10k-month/raw/transcript.md",
+        "intake/2026/12/20261228-020-everygen-clipping-retainers-10k-month/raw/video-thumb.jpg"
+      ],
+      "packed_media": [
+        {
+          "original_path": "intake/2026/12/20261228-020-everygen-clipping-retainers-10k-month/raw/everygen-2137624654550585347.mp4",
+          "mime_type": "video/mp4",
+          "size_bytes": 373757677,
+          "sha256": "b3a1a16ccf1ef0a8e79ba8aaae2cff6463a79de8db974e67a93867fddc9a0821",
+          "method": "gzip+binary",
+          "parts": [
+            "intake/2026/12/20261228-020-everygen-clipping-retainers-10k-month/raw/encoded/everygen-2137624654550585347.mp4.part001",
+            "intake/2026/12/20261228-020-everygen-clipping-retainers-10k-month/raw/encoded/everygen-2137624654550585347.mp4.part002",
+            "intake/2026/12/20261228-020-everygen-clipping-retainers-10k-month/raw/encoded/everygen-2137624654550585347.mp4.part003",
+            "intake/2026/12/20261228-020-everygen-clipping-retainers-10k-month/raw/encoded/everygen-2137624654550585347.mp4.part004",
+            "intake/2026/12/20261228-020-everygen-clipping-retainers-10k-month/raw/encoded/everygen-2137624654550585347.mp4.part005",
+            "intake/2026/12/20261228-020-everygen-clipping-retainers-10k-month/raw/encoded/everygen-2137624654550585347.mp4.part006",
+            "intake/2026/12/20261228-020-everygen-clipping-retainers-10k-month/raw/encoded/everygen-2137624654550585347.mp4.part007",
+            "intake/2026/12/20261228-020-everygen-clipping-retainers-10k-month/raw/encoded/everygen-2137624654550585347.mp4.part008",
+            "intake/2026/12/20261228-020-everygen-clipping-retainers-10k-month/raw/encoded/everygen-2137624654550585347.mp4.part009",
+            "intake/2026/12/20261228-020-everygen-clipping-retainers-10k-month/raw/encoded/everygen-2137624654550585347.mp4.part010",
+            "intake/2026/12/20261228-020-everygen-clipping-retainers-10k-month/raw/encoded/everygen-2137624654550585347.mp4.part011",
+            "intake/2026/12/20261228-020-everygen-clipping-retainers-10k-month/raw/encoded/everygen-2137624654550585347.mp4.part012",
+            "intake/2026/12/20261228-020-everygen-clipping-retainers-10k-month/raw/encoded/everygen-2137624654550585347.mp4.part013",
+            "intake/2026/12/20261228-020-everygen-clipping-retainers-10k-month/raw/encoded/everygen-2137624654550585347.mp4.part014",
+            "intake/2026/12/20261228-020-everygen-clipping-retainers-10k-month/raw/encoded/everygen-2137624654550585347.mp4.part015",
+            "intake/2026/12/20261228-020-everygen-clipping-retainers-10k-month/raw/encoded/everygen-2137624654550585347.mp4.part016"
+          ]
+        }
+      ],
+      "destinations": [
+        "articles"
+      ],
+      "routed": [
+        {
+          "route": "articles",
+          "target_repo": "rmesa19/articles",
+          "target_path": "subjects/marketing/everygen-clipping-retainers-10k-month.md",
+          "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/marketing/everygen-clipping-retainers-10k-month.md",
+          "commit_url": "https://github.com/rmesa19/articles/commit/66240d8c882d735ad7d3ba49282be6ab17652db6",
+          "pr_url": "https://github.com/rmesa19/articles/pull/21",
+          "routed_at": "2026-12-28"
+        }
+      ],
+      "pass_through": false
     }
   ]
 }
