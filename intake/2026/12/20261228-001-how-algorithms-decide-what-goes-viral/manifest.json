@@ -1,0 +1,45 @@
+{
+  "intake_id": "20261228-001",
+  "slug": "how-algorithms-decide-what-goes-viral",
+  "title": "How Algorithms Decide What Goes Viral",
+  "ingested_at": "2026-12-28T14:15:18Z",
+  "media_type": "mixed",
+  "source": {
+    "url": "https://x.com/vladsvitanko/status/2137172933818876190",
+    "author": "@vladsvitanko",
+    "published": "2026-12-27",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://pbs.twimg.com/media/HajDLkeXEAAeiyj.jpg",
+      "https://pbs.twimg.com/media/HajDLkfWIAAEf3V.jpg",
+      "https://pbs.twimg.com/media/HajDLmkXEAAto1c.jpg",
+      "https://pbs.twimg.com/media/HajDLoFXkAA-sLB.jpg",
+      "https://pbs.twimg.com/media/HajDLkiW0AAifsW.jpg",
+      "https://pbs.twimg.com/media/HajDLkfWIAE-aUh.jpg",
+      "https://pbs.twimg.com/media/HajDLoJXkAADHyt.jpg",
+      "https://pbs.twimg.com/media/HajDLoNXEAIS9yC.png",
+      "https://x.com/vladsvitanko/status/2137288673125187643",
+      "https://x.com/vladsvitanko/status/2137285293887648082",
+      "https://x.com/vladsvitanko/status/2137302158026686858"
+    ]
+  },
+  "content_hash": "sha256:fd4a125a74b1dfbdac32f0919b22db921a01b1fe3c46f3bd9d38a62336f8a0d9",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/marketing/how-algorithms-decide-what-goes-viral.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/marketing/how-algorithms-decide-what-goes-viral.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/ac17b22a09f40b37870256b1623aad097b268ee9",
+      "pr_url": "https://github.com/rmesa19/articles/pull/9",
+      "routed_at": "2026-12-28"
+    }
+  ],
+  "notes": "Raw 8-page monograph synthesized into an article (pass_through: false). Intended articles path: subjects/marketing/how-algorithms-decide-what-goes-viral.md. Downstream routing was already completed before this intake was archived: rmesa19/articles PR #9 merged as ac17b22a09f40b37870256b1623aad097b268ee9; rmesa19/skills-registry PR #9 merged as fb197fb5ccdecc9908ebf0ff65d9d03d4d037fb4 (master-ai-skills-registry.md section 19.1-19.7 plus fortified 7.1, 7.5, 13.1, 13.2, 13.3, 13.7). routing.json currently defines only the articles route, so the skills-registry handoff is recorded in notes rather than as a routed entry. Numeric thresholds on the pages are practitioner heuristics, not verified 2026 platform code.",
+  "pass_through": false
+}
