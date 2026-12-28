@@ -1,0 +1,48 @@
+{
+  "post_id": "2137172933818876190",
+  "url": "https://x.com/vladsvitanko/status/2137172933818876190",
+  "author": {
+    "id": "1503103222302621701",
+    "name": "Vlad",
+    "username": "vladsvitanko"
+  },
+  "created_at": "2026-12-27T13:05:08.000Z",
+  "text": "How Algorithms Decide What Goes Viral https://t.co/rcNvDsOa8m",
+  "public_metrics": {
+    "bookmark_count": 3934,
+    "impression_count": 436980,
+    "like_count": 966,
+    "quote_count": 23,
+    "reply_count": 63,
+    "retweet_count": 44
+  },
+  "media": [
+    {"index": 1, "file": "01-HajDLkeXEAAeiyj.jpg", "media_key": "3_2137172626724294656", "url": "https://pbs.twimg.com/media/HajDLkeXEAAeiyj.jpg"},
+    {"index": 2, "file": "02-HajDLkfWIAAEf3V.jpg", "media_key": "3_2137172626728427520", "url": "https://pbs.twimg.com/media/HajDLkfWIAAEf3V.jpg"},
+    {"index": 3, "file": "03-HajDLmkXEAAto1c.jpg", "media_key": "3_2137172627286331392", "url": "https://pbs.twimg.com/media/HajDLmkXEAAto1c.jpg"},
+    {"index": 4, "file": "04-HajDLoFXkAA-sLB.jpg", "media_key": "3_2137172627693211648", "url": "https://pbs.twimg.com/media/HajDLoFXkAA-sLB.jpg"},
+    {"index": 5, "file": "05-HajDLkiW0AAifsW.jpg", "media_key": "3_2137172626741055488", "url": "https://pbs.twimg.com/media/HajDLkiW0AAifsW.jpg"},
+    {"index": 6, "file": "06-HajDLkfWIAE-aUh.jpg", "media_key": "3_2137172626728427521", "url": "https://pbs.twimg.com/media/HajDLkfWIAE-aUh.jpg"},
+    {"index": 7, "file": "07-HajDLoJXkAADHyt.jpg", "media_key": "3_2137172627709988864", "url": "https://pbs.twimg.com/media/HajDLoJXkAADHyt.jpg"},
+    {"index": 8, "file": "08-HajDLoNXEAIS9yC.png", "media_key": "3_2137172627726733314", "url": "https://pbs.twimg.com/media/HajDLoNXEAIS9yC.png"}
+  ],
+  "author_followup_replies": [
+    {
+      "post_id": "2137288673125187643",
+      "url": "https://x.com/vladsvitanko/status/2137288673125187643",
+      "created_at": "2026-12-27T20:45:03.000Z",
+      "text": "Drop all 8 pages into Claude, ChatGPT or Grok with your last 10 posts and run this:\n\n\"Audit my last 10 posts against these 8 mechanics. Tell me which signal I'm starving, which habit is triggering silent negative weights, and rewrite my 3 worst hooks to clear the first-hour velocity gate.\"\n\nBtw, If want more alpha on distribution & AI marketing – follow @vladsvitanko for the sauce 🤝"
+    },
+    {
+      "post_id": "2137285293887648082",
+      "url": "https://x.com/vladsvitanko/status/2137285293887648082",
+      "created_at": "2026-12-27T20:31:37.000Z",
+      "text": "@TheJeff_Funk These are the most updated as of today. Also it works not only on X, but on LinkedIn too (tested myself), and I'm pretty sure on all other social media platforms as they appreciate the same thing – time spent on the platform"
+    }
+  ],
+  "notable_critical_reply": {
+    "post_id": "2137302158026686858",
+    "author": "doguabaris",
+    "text": "@vladsvitanko Half of this is 2023's Heavy Ranker and the other half is marketing fan fiction. Bookmarks aren't even a scored weight in X's published algorithm, and posts get filtered out after 48 hours, not 72."
+  }
+}
