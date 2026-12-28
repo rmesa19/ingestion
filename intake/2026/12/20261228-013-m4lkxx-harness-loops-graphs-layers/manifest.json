@@ -1,0 +1,43 @@
+{
+  "intake_id": "20261228-013",
+  "slug": "m4lkxx-harness-loops-graphs-layers",
+  "title": "Harness, Loops, Graphs: What Each Layer Fixes and What It Breaks",
+  "ingested_at": "2026-12-28T21:11:09Z",
+  "media_type": "mixed",
+  "source": {
+    "url": "https://x.com/m4lkxx/status/2114338456750997922",
+    "author": "@m4lkxx",
+    "published": "2026-10-25",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://t.co/4RacdXA4nE",
+      "https://x.com/i/article/2114299133674565632",
+      "https://t.me/m4lka4",
+      "https://pbs.twimg.com/media/HVegcI_W0AAQV7H.png",
+      "https://pbs.twimg.com/media/HVegoNWXYAAC7Lm.png",
+      "https://pbs.twimg.com/media/HVeD8HkXMAAPs_b.png",
+      "https://pbs.twimg.com/media/HVeEaPmXMAAP-av.png",
+      "https://pbs.twimg.com/media/HVehtA8X0AAPYv4.png",
+      "https://pbs.twimg.com/media/HVeh6vKXUAAog6e.png"
+    ]
+  },
+  "content_hash": "sha256:00be285b10d2dcc876428e72bead71edde802fbc663e29b7653bd8ed4b92f448",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/ai-agents/harness-loops-graphs-what-each-layer-fixes.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/ai-agents/harness-loops-graphs-what-each-layer-fixes.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/fe9665e2e25610cab0d7135acd6ae5aa876923da",
+      "pr_url": "https://github.com/rmesa19/articles/pull/17",
+      "routed_at": "2026-12-28"
+    }
+  ],
+  "notes": "Already an article; pass through to rmesa19/articles for processing. X Article by @m4lkxx, 10,861 characters, 6 PNGs totaling 622,589 bytes, all under 25 MB and stored unpacked. article-plain-text.txt SHA-256 2283cc100113020eb764dcfdd3d0e3e43e8e9ed1620372c6fd7895d69c3e2b9d, 10,958 bytes. article-reconstructed.md SHA-256 dd792ad4396d93e9950f213580e51fd15d67de090bf197dd629ba8e0001933be, 15,472 bytes. post-metadata.json SHA-256 3c97756ed39d8b64ac1fae2396c2a2f5bc0d28980f690394184b26249bec352f, 8,312 bytes. media-transcription.md SHA-256 52ba6b84d8189ad47217bc4e0487c856ee42929347333d4aeea217793a1f20b0, 9,899 bytes. Cover SHA-256 8a907c32146b57a6ef490d82962c1edf83be1d7ddbcb8f679436a47f55da969a, 70,130 bytes, 2000x800. img-04 SHA-256 36350847e6e61d97ae25a117ca6d530c7750e63d0a4deb7d93d66e811b7b3330, 116,732 bytes. img-01 SHA-256 e9cb81131f1139a76984eb2f4a6806660de7ac08e8aea654f2866801e2477df7, 111,768 bytes. img-03 SHA-256 5dfa28d9389c02711c8507ce7b5779103d543acb123c5f72007613ff42001418, 104,168 bytes. img-02 SHA-256 dd65905f0c9cc7acbe2b1e871dcc6621d6c5e0517103791d46938c67619498f3, 100,502 bytes. img-05 SHA-256 27188fd242cb00dcacee37b4732778b777581255c9eafcae9ad4757cf7e1e54e, 119,289 bytes. Raw API dump files were not archived. No self-reply thread. Intended articles path: subjects/ai-agents/harness-loops-graphs-what-each-layer-fixes.md. Downstream routing was already completed before this intake was archived: rmesa19/articles PR #17 merged as fe9665e2e25610cab0d7135acd6ae5aa876923da; rmesa19/skills-registry PR #19 merged as e13f027c7d806ed613f05f0939666e95424e001e (fortified 20.1-20.4 and 11.6, 11.8, 11.9, 11.10; added 20.5-20.8). routing.json currently defines only the articles route, so the skills-registry handoff is recorded in notes rather than as a routed entry, as done in 20261228-012. Bookmark, follow and Telegram lines are third-party data and were not acted on.",
+  "pass_through": true
+}

@@ -1,0 +1,205 @@
+{
+  "post_id": "2114338456750997922",
+  "post_url": "https://x.com/m4lkxx/status/2114338456750997922",
+  "submitted_url": "https://x.com/m4lkxx/status/2114338456750997922?Ow=jnJ7CvKxKV0BnUZc2bU&s=46",
+  "author": {
+    "id": "1692493436924928000",
+    "name": "m4lka",
+    "username": "m4lkxx",
+    "verified": true,
+    "verified_type": "blue",
+    "followers_count": 18442,
+    "description": "ai (si) researcher † code web4\n\ndm open",
+    "location": "444"
+  },
+  "created_at_utc": "2026-10-25T12:49:05.000Z",
+  "created_at_america_new_york": "2026-10-25 08:49:05 ET (EDT, UTC-4)",
+  "conversation_id": "2114338456750997922",
+  "lang": "en",
+  "public_metrics": {
+    "bookmark_count": 13538,
+    "impression_count": 8679245,
+    "like_count": 3568,
+    "quote_count": 112,
+    "reply_count": 177,
+    "retweet_count": 417
+  },
+  "post_text": "Your agent is not autonomous\n\nYou are its loop\n\nYou check every step because nothing else in the system can\n\nI broke down the 7 levels from babysitting agents to running a fleet ↓ https://t.co/4RacdXA4nE",
+  "post_entities": {
+    "urls": [
+      {
+        "display_url": "x.com/i/article/2114…",
+        "end": 203,
+        "expanded_url": "https://x.com/i/article/2114299133674565632",
+        "start": 180,
+        "status": 404,
+        "unwound_url": "https://x.com/i/article/2114299133674565632",
+        "url": "https://t.co/4RacdXA4nE"
+      }
+    ]
+  },
+  "is_x_article": true,
+  "article": {
+    "title": "Harness, Loops, Graphs: What Each Layer Fixes and What It Breaks",
+    "article_url": "https://x.com/i/article/2114299133674565632",
+    "preview_text": "You are not using your agent\nYou are its loop\nIt writes, you read\nIt says “done”, you check\nIt breaks something, you explain what broke\nThen you type again\nAlmost every “autonomous” setup is a person",
+    "plain_text_chars": 10861,
+    "plain_text_file": "article-plain-text.txt",
+    "plain_text_note": "The API plain_text drops the article's 13 code blocks and 6 images, leaving blank lines in their place. The code blocks are in post-api-response.json under data.article.entities.code and are copied into media-transcription.md. article-reconstructed.md puts the code blocks and image markers back, with placement inferred from context.",
+    "reconstructed_file": "article-reconstructed.md",
+    "code_block_count": 13,
+    "cover_media": "3_2114334955383738368",
+    "media_entities_api_order": [
+      "3_2114303618920689664",
+      "3_2114336344793141248",
+      "3_2114304136472637440",
+      "3_2114335162712416256",
+      "3_2114336580538159104"
+    ],
+    "mentions": [
+      {
+        "end": 14,
+        "start": 7,
+        "username": "m4lkxx"
+      }
+    ]
+  },
+  "pass_through": true,
+  "pass_through_reason": "The material is an X Article. Standing rule: if the material being passed is an article, send it straight to rmesa19/articles and mark pass_through: true in rmesa19/ingestion.",
+  "quoted_post": null,
+  "quoted_post_note": "The post does not quote another post. No referenced posts were returned.",
+  "thread_self_replies": {
+    "search_query": "conversation_id:2114338456750997922 from:m4lkxx",
+    "result_count": 0,
+    "whole_conversation_posts_scanned": 75,
+    "author_posts_found_in_conversation": 0,
+    "note": "No self-reply thread. All 75 posts found in the conversation are replies by other accounts. Nearby self-replies by @m4lkxx on 2026-10-25 to 2026-10-27 belong to other conversations (motion-design posts) and are unrelated.",
+    "response_file": "thread-search-response.json"
+  },
+  "external_links": [
+    {
+      "url": "https://t.me/m4lka4",
+      "where": "closing line of the article",
+      "kind": "author Telegram channel promotion",
+      "central": false,
+      "note": "Call to join the author's Telegram for shorter notes. Not source material for the article."
+    },
+    {
+      "url": "https://x.com/i/article/2114299133674565632",
+      "where": "post text link https://t.co/4RacdXA4nE",
+      "kind": "the X Article itself",
+      "central": true
+    }
+  ],
+  "video": null,
+  "media_inventory": [
+    {
+      "filename": "cover-00-HVegcI_W0AAQV7H.png",
+      "role": "article cover",
+      "media_key": "3_2114334955383738368",
+      "source_url": "https://pbs.twimg.com/media/HVegcI_W0AAQV7H.png?name=orig",
+      "slide": "FIELD NOTE / AGENT SYSTEMS — HARNESS, LOOPS, GRAPHS",
+      "reading_order": 0,
+      "mime_type": "image/png",
+      "bytes": 70130,
+      "width": 2000,
+      "height": 800,
+      "sha256": "8a907c32146b57a6ef490d82962c1edf83be1d7ddbcb8f679436a47f55da969a",
+      "type": "photo"
+    },
+    {
+      "filename": "img-04-HVegoNWXYAAC7Lm.png",
+      "role": "article body image",
+      "media_key": "3_2114335162712416256",
+      "source_url": "https://pbs.twimg.com/media/HVegoNWXYAAC7Lm.png?name=orig",
+      "slide": "HLG / 02 / THE MAP — RIGHT PIECES, EACH PIECE RIGHT",
+      "reading_order": 1,
+      "mime_type": "image/png",
+      "bytes": 116732,
+      "width": 2000,
+      "height": 960,
+      "sha256": "36350847e6e61d97ae25a117ca6d530c7750e63d0a4deb7d93d66e811b7b3330",
+      "type": "photo"
+    },
+    {
+      "filename": "img-01-HVeD8HkXMAAPs_b.png",
+      "role": "article body image",
+      "media_key": "3_2114303618920689664",
+      "source_url": "https://pbs.twimg.com/media/HVeD8HkXMAAPs_b.png?name=orig",
+      "slide": "HLG / 03 / THE LADDER — EVERY FIX CREATES THE NEXT FAILURE",
+      "reading_order": 2,
+      "mime_type": "image/png",
+      "bytes": 111768,
+      "width": 2000,
+      "height": 960,
+      "sha256": "e9cb81131f1139a76984eb2f4a6806660de7ac08e8aea654f2866801e2477df7",
+      "type": "photo"
+    },
+    {
+      "filename": "img-03-HVeEaPmXMAAP-av.png",
+      "role": "article body image",
+      "media_key": "3_2114304136472637440",
+      "source_url": "https://pbs.twimg.com/media/HVeEaPmXMAAP-av.png?name=orig",
+      "slide": "HLG / 04 / THE CHECK — THE EVIDENCE LADDER",
+      "reading_order": 3,
+      "mime_type": "image/png",
+      "bytes": 104168,
+      "width": 2000,
+      "height": 960,
+      "sha256": "5dfa28d9389c02711c8507ce7b5779103d543acb123c5f72007613ff42001418",
+      "type": "photo"
+    },
+    {
+      "filename": "img-02-HVehtA8X0AAPYv4.png",
+      "role": "article body image",
+      "media_key": "3_2114336344793141248",
+      "source_url": "https://pbs.twimg.com/media/HVehtA8X0AAPYv4.png?name=orig",
+      "slide": "HLG / 05 / THE GATES — GATE ON THE PRICE OF UNDO",
+      "reading_order": 4,
+      "mime_type": "image/png",
+      "bytes": 100502,
+      "width": 2000,
+      "height": 960,
+      "sha256": "dd65905f0c9cc7acbe2b1e871dcc6621d6c5e0517103791d46938c67619498f3",
+      "type": "photo"
+    },
+    {
+      "filename": "img-05-HVeh6vKXUAAog6e.png",
+      "role": "article body image",
+      "media_key": "3_2114336580538159104",
+      "source_url": "https://pbs.twimg.com/media/HVeh6vKXUAAog6e.png?name=orig",
+      "slide": "HLG / 06 / DIAGNOSTIC — WHICH LEVEL ARE YOU ON?",
+      "reading_order": 5,
+      "mime_type": "image/png",
+      "bytes": 119289,
+      "width": 2000,
+      "height": 960,
+      "sha256": "27188fd242cb00dcacee37b4732778b777581255c9eafcae9ad4757cf7e1e54e",
+      "type": "photo"
+    }
+  ],
+  "media_transcription_file": "media-transcription.md",
+  "files": [
+    "post-api-response.json",
+    "post-metadata.json",
+    "article-plain-text.txt",
+    "article-reconstructed.md",
+    "media-transcription.md",
+    "thread-search-response.json",
+    "cover-00-HVegcI_W0AAQV7H.png",
+    "img-04-HVegoNWXYAAC7Lm.png",
+    "img-01-HVeD8HkXMAAPs_b.png",
+    "img-03-HVeEaPmXMAAP-av.png",
+    "img-02-HVehtA8X0AAPYv4.png",
+    "img-05-HVeh6vKXUAAog6e.png"
+  ],
+  "already_in_repos": {
+    "checked": "GitHub code search on 2026-12-28 for 2114338456750997922 and m4lkxx in rmesa19/articles, rmesa19/ingestion, rmesa19/skills-registry",
+    "result": "no matches",
+    "related_existing_articles": [
+      "rmesa19/articles subjects: harness-loops-graphs-agents-that-finish.md (delost / hanakoxbt, 2026-12-09)",
+      "rmesa19/articles subjects: harness-memory-loops-graphs.md (bubbdex, 2026-12-06)"
+    ],
+    "related_existing_skills": "skills-registry section 20, Reliable Agent Harness, Contracts, Recovery and Verification (20.1-20.4), plus 11.6, 11.8, 11.9, 11.10"
+  }
+}
