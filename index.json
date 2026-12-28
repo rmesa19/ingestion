@@ -4,7 +4,7 @@
   "counts": {
     "ingested": 0,
     "article-created": 1,
-    "routed": 19
+    "routed": 20
   },
   "routes": {
     "articles": "rmesa19/articles"
@@ -1085,6 +1085,51 @@
       ],
       "routed": [],
       "pass_through": false
+    },
+    {
+      "intake_id": "20261228-015",
+      "title": "How to Make $10k/Month With AI Clipping",
+      "slug": "zacscalesai-everygen-ai-clipping",
+      "path": "intake/2026/12/20261228-015-zacscalesai-everygen-ai-clipping",
+      "media_type": "mixed",
+      "status": "routed",
+      "ingested_at": "2026-12-28T22:11:02Z",
+      "source": {
+        "url": "https://x.com/zacscalesai/status/2137389626692435994",
+        "author": "@zacscalesai",
+        "published": "2026-12-27",
+        "platform": "X"
+      },
+      "content_hash": "sha256:7198abf354b2d5fcc29b5ff67d62bdb240d640e40737ac86ec464b7a381654f1",
+      "analysis": "intake/2026/12/20261228-015-zacscalesai-everygen-ai-clipping/analysis.md",
+      "article": null,
+      "subject": null,
+      "tags": [],
+      "raw_files": [
+        "intake/2026/12/20261228-015-zacscalesai-everygen-ai-clipping/raw/01-post-HamIFNlbAAAZdM5.png",
+        "intake/2026/12/20261228-015-zacscalesai-everygen-ai-clipping/raw/article-media/cover-Hal0zfNbgAACw6j.jpg",
+        "intake/2026/12/20261228-015-zacscalesai-everygen-ai-clipping/raw/article-plain-text.txt",
+        "intake/2026/12/20261228-015-zacscalesai-everygen-ai-clipping/raw/article-reconstructed.md",
+        "intake/2026/12/20261228-015-zacscalesai-everygen-ai-clipping/raw/media-transcription.md",
+        "intake/2026/12/20261228-015-zacscalesai-everygen-ai-clipping/raw/post-metadata.json",
+        "intake/2026/12/20261228-015-zacscalesai-everygen-ai-clipping/raw/post-text.md"
+      ],
+      "packed_media": [],
+      "destinations": [
+        "articles"
+      ],
+      "routed": [
+        {
+          "route": "articles",
+          "target_repo": "rmesa19/articles",
+          "target_path": "subjects/marketing/how-to-make-10k-month-ai-clipping.md",
+          "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/marketing/how-to-make-10k-month-ai-clipping.md",
+          "commit_url": "https://github.com/rmesa19/articles/commit/4136696cc2608a060e29bc49fa6a5fa56b21dccb",
+          "pr_url": "https://github.com/rmesa19/articles/pull/18",
+          "routed_at": "2026-12-28"
+        }
+      ],
+      "pass_through": true
     }
   ]
 }

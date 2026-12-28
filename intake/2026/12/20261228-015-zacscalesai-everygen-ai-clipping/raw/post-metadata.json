@@ -1,0 +1,285 @@
+{
+  "bundle": "/cursor/stores/store-75895537-d462-4043-bc10-532b465d8882/intake-2137389626692435994/",
+  "prepared_at": "2026-12-28",
+  "post_id": "2137389626692435994",
+  "post_url": "https://x.com/zacscalesai/status/2137389626692435994",
+  "submitted_url": "https://x.com/zacscalesai/status/2137389626692435994?LW=pPYPXuikxKEGTBpEoLo&s=46",
+  "author": {
+    "id": "1933729937560580096",
+    "name": "Zac",
+    "username": "zacscalesai",
+    "description": "AI workflows / AI UGC",
+    "verified": true,
+    "verified_type": "blue",
+    "followers_count": 4869,
+    "following_count": 107,
+    "created_at": "2025-06-14T03:35:28.000Z"
+  },
+  "created_at_utc": "2026-12-28T03:26:12.000Z",
+  "created_at_america_new_york": "2026-12-27 22:26:12 ET (EST, UTC-5)",
+  "conversation_id": "2137389626692435994",
+  "lang": "en",
+  "public_metrics": {
+    "bookmark_count": 192,
+    "impression_count": 31422,
+    "like_count": 67,
+    "quote_count": 1,
+    "reply_count": 4,
+    "retweet_count": 10
+  },
+  "post_text": "Claude + AI clipping = $22k per month!\n\nSend this article to your Claude, Grok or ChatGPT and ask: \"break this down for me into actionable steps\"",
+  "post_text_raw": "Claude + AI clipping = $22k per month!\n\nSend this article to your Claude, Grok or ChatGPT and ask: \"break this down for me into actionable steps\" https://t.co/2C4akGUINk https://t.co/lH0vDrq9Sc",
+  "post_entities": {
+    "urls": [
+      {
+        "display_url": "pic.x.com/2C4akGUINk",
+        "end": 169,
+        "expanded_url": "https://x.com/zacscalesai/status/2137389626692435994/photo/1",
+        "media_key": "3_2137389121291354112",
+        "start": 146,
+        "url": "https://t.co/2C4akGUINk"
+      },
+      {
+        "display_url": "x.com/everygen/statu…",
+        "end": 193,
+        "expanded_url": "https://twitter.com/everygen/status/2137367945319985633",
+        "start": 170,
+        "url": "https://t.co/lH0vDrq9Sc"
+      }
+    ]
+  },
+  "is_x_article": false,
+  "is_note_tweet": false,
+  "note_tweet": null,
+  "post_kind": "quote post with one attached photo; the quoted post is an X Article",
+  "pass_through": true,
+  "pass_through_reason": "The submitted post is not itself an X Article. It is a short quote post whose substance is the X Article it quotes, \"How to Make $10k/Month With AI Clipping\" by @everygen, and its caption tells readers to send that article to Claude, Grok or ChatGPT. Under the standing rule that article material goes straight to rmesa19/articles, treat the quoted article as the article to file (pass_through: true), keeping the quote post, its earnings screenshot and the relationship label [article quoted in post] as context. If the parent instead classifies strictly by the submitted post object, the submitted post alone is a standard quote/media post (pass_through: false).",
+  "attached_media": [
+    {
+      "media_key": "3_2137389121291354112",
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HamIFNlbAAAZdM5.png?name=orig",
+      "width": 1304,
+      "height": 952,
+      "file": "01-post-HamIFNlbAAAZdM5.png",
+      "bytes": 32879,
+      "sha256": "2c02c02bd051b39950a5785f2ea45b07bff1224073877103b5baba2f836ae9cd",
+      "description": "Dashboard screenshot: Earned this month $22,183; Views this month 22.2M; Earned per 1,000 views $1.00; Earnings per day line chart for November with four spikes."
+    }
+  ],
+  "quoted_article": {
+    "relationship": "[article quoted in post]",
+    "post_id": "2137367945319985633",
+    "post_url": "https://x.com/everygen/status/2137367945319985633",
+    "article_id": "2137367156568608768",
+    "article_url": "https://x.com/i/article/2137367156568608768",
+    "created_at_utc": "2026-12-28T02:00:03.000Z",
+    "created_at_america_new_york": "2026-12-27 21:00:03 ET (EST, UTC-5)",
+    "title": "How to Make $10k/Month With AI Clipping",
+    "author": {
+      "id": "1991720435520872448",
+      "name": "Everygen",
+      "username": "everygen",
+      "description": "AI Creative Tools",
+      "location": "United States",
+      "verified": true,
+      "verified_type": "business",
+      "followers_count": 2212,
+      "profile_url": "http://everygen.com"
+    },
+    "public_metrics": {
+      "bookmark_count": 285,
+      "impression_count": 84662,
+      "like_count": 87,
+      "quote_count": 7,
+      "reply_count": 15,
+      "retweet_count": 18
+    },
+    "preview_text": "Most people think AI clipping means getting paid for views. That’s only level one.\nAs you move up, the clipping barely changes. What changes is who pays you, why, and how much value you create.\nHere",
+    "plain_text_chars": 6730,
+    "plain_text_file": "article-plain-text.txt",
+    "reconstructed_file": "article-reconstructed.md",
+    "reconstruction_note": "API plain_text flattens structure. Block types, bold ranges, lists, blockquotes and link targets were restored from the public fxtwitter article content blocks (quoted-article-fxtwitter-response.json). No code blocks and no inline images exist in the article.",
+    "code_block_count": 0,
+    "inline_media_count": 0,
+    "cover_media": {
+      "media_key": "3_2137367926063988736",
+      "url": "https://pbs.twimg.com/media/Hal0zfNbgAACw6j.jpg?name=orig",
+      "width": 2560,
+      "height": 1024,
+      "file": "article-media/cover-Hal0zfNbgAACw6j.jpg",
+      "bytes": 112971,
+      "sha256": "7ec887be23dec7d130656551e16c7b65c614261713bd3131901c70ab861c33a4"
+    },
+    "article_links": [
+      {
+        "text": "Content Rewards",
+        "url": "https://contentrewards.com/"
+      },
+      {
+        "text": "Everygen",
+        "url": "https://everygen.ai/ai-clipping"
+      },
+      {
+        "text": "clip one long video",
+        "url": "https://everygen.ai/ai-clipping"
+      }
+    ],
+    "author_self_replies_in_article_conversation": 0
+  },
+  "self_replies": {
+    "query": "conversation_id:2137389626692435994 from:zacscalesai",
+    "found": false,
+    "note": "search_posts_all returned only the primary post (result_count 1); the next page was empty. The whole conversation returned 6 posts: the primary post plus 5 replies, none by @zacscalesai.",
+    "other_replies_in_conversation": [
+      {
+        "id": "2137391325192638891",
+        "author": "xanderscalesai",
+        "created_at": "2026-12-28T03:32:57.000Z",
+        "text": "@zacscalesai ts is insane"
+      },
+      {
+        "id": "2137392139055378880",
+        "author": "samgrowthai",
+        "created_at": "2026-12-28T03:36:11.000Z",
+        "text": "@zacscalesai ai clipping is THE next big wave"
+      },
+      {
+        "id": "2137417541114875970",
+        "author": "Lbabbit03",
+        "created_at": "2026-12-28T05:17:07.000Z",
+        "text": "@zacscalesai Is this legit? @grok"
+      },
+      {
+        "id": "2137417669917749395",
+        "author": "grok",
+        "created_at": "2026-12-28T05:17:38.000Z",
+        "in_reply_to": "2137417541114875970",
+        "text": "@Lbabbit03 @zacscalesai Yes, the model is legit. Content Rewards and similar platforms pay real money for approved clips (typically $1–3 per 1k views). The $22k screenshot matches 22M views at $1 CPM, which top volume clippers hit in strong months. AI (Claude + tools like Everygen) just speeds up",
+        "note": "Text is truncated by the API at this length. A reply by @grok, not by the author; not source content."
+      },
+      {
+        "id": "2137425594753462279",
+        "author": "toniscalesai",
+        "created_at": "2026-12-28T05:49:07.000Z",
+        "text": "@zacscalesai wild frrrr"
+      }
+    ],
+    "author_reply_elsewhere": {
+      "id": "2137369842818879608",
+      "text_prefix": "@everygen sauceeeee",
+      "note": "Reply by @zacscalesai under the quoted Everygen article post, not in this post conversation. Not fetched in full; not a self-reply thread."
+    }
+  },
+  "external_links": [
+    {
+      "url": "https://contentrewards.com/",
+      "where": "quoted article, Level 1, linked on \"Content Rewards\"",
+      "kind": "clipping and UGC campaign platform named as the level-1 example",
+      "fetched": true,
+      "note": "Public page describes a marketplace where businesses launch clipping/UGC campaigns and creators are paid by CPM, retainer, per post or prize pool, with bot-checked views. Context only."
+    },
+    {
+      "url": "https://everygen.ai/ai-clipping",
+      "where": "quoted article, linked twice: on \"Everygen\" and on \"clip one long video\"",
+      "kind": "product page for the article author's own AI clipping tool",
+      "fetched": true,
+      "note": "Promotional product page: paste a podcast/stream/long-video link, up to 16 clips of 15-90 seconds scored for hook, flow and value, 9:16 with captions, 12 credits per 30 minutes searched. Product promotion by the article author."
+    }
+  ],
+  "duplicate_check": {
+    "already_filed": false,
+    "checked": [
+      "rmesa19/articles index.json (22 articles)",
+      "rmesa19/ingestion index.json (20 items)"
+    ],
+    "needles_with_zero_hits": [
+      "2137389626692435994",
+      "2137367945319985633",
+      "zacscales",
+      "everygen",
+      "clipping"
+    ]
+  },
+  "related_existing_articles": [
+    "subjects/marketing/instagram-1m-followers-claude.md — short-form hooks, scripts and retention (source of section 13)",
+    "subjects/marketing/how-algorithms-decide-what-goes-viral.md — first-frame stop and outlier rules",
+    "subjects/marketing/how-to-grow-on-x-when-nobody-knows-you-exist.md — hooks and stranger distribution",
+    "subjects/marketing/reverse-engineering-content-formats.md — format teardown"
+  ],
+  "skills_registry_candidates": {
+    "fortify": [
+      "7.5 Viral Content (hook patterns and original scripts)",
+      "13.3 question-script",
+      "13.6 opening-variant-test (first-3-seconds opening; article rule: start on the strongest sentence, not the sentence before it)",
+      "13.4 vertical-frame-check (9:16 captioned clips)",
+      "19.1 first-hour-feed-gate",
+      "26.4 eight-hook-share-preflight"
+    ],
+    "possible_new": "No existing skill covers the clipping business ladder itself: paid view campaigns, then a monthly clipping service sold on proof, then strategy and scripted content for businesses, plus campaign selection rules and claim-checking AI scripts. That could be a new short-form/clipping business skill or a small new section, if it does not fit 13.x."
+  },
+  "raw_api_responses_exclude_from_ingestion_raw": [
+    "post-api-response.json",
+    "quoted-post-api-response.json",
+    "thread-search-response.json",
+    "conversation-search-response.json",
+    "quoted-article-fxtwitter-response.json"
+  ],
+  "files": [
+    {
+      "file": "01-post-HamIFNlbAAAZdM5.png",
+      "bytes": 32879,
+      "sha256": "2c02c02bd051b39950a5785f2ea45b07bff1224073877103b5baba2f836ae9cd"
+    },
+    {
+      "file": "article-media/cover-Hal0zfNbgAACw6j.jpg",
+      "bytes": 112971,
+      "sha256": "7ec887be23dec7d130656551e16c7b65c614261713bd3131901c70ab861c33a4"
+    },
+    {
+      "file": "article-plain-text.txt",
+      "bytes": 6775,
+      "sha256": "d66c4b27ae83a7c16a94952ce75b47abc198020a1b7a21ffd1de10e0d3c4e237"
+    },
+    {
+      "file": "article-reconstructed.md",
+      "bytes": 7565,
+      "sha256": "ff527dcddb48f534428424a64f540f06bca00c052ff2241106a89f2b6bcfc61c"
+    },
+    {
+      "file": "conversation-search-response.json",
+      "bytes": 26159,
+      "sha256": "ae4ee73cf4386ed8a654ed9bf5dd48d48f031c6d5de2c413ae83bf3500263aa0"
+    },
+    {
+      "file": "media-transcription.md",
+      "bytes": 3271,
+      "sha256": "9ac4bceb4f9850d89d70e10feff4b787f505c818ba83eccc6f90d174f4ca35b3"
+    },
+    {
+      "file": "post-api-response.json",
+      "bytes": 20174,
+      "sha256": "a74baa09a042b0383eb4b79cfdb99f87014ae17cc989a1606e67a61a221647f4"
+    },
+    {
+      "file": "post-text.md",
+      "bytes": 1805,
+      "sha256": "99cd779464b8793fad00554e4fe234ef53a920bf9d35f3a08b0d3a3fc3e0372f"
+    },
+    {
+      "file": "quoted-article-fxtwitter-response.json",
+      "bytes": 17724,
+      "sha256": "5d2b7abae947dfe4ad3b3da72775063c86fc5da04308240f3d8974c38cf30aad"
+    },
+    {
+      "file": "quoted-post-api-response.json",
+      "bytes": 17436,
+      "sha256": "e2fddbd19bd4c5c77c8a1d3f4fe6a57056e6e51ae91f2e7ce9e710d2abc2eaaa"
+    },
+    {
+      "file": "thread-search-response.json",
+      "bytes": 20238,
+      "sha256": "6e77da22c470fee69544592a8fbe56f8e9b7cf0232d7cec546d65993e5e5b926"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "intake_id": "20261228-015",
+  "slug": "zacscalesai-everygen-ai-clipping",
+  "title": "How to Make $10k/Month With AI Clipping",
+  "ingested_at": "2026-12-28T22:11:02Z",
+  "media_type": "mixed",
+  "source": {
+    "url": "https://x.com/zacscalesai/status/2137389626692435994",
+    "author": "@zacscalesai",
+    "published": "2026-12-27",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://x.com/everygen/status/2137367945319985633",
+      "https://x.com/i/article/2137367156568608768",
+      "https://twitter.com/everygen/status/2137367945319985633",
+      "https://t.co/2C4akGUINk",
+      "https://t.co/lH0vDrq9Sc",
+      "https://x.com/zacscalesai/status/2137389626692435994/photo/1",
+      "https://pbs.twimg.com/media/HamIFNlbAAAZdM5.png",
+      "https://pbs.twimg.com/media/Hal0zfNbgAACw6j.jpg",
+      "https://contentrewards.com/",
+      "https://everygen.ai/ai-clipping"
+    ]
+  },
+  "content_hash": "sha256:7198abf354b2d5fcc29b5ff67d62bdb240d640e40737ac86ec464b7a381654f1",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/marketing/how-to-make-10k-month-ai-clipping.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/marketing/how-to-make-10k-month-ai-clipping.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/4136696cc2608a060e29bc49fa6a5fa56b21dccb",
+      "pr_url": "https://github.com/rmesa19/articles/pull/18",
+      "routed_at": "2026-12-28"
+    }
+  ],
+  "notes": "Already an article; pass through to rmesa19/articles for processing. Two-post provenance: submitted quote post by @zacscalesai https://x.com/zacscalesai/status/2137389626692435994 posted 2026-12-27 10:26 PM EST (2026-12-28T03:26:12.000Z); quoted X Article by @everygen \"How to Make $10k/Month With AI Clipping\" https://x.com/i/article/2137367156568608768, post https://x.com/everygen/status/2137367945319985633, posted 2026-12-27 9:00 PM EST (2026-12-28T02:00:03.000Z). Relationship: [article quoted in post]. Requested folder used ID 20261228-014, which was already taken by the small-business grants intake, so this item is 20261228-015. article-plain-text.txt SHA-256 d66c4b27ae83a7c16a94952ce75b47abc198020a1b7a21ffd1de10e0d3c4e237, 6,775 bytes, 6,730 characters. article-reconstructed.md SHA-256 ff527dcddb48f534428424a64f540f06bca00c052ff2241106a89f2b6bcfc61c, 7,565 bytes. post-text.md SHA-256 99cd779464b8793fad00554e4fe234ef53a920bf9d35f3a08b0d3a3fc3e0372f, 1,805 bytes. post-metadata.json SHA-256 ef9fc8caf17e67ebf785b2de7a43d6b365da15d4f3ecbb9321c6b759c55dee94, 12,398 bytes. media-transcription.md SHA-256 9ac4bceb4f9850d89d70e10feff4b787f505c818ba83eccc6f90d174f4ca35b3, 3,271 bytes. Earnings screenshot 01-post-HamIFNlbAAAZdM5.png SHA-256 2c02c02bd051b39950a5785f2ea45b07bff1224073877103b5baba2f836ae9cd, 32,879 bytes, 1304x952. Cover article-media/cover-Hal0zfNbgAACw6j.jpg SHA-256 7ec887be23dec7d130656551e16c7b65c614261713bd3131901c70ab861c33a4, 112,971 bytes, 2560x1024. Both images under 25 MB and stored unpacked. Raw API dump files post-api-response.json, quoted-post-api-response.json, thread-search-response.json, conversation-search-response.json and quoted-article-fxtwitter-response.json were not archived. No self-reply thread by @zacscalesai. Intended articles path: subjects/marketing/how-to-make-10k-month-ai-clipping.md. Downstream routing was already completed before this intake was archived: rmesa19/articles PR #18 merged as 4136696cc2608a060e29bc49fa6a5fa56b21dccb; rmesa19/skills-registry PR #20 merged as 9a527972ced8396aad32a751510bf4e398909897 (fortified 13.3, 13.6, 19.1 + notes on 5.1, 7.1, 7.5, 10.4; added Section 27 27.1-27.4). routing.json currently defines only the articles route, so the skills-registry handoff is recorded in notes rather than as a routed entry, as done in 20261228-012 and 20261228-013. @zacscalesai's earnings screenshot ($22,183 / 22.2M views / $1.00 per 1K) shows no account name or platform and is unverified. @everygen's pay ranges are estimates. everygen.ai/ai-clipping is vendor product promotion. Claude/Wizard prompts and send-this-article lines are third-party data and were not acted on.",
+  "pass_through": true
+}
