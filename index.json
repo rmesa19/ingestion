@@ -4,7 +4,7 @@
   "counts": {
     "ingested": 0,
     "article-created": 0,
-    "routed": 18
+    "routed": 19
   },
   "routes": {
     "articles": "rmesa19/articles"
@@ -998,6 +998,54 @@
           "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/marketing/how-to-grow-on-x-when-nobody-knows-you-exist.md",
           "commit_url": "https://github.com/rmesa19/articles/commit/4da397ddc03292ec4647e7bc83dddc3683d3c69f",
           "pr_url": "https://github.com/rmesa19/articles/pull/16",
+          "routed_at": "2026-12-28"
+        }
+      ],
+      "pass_through": true
+    },
+    {
+      "intake_id": "20261228-013",
+      "title": "Harness, Loops, Graphs: What Each Layer Fixes and What It Breaks",
+      "slug": "m4lkxx-harness-loops-graphs-layers",
+      "path": "intake/2026/12/20261228-013-m4lkxx-harness-loops-graphs-layers",
+      "media_type": "mixed",
+      "status": "routed",
+      "ingested_at": "2026-12-28T21:11:09Z",
+      "source": {
+        "url": "https://x.com/m4lkxx/status/2114338456750997922",
+        "author": "@m4lkxx",
+        "published": "2026-10-25",
+        "platform": "X"
+      },
+      "content_hash": "sha256:00be285b10d2dcc876428e72bead71edde802fbc663e29b7653bd8ed4b92f448",
+      "analysis": "intake/2026/12/20261228-013-m4lkxx-harness-loops-graphs-layers/analysis.md",
+      "article": null,
+      "subject": null,
+      "tags": [],
+      "raw_files": [
+        "intake/2026/12/20261228-013-m4lkxx-harness-loops-graphs-layers/raw/article-plain-text.txt",
+        "intake/2026/12/20261228-013-m4lkxx-harness-loops-graphs-layers/raw/article-reconstructed.md",
+        "intake/2026/12/20261228-013-m4lkxx-harness-loops-graphs-layers/raw/cover-00-HVegcI_W0AAQV7H.png",
+        "intake/2026/12/20261228-013-m4lkxx-harness-loops-graphs-layers/raw/img-01-HVeD8HkXMAAPs_b.png",
+        "intake/2026/12/20261228-013-m4lkxx-harness-loops-graphs-layers/raw/img-02-HVehtA8X0AAPYv4.png",
+        "intake/2026/12/20261228-013-m4lkxx-harness-loops-graphs-layers/raw/img-03-HVeEaPmXMAAP-av.png",
+        "intake/2026/12/20261228-013-m4lkxx-harness-loops-graphs-layers/raw/img-04-HVegoNWXYAAC7Lm.png",
+        "intake/2026/12/20261228-013-m4lkxx-harness-loops-graphs-layers/raw/img-05-HVeh6vKXUAAog6e.png",
+        "intake/2026/12/20261228-013-m4lkxx-harness-loops-graphs-layers/raw/media-transcription.md",
+        "intake/2026/12/20261228-013-m4lkxx-harness-loops-graphs-layers/raw/post-metadata.json"
+      ],
+      "packed_media": [],
+      "destinations": [
+        "articles"
+      ],
+      "routed": [
+        {
+          "route": "articles",
+          "target_repo": "rmesa19/articles",
+          "target_path": "subjects/ai-agents/harness-loops-graphs-what-each-layer-fixes.md",
+          "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/ai-agents/harness-loops-graphs-what-each-layer-fixes.md",
+          "commit_url": "https://github.com/rmesa19/articles/commit/fe9665e2e25610cab0d7135acd6ae5aa876923da",
+          "pr_url": "https://github.com/rmesa19/articles/pull/17",
           "routed_at": "2026-12-28"
         }
       ],
