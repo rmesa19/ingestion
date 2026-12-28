@@ -4,7 +4,7 @@
   "counts": {
     "ingested": 0,
     "article-created": 0,
-    "routed": 16
+    "routed": 17
   },
   "routes": {
     "articles": "rmesa19/articles"
@@ -874,6 +874,76 @@
         }
       ],
       "pass_through": true
+    },
+    {
+      "intake_id": "20261228-011",
+      "title": "20 AI Agents to Build Before 2027",
+      "slug": "alex-prompter-20-ai-agents-before-2027",
+      "path": "intake/2026/12/20261228-011-alex-prompter-20-ai-agents-before-2027",
+      "media_type": "mixed",
+      "status": "routed",
+      "ingested_at": "2026-12-28T19:00:00Z",
+      "source": {
+        "url": "https://x.com/alex_prompter/status/2137137752160559386",
+        "author": "@alex_prompter",
+        "published": "2026-12-27",
+        "platform": "X"
+      },
+      "content_hash": "sha256:f0eaee10884d0266250fddfc069a758af19a80a8db4cfe466530ad1655123b2e",
+      "analysis": "intake/2026/12/20261228-011-alex-prompter-20-ai-agents-before-2027/analysis.md",
+      "article": "intake/2026/12/20261228-011-alex-prompter-20-ai-agents-before-2027/article.md",
+      "subject": "ai-agents",
+      "tags": [
+        "alex-prompter",
+        "xml-prompts",
+        "human-approval",
+        "scheduled-agents",
+        "grok-bot",
+        "claude",
+        "chatgpt",
+        "quality-controller",
+        "chief-of-staff"
+      ],
+      "raw_files": [
+        "intake/2026/12/20261228-011-alex-prompter-20-ai-agents-before-2027/raw/01-HaijY0Qa4AAK3oF.jpg",
+        "intake/2026/12/20261228-011-alex-prompter-20-ai-agents-before-2027/raw/02-HaijZEhaIAAr2-I.jpg",
+        "intake/2026/12/20261228-011-alex-prompter-20-ai-agents-before-2027/raw/03-HaijZTeboAA2RU2.jpg",
+        "intake/2026/12/20261228-011-alex-prompter-20-ai-agents-before-2027/raw/04-HaijZh9bUAAmKi0.jpg",
+        "intake/2026/12/20261228-011-alex-prompter-20-ai-agents-before-2027/raw/05-HaijZx5aAAETfjc.jpg",
+        "intake/2026/12/20261228-011-alex-prompter-20-ai-agents-before-2027/raw/06-HaijaA3bEAATn_U.jpg",
+        "intake/2026/12/20261228-011-alex-prompter-20-ai-agents-before-2027/raw/07-HaijaPna4AAOD7v.jpg",
+        "intake/2026/12/20261228-011-alex-prompter-20-ai-agents-before-2027/raw/08-HaijaekbIAAY_Bn.jpg",
+        "intake/2026/12/20261228-011-alex-prompter-20-ai-agents-before-2027/raw/09-HaijauhagAA07iM.jpg",
+        "intake/2026/12/20261228-011-alex-prompter-20-ai-agents-before-2027/raw/10-Haija9gbAAA7D8Y.jpg",
+        "intake/2026/12/20261228-011-alex-prompter-20-ai-agents-before-2027/raw/11-HaijbL3bIAAKo5p.jpg",
+        "intake/2026/12/20261228-011-alex-prompter-20-ai-agents-before-2027/raw/12-HaijbcHb0AEQ1tO.jpg",
+        "intake/2026/12/20261228-011-alex-prompter-20-ai-agents-before-2027/raw/13-HaijbrsboAAD0zU.jpg",
+        "intake/2026/12/20261228-011-alex-prompter-20-ai-agents-before-2027/raw/14-Haijb6UboAEmw46.jpg",
+        "intake/2026/12/20261228-011-alex-prompter-20-ai-agents-before-2027/raw/15-HaijcKKb0AAZBIm.jpg",
+        "intake/2026/12/20261228-011-alex-prompter-20-ai-agents-before-2027/raw/16-HaijcZuacAAGpg_.jpg",
+        "intake/2026/12/20261228-011-alex-prompter-20-ai-agents-before-2027/raw/17-HaijcpBbYAAuV8W.jpg",
+        "intake/2026/12/20261228-011-alex-prompter-20-ai-agents-before-2027/raw/18-Haijc42bUAE-xNZ.jpg",
+        "intake/2026/12/20261228-011-alex-prompter-20-ai-agents-before-2027/raw/19-HaijdJdaQAEegkF.jpg",
+        "intake/2026/12/20261228-011-alex-prompter-20-ai-agents-before-2027/raw/20-HaijdYjbkAEb0Jf.jpg",
+        "intake/2026/12/20261228-011-alex-prompter-20-ai-agents-before-2027/raw/post-metadata.json",
+        "intake/2026/12/20261228-011-alex-prompter-20-ai-agents-before-2027/raw/slides-transcription.md"
+      ],
+      "packed_media": [],
+      "destinations": [
+        "articles"
+      ],
+      "routed": [
+        {
+          "route": "articles",
+          "target_repo": "rmesa19/articles",
+          "target_path": "subjects/ai-agents/alex-prompter-20-ai-agents-before-2027.md",
+          "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/ai-agents/alex-prompter-20-ai-agents-before-2027.md",
+          "commit_url": "https://github.com/rmesa19/articles/commit/ed1c0c8f155674bee1763c1985b4f980f42dc937",
+          "pr_url": "https://github.com/rmesa19/articles/pull/15",
+          "routed_at": "2026-12-28"
+        }
+      ],
+      "pass_through": false
     }
   ]
 }
