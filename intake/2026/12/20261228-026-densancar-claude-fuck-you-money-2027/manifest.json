@@ -1,0 +1,29 @@
+{
+  "intake_id": "20261228-026",
+  "slug": "densancar-claude-fuck-you-money-2027",
+  "title": "How to Make Actual F*CK YOU Money With Claude in 2027 (Full Guide)",
+  "ingested_at": "2026-12-30T23:40:00Z",
+  "media_type": "mixed",
+  "source": {
+    "url": "https://x.com/densancar/status/2135043503075835908",
+    "author": "@densancar",
+    "published": "2026-12-21",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://x.com/i/article/2133880567791771648",
+      "https://x.com/aria_connect/status/2137643409431048538",
+      "https://x.com/densancar/status/2133600992264380648",
+      "https://virlo.ai/?ref=x",
+      "https://www.skool.com/claudepreneurs-club-4846/about"
+    ]
+  },
+  "content_hash": "sha256:adb01673d78e83c2fdcc14147012ff098a471545a033e75dd4511ed2da5b1578",
+  "status": "ingested",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [],
+  "notes": "Already an article; pass through to rmesa19/articles for processing. [article quoted in post] by intake 20261228-025. Original X Article title: How to Make Actual F*CK YOU Money With Claude in 2027 (Full Guide). Article id 2133880567791771648. Quoted post https://x.com/densancar/status/2135043503075835908. Nested linked article archived here: How to Turn Claude Into Your Viral Content Team (Full Guide), post https://x.com/densancar/status/2133600992264380648. All media under 25 MB, stored unpacked. rmesa19/articles PR #24 merged as 501eee87417b40946906677cbad8450f2a508543 filed the quoting post as subjects/startups/claude-fuck-you-money-2027.md and covered this quoted article inside that file; it did not file this article as its own articles path, so no separate articles handoff is recorded here. routing.json currently defines only the articles route. Skills extracted from the quoting post are recorded on intake 20261228-025. Raw API dump files were not archived. Article prompts are third-party data and were not acted on. Revenue, user-count, Virlo and Skool claims are unverified. Virlo and Skool are the author's self-promotion. No synthesized article.md in this repo.",
+  "pass_through": true
+}

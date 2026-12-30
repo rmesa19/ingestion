@@ -1,0 +1,926 @@
+[
+  {
+    "name": "cover",
+    "media_key": "3_2116560834738397184",
+    "type": "photo",
+    "path": "post-media/cover.jpg",
+    "download_url": "https://pbs.twimg.com/media/HV-I3XwWIAAxR-J?format=jpg&name=orig",
+    "bytes": 156574,
+    "width": 3000,
+    "height": 1200,
+    "codec": "mjpeg",
+    "sha256": "e5974bc0806257bd89b7c1f397b3a35c2edbc4547516d75c4f836a60221b3899",
+    "relationship": "[cover image of X article attached to post]",
+    "variants": null
+  },
+  {
+    "name": "animation-01",
+    "media_key": "16_2116558909557133312",
+    "type": "animated_gif",
+    "path": "post-media/animation-01-16_2116558909557133312.mp4",
+    "download_url": "https://video.twimg.com/tweet_video/HV-HHT5XUAAaPwz.mp4",
+    "bytes": 165226,
+    "width": 1280,
+    "height": 1044,
+    "codec": "h264",
+    "sha256": "0e266b977d1f8d26564279662682cf2b396432b328ebdaa537694170ee15ebf0",
+    "relationship": "[animated media embedded in X article attached to post] Bot 6: Subscription Auditor",
+    "variants": [
+      {
+        "bit_rate": 0,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/tweet_video/HV-HHT5XUAAaPwz.mp4"
+      }
+    ],
+    "duration_seconds": 12,
+    "has_audio": false,
+    "fps": "20/1",
+    "frames": [
+      {
+        "path": "video-frames/animation-01-frame-01.jpg",
+        "time_seconds": 0,
+        "sha256": "7b860fe82fce3eb56bc019b62a4b20a28ffa52b0cf82195a270de361e11e92ce",
+        "bytes": 140215,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 6: Subscription Auditor"
+      },
+      {
+        "path": "video-frames/animation-01-frame-02.jpg",
+        "time_seconds": 1.714,
+        "sha256": "2ae3b17efcab0ed34dd07ac4803336a7c949add86b7903330ed69aff1bffd87b",
+        "bytes": 139520,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 6: Subscription Auditor"
+      },
+      {
+        "path": "video-frames/animation-01-frame-03.jpg",
+        "time_seconds": 3.429,
+        "sha256": "ab42fa6ce18efecda2030a36f0302f499d5b266147f956eaa67ed40bda132dbe",
+        "bytes": 142167,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 6: Subscription Auditor"
+      },
+      {
+        "path": "video-frames/animation-01-frame-04.jpg",
+        "time_seconds": 5.143,
+        "sha256": "b60d83d9ee0d0dac1090af8eed4e6371215b4bb7b2a58677d23af77793337718",
+        "bytes": 142388,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 6: Subscription Auditor"
+      },
+      {
+        "path": "video-frames/animation-01-frame-05.jpg",
+        "time_seconds": 6.857,
+        "sha256": "10d0746a1728a0476e5c8c5191a16ba8c7c68510c0a8e7f31263bfcd86a1b57e",
+        "bytes": 142817,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 6: Subscription Auditor"
+      },
+      {
+        "path": "video-frames/animation-01-frame-06.jpg",
+        "time_seconds": 8.571,
+        "sha256": "82c17d1c4445d415790118d6b433426eaa4ee74a0cd86829888614c28e51ce8d",
+        "bytes": 143071,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 6: Subscription Auditor"
+      },
+      {
+        "path": "video-frames/animation-01-frame-07.jpg",
+        "time_seconds": 10.286,
+        "sha256": "c11a568aa5df3e7817f46e61117ee99e07f8daac9a8c4b5ade5fea5bc6ab9b5a",
+        "bytes": 142755,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 6: Subscription Auditor"
+      },
+      {
+        "path": "video-frames/animation-01-frame-08.jpg",
+        "time_seconds": 11.88,
+        "sha256": "275f335760439edabb158dd437739648060d21ecebc0ab7dcf8b0159d18508ae",
+        "bytes": 140402,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 6: Subscription Auditor"
+      }
+    ],
+    "preview": {
+      "path": "post-media/animation-01-preview.jpg",
+      "url": "https://pbs.twimg.com/tweet_video_thumb/HV-HHT5XUAAaPwz.jpg",
+      "bytes": 131382,
+      "width": 1200,
+      "height": 980,
+      "sha256": "5bd4d39e53ea3b51eef687a90d44b9e139fb1cb78f903676d6e0e8e181bfddb5",
+      "relationship": "[preview image of animated media embedded in X article] Bot 6: Subscription Auditor"
+    },
+    "bot_number": 6
+  },
+  {
+    "name": "animation-02",
+    "media_key": "16_2116559549045907456",
+    "type": "animated_gif",
+    "path": "post-media/animation-02-16_2116559549045907456.mp4",
+    "download_url": "https://video.twimg.com/tweet_video/HV-HsiLXoAAv9E9.mp4",
+    "bytes": 147109,
+    "width": 1280,
+    "height": 1044,
+    "codec": "h264",
+    "sha256": "1d4b81757e43d0e589cc34426c4990a70d6e70d91a491bd19b1d9b15f1bcc6bd",
+    "relationship": "[animated media embedded in X article attached to post] Bot 4: Morning Brief",
+    "variants": [
+      {
+        "bit_rate": 0,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/tweet_video/HV-HsiLXoAAv9E9.mp4"
+      }
+    ],
+    "duration_seconds": 12,
+    "has_audio": false,
+    "fps": "20/1",
+    "frames": [
+      {
+        "path": "video-frames/animation-02-frame-01.jpg",
+        "time_seconds": 0,
+        "sha256": "167aafb96c7f68eb0aeaabce4a3cb8bd0c9cd0b3c25c0fbd740d2856f0a7cb13",
+        "bytes": 141411,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 4: Morning Brief"
+      },
+      {
+        "path": "video-frames/animation-02-frame-02.jpg",
+        "time_seconds": 1.714,
+        "sha256": "c4cd7db5071e432dffbb132f7f75160b87479618df62b621c833d86ec7695074",
+        "bytes": 141913,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 4: Morning Brief"
+      },
+      {
+        "path": "video-frames/animation-02-frame-03.jpg",
+        "time_seconds": 3.429,
+        "sha256": "9fbffb3c50489553f78ab1c43727be3ef6f0c144c013fd7afb825a1f3a1ed685",
+        "bytes": 142491,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 4: Morning Brief"
+      },
+      {
+        "path": "video-frames/animation-02-frame-04.jpg",
+        "time_seconds": 5.143,
+        "sha256": "3f6f82bb3b31f9ff166f930ae3c9c3064e6ed9968ec217c39c6b23f32a0ab12b",
+        "bytes": 142241,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 4: Morning Brief"
+      },
+      {
+        "path": "video-frames/animation-02-frame-05.jpg",
+        "time_seconds": 6.857,
+        "sha256": "c711d1e67ea47063f885617985a07ccf85e91fca15818e0d216ac2f168158f0f",
+        "bytes": 142600,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 4: Morning Brief"
+      },
+      {
+        "path": "video-frames/animation-02-frame-06.jpg",
+        "time_seconds": 8.571,
+        "sha256": "ab98300f3da574fa7c36d2a52be422388a322a5484581379014c512974514838",
+        "bytes": 143366,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 4: Morning Brief"
+      },
+      {
+        "path": "video-frames/animation-02-frame-07.jpg",
+        "time_seconds": 10.286,
+        "sha256": "7e8c21ce4d52f75a493f2623668f30e5a641273d4b83a366c8228541ddb4ba40",
+        "bytes": 143738,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 4: Morning Brief"
+      },
+      {
+        "path": "video-frames/animation-02-frame-08.jpg",
+        "time_seconds": 11.88,
+        "sha256": "1ca0d2df8fc7f590ed93f5a520f92bbb28e81d7e3403e4c8dc746682806648bc",
+        "bytes": 141684,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 4: Morning Brief"
+      }
+    ],
+    "preview": {
+      "path": "post-media/animation-02-preview.jpg",
+      "url": "https://pbs.twimg.com/tweet_video_thumb/HV-HsiLXoAAv9E9.jpg",
+      "bytes": 131713,
+      "width": 1200,
+      "height": 980,
+      "sha256": "07cb6cf47b7e4e22953cdae5676db675a23b434a19c28b1bf9322f929c2264cc",
+      "relationship": "[preview image of animated media embedded in X article] Bot 4: Morning Brief"
+    },
+    "bot_number": 4
+  },
+  {
+    "name": "animation-03",
+    "media_key": "16_2116559792730787840",
+    "type": "animated_gif",
+    "path": "post-media/animation-03-16_2116559792730787840.mp4",
+    "download_url": "https://video.twimg.com/tweet_video/HV-H6t-X0AAj4o9.mp4",
+    "bytes": 221985,
+    "width": 1280,
+    "height": 1044,
+    "codec": "h264",
+    "sha256": "2fd5c288611ba95b2faad9acea3e386c8bd3f280e6541c95f5556330ed8de9c8",
+    "relationship": "[animated media embedded in X article attached to post] Bot 3: Grok Swarm",
+    "variants": [
+      {
+        "bit_rate": 0,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/tweet_video/HV-H6t-X0AAj4o9.mp4"
+      }
+    ],
+    "duration_seconds": 12,
+    "has_audio": false,
+    "fps": "20/1",
+    "frames": [
+      {
+        "path": "video-frames/animation-03-frame-01.jpg",
+        "time_seconds": 0,
+        "sha256": "2167477c7e4c508ac3d060f00b6a0b109133e7f7667884e6d93e5ef9c2ddafb4",
+        "bytes": 122812,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 3: Grok Swarm"
+      },
+      {
+        "path": "video-frames/animation-03-frame-02.jpg",
+        "time_seconds": 1.714,
+        "sha256": "9344cb04cca74b9a57e9005c2f1068d53539d67ca0cff24add089209c17e0faa",
+        "bytes": 124608,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 3: Grok Swarm"
+      },
+      {
+        "path": "video-frames/animation-03-frame-03.jpg",
+        "time_seconds": 3.429,
+        "sha256": "cd5b4e5984ca78d6aff3c24514d6abefca299e464133047304eb529444580324",
+        "bytes": 126297,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 3: Grok Swarm"
+      },
+      {
+        "path": "video-frames/animation-03-frame-04.jpg",
+        "time_seconds": 5.143,
+        "sha256": "655e0cdb71973088e7aca6230f09ef215ebe6fe9ed30fe4a1cadaf3618aa11b8",
+        "bytes": 129949,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 3: Grok Swarm"
+      },
+      {
+        "path": "video-frames/animation-03-frame-05.jpg",
+        "time_seconds": 6.857,
+        "sha256": "8804b36e277c6188e87ccd6e891c3d54aa54f7a8b17f8b8056aeccbb960ce9dc",
+        "bytes": 132033,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 3: Grok Swarm"
+      },
+      {
+        "path": "video-frames/animation-03-frame-06.jpg",
+        "time_seconds": 8.571,
+        "sha256": "61248ad5f70e261a189d0a301b22fe984a145ce979fe3c574e7ceeffae184e25",
+        "bytes": 136035,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 3: Grok Swarm"
+      },
+      {
+        "path": "video-frames/animation-03-frame-07.jpg",
+        "time_seconds": 10.286,
+        "sha256": "d085812a11f04448e5b772d29d8d32f47ec04ba07d252f7f6408721bae8ce639",
+        "bytes": 143630,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 3: Grok Swarm"
+      },
+      {
+        "path": "video-frames/animation-03-frame-08.jpg",
+        "time_seconds": 11.88,
+        "sha256": "e15cc062ed5696f471fbe17c2eaa55aee7e6a478558666f98cdb05515df99538",
+        "bytes": 124345,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 3: Grok Swarm"
+      }
+    ],
+    "preview": {
+      "path": "post-media/animation-03-preview.jpg",
+      "url": "https://pbs.twimg.com/tweet_video_thumb/HV-H6t-X0AAj4o9.jpg",
+      "bytes": 121635,
+      "width": 1200,
+      "height": 980,
+      "sha256": "3cdbf2c2db1be7a42d0441063948f5de219f39c4ede8ea7f1a157d6d0c695fc2",
+      "relationship": "[preview image of animated media embedded in X article] Bot 3: Grok Swarm"
+    },
+    "bot_number": 3
+  },
+  {
+    "name": "animation-04",
+    "media_key": "16_2116558712701698048",
+    "type": "animated_gif",
+    "path": "post-media/animation-04-16_2116558712701698048.mp4",
+    "download_url": "https://video.twimg.com/tweet_video/HV-G72jXwAAMbOL.mp4",
+    "bytes": 180310,
+    "width": 1280,
+    "height": 1044,
+    "codec": "h264",
+    "sha256": "e071337ac176e7636b65e0cc8431c45bcd89f648868891750340c34820903d9e",
+    "relationship": "[animated media embedded in X article attached to post] Bot 7: Group Chat Manager",
+    "variants": [
+      {
+        "bit_rate": 0,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/tweet_video/HV-G72jXwAAMbOL.mp4"
+      }
+    ],
+    "duration_seconds": 12,
+    "has_audio": false,
+    "fps": "20/1",
+    "frames": [
+      {
+        "path": "video-frames/animation-04-frame-01.jpg",
+        "time_seconds": 0,
+        "sha256": "5aad41ae6de3396ea246db60207a7c2a7fcd151689b4617be06581ac5c02ec7b",
+        "bytes": 122468,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 7: Group Chat Manager"
+      },
+      {
+        "path": "video-frames/animation-04-frame-02.jpg",
+        "time_seconds": 1.714,
+        "sha256": "766f4d919cbb51325b1789e4f40c9151af7986d90430f34479d122a0803fe73f",
+        "bytes": 123150,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 7: Group Chat Manager"
+      },
+      {
+        "path": "video-frames/animation-04-frame-03.jpg",
+        "time_seconds": 3.429,
+        "sha256": "547cad8a7a7543cdce30979a3e1b1541ba64f3681c7b3392ab09ece847af2e6b",
+        "bytes": 126253,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 7: Group Chat Manager"
+      },
+      {
+        "path": "video-frames/animation-04-frame-04.jpg",
+        "time_seconds": 5.143,
+        "sha256": "4d1153101870dd3369433d98726deae1213c80b98e42445b108e9c28c5b71d32",
+        "bytes": 130641,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 7: Group Chat Manager"
+      },
+      {
+        "path": "video-frames/animation-04-frame-05.jpg",
+        "time_seconds": 6.857,
+        "sha256": "15ef5f3094a6dc4dffce295d310785c903decc1a3755e6395c07a6d440496313",
+        "bytes": 134300,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 7: Group Chat Manager"
+      },
+      {
+        "path": "video-frames/animation-04-frame-06.jpg",
+        "time_seconds": 8.571,
+        "sha256": "3b3f12f2417ac4cded4a2a3bf9b9eff4b4a36cce3eb5d163e9f19536270532cc",
+        "bytes": 136729,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 7: Group Chat Manager"
+      },
+      {
+        "path": "video-frames/animation-04-frame-07.jpg",
+        "time_seconds": 10.286,
+        "sha256": "fd6a30bf6cf12d90d60227382241ec3da2a647508ce3b1575c34c17856cd3bde",
+        "bytes": 136958,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 7: Group Chat Manager"
+      },
+      {
+        "path": "video-frames/animation-04-frame-08.jpg",
+        "time_seconds": 11.88,
+        "sha256": "075c4176eda3213997c494266d63fed26244c15d24c59322b6f48721ed1ede2a",
+        "bytes": 124581,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 7: Group Chat Manager"
+      }
+    ],
+    "preview": {
+      "path": "post-media/animation-04-preview.jpg",
+      "url": "https://pbs.twimg.com/tweet_video_thumb/HV-G72jXwAAMbOL.jpg",
+      "bytes": 118652,
+      "width": 1200,
+      "height": 980,
+      "sha256": "7b90dbb0101f79c5e9f4b1624ef45ce7b632204d85404d8a700f707bba635742",
+      "relationship": "[preview image of animated media embedded in X article] Bot 7: Group Chat Manager"
+    },
+    "bot_number": 7
+  },
+  {
+    "name": "animation-05",
+    "media_key": "16_2116559096765648896",
+    "type": "animated_gif",
+    "path": "post-media/animation-05-16_2116559096765648896.mp4",
+    "download_url": "https://video.twimg.com/tweet_video/HV-HSNTWkAA6OOb.mp4",
+    "bytes": 171380,
+    "width": 1280,
+    "height": 1044,
+    "codec": "h264",
+    "sha256": "ba7d33fc230a22a34f2a01f92dc77cf02072cfeb4a31d55041c07004145b0543",
+    "relationship": "[animated media embedded in X article attached to post] Bot 5: Content Repurposer",
+    "variants": [
+      {
+        "bit_rate": 0,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/tweet_video/HV-HSNTWkAA6OOb.mp4"
+      }
+    ],
+    "duration_seconds": 12,
+    "has_audio": false,
+    "fps": "20/1",
+    "frames": [
+      {
+        "path": "video-frames/animation-05-frame-01.jpg",
+        "time_seconds": 0,
+        "sha256": "5016ff3706898e613d7ea6acab67ca62ae7f929bbbefedeb43950ed4faee5464",
+        "bytes": 149787,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 5: Content Repurposer"
+      },
+      {
+        "path": "video-frames/animation-05-frame-02.jpg",
+        "time_seconds": 1.714,
+        "sha256": "b2d33ec487eca34b374a78714c3dfab2043ff749df660a6b52d9efc71f20b4ea",
+        "bytes": 149896,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 5: Content Repurposer"
+      },
+      {
+        "path": "video-frames/animation-05-frame-03.jpg",
+        "time_seconds": 3.429,
+        "sha256": "5d9ab40eacb8aa88b308feff75686579910a70d5375f2b599c8a19df34ac1960",
+        "bytes": 150052,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 5: Content Repurposer"
+      },
+      {
+        "path": "video-frames/animation-05-frame-04.jpg",
+        "time_seconds": 5.143,
+        "sha256": "e3f384a9d07271e37480e6783daaa6d4cf108df6abbd2d226fca953d5ce1285f",
+        "bytes": 149697,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 5: Content Repurposer"
+      },
+      {
+        "path": "video-frames/animation-05-frame-05.jpg",
+        "time_seconds": 6.857,
+        "sha256": "b0610e2cc872869d8e013172dab460fbae88ad5d6d0671c3f5c09ef14ca164ae",
+        "bytes": 149936,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 5: Content Repurposer"
+      },
+      {
+        "path": "video-frames/animation-05-frame-06.jpg",
+        "time_seconds": 8.571,
+        "sha256": "3b1e3450d3f942a2875981a66a2b6bde6b4b1f5180bb0b746ae9f139f9ce79ff",
+        "bytes": 150461,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 5: Content Repurposer"
+      },
+      {
+        "path": "video-frames/animation-05-frame-07.jpg",
+        "time_seconds": 10.286,
+        "sha256": "f121648b0b5d48822e1938fced0d3718229e7714ffe8268c7744b9472cde1627",
+        "bytes": 150612,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 5: Content Repurposer"
+      },
+      {
+        "path": "video-frames/animation-05-frame-08.jpg",
+        "time_seconds": 11.88,
+        "sha256": "da17dbd234ebd29cee47b9a2e064780f8929f34fe6f0ddf9af215be9b7bd0227",
+        "bytes": 149077,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 5: Content Repurposer"
+      }
+    ],
+    "preview": {
+      "path": "post-media/animation-05-preview.jpg",
+      "url": "https://pbs.twimg.com/tweet_video_thumb/HV-HSNTWkAA6OOb.jpg",
+      "bytes": 144363,
+      "width": 1199,
+      "height": 979,
+      "sha256": "c6ce7c86436ab09dbc9f68d076854e1a90db36027f6e3bcb242d2412a5dedb00",
+      "relationship": "[preview image of animated media embedded in X article] Bot 5: Content Repurposer"
+    },
+    "bot_number": 5
+  },
+  {
+    "name": "animation-06",
+    "media_key": "16_2116560256163606528",
+    "type": "animated_gif",
+    "path": "post-media/animation-06-16_2116560256163606528.mp4",
+    "download_url": "https://video.twimg.com/tweet_video/HV-IVsZXcAAF8Ft.mp4",
+    "bytes": 156148,
+    "width": 1280,
+    "height": 1044,
+    "codec": "h264",
+    "sha256": "f93edd90beb9d6478022ff21810da9f01ad9efb19c9d5eaa312973446f79f7ea",
+    "relationship": "[animated media embedded in X article attached to post] Bot 1: Second Brain",
+    "variants": [
+      {
+        "bit_rate": 0,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/tweet_video/HV-IVsZXcAAF8Ft.mp4"
+      }
+    ],
+    "duration_seconds": 12,
+    "has_audio": false,
+    "fps": "20/1",
+    "frames": [
+      {
+        "path": "video-frames/animation-06-frame-01.jpg",
+        "time_seconds": 0,
+        "sha256": "0aec854137134f0387d735e3481db78d7ece7852d6b1c8bff6a455889baf1e09",
+        "bytes": 107066,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 1: Second Brain"
+      },
+      {
+        "path": "video-frames/animation-06-frame-02.jpg",
+        "time_seconds": 1.714,
+        "sha256": "051ca99f15120ade9edce5f5a37c7a1f3815137943885702adfa621478e9e93f",
+        "bytes": 108603,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 1: Second Brain"
+      },
+      {
+        "path": "video-frames/animation-06-frame-03.jpg",
+        "time_seconds": 3.429,
+        "sha256": "8cd96541467cda642ad8067c7e95bbc8c3b19949b5b42d4cecbb562d2fccd04d",
+        "bytes": 108616,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 1: Second Brain"
+      },
+      {
+        "path": "video-frames/animation-06-frame-04.jpg",
+        "time_seconds": 5.143,
+        "sha256": "7a79a4c88987c48be04e810ac59798f78fc010c11825a591adae56e2ca74f20f",
+        "bytes": 110423,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 1: Second Brain"
+      },
+      {
+        "path": "video-frames/animation-06-frame-05.jpg",
+        "time_seconds": 6.857,
+        "sha256": "ecc8e6f652500eecd73cd680b5ef7a5d8d588468dd208c54acd4e2df724326f6",
+        "bytes": 121935,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 1: Second Brain"
+      },
+      {
+        "path": "video-frames/animation-06-frame-06.jpg",
+        "time_seconds": 8.571,
+        "sha256": "b46a702d13079dcb81c351f00064633d1dd4756faf517daf344e59577f04d0e6",
+        "bytes": 125451,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 1: Second Brain"
+      },
+      {
+        "path": "video-frames/animation-06-frame-07.jpg",
+        "time_seconds": 10.286,
+        "sha256": "cf1e7dd69f9e91a296fd731f45c6a16c0da431a471fc7a1060dae3e1325d1fc7",
+        "bytes": 127249,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 1: Second Brain"
+      },
+      {
+        "path": "video-frames/animation-06-frame-08.jpg",
+        "time_seconds": 11.88,
+        "sha256": "d589ef5241f6e08e90695e7f85d7087686392410a415df4d6ca833012dde7e32",
+        "bytes": 108850,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 1: Second Brain"
+      }
+    ],
+    "preview": {
+      "path": "post-media/animation-06-preview.jpg",
+      "url": "https://pbs.twimg.com/tweet_video_thumb/HV-IVsZXcAAF8Ft.jpg",
+      "bytes": 100506,
+      "width": 1199,
+      "height": 979,
+      "sha256": "d48d3e276815c1617c9e3578a7e489c5a26aa42e0f34ff6c83891b6a5c71f4f4",
+      "relationship": "[preview image of animated media embedded in X article] Bot 1: Second Brain"
+    },
+    "bot_number": 1
+  },
+  {
+    "name": "animation-07",
+    "media_key": "16_2116558150950125569",
+    "type": "animated_gif",
+    "path": "post-media/animation-07-16_2116558150950125569.mp4",
+    "download_url": "https://video.twimg.com/tweet_video/HV-GbJ3XAAEMgNz.mp4",
+    "bytes": 164088,
+    "width": 1280,
+    "height": 1044,
+    "codec": "h264",
+    "sha256": "d33d7b03c720e492e471b5cf1f7785c3685832c1f4972e2e35f33ed9340d55dd",
+    "relationship": "[animated media embedded in X article attached to post] Bot 9: Competitor Monitor",
+    "variants": [
+      {
+        "bit_rate": 0,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/tweet_video/HV-GbJ3XAAEMgNz.mp4"
+      }
+    ],
+    "duration_seconds": 12,
+    "has_audio": false,
+    "fps": "20/1",
+    "frames": [
+      {
+        "path": "video-frames/animation-07-frame-01.jpg",
+        "time_seconds": 0,
+        "sha256": "9e479ee5f7fdf41cc74f9c296d5ae97244993bae2b17626289f6dd2be8f5464d",
+        "bytes": 112716,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 9: Competitor Monitor"
+      },
+      {
+        "path": "video-frames/animation-07-frame-02.jpg",
+        "time_seconds": 1.714,
+        "sha256": "cb8d9cce527cca710c0fcad119ca8c8aa1bc898bd9f92486794cc6211ebe7068",
+        "bytes": 112531,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 9: Competitor Monitor"
+      },
+      {
+        "path": "video-frames/animation-07-frame-03.jpg",
+        "time_seconds": 3.429,
+        "sha256": "5971672a3ca0d522d2954b7568e758a41efbb718a85d55a27dc9d165ffaf28a7",
+        "bytes": 112958,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 9: Competitor Monitor"
+      },
+      {
+        "path": "video-frames/animation-07-frame-04.jpg",
+        "time_seconds": 5.143,
+        "sha256": "93f96d44a2284eef6fb3935d6b0be02e1f0cdb81af380f088f456933ea108986",
+        "bytes": 117380,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 9: Competitor Monitor"
+      },
+      {
+        "path": "video-frames/animation-07-frame-05.jpg",
+        "time_seconds": 6.857,
+        "sha256": "d7432ada39db0c1c6ccda3f83a69ff2b570753a9b177d60d350fcbb1968ba7b7",
+        "bytes": 120680,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 9: Competitor Monitor"
+      },
+      {
+        "path": "video-frames/animation-07-frame-06.jpg",
+        "time_seconds": 8.571,
+        "sha256": "9a592d386eb6e4ea60473d0954201d4cb11a1ca695e499edccafc7892cd80796",
+        "bytes": 125017,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 9: Competitor Monitor"
+      },
+      {
+        "path": "video-frames/animation-07-frame-07.jpg",
+        "time_seconds": 10.286,
+        "sha256": "6eed79f4335e0c247622e794695dd554dd91c1f6b59a4ead4ab724f31520729f",
+        "bytes": 125303,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 9: Competitor Monitor"
+      },
+      {
+        "path": "video-frames/animation-07-frame-08.jpg",
+        "time_seconds": 11.88,
+        "sha256": "f4d64ee1072c6ed5d6cda6bc68a1b00928fb33a873d94ee5498c2af45a18888f",
+        "bytes": 114906,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 9: Competitor Monitor"
+      }
+    ],
+    "preview": {
+      "path": "post-media/animation-07-preview.jpg",
+      "url": "https://pbs.twimg.com/tweet_video_thumb/HV-GbJ3XAAEMgNz.jpg",
+      "bytes": 109249,
+      "width": 1199,
+      "height": 979,
+      "sha256": "2e68bee82cd181c55eb9da6e73d7825ec5ba8064b26d7cd9982d2e12c2d24047",
+      "relationship": "[preview image of animated media embedded in X article] Bot 9: Competitor Monitor"
+    },
+    "bot_number": 9
+  },
+  {
+    "name": "animation-08",
+    "media_key": "16_2116557907533631488",
+    "type": "animated_gif",
+    "path": "post-media/animation-08-16_2116557907533631488.mp4",
+    "download_url": "https://video.twimg.com/tweet_video/HV-GM_EWEAAEhrA.mp4",
+    "bytes": 138405,
+    "width": 1280,
+    "height": 1044,
+    "codec": "h264",
+    "sha256": "91dcfb64e600482bc60b46cc2c4fa4054252cc560ba0e2c070c644dffea2338f",
+    "relationship": "[animated media embedded in X article attached to post] Bot 10: Personal X Assistant",
+    "variants": [
+      {
+        "bit_rate": 0,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/tweet_video/HV-GM_EWEAAEhrA.mp4"
+      }
+    ],
+    "duration_seconds": 12,
+    "has_audio": false,
+    "fps": "20/1",
+    "frames": [
+      {
+        "path": "video-frames/animation-08-frame-01.jpg",
+        "time_seconds": 0,
+        "sha256": "d2a74a2d540ea3409a95eea31edf04fa4fd2bf71d0abfb7a9ed35d3fa5502403",
+        "bytes": 137499,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 10: Personal X Assistant"
+      },
+      {
+        "path": "video-frames/animation-08-frame-02.jpg",
+        "time_seconds": 1.714,
+        "sha256": "a6b061ea277d4d76fbeec6ea1cf5c0b510a845302fa692463267dacf587a7fe5",
+        "bytes": 138862,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 10: Personal X Assistant"
+      },
+      {
+        "path": "video-frames/animation-08-frame-03.jpg",
+        "time_seconds": 3.429,
+        "sha256": "21d3a0d62a0e2d1857b92bfd2444e838bc1b57516434d203bf6a2cda664ab811",
+        "bytes": 138137,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 10: Personal X Assistant"
+      },
+      {
+        "path": "video-frames/animation-08-frame-04.jpg",
+        "time_seconds": 5.143,
+        "sha256": "2068ae9fcc954e000417905d649f22b870edf5843a41f460ed8c812627ed12e1",
+        "bytes": 138287,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 10: Personal X Assistant"
+      },
+      {
+        "path": "video-frames/animation-08-frame-05.jpg",
+        "time_seconds": 6.857,
+        "sha256": "e606b7fb7218d4fe51a8201d6b7fbfc19acf889a15011346fded7fd9fc4d93ea",
+        "bytes": 139619,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 10: Personal X Assistant"
+      },
+      {
+        "path": "video-frames/animation-08-frame-06.jpg",
+        "time_seconds": 8.571,
+        "sha256": "92618c13144dba54bca643dfaf650a5399de3fba905e3ecfaf01e8380956c171",
+        "bytes": 139769,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 10: Personal X Assistant"
+      },
+      {
+        "path": "video-frames/animation-08-frame-07.jpg",
+        "time_seconds": 10.286,
+        "sha256": "0596ec0917c55a7b0eb0eaf4b51b8d384371698881a04e1ddf8e1157881651e9",
+        "bytes": 139954,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 10: Personal X Assistant"
+      },
+      {
+        "path": "video-frames/animation-08-frame-08.jpg",
+        "time_seconds": 11.88,
+        "sha256": "e8d449af65990fec06dafd217af5b3fe4bd6bae3ae4fa8e2e5d4d7779c1a477f",
+        "bytes": 137550,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 10: Personal X Assistant"
+      }
+    ],
+    "preview": {
+      "path": "post-media/animation-08-preview.jpg",
+      "url": "https://pbs.twimg.com/tweet_video_thumb/HV-GM_EWEAAEhrA.jpg",
+      "bytes": 126660,
+      "width": 1199,
+      "height": 979,
+      "sha256": "000defe1fc2f263eb8aec7c037f24fef448e7d7167b0fad5966a15d11d8b09e2",
+      "relationship": "[preview image of animated media embedded in X article] Bot 10: Personal X Assistant"
+    },
+    "bot_number": 10
+  },
+  {
+    "name": "animation-09",
+    "media_key": "16_2116558391627689985",
+    "type": "animated_gif",
+    "path": "post-media/animation-09-16_2116558391627689985.mp4",
+    "download_url": "https://video.twimg.com/tweet_video/HV-GpKdXMAEz-9O.mp4",
+    "bytes": 183302,
+    "width": 1280,
+    "height": 1044,
+    "codec": "h264",
+    "sha256": "2613313a3026063a07c6b684af7e0852a2fcec8ff34f3b391a8018d9dada2e2e",
+    "relationship": "[animated media embedded in X article attached to post] Bot 8: Lead List Builder",
+    "variants": [
+      {
+        "bit_rate": 0,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/tweet_video/HV-GpKdXMAEz-9O.mp4"
+      }
+    ],
+    "duration_seconds": 12,
+    "has_audio": false,
+    "fps": "20/1",
+    "frames": [
+      {
+        "path": "video-frames/animation-09-frame-01.jpg",
+        "time_seconds": 0,
+        "sha256": "bf62635959c0650522310041afd41a785ac5c83063124395220ad556525b5435",
+        "bytes": 118029,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 8: Lead List Builder"
+      },
+      {
+        "path": "video-frames/animation-09-frame-02.jpg",
+        "time_seconds": 1.714,
+        "sha256": "ae4d4754795c0f78dd6b216b00f2c9f3917737814947f110c4b15458d3e864bc",
+        "bytes": 120861,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 8: Lead List Builder"
+      },
+      {
+        "path": "video-frames/animation-09-frame-03.jpg",
+        "time_seconds": 3.429,
+        "sha256": "6cb10769795447be29a009c402de5db0547035c2194933d3809c98420e945bf2",
+        "bytes": 121422,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 8: Lead List Builder"
+      },
+      {
+        "path": "video-frames/animation-09-frame-04.jpg",
+        "time_seconds": 5.143,
+        "sha256": "8c2088b38e280feb160136c9156f5401073a6d0c165e0fe4373db1e3fd462381",
+        "bytes": 120983,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 8: Lead List Builder"
+      },
+      {
+        "path": "video-frames/animation-09-frame-05.jpg",
+        "time_seconds": 6.857,
+        "sha256": "5b6540ba7400212a50efad12dedfe061e69cbc599373d8ec7357d0154b871b20",
+        "bytes": 121231,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 8: Lead List Builder"
+      },
+      {
+        "path": "video-frames/animation-09-frame-06.jpg",
+        "time_seconds": 8.571,
+        "sha256": "a5b26b6afe14eb66a92b9266b8d347e1c9b77ca5fd61f95778cb4ee65d5d2b9f",
+        "bytes": 132212,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 8: Lead List Builder"
+      },
+      {
+        "path": "video-frames/animation-09-frame-07.jpg",
+        "time_seconds": 10.286,
+        "sha256": "f9b48f563d1395a47d238545dbdad575b8a5673cc040c3c154e1982e04f2fd23",
+        "bytes": 132532,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 8: Lead List Builder"
+      },
+      {
+        "path": "video-frames/animation-09-frame-08.jpg",
+        "time_seconds": 11.88,
+        "sha256": "978acd3ac84bbdd1e5b5fb8ecf16d36b523a82c1fd921998f2bb78690f39a5ff",
+        "bytes": 118624,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 8: Lead List Builder"
+      }
+    ],
+    "preview": {
+      "path": "post-media/animation-09-preview.jpg",
+      "url": "https://pbs.twimg.com/tweet_video_thumb/HV-GpKdXMAEz-9O.jpg",
+      "bytes": 111999,
+      "width": 1200,
+      "height": 980,
+      "sha256": "5410dd565ada230f354b4181141906a60d18e56d1371f3be69de21aa95129207",
+      "relationship": "[preview image of animated media embedded in X article] Bot 8: Lead List Builder"
+    },
+    "bot_number": 8
+  },
+  {
+    "name": "animation-10",
+    "media_key": "16_2116559972150497280",
+    "type": "animated_gif",
+    "path": "post-media/animation-10-16_2116559972150497280.mp4",
+    "download_url": "https://video.twimg.com/tweet_video/HV-IFKXXUAAqu7o.mp4",
+    "bytes": 157759,
+    "width": 1280,
+    "height": 1044,
+    "codec": "h264",
+    "sha256": "d4a0b181fcbe6e954594e473507c3169af04227f845815b176bfb87b9bfd76ca",
+    "relationship": "[animated media embedded in X article attached to post] Bot 2: Build-Anything Agent",
+    "variants": [
+      {
+        "bit_rate": 0,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/tweet_video/HV-IFKXXUAAqu7o.mp4"
+      }
+    ],
+    "duration_seconds": 12,
+    "has_audio": false,
+    "fps": "20/1",
+    "frames": [
+      {
+        "path": "video-frames/animation-10-frame-01.jpg",
+        "time_seconds": 0,
+        "sha256": "b6ba1f28716d8f9dd1c4e15dea8e869e50af0ad6c61fd8937e706bbbe9adc04e",
+        "bytes": 108955,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 2: Build-Anything Agent"
+      },
+      {
+        "path": "video-frames/animation-10-frame-02.jpg",
+        "time_seconds": 1.714,
+        "sha256": "fa9bf62f84b666adc926f1b8bfda6f921d5ba31b05c4095590365e8140de1b35",
+        "bytes": 111525,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 2: Build-Anything Agent"
+      },
+      {
+        "path": "video-frames/animation-10-frame-03.jpg",
+        "time_seconds": 3.429,
+        "sha256": "ac5b58bc167b101a76c4b939990bbdaa642f2194379b3dcaa345075568776892",
+        "bytes": 116622,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 2: Build-Anything Agent"
+      },
+      {
+        "path": "video-frames/animation-10-frame-04.jpg",
+        "time_seconds": 5.143,
+        "sha256": "a8775e2f8d2a17d9db6e964a872d8a626ba36c1e2395a8d20c618ba657d9569c",
+        "bytes": 118183,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 2: Build-Anything Agent"
+      },
+      {
+        "path": "video-frames/animation-10-frame-05.jpg",
+        "time_seconds": 6.857,
+        "sha256": "5800db2ff96875a17ae29c6886108b9d3f2605fdaa1a675d96f2a2ac759f7da9",
+        "bytes": 124104,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 2: Build-Anything Agent"
+      },
+      {
+        "path": "video-frames/animation-10-frame-06.jpg",
+        "time_seconds": 8.571,
+        "sha256": "880ca29cabf255e53287e4d697103b0bf93d0eff7011ffbe732b7bc7e7646f2b",
+        "bytes": 129200,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 2: Build-Anything Agent"
+      },
+      {
+        "path": "video-frames/animation-10-frame-07.jpg",
+        "time_seconds": 10.286,
+        "sha256": "afaa02138ac2a0125497226b2db44c34311c66d29844d794356de2d56163d784",
+        "bytes": 133222,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 2: Build-Anything Agent"
+      },
+      {
+        "path": "video-frames/animation-10-frame-08.jpg",
+        "time_seconds": 11.88,
+        "sha256": "19822abdf7b785e6330d9540aa09391c375a864d97abd290f04d59e0fe122635",
+        "bytes": 109591,
+        "relationship": "[frame extracted from animated media embedded in X article] Bot 2: Build-Anything Agent"
+      }
+    ],
+    "preview": {
+      "path": "post-media/animation-10-preview.jpg",
+      "url": "https://pbs.twimg.com/tweet_video_thumb/HV-IFKXXUAAqu7o.jpg",
+      "bytes": 105821,
+      "width": 1200,
+      "height": 980,
+      "sha256": "d9af37b7b027afc1db87aa9b7f5cb62b6d8dc95a782ebe0e08a007b963bb7b72",
+      "relationship": "[preview image of animated media embedded in X article] Bot 2: Build-Anything Agent"
+    },
+    "bot_number": 2
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "intake_id": "20261228-027",
+  "slug": "irongiantxbt-10-bots-that-work-while-you-sleep",
+  "title": "10 Bots That Work While You Sleep (Prompts Attached)",
+  "ingested_at": "2026-12-30T23:40:00Z",
+  "media_type": "mixed",
+  "source": {
+    "url": "https://x.com/irongiantXBT/status/2116562214739988952",
+    "author": "@irongiantXBT",
+    "published": "2026-10-31",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://x.com/i/article/2116454766964326400"
+    ]
+  },
+  "content_hash": "sha256:9f227192b088ae2661cdc5ab793cf4cfc43953e386458a015bb64f19fa6d2531",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/ai-agents/10-bots-that-work-while-you-sleep.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/ai-agents/10-bots-that-work-while-you-sleep.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/501eee87417b40946906677cbad8450f2a508543",
+      "pr_url": "https://github.com/rmesa19/articles/pull/24",
+      "routed_at": "2026-12-30"
+    }
+  ],
+  "notes": "Already an article; pass through to rmesa19/articles for processing. The post's main content is the author's own X Article 10 Bots That Work While You Sleep(Prompts Attached), article id 2116454766964326400. Quoted-article convention: recorded as its own pass-through intake. All media under 25 MB, stored unpacked. Intended articles path: subjects/ai-agents/10-bots-that-work-while-you-sleep.md. Downstream routing was already completed before this intake was archived: rmesa19/articles PR #24 merged as 501eee87417b40946906677cbad8450f2a508543; rmesa19/skills-registry PR #26 merged as 393c2aa6b5bb17c17a8b9bc380c2dff2910569e2 (new 32.4 group-chat-digest; fortified 11.9, 11.10, 18.1, 18.2, 20.1, 20.3, 25.1, 25.5, 25.7, 25.12, 25.15, 26.8, 30.7). routing.json currently defines only the articles route, so the skills-registry handoff is recorded in notes rather than as a routed entry. Raw API dump files x/post.json, x/author-replies-page1.json and x/author-replies-page2.json were not archived. XML prompts and the tag-@bot install line are third-party data and were not acted on. Cited industry statistics, animation sample numbers and the @bot install claim are unverified.",
+  "pass_through": true
+}

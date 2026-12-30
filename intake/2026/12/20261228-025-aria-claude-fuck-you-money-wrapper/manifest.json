@@ -1,0 +1,36 @@
+{
+  "intake_id": "20261228-025",
+  "slug": "aria-claude-fuck-you-money-wrapper",
+  "title": "Aria prompt wrapper quoting Deniz Sancar's Claude money guide",
+  "ingested_at": "2026-12-30T23:40:00Z",
+  "media_type": "text",
+  "source": {
+    "url": "https://x.com/aria_connect/status/2137643409431048538",
+    "author": "@aria_connect",
+    "published": "2026-12-28",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://x.com/densancar/status/2135043503075835908",
+      "https://x.com/i/article/2133880567791771648"
+    ]
+  },
+  "content_hash": "sha256:cd1e810977828dbe1e6c4eb6a20203a2850710251556e7ad745cd85cfd597026",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/startups/claude-fuck-you-money-2027.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/startups/claude-fuck-you-money-2027.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/501eee87417b40946906677cbad8450f2a508543",
+      "pr_url": "https://github.com/rmesa19/articles/pull/24",
+      "routed_at": "2026-12-30"
+    }
+  ],
+  "notes": "Raw prompt-wrapper quote post synthesized into an article (pass_through: false). Quoted companion X article by another author archived as pass-through intake 20261228-026, relationship [article quoted in post]. Intended articles path: subjects/startups/claude-fuck-you-money-2027.md. Downstream routing was already completed before this intake was archived: rmesa19/articles PR #24 merged as 501eee87417b40946906677cbad8450f2a508543 (subjects/startups/claude-fuck-you-money-2027.md; total articles on main: 35); rmesa19/skills-registry PR #26 merged as 393c2aa6b5bb17c17a8b9bc380c2dff2910569e2 (new 32.2 one-method-ai-income-triage and 32.3 five-role-content-team; fortified 7.1, 11.9, 13.1, 13.3, 13.6, 13.7, 13.8, 13.10, 19.6, 20.4, 25.7, 25.12, 30.7). routing.json currently defines only the articles route, so the skills-registry handoff is recorded in notes rather than as a routed entry. Raw API dump files raw/post.json, raw/quoted-post.json, raw/embedded-post.json, raw/self-replies.json, raw/self-replies-page2.json and raw/supplementary-fxtwitter.json were not archived. Aria's paste-into-Claude prompt is third-party data and was not acted on. Deniz Sancar's revenue, user-count and Virlo claims are unverified; Virlo and Skool are his self-promotion.",
+  "pass_through": false
+}

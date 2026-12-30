@@ -1,0 +1,1524 @@
+[
+  {
+    "file": "post-media/quoted-00-3_2133880859799252992.jpg",
+    "media_key": "3_2133880859799252992",
+    "type": "photo",
+    "relationship": "[article quoted in post] — cover image in https://x.com/densancar/status/2135043503075835908",
+    "source_url": "https://pbs.twimg.com/media/HZ0RVhFW8AAgHx_.jpg?name=orig",
+    "alt_text": null,
+    "api_width": 2500,
+    "api_height": 1000,
+    "variants": null,
+    "head_bytes": 57659,
+    "bytes": 57659,
+    "sha256": "6a400df25075c7b81e285f5c8aa562cae581fa8d29e7277186b0227d9825c428",
+    "width": 2500,
+    "height": 1000
+  },
+  {
+    "file": "post-media/quoted-01-16_2135039269177548800.mp4",
+    "media_key": "16_2135039269177548800",
+    "type": "animated_gif",
+    "relationship": "[article quoted in post] — inline media in https://x.com/densancar/status/2135043503075835908",
+    "source_url": "https://video.twimg.com/tweet_video/HaEu50TWYAA8l2L.mp4",
+    "alt_text": null,
+    "api_width": 1200,
+    "api_height": 842,
+    "variants": [
+      {
+        "bit_rate": 0,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/tweet_video/HaEu50TWYAA8l2L.mp4"
+      }
+    ],
+    "bitrate": 0,
+    "head_bytes": 248610,
+    "bytes": 248610,
+    "sha256": "abe792ffd28fb605baf56ef925f727b4dd8bd9ef89a1fa70215f58d91495d3cd",
+    "width": 1200,
+    "height": 842,
+    "duration_seconds": 8.0,
+    "has_audio": false,
+    "frames": [
+      {
+        "file": "video-frames/quoted-01-16_2135039269177548800-f01-000.44s.jpg",
+        "timestamp_seconds": 0.444,
+        "relationship": "[keyframe of post-media/quoted-01-16_2135039269177548800.mp4]",
+        "sha256": "90e5b56a88a24c8b658087b297926161196b97ec6afdc2d356529b3f1992ccc3",
+        "bytes": 98924
+      },
+      {
+        "file": "video-frames/quoted-01-16_2135039269177548800-f02-001.33s.jpg",
+        "timestamp_seconds": 1.333,
+        "relationship": "[keyframe of post-media/quoted-01-16_2135039269177548800.mp4]",
+        "sha256": "b2d2c2fba30f53a7280015b02c74ba07d2840e188a1c1673e2a9b60f8a674445",
+        "bytes": 95708
+      },
+      {
+        "file": "video-frames/quoted-01-16_2135039269177548800-f03-002.22s.jpg",
+        "timestamp_seconds": 2.222,
+        "relationship": "[keyframe of post-media/quoted-01-16_2135039269177548800.mp4]",
+        "sha256": "c38dc6aec5132a2f6843272a1bd730b643d3223443676762b6ba9dd050f171ae",
+        "bytes": 92499
+      },
+      {
+        "file": "video-frames/quoted-01-16_2135039269177548800-f04-003.11s.jpg",
+        "timestamp_seconds": 3.111,
+        "relationship": "[keyframe of post-media/quoted-01-16_2135039269177548800.mp4]",
+        "sha256": "10a9be629ff615162715e9a6636c4db5668a14f56548622610e451d373cf6563",
+        "bytes": 91660
+      },
+      {
+        "file": "video-frames/quoted-01-16_2135039269177548800-f05-004.00s.jpg",
+        "timestamp_seconds": 4.0,
+        "relationship": "[keyframe of post-media/quoted-01-16_2135039269177548800.mp4]",
+        "sha256": "5ab5dff4cbae22f23042aab411075a629068ddd5de76262f2d84437822ea0021",
+        "bytes": 97052
+      },
+      {
+        "file": "video-frames/quoted-01-16_2135039269177548800-f06-004.89s.jpg",
+        "timestamp_seconds": 4.889,
+        "relationship": "[keyframe of post-media/quoted-01-16_2135039269177548800.mp4]",
+        "sha256": "bb0f41edcc546414b5c93ac48656c5680811aa6c39acc7f173b7da98a460a7f6",
+        "bytes": 98965
+      },
+      {
+        "file": "video-frames/quoted-01-16_2135039269177548800-f07-005.78s.jpg",
+        "timestamp_seconds": 5.778,
+        "relationship": "[keyframe of post-media/quoted-01-16_2135039269177548800.mp4]",
+        "sha256": "a72c9e5369437e0f59d6ab652b76de6f647ece3db8f18ad566da7f42188c5d8e",
+        "bytes": 98949
+      },
+      {
+        "file": "video-frames/quoted-01-16_2135039269177548800-f08-006.67s.jpg",
+        "timestamp_seconds": 6.667,
+        "relationship": "[keyframe of post-media/quoted-01-16_2135039269177548800.mp4]",
+        "sha256": "69940db50379c518df3bb097cf43c34faf0ae97d111ab4d815fac5fe2bf042c8",
+        "bytes": 98979
+      },
+      {
+        "file": "video-frames/quoted-01-16_2135039269177548800-f09-007.56s.jpg",
+        "timestamp_seconds": 7.556,
+        "relationship": "[keyframe of post-media/quoted-01-16_2135039269177548800.mp4]",
+        "sha256": "1bd49e1134d739599faeb0a8554c978767ccac1386fe26124b48fe03906bd281",
+        "bytes": 98973
+      }
+    ]
+  },
+  {
+    "file": "post-media/quoted-02-16_2133883181984075776.mp4",
+    "media_key": "16_2133883181984075776",
+    "type": "animated_gif",
+    "relationship": "[article quoted in post] — inline media in https://x.com/densancar/status/2135043503075835908",
+    "source_url": "https://video.twimg.com/tweet_video/HZ0Tcr5XUAA-QfX.mp4",
+    "alt_text": null,
+    "api_width": 800,
+    "api_height": 450,
+    "variants": [
+      {
+        "bit_rate": 0,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/tweet_video/HZ0Tcr5XUAA-QfX.mp4"
+      }
+    ],
+    "bitrate": 0,
+    "head_bytes": 439653,
+    "bytes": 439653,
+    "sha256": "e4db9bb282fae960375e70a281a8d0152935d64414bbe4582d235dafc097730d",
+    "width": 800,
+    "height": 450,
+    "duration_seconds": 10.0,
+    "has_audio": false,
+    "frames": [
+      {
+        "file": "video-frames/quoted-02-16_2133883181984075776-f01-000.56s.jpg",
+        "timestamp_seconds": 0.556,
+        "relationship": "[keyframe of post-media/quoted-02-16_2133883181984075776.mp4]",
+        "sha256": "253428c37331a8a70bf6891f81ff4adf20e54294fbe3409fda7675de67ec72a7",
+        "bytes": 45789
+      },
+      {
+        "file": "video-frames/quoted-02-16_2133883181984075776-f02-001.67s.jpg",
+        "timestamp_seconds": 1.667,
+        "relationship": "[keyframe of post-media/quoted-02-16_2133883181984075776.mp4]",
+        "sha256": "bbe9e11bbb6c3cf31ac753c1ebf669a30fbaa79da06009022c08ac8caf68d944",
+        "bytes": 47724
+      },
+      {
+        "file": "video-frames/quoted-02-16_2133883181984075776-f03-002.78s.jpg",
+        "timestamp_seconds": 2.778,
+        "relationship": "[keyframe of post-media/quoted-02-16_2133883181984075776.mp4]",
+        "sha256": "74b949b8a6f24e7ac71e28055232b27ecedf2191bf0fed187268bb5e3663dfe7",
+        "bytes": 48848
+      },
+      {
+        "file": "video-frames/quoted-02-16_2133883181984075776-f04-003.89s.jpg",
+        "timestamp_seconds": 3.889,
+        "relationship": "[keyframe of post-media/quoted-02-16_2133883181984075776.mp4]",
+        "sha256": "b73004d8c11cc84309f487a0dac1ecbdd47b2be6b3ebe70fc439781c8941ae82",
+        "bytes": 33115
+      },
+      {
+        "file": "video-frames/quoted-02-16_2133883181984075776-f05-005.00s.jpg",
+        "timestamp_seconds": 5.0,
+        "relationship": "[keyframe of post-media/quoted-02-16_2133883181984075776.mp4]",
+        "sha256": "d5fd3f2e3e6af01fab24b47aac9cfd4699ab55c4fa0e9fae6f7a248574104372",
+        "bytes": 32006
+      },
+      {
+        "file": "video-frames/quoted-02-16_2133883181984075776-f06-006.11s.jpg",
+        "timestamp_seconds": 6.111,
+        "relationship": "[keyframe of post-media/quoted-02-16_2133883181984075776.mp4]",
+        "sha256": "159055afd6d418909538c94aa86949fb3edf94a45a8f4810b45ced3a6d03a894",
+        "bytes": 50656
+      },
+      {
+        "file": "video-frames/quoted-02-16_2133883181984075776-f07-007.22s.jpg",
+        "timestamp_seconds": 7.222,
+        "relationship": "[keyframe of post-media/quoted-02-16_2133883181984075776.mp4]",
+        "sha256": "80830826db07b86d4bcb217eddae8485569f3eee871bb34d8aa35f86a7b24691",
+        "bytes": 52327
+      },
+      {
+        "file": "video-frames/quoted-02-16_2133883181984075776-f08-008.33s.jpg",
+        "timestamp_seconds": 8.333,
+        "relationship": "[keyframe of post-media/quoted-02-16_2133883181984075776.mp4]",
+        "sha256": "590a57f90f0e03f4c3783454610e9a84b9767630b97daddf56b31198146f1a49",
+        "bytes": 12614
+      },
+      {
+        "file": "video-frames/quoted-02-16_2133883181984075776-f09-009.44s.jpg",
+        "timestamp_seconds": 9.444,
+        "relationship": "[keyframe of post-media/quoted-02-16_2133883181984075776.mp4]",
+        "sha256": "0b0bc5034cd6ec204c9c27ccfa7afb2e3d9f48ce06276f5551c2d39accd920fe",
+        "bytes": 23977
+      }
+    ]
+  },
+  {
+    "file": "post-media/quoted-03-16_2133883697292001280.mp4",
+    "media_key": "16_2133883697292001280",
+    "type": "animated_gif",
+    "relationship": "[article quoted in post] — inline media in https://x.com/densancar/status/2135043503075835908",
+    "source_url": "https://video.twimg.com/tweet_video/HZ0T6rkWQAAMiu4.mp4",
+    "alt_text": null,
+    "api_width": 800,
+    "api_height": 450,
+    "variants": [
+      {
+        "bit_rate": 0,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/tweet_video/HZ0T6rkWQAAMiu4.mp4"
+      }
+    ],
+    "bitrate": 0,
+    "head_bytes": 339742,
+    "bytes": 339742,
+    "sha256": "1d0f516f9e86b47913182532954d9ece6f1a313c7411934db462f105324d532b",
+    "width": 800,
+    "height": 450,
+    "duration_seconds": 10.0,
+    "has_audio": false,
+    "frames": [
+      {
+        "file": "video-frames/quoted-03-16_2133883697292001280-f01-000.56s.jpg",
+        "timestamp_seconds": 0.556,
+        "relationship": "[keyframe of post-media/quoted-03-16_2133883697292001280.mp4]",
+        "sha256": "e5fb72899b73772edc45fab3d7d9013f071ef5bbb4ff98c0a42d87704451c010",
+        "bytes": 35127
+      },
+      {
+        "file": "video-frames/quoted-03-16_2133883697292001280-f02-001.67s.jpg",
+        "timestamp_seconds": 1.667,
+        "relationship": "[keyframe of post-media/quoted-03-16_2133883697292001280.mp4]",
+        "sha256": "7804277d46389d2113c148e9e987fa981e11cc8de2e6e47898064396be462905",
+        "bytes": 37464
+      },
+      {
+        "file": "video-frames/quoted-03-16_2133883697292001280-f03-002.78s.jpg",
+        "timestamp_seconds": 2.778,
+        "relationship": "[keyframe of post-media/quoted-03-16_2133883697292001280.mp4]",
+        "sha256": "9550cc64df7ecc528abb4cd52493c8036646e7ba1666fd173745636255126bfd",
+        "bytes": 42792
+      },
+      {
+        "file": "video-frames/quoted-03-16_2133883697292001280-f04-003.89s.jpg",
+        "timestamp_seconds": 3.889,
+        "relationship": "[keyframe of post-media/quoted-03-16_2133883697292001280.mp4]",
+        "sha256": "9954f1e87ec78fce07494faace954e1a0b103475e1345bfb2b97612bda72de98",
+        "bytes": 32424
+      },
+      {
+        "file": "video-frames/quoted-03-16_2133883697292001280-f05-005.00s.jpg",
+        "timestamp_seconds": 5.0,
+        "relationship": "[keyframe of post-media/quoted-03-16_2133883697292001280.mp4]",
+        "sha256": "965c54fd868d14a1828ec76b24228bec85a09ee0b14dccc1cddfa69e8ef22c22",
+        "bytes": 32136
+      },
+      {
+        "file": "video-frames/quoted-03-16_2133883697292001280-f06-006.11s.jpg",
+        "timestamp_seconds": 6.111,
+        "relationship": "[keyframe of post-media/quoted-03-16_2133883697292001280.mp4]",
+        "sha256": "4e2ee6080c28a62b92b9b9728270aed7745d83b12b77f5c3c99aa25f2b4fc7be",
+        "bytes": 36432
+      },
+      {
+        "file": "video-frames/quoted-03-16_2133883697292001280-f07-007.22s.jpg",
+        "timestamp_seconds": 7.222,
+        "relationship": "[keyframe of post-media/quoted-03-16_2133883697292001280.mp4]",
+        "sha256": "071f53d1515f430024bb916012715fe5a4a042a21d00045def47d202fae5f090",
+        "bytes": 31849
+      },
+      {
+        "file": "video-frames/quoted-03-16_2133883697292001280-f08-008.33s.jpg",
+        "timestamp_seconds": 8.333,
+        "relationship": "[keyframe of post-media/quoted-03-16_2133883697292001280.mp4]",
+        "sha256": "4f0f3b7703be4348c384a73af40a828718aa8474b0b7a895c8118acdd55e5923",
+        "bytes": 34716
+      },
+      {
+        "file": "video-frames/quoted-03-16_2133883697292001280-f09-009.44s.jpg",
+        "timestamp_seconds": 9.444,
+        "relationship": "[keyframe of post-media/quoted-03-16_2133883697292001280.mp4]",
+        "sha256": "8c63624689b4d8f045e1d8f7c4c25aca824c3cff05c6d3877420621e4707c42b",
+        "bytes": 34813
+      }
+    ]
+  },
+  {
+    "file": "post-media/quoted-04-16_2133883579851517952.mp4",
+    "media_key": "16_2133883579851517952",
+    "type": "animated_gif",
+    "relationship": "[article quoted in post] — inline media in https://x.com/densancar/status/2135043503075835908",
+    "source_url": "https://video.twimg.com/tweet_video/HZ0Tz2EWsAAZ8sh.mp4",
+    "alt_text": null,
+    "api_width": 800,
+    "api_height": 450,
+    "variants": [
+      {
+        "bit_rate": 0,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/tweet_video/HZ0Tz2EWsAAZ8sh.mp4"
+      }
+    ],
+    "bitrate": 0,
+    "head_bytes": 243164,
+    "bytes": 243164,
+    "sha256": "7322a7b2b105f4d91505adecb0cec8d79296d89c46bfef6b754e4a0d725eebac",
+    "width": 800,
+    "height": 450,
+    "duration_seconds": 12.5,
+    "has_audio": false,
+    "frames": [
+      {
+        "file": "video-frames/quoted-04-16_2133883579851517952-f01-000.69s.jpg",
+        "timestamp_seconds": 0.694,
+        "relationship": "[keyframe of post-media/quoted-04-16_2133883579851517952.mp4]",
+        "sha256": "5328d13986e8bd85fe322e004cc7e5b82bc26b4fd172889eeefd53923fa77a65",
+        "bytes": 33201
+      },
+      {
+        "file": "video-frames/quoted-04-16_2133883579851517952-f02-002.08s.jpg",
+        "timestamp_seconds": 2.083,
+        "relationship": "[keyframe of post-media/quoted-04-16_2133883579851517952.mp4]",
+        "sha256": "8684e0289962318ad6742df667dc94f3ca433a67d5ad1733190e180d23c889c0",
+        "bytes": 11805
+      },
+      {
+        "file": "video-frames/quoted-04-16_2133883579851517952-f03-003.47s.jpg",
+        "timestamp_seconds": 3.472,
+        "relationship": "[keyframe of post-media/quoted-04-16_2133883579851517952.mp4]",
+        "sha256": "bd77ac428c0db7823ee496efbd0a15df641d6fb4356f9c1851d7ef0e70bd5685",
+        "bytes": 22969
+      },
+      {
+        "file": "video-frames/quoted-04-16_2133883579851517952-f04-004.86s.jpg",
+        "timestamp_seconds": 4.861,
+        "relationship": "[keyframe of post-media/quoted-04-16_2133883579851517952.mp4]",
+        "sha256": "8bf7986b2e5e8d9be5703a05480743c53ed1a557a740baba2394479f3342cd76",
+        "bytes": 23057
+      },
+      {
+        "file": "video-frames/quoted-04-16_2133883579851517952-f05-006.25s.jpg",
+        "timestamp_seconds": 6.25,
+        "relationship": "[keyframe of post-media/quoted-04-16_2133883579851517952.mp4]",
+        "sha256": "20f8ac36c4b64d29565aa503ac312e3fe7b864ea9652c314fdd2e16eefce63dc",
+        "bytes": 23348
+      },
+      {
+        "file": "video-frames/quoted-04-16_2133883579851517952-f06-007.64s.jpg",
+        "timestamp_seconds": 7.639,
+        "relationship": "[keyframe of post-media/quoted-04-16_2133883579851517952.mp4]",
+        "sha256": "e255c6c8cfba9ca7017614589ebad9d9ba8e7847136130adaa4c7f8b722c38a4",
+        "bytes": 34157
+      },
+      {
+        "file": "video-frames/quoted-04-16_2133883579851517952-f07-009.03s.jpg",
+        "timestamp_seconds": 9.028,
+        "relationship": "[keyframe of post-media/quoted-04-16_2133883579851517952.mp4]",
+        "sha256": "b79aaba7c58889595dc7114fbde6fe6fd742b03b3112d6cf8a2e8f4076a2f91e",
+        "bytes": 34303
+      },
+      {
+        "file": "video-frames/quoted-04-16_2133883579851517952-f08-010.42s.jpg",
+        "timestamp_seconds": 10.417,
+        "relationship": "[keyframe of post-media/quoted-04-16_2133883579851517952.mp4]",
+        "sha256": "9b024008e08c1d8d060166457d47aec73410407b42e6f6bd3e905bd9305f6b92",
+        "bytes": 44006
+      },
+      {
+        "file": "video-frames/quoted-04-16_2133883579851517952-f09-011.81s.jpg",
+        "timestamp_seconds": 11.806,
+        "relationship": "[keyframe of post-media/quoted-04-16_2133883579851517952.mp4]",
+        "sha256": "70d2e658c16aa6563fc8e7656845bb459ee57df930af55783a67aba10f1c8b35",
+        "bytes": 34622
+      }
+    ]
+  },
+  {
+    "file": "post-media/quoted-05-16_2133884357299335168.mp4",
+    "media_key": "16_2133884357299335168",
+    "type": "animated_gif",
+    "relationship": "[article quoted in post] — inline media in https://x.com/densancar/status/2135043503075835908",
+    "source_url": "https://video.twimg.com/tweet_video/HZ0UhGSW8AA7JPY.mp4",
+    "alt_text": null,
+    "api_width": 800,
+    "api_height": 450,
+    "variants": [
+      {
+        "bit_rate": 0,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/tweet_video/HZ0UhGSW8AA7JPY.mp4"
+      }
+    ],
+    "bitrate": 0,
+    "head_bytes": 205701,
+    "bytes": 205701,
+    "sha256": "47642903851dad0e92d50490fb34c0dff11f1d864497392706f6af4eee86c4d5",
+    "width": 800,
+    "height": 450,
+    "duration_seconds": 9.0,
+    "has_audio": false,
+    "frames": [
+      {
+        "file": "video-frames/quoted-05-16_2133884357299335168-f01-000.50s.jpg",
+        "timestamp_seconds": 0.5,
+        "relationship": "[keyframe of post-media/quoted-05-16_2133884357299335168.mp4]",
+        "sha256": "fd78ec51326a879bcff195d0de5c9a8943f73ed725765c4ac706868e58a507fa",
+        "bytes": 34037
+      },
+      {
+        "file": "video-frames/quoted-05-16_2133884357299335168-f02-001.50s.jpg",
+        "timestamp_seconds": 1.5,
+        "relationship": "[keyframe of post-media/quoted-05-16_2133884357299335168.mp4]",
+        "sha256": "bc7c5efa6d9b53cdee1a28fd0dbd4a6985f38a88bff590eeebbe8d4fe95de223",
+        "bytes": 33873
+      },
+      {
+        "file": "video-frames/quoted-05-16_2133884357299335168-f03-002.50s.jpg",
+        "timestamp_seconds": 2.5,
+        "relationship": "[keyframe of post-media/quoted-05-16_2133884357299335168.mp4]",
+        "sha256": "4d1891f94770d6ff11b609a3837cfa78faa37aa9af1df7312daf93e2cba731ff",
+        "bytes": 33957
+      },
+      {
+        "file": "video-frames/quoted-05-16_2133884357299335168-f04-003.50s.jpg",
+        "timestamp_seconds": 3.5,
+        "relationship": "[keyframe of post-media/quoted-05-16_2133884357299335168.mp4]",
+        "sha256": "4802586a1f7e9088faea9dadbd0ea4cfbed7d4c303fd75651e87cb92619cb841",
+        "bytes": 25443
+      },
+      {
+        "file": "video-frames/quoted-05-16_2133884357299335168-f05-004.50s.jpg",
+        "timestamp_seconds": 4.5,
+        "relationship": "[keyframe of post-media/quoted-05-16_2133884357299335168.mp4]",
+        "sha256": "12381918370bfcbf357e952671e7ad3d290bf3367046d1ec448e20926b6e58d0",
+        "bytes": 25558
+      },
+      {
+        "file": "video-frames/quoted-05-16_2133884357299335168-f06-005.50s.jpg",
+        "timestamp_seconds": 5.5,
+        "relationship": "[keyframe of post-media/quoted-05-16_2133884357299335168.mp4]",
+        "sha256": "8956c98f88ca6e8250d698de23b405dbed4489595bc748d7b59c29ad47c0ed1b",
+        "bytes": 37682
+      },
+      {
+        "file": "video-frames/quoted-05-16_2133884357299335168-f07-006.50s.jpg",
+        "timestamp_seconds": 6.5,
+        "relationship": "[keyframe of post-media/quoted-05-16_2133884357299335168.mp4]",
+        "sha256": "f949aab11a22acf32f1b29c334f17231fab3314977a4d903b299054ff1fa5b02",
+        "bytes": 38138
+      },
+      {
+        "file": "video-frames/quoted-05-16_2133884357299335168-f08-007.50s.jpg",
+        "timestamp_seconds": 7.5,
+        "relationship": "[keyframe of post-media/quoted-05-16_2133884357299335168.mp4]",
+        "sha256": "a0686af225515474496bab2ef100b66ceda0067ae59518ea5a55f24abd92a453",
+        "bytes": 34075
+      },
+      {
+        "file": "video-frames/quoted-05-16_2133884357299335168-f09-008.50s.jpg",
+        "timestamp_seconds": 8.5,
+        "relationship": "[keyframe of post-media/quoted-05-16_2133884357299335168.mp4]",
+        "sha256": "c500f6ad0e47a341c8c3a38c0feb30f4459532851794b0b6d8c419cd39303bac",
+        "bytes": 34413
+      }
+    ]
+  },
+  {
+    "file": "post-media/quoted-06-13_2133884184208818176.mp4",
+    "media_key": "13_2133884184208818176",
+    "type": "video",
+    "relationship": "[article quoted in post] — inline media in https://x.com/densancar/status/2135043503075835908",
+    "source_url": "https://video.twimg.com/amplify_video/2133884184208818176/vid/avc1/1280x720/K__4aU6L14OPQMS6.mp4",
+    "alt_text": null,
+    "api_width": 1280,
+    "api_height": 720,
+    "variants": [
+      {
+        "bit_rate": 256000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2133884184208818176/vid/avc1/480x270/imo9fuu7-cGspRdY.mp4"
+      },
+      {
+        "bit_rate": 832000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2133884184208818176/vid/avc1/640x360/oICULFIIh73AUCmk.mp4"
+      },
+      {
+        "bit_rate": 2176000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2133884184208818176/vid/avc1/1280x720/K__4aU6L14OPQMS6.mp4"
+      },
+      {
+        "content_type": "application/x-mpegURL",
+        "url": "https://video.twimg.com/amplify_video/2133884184208818176/pl/UFzxbTTpwur9Ot2t.m3u8"
+      }
+    ],
+    "bitrate": 2176000,
+    "head_bytes": 545711,
+    "bytes": 545711,
+    "sha256": "d22b43665ea81983e6e88e93f1d6bd21512843491d0ad5ca910fb5b414ee02d2",
+    "width": 1280,
+    "height": 720,
+    "duration_seconds": 7.0,
+    "has_audio": false,
+    "frames": [
+      {
+        "file": "video-frames/quoted-06-13_2133884184208818176-f01-000.39s.jpg",
+        "timestamp_seconds": 0.389,
+        "relationship": "[keyframe of post-media/quoted-06-13_2133884184208818176.mp4]",
+        "sha256": "073cd0ea3964a80968ec728560c365722cd04d4efa668183b3853cd15f4ff958",
+        "bytes": 50449
+      },
+      {
+        "file": "video-frames/quoted-06-13_2133884184208818176-f02-001.17s.jpg",
+        "timestamp_seconds": 1.167,
+        "relationship": "[keyframe of post-media/quoted-06-13_2133884184208818176.mp4]",
+        "sha256": "ae716f57f275cbbeeaad15a15fa3cf3ef8de067dcdc41083fe3f9d011c29c464",
+        "bytes": 55411
+      },
+      {
+        "file": "video-frames/quoted-06-13_2133884184208818176-f03-001.94s.jpg",
+        "timestamp_seconds": 1.944,
+        "relationship": "[keyframe of post-media/quoted-06-13_2133884184208818176.mp4]",
+        "sha256": "1a6d045d22f89d40d041744e54cdc5b39138af270be0c1a4fb1adf26c8596d86",
+        "bytes": 57382
+      },
+      {
+        "file": "video-frames/quoted-06-13_2133884184208818176-f04-002.72s.jpg",
+        "timestamp_seconds": 2.722,
+        "relationship": "[keyframe of post-media/quoted-06-13_2133884184208818176.mp4]",
+        "sha256": "239bbf14440457c6b651552d7ec42df2a17fe0c98d2af73b4bbff8c072733de2",
+        "bytes": 58984
+      },
+      {
+        "file": "video-frames/quoted-06-13_2133884184208818176-f05-003.50s.jpg",
+        "timestamp_seconds": 3.5,
+        "relationship": "[keyframe of post-media/quoted-06-13_2133884184208818176.mp4]",
+        "sha256": "19830d23a5e4b1844a3646c19b5394abe7e0f8a9d85c7ac4e5f4773d7dc34df4",
+        "bytes": 59091
+      },
+      {
+        "file": "video-frames/quoted-06-13_2133884184208818176-f06-004.28s.jpg",
+        "timestamp_seconds": 4.278,
+        "relationship": "[keyframe of post-media/quoted-06-13_2133884184208818176.mp4]",
+        "sha256": "113fd67c01f9f73faedcc729b69d861f38f3eafe938b9c3418e9844dbfe8f6aa",
+        "bytes": 67224
+      },
+      {
+        "file": "video-frames/quoted-06-13_2133884184208818176-f07-005.06s.jpg",
+        "timestamp_seconds": 5.056,
+        "relationship": "[keyframe of post-media/quoted-06-13_2133884184208818176.mp4]",
+        "sha256": "6a048e3788fb3bbb2b6cefa7f88fbbf7ab0f170e08e76be989ed798ae0b9a0fe",
+        "bytes": 67647
+      },
+      {
+        "file": "video-frames/quoted-06-13_2133884184208818176-f08-005.83s.jpg",
+        "timestamp_seconds": 5.833,
+        "relationship": "[keyframe of post-media/quoted-06-13_2133884184208818176.mp4]",
+        "sha256": "79de75bd170691be33a77bd3df32fe32370a4d8de17640e0dc78049bf99f8997",
+        "bytes": 67399
+      },
+      {
+        "file": "video-frames/quoted-06-13_2133884184208818176-f09-006.61s.jpg",
+        "timestamp_seconds": 6.611,
+        "relationship": "[keyframe of post-media/quoted-06-13_2133884184208818176.mp4]",
+        "sha256": "131319a2ca9239611289b5f06b0dab110c606628d7c104215806f86f0911e6e1",
+        "bytes": 66875
+      }
+    ]
+  },
+  {
+    "file": "post-media/quoted-07-13_2133884113597722624.mp4",
+    "media_key": "13_2133884113597722624",
+    "type": "video",
+    "relationship": "[article quoted in post] — inline media in https://x.com/densancar/status/2135043503075835908",
+    "source_url": "https://video.twimg.com/amplify_video/2133884113597722624/vid/avc1/1280x720/GtvEarALP0HiD5CD.mp4",
+    "alt_text": null,
+    "api_width": 1280,
+    "api_height": 720,
+    "variants": [
+      {
+        "bit_rate": 256000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2133884113597722624/vid/avc1/480x270/684HTBy4mphF6buc.mp4"
+      },
+      {
+        "bit_rate": 832000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2133884113597722624/vid/avc1/640x360/JJeuG2IN_WQeJ9dN.mp4"
+      },
+      {
+        "bit_rate": 2176000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2133884113597722624/vid/avc1/1280x720/GtvEarALP0HiD5CD.mp4"
+      },
+      {
+        "content_type": "application/x-mpegURL",
+        "url": "https://video.twimg.com/amplify_video/2133884113597722624/pl/RuzDFRi70Jag8HzB.m3u8"
+      }
+    ],
+    "bitrate": 2176000,
+    "head_bytes": 420520,
+    "bytes": 420520,
+    "sha256": "5417f1c00c349d5d0407999693dd34e87eea5a99838c921be55ce24d16e952db",
+    "width": 1280,
+    "height": 720,
+    "duration_seconds": 6.0,
+    "has_audio": false,
+    "frames": [
+      {
+        "file": "video-frames/quoted-07-13_2133884113597722624-f01-000.33s.jpg",
+        "timestamp_seconds": 0.333,
+        "relationship": "[keyframe of post-media/quoted-07-13_2133884113597722624.mp4]",
+        "sha256": "e46742e56d1da02e5e62d97b15dc1a016bfc03e45917ef0d1fe8bc9f7f7ad3dd",
+        "bytes": 66454
+      },
+      {
+        "file": "video-frames/quoted-07-13_2133884113597722624-f02-001.00s.jpg",
+        "timestamp_seconds": 1.0,
+        "relationship": "[keyframe of post-media/quoted-07-13_2133884113597722624.mp4]",
+        "sha256": "1794422bde4ddcd46ee47e4e7c79cea3628639decb153000410d34451b624f63",
+        "bytes": 65009
+      },
+      {
+        "file": "video-frames/quoted-07-13_2133884113597722624-f03-001.67s.jpg",
+        "timestamp_seconds": 1.667,
+        "relationship": "[keyframe of post-media/quoted-07-13_2133884113597722624.mp4]",
+        "sha256": "65146fdcab980a0468b4ee00dbed8468251169f7dfa3da2b9d1f65813fc5b4b2",
+        "bytes": 62805
+      },
+      {
+        "file": "video-frames/quoted-07-13_2133884113597722624-f04-002.33s.jpg",
+        "timestamp_seconds": 2.333,
+        "relationship": "[keyframe of post-media/quoted-07-13_2133884113597722624.mp4]",
+        "sha256": "e361d8bacd71611debec620d4ccae411af37e7e72b9b223bd1677359b3bd15fe",
+        "bytes": 64547
+      },
+      {
+        "file": "video-frames/quoted-07-13_2133884113597722624-f05-003.00s.jpg",
+        "timestamp_seconds": 3.0,
+        "relationship": "[keyframe of post-media/quoted-07-13_2133884113597722624.mp4]",
+        "sha256": "a230132f0275d50c33cf17150731ad918d84e5b59fba21d002e40a583ca68eff",
+        "bytes": 67413
+      },
+      {
+        "file": "video-frames/quoted-07-13_2133884113597722624-f06-003.67s.jpg",
+        "timestamp_seconds": 3.667,
+        "relationship": "[keyframe of post-media/quoted-07-13_2133884113597722624.mp4]",
+        "sha256": "1f9845be65a226de1b67de977da8933a044dbafa93e5aa53110c2dd6375226f6",
+        "bytes": 65613
+      },
+      {
+        "file": "video-frames/quoted-07-13_2133884113597722624-f07-004.33s.jpg",
+        "timestamp_seconds": 4.333,
+        "relationship": "[keyframe of post-media/quoted-07-13_2133884113597722624.mp4]",
+        "sha256": "ae945dd5b06370290eb780dfcca930788a7cf3c98655116b8e31d703de1414bd",
+        "bytes": 65458
+      },
+      {
+        "file": "video-frames/quoted-07-13_2133884113597722624-f08-005.00s.jpg",
+        "timestamp_seconds": 5.0,
+        "relationship": "[keyframe of post-media/quoted-07-13_2133884113597722624.mp4]",
+        "sha256": "9901e059f4177c0e457b0e3025613134a99cb7940e10e57c9c82561aaa090f1e",
+        "bytes": 64930
+      },
+      {
+        "file": "video-frames/quoted-07-13_2133884113597722624-f09-005.67s.jpg",
+        "timestamp_seconds": 5.667,
+        "relationship": "[keyframe of post-media/quoted-07-13_2133884113597722624.mp4]",
+        "sha256": "f4001768d1078d9a6afac6ab3d5af801a592948f4d26806b89207854a7fc03bb",
+        "bytes": 62571
+      }
+    ]
+  },
+  {
+    "file": "post-media/quoted-08-16_2133883924463947776.mp4",
+    "media_key": "16_2133883924463947776",
+    "type": "animated_gif",
+    "relationship": "[article quoted in post] — inline media in https://x.com/densancar/status/2135043503075835908",
+    "source_url": "https://video.twimg.com/tweet_video/HZ0UH52XEAA5KSo.mp4",
+    "alt_text": null,
+    "api_width": 800,
+    "api_height": 450,
+    "variants": [
+      {
+        "bit_rate": 0,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/tweet_video/HZ0UH52XEAA5KSo.mp4"
+      }
+    ],
+    "bitrate": 0,
+    "head_bytes": 125973,
+    "bytes": 125973,
+    "sha256": "4d2820beb79547391495b50db234bfa675eccabd5d4657a79f2962d991148c3e",
+    "width": 800,
+    "height": 450,
+    "duration_seconds": 8.66,
+    "has_audio": false,
+    "frames": [
+      {
+        "file": "video-frames/quoted-08-16_2133883924463947776-f01-000.48s.jpg",
+        "timestamp_seconds": 0.481,
+        "relationship": "[keyframe of post-media/quoted-08-16_2133883924463947776.mp4]",
+        "sha256": "18517c7656160ff375ad0a3a1abceee82e6269eb1b8bae0c996123d9aa36605a",
+        "bytes": 20289
+      },
+      {
+        "file": "video-frames/quoted-08-16_2133883924463947776-f02-001.44s.jpg",
+        "timestamp_seconds": 1.443,
+        "relationship": "[keyframe of post-media/quoted-08-16_2133883924463947776.mp4]",
+        "sha256": "94b5ec4cfaefee5a1dacf4bd7ee01f6ff5bd02546c23403a11649df813b45d02",
+        "bytes": 20367
+      },
+      {
+        "file": "video-frames/quoted-08-16_2133883924463947776-f03-002.41s.jpg",
+        "timestamp_seconds": 2.406,
+        "relationship": "[keyframe of post-media/quoted-08-16_2133883924463947776.mp4]",
+        "sha256": "9a3d57887cebda0c66fd6365ec091a5e6584e568ca674303e7eae57f8de696f3",
+        "bytes": 20314
+      },
+      {
+        "file": "video-frames/quoted-08-16_2133883924463947776-f04-003.37s.jpg",
+        "timestamp_seconds": 3.368,
+        "relationship": "[keyframe of post-media/quoted-08-16_2133883924463947776.mp4]",
+        "sha256": "8e97aa08ba4851b5f782ecf158071369c60a5ad031b25661ff2ba1e197f9a467",
+        "bytes": 25464
+      },
+      {
+        "file": "video-frames/quoted-08-16_2133883924463947776-f05-004.33s.jpg",
+        "timestamp_seconds": 4.33,
+        "relationship": "[keyframe of post-media/quoted-08-16_2133883924463947776.mp4]",
+        "sha256": "f4e68db00a768458c2daaa74e2df0bf5de39f08ca4baa8cca11ad6bbb5371bfa",
+        "bytes": 26088
+      },
+      {
+        "file": "video-frames/quoted-08-16_2133883924463947776-f06-005.29s.jpg",
+        "timestamp_seconds": 5.292,
+        "relationship": "[keyframe of post-media/quoted-08-16_2133883924463947776.mp4]",
+        "sha256": "4e64984d1b1318d70b1cfd73359e651f4b6d7af876e177d67cb5fd76afc2204c",
+        "bytes": 13979
+      },
+      {
+        "file": "video-frames/quoted-08-16_2133883924463947776-f07-006.25s.jpg",
+        "timestamp_seconds": 6.254,
+        "relationship": "[keyframe of post-media/quoted-08-16_2133883924463947776.mp4]",
+        "sha256": "2b739b8451c35cf7d7cf83179f66bada244f1553e3246631a2d5ddfca57a69df",
+        "bytes": 20628
+      },
+      {
+        "file": "video-frames/quoted-08-16_2133883924463947776-f08-007.22s.jpg",
+        "timestamp_seconds": 7.217,
+        "relationship": "[keyframe of post-media/quoted-08-16_2133883924463947776.mp4]",
+        "sha256": "c4991d6c8ace8cc198082be1e042876b4595027dbdfefd9f7f0a1db3ef3365d5",
+        "bytes": 26429
+      },
+      {
+        "file": "video-frames/quoted-08-16_2133883924463947776-f09-008.18s.jpg",
+        "timestamp_seconds": 8.179,
+        "relationship": "[keyframe of post-media/quoted-08-16_2133883924463947776.mp4]",
+        "sha256": "dc25a8ed95069c6bddf7fcaf5eb4af1407373bf25b12bfbe95bba6cdc773f283",
+        "bytes": 29686
+      }
+    ]
+  },
+  {
+    "file": "post-media/quoted-09-16_2133883815173017600.mp4",
+    "media_key": "16_2133883815173017600",
+    "type": "animated_gif",
+    "relationship": "[article quoted in post] — inline media in https://x.com/densancar/status/2135043503075835908",
+    "source_url": "https://video.twimg.com/tweet_video/HZ0UBitX0AAOi4x.mp4",
+    "alt_text": null,
+    "api_width": 800,
+    "api_height": 450,
+    "variants": [
+      {
+        "bit_rate": 0,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/tweet_video/HZ0UBitX0AAOi4x.mp4"
+      }
+    ],
+    "bitrate": 0,
+    "head_bytes": 104104,
+    "bytes": 104104,
+    "sha256": "f81727ae9aa74a4743d167122ca07960165ad2564f56701788a96b72eebd6f4b",
+    "width": 800,
+    "height": 450,
+    "duration_seconds": 8.33,
+    "has_audio": false,
+    "frames": [
+      {
+        "file": "video-frames/quoted-09-16_2133883815173017600-f01-000.46s.jpg",
+        "timestamp_seconds": 0.463,
+        "relationship": "[keyframe of post-media/quoted-09-16_2133883815173017600.mp4]",
+        "sha256": "5008a5780a5ce854858c7b7178b7bb951ba62261424f6bbcc370b2b1099a7e56",
+        "bytes": 42192
+      },
+      {
+        "file": "video-frames/quoted-09-16_2133883815173017600-f02-001.39s.jpg",
+        "timestamp_seconds": 1.388,
+        "relationship": "[keyframe of post-media/quoted-09-16_2133883815173017600.mp4]",
+        "sha256": "a287c15cecf86aec5dd6800eb3c8f59c29d6f1689237d94041c006b2f48d8869",
+        "bytes": 42117
+      },
+      {
+        "file": "video-frames/quoted-09-16_2133883815173017600-f03-002.31s.jpg",
+        "timestamp_seconds": 2.314,
+        "relationship": "[keyframe of post-media/quoted-09-16_2133883815173017600.mp4]",
+        "sha256": "7ece4003cef903ec4efaf406fcacce589840ab83504376c0d1483f9a6860c78d",
+        "bytes": 42071
+      },
+      {
+        "file": "video-frames/quoted-09-16_2133883815173017600-f04-003.24s.jpg",
+        "timestamp_seconds": 3.239,
+        "relationship": "[keyframe of post-media/quoted-09-16_2133883815173017600.mp4]",
+        "sha256": "936eab6e4b3e3260522bc32c6af17275bfafed8f628abd91dae2a594c75901d3",
+        "bytes": 41971
+      },
+      {
+        "file": "video-frames/quoted-09-16_2133883815173017600-f05-004.17s.jpg",
+        "timestamp_seconds": 4.165,
+        "relationship": "[keyframe of post-media/quoted-09-16_2133883815173017600.mp4]",
+        "sha256": "59de716b05e53cfb26534ef23402e05d38276d2942e59ff8f852618b1e6955c2",
+        "bytes": 42301
+      },
+      {
+        "file": "video-frames/quoted-09-16_2133883815173017600-f06-005.09s.jpg",
+        "timestamp_seconds": 5.091,
+        "relationship": "[keyframe of post-media/quoted-09-16_2133883815173017600.mp4]",
+        "sha256": "f7fc765ad357953496ceeb3a0e334dd59ce3659935329e24958fe1855881afbb",
+        "bytes": 42394
+      },
+      {
+        "file": "video-frames/quoted-09-16_2133883815173017600-f07-006.02s.jpg",
+        "timestamp_seconds": 6.016,
+        "relationship": "[keyframe of post-media/quoted-09-16_2133883815173017600.mp4]",
+        "sha256": "8d08534de05e635276a91c33d873617b33bc176c9b4abafb93e32a617e06910e",
+        "bytes": 42252
+      },
+      {
+        "file": "video-frames/quoted-09-16_2133883815173017600-f08-006.94s.jpg",
+        "timestamp_seconds": 6.942,
+        "relationship": "[keyframe of post-media/quoted-09-16_2133883815173017600.mp4]",
+        "sha256": "0d423254791fd1c04d3c9509a8a516342a1b8a60945afd6d7079693ca7c1d810",
+        "bytes": 42368
+      },
+      {
+        "file": "video-frames/quoted-09-16_2133883815173017600-f09-007.87s.jpg",
+        "timestamp_seconds": 7.867,
+        "relationship": "[keyframe of post-media/quoted-09-16_2133883815173017600.mp4]",
+        "sha256": "32c21a3d00e729582d0963b926af91c6da3c40e01d65689c80ea718fd15f5e98",
+        "bytes": 42226
+      }
+    ]
+  },
+  {
+    "file": "post-media/quoted-10-16_2133883295146319872.mp4",
+    "media_key": "16_2133883295146319872",
+    "type": "animated_gif",
+    "relationship": "[article quoted in post] — inline media in https://x.com/densancar/status/2135043503075835908",
+    "source_url": "https://video.twimg.com/tweet_video/HZ0TjRdWIAAewUZ.mp4",
+    "alt_text": null,
+    "api_width": 800,
+    "api_height": 450,
+    "variants": [
+      {
+        "bit_rate": 0,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/tweet_video/HZ0TjRdWIAAewUZ.mp4"
+      }
+    ],
+    "bitrate": 0,
+    "head_bytes": 141223,
+    "bytes": 141223,
+    "sha256": "dc7a74e73085c73366134696063c79ab206b8e8b95df7c66b46182d9336e2377",
+    "width": 800,
+    "height": 450,
+    "duration_seconds": 12.0,
+    "has_audio": false,
+    "frames": [
+      {
+        "file": "video-frames/quoted-10-16_2133883295146319872-f01-000.67s.jpg",
+        "timestamp_seconds": 0.667,
+        "relationship": "[keyframe of post-media/quoted-10-16_2133883295146319872.mp4]",
+        "sha256": "8a87564ed6c0f2afac3484ae72809e9a3c56a989d31c2c8f3a0af4fab43851e7",
+        "bytes": 45721
+      },
+      {
+        "file": "video-frames/quoted-10-16_2133883295146319872-f02-002.00s.jpg",
+        "timestamp_seconds": 2.0,
+        "relationship": "[keyframe of post-media/quoted-10-16_2133883295146319872.mp4]",
+        "sha256": "cde4d5b3480d8b9c235baed9b530ddf2b8c410cb80027a153f46d25036761e5b",
+        "bytes": 46026
+      },
+      {
+        "file": "video-frames/quoted-10-16_2133883295146319872-f03-003.33s.jpg",
+        "timestamp_seconds": 3.333,
+        "relationship": "[keyframe of post-media/quoted-10-16_2133883295146319872.mp4]",
+        "sha256": "26097951d5acbb87762b6bebf640015b386778a58a39b400566187276ec9c15a",
+        "bytes": 46359
+      },
+      {
+        "file": "video-frames/quoted-10-16_2133883295146319872-f04-004.67s.jpg",
+        "timestamp_seconds": 4.667,
+        "relationship": "[keyframe of post-media/quoted-10-16_2133883295146319872.mp4]",
+        "sha256": "0fd11dbdcaf11c2b1002a0b204372a1b925b4bb7cb9e7d9b573fe13f87a788b7",
+        "bytes": 46594
+      },
+      {
+        "file": "video-frames/quoted-10-16_2133883295146319872-f05-006.00s.jpg",
+        "timestamp_seconds": 6.0,
+        "relationship": "[keyframe of post-media/quoted-10-16_2133883295146319872.mp4]",
+        "sha256": "b830cbe6fa67c46eecbe4c1a3c5f715939c9f3dcb5d1769190c4c488ce10a848",
+        "bytes": 33555
+      },
+      {
+        "file": "video-frames/quoted-10-16_2133883295146319872-f06-007.33s.jpg",
+        "timestamp_seconds": 7.333,
+        "relationship": "[keyframe of post-media/quoted-10-16_2133883295146319872.mp4]",
+        "sha256": "2411e1824158fe8d4e608b9d39750cb62fd402c6d948f3f14df5a0ba0fd508a2",
+        "bytes": 34312
+      },
+      {
+        "file": "video-frames/quoted-10-16_2133883295146319872-f07-008.67s.jpg",
+        "timestamp_seconds": 8.667,
+        "relationship": "[keyframe of post-media/quoted-10-16_2133883295146319872.mp4]",
+        "sha256": "52bdfc46d4a560add1f47a7d4559e5d911ee4ee6c310cc22784eb98b83f4c2bb",
+        "bytes": 33907
+      },
+      {
+        "file": "video-frames/quoted-10-16_2133883295146319872-f08-010.00s.jpg",
+        "timestamp_seconds": 10.0,
+        "relationship": "[keyframe of post-media/quoted-10-16_2133883295146319872.mp4]",
+        "sha256": "ba789e3b9e336f50fba36e2dd58ae245ec75a54399e4ab94ec4fa0fb87059623",
+        "bytes": 34009
+      },
+      {
+        "file": "video-frames/quoted-10-16_2133883295146319872-f09-011.33s.jpg",
+        "timestamp_seconds": 11.333,
+        "relationship": "[keyframe of post-media/quoted-10-16_2133883295146319872.mp4]",
+        "sha256": "a55c68e5eebeb361c52e03cd3869a6cd25acb2311d9bb777a8f9c9d77cae99a2",
+        "bytes": 34034
+      }
+    ]
+  },
+  {
+    "file": "post-media/quoted-11-3_2135040754464559104.jpg",
+    "media_key": "3_2135040754464559104",
+    "type": "photo",
+    "relationship": "[article quoted in post] — inline media in https://x.com/densancar/status/2135043503075835908",
+    "source_url": "https://pbs.twimg.com/media/HaEwQRbXkAA0aet.jpg?name=orig",
+    "alt_text": null,
+    "api_width": 1622,
+    "api_height": 1046,
+    "variants": null,
+    "head_bytes": 143969,
+    "bytes": 143969,
+    "sha256": "3d31ff41c6ea1d4f93bf6b165ccf49295d8ef4a4ed389ec5ec028f355a48e383",
+    "width": 1622,
+    "height": 1046
+  },
+  {
+    "file": "post-media/quoted-12-3_2133883371004493825.jpg",
+    "media_key": "3_2133883371004493825",
+    "type": "photo",
+    "relationship": "[article quoted in post] — inline media in https://x.com/densancar/status/2135043503075835908",
+    "source_url": "https://pbs.twimg.com/media/HZ0TnsDWAAEkQb2.jpg?name=orig",
+    "alt_text": null,
+    "api_width": 1060,
+    "api_height": 655,
+    "variants": null,
+    "head_bytes": 37153,
+    "bytes": 37153,
+    "sha256": "e61824037d48e94182afc4f2200b96717018cd030eadc9047c6db0801fc93789",
+    "width": 1060,
+    "height": 655
+  },
+  {
+    "file": "post-media/quoted-13-3_2135034329449283584.jpg",
+    "media_key": "3_2135034329449283584",
+    "type": "photo",
+    "relationship": "[article quoted in post] — inline media in https://x.com/densancar/status/2135043503075835908",
+    "source_url": "https://pbs.twimg.com/media/HaEqaSYWwAAIr7i.jpg?name=orig",
+    "alt_text": null,
+    "api_width": 1622,
+    "api_height": 1046,
+    "variants": null,
+    "head_bytes": 143969,
+    "bytes": 143969,
+    "sha256": "3d31ff41c6ea1d4f93bf6b165ccf49295d8ef4a4ed389ec5ec028f355a48e383",
+    "width": 1622,
+    "height": 1046
+  },
+  {
+    "file": "post-media/quoted-14-16_2133883467104448512.mp4",
+    "media_key": "16_2133883467104448512",
+    "type": "animated_gif",
+    "relationship": "[article quoted in post] — inline media in https://x.com/densancar/status/2135043503075835908",
+    "source_url": "https://video.twimg.com/tweet_video/HZ0TtSDW8AAwt0C.mp4",
+    "alt_text": null,
+    "api_width": 800,
+    "api_height": 450,
+    "variants": [
+      {
+        "bit_rate": 0,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/tweet_video/HZ0TtSDW8AAwt0C.mp4"
+      }
+    ],
+    "bitrate": 0,
+    "head_bytes": 191603,
+    "bytes": 191603,
+    "sha256": "330f493b2432ec7d3551b1f8e5dddba26875ff687b832179ffd673c38b74c122",
+    "width": 800,
+    "height": 450,
+    "duration_seconds": 10.66,
+    "has_audio": false,
+    "frames": [
+      {
+        "file": "video-frames/quoted-14-16_2133883467104448512-f01-000.59s.jpg",
+        "timestamp_seconds": 0.592,
+        "relationship": "[keyframe of post-media/quoted-14-16_2133883467104448512.mp4]",
+        "sha256": "c23e000fc42b3faf31fd1aa142123633bf2c80447f3974e9d068f4226867bf8b",
+        "bytes": 34856
+      },
+      {
+        "file": "video-frames/quoted-14-16_2133883467104448512-f02-001.78s.jpg",
+        "timestamp_seconds": 1.777,
+        "relationship": "[keyframe of post-media/quoted-14-16_2133883467104448512.mp4]",
+        "sha256": "873b6cda0018d2d7665110682cd8f9e1e1572a0413a4f5b6e26510416d54e5a9",
+        "bytes": 52771
+      },
+      {
+        "file": "video-frames/quoted-14-16_2133883467104448512-f03-002.96s.jpg",
+        "timestamp_seconds": 2.961,
+        "relationship": "[keyframe of post-media/quoted-14-16_2133883467104448512.mp4]",
+        "sha256": "9239e79c8f4d0052f6abb6024806df722b466ab3982ff3702c1851b9e48fc783",
+        "bytes": 52930
+      },
+      {
+        "file": "video-frames/quoted-14-16_2133883467104448512-f04-004.15s.jpg",
+        "timestamp_seconds": 4.146,
+        "relationship": "[keyframe of post-media/quoted-14-16_2133883467104448512.mp4]",
+        "sha256": "f3b1859cce0df0f9db02770350e81fe8046474e042f1c33a7e6cab766f4ba8b3",
+        "bytes": 52934
+      },
+      {
+        "file": "video-frames/quoted-14-16_2133883467104448512-f05-005.33s.jpg",
+        "timestamp_seconds": 5.33,
+        "relationship": "[keyframe of post-media/quoted-14-16_2133883467104448512.mp4]",
+        "sha256": "e4b09dc1152a4d8ac45b7b18d9b713b6ead190b2eaa2c30c5759916e89356f6f",
+        "bytes": 18343
+      },
+      {
+        "file": "video-frames/quoted-14-16_2133883467104448512-f06-006.51s.jpg",
+        "timestamp_seconds": 6.514,
+        "relationship": "[keyframe of post-media/quoted-14-16_2133883467104448512.mp4]",
+        "sha256": "59879d59668cc4544fc636f98ff00111c8bfd82a778e739681ccbf0a4cf9b3ab",
+        "bytes": 22626
+      },
+      {
+        "file": "video-frames/quoted-14-16_2133883467104448512-f07-007.70s.jpg",
+        "timestamp_seconds": 7.699,
+        "relationship": "[keyframe of post-media/quoted-14-16_2133883467104448512.mp4]",
+        "sha256": "b97420c130ceaf9c5c4df5acf846f495b9d866dce9eac40af986ff288951c09f",
+        "bytes": 22948
+      },
+      {
+        "file": "video-frames/quoted-14-16_2133883467104448512-f08-008.88s.jpg",
+        "timestamp_seconds": 8.883,
+        "relationship": "[keyframe of post-media/quoted-14-16_2133883467104448512.mp4]",
+        "sha256": "27acde70b4b7f2ba80139b35854f6c15d8b416e6235e4f2fdcc1f8f280006ba8",
+        "bytes": 34882
+      },
+      {
+        "file": "video-frames/quoted-14-16_2133883467104448512-f09-010.07s.jpg",
+        "timestamp_seconds": 10.068,
+        "relationship": "[keyframe of post-media/quoted-14-16_2133883467104448512.mp4]",
+        "sha256": "4c415e519c090b79c1e94a79e0ea639ca0051a61b9d9cb24d13f4a9f033949dc",
+        "bytes": 34523
+      }
+    ]
+  },
+  {
+    "file": "post-media/quoted-15-16_2133884032416985088.mp4",
+    "media_key": "16_2133884032416985088",
+    "type": "animated_gif",
+    "relationship": "[article quoted in post] — inline media in https://x.com/densancar/status/2135043503075835908",
+    "source_url": "https://video.twimg.com/tweet_video/HZ0UOMAXsAAefXq.mp4",
+    "alt_text": null,
+    "api_width": 800,
+    "api_height": 450,
+    "variants": [
+      {
+        "bit_rate": 0,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/tweet_video/HZ0UOMAXsAAefXq.mp4"
+      }
+    ],
+    "bitrate": 0,
+    "head_bytes": 328101,
+    "bytes": 328101,
+    "sha256": "f099034fffb77c50873a67c2503e10211696d7417868e61a8ea10cba0f21b303",
+    "width": 800,
+    "height": 450,
+    "duration_seconds": 12.66,
+    "has_audio": false,
+    "frames": [
+      {
+        "file": "video-frames/quoted-15-16_2133884032416985088-f01-000.70s.jpg",
+        "timestamp_seconds": 0.703,
+        "relationship": "[keyframe of post-media/quoted-15-16_2133884032416985088.mp4]",
+        "sha256": "492a876bf5aaf88d97ffc7a8afb83ead3123278f8225f3be356e3d58889aa877",
+        "bytes": 40660
+      },
+      {
+        "file": "video-frames/quoted-15-16_2133884032416985088-f02-002.11s.jpg",
+        "timestamp_seconds": 2.11,
+        "relationship": "[keyframe of post-media/quoted-15-16_2133884032416985088.mp4]",
+        "sha256": "6ea44266b59243c7665012cb16a007c2da826d5742426cc32245f410bf236ecd",
+        "bytes": 42413
+      },
+      {
+        "file": "video-frames/quoted-15-16_2133884032416985088-f03-003.52s.jpg",
+        "timestamp_seconds": 3.517,
+        "relationship": "[keyframe of post-media/quoted-15-16_2133884032416985088.mp4]",
+        "sha256": "5f113fb22d7436c1200a02122131b01f6d5a314ab573250efbb4cf5fa18204e8",
+        "bytes": 42462
+      },
+      {
+        "file": "video-frames/quoted-15-16_2133884032416985088-f04-004.92s.jpg",
+        "timestamp_seconds": 4.923,
+        "relationship": "[keyframe of post-media/quoted-15-16_2133884032416985088.mp4]",
+        "sha256": "8cf5e53819e370c786f225d6f2e4628d0e0596f7760b9f2075d0ef0665080825",
+        "bytes": 42379
+      },
+      {
+        "file": "video-frames/quoted-15-16_2133884032416985088-f05-006.33s.jpg",
+        "timestamp_seconds": 6.33,
+        "relationship": "[keyframe of post-media/quoted-15-16_2133884032416985088.mp4]",
+        "sha256": "1dc60b93989703b0ff1ab184f5be1946ff81baaa9e1a5b02c8c29f84ed649623",
+        "bytes": 35987
+      },
+      {
+        "file": "video-frames/quoted-15-16_2133884032416985088-f06-007.74s.jpg",
+        "timestamp_seconds": 7.737,
+        "relationship": "[keyframe of post-media/quoted-15-16_2133884032416985088.mp4]",
+        "sha256": "709b2e3e29decfefb0f1066973699d884ccd2876234940e7ca82ad563f7ffcb2",
+        "bytes": 36422
+      },
+      {
+        "file": "video-frames/quoted-15-16_2133884032416985088-f07-009.14s.jpg",
+        "timestamp_seconds": 9.143,
+        "relationship": "[keyframe of post-media/quoted-15-16_2133884032416985088.mp4]",
+        "sha256": "45c65f5029a24f2e90ebc2c8cf52a4dbe29419cfb66f9c885b0ba99868490cf3",
+        "bytes": 11568
+      },
+      {
+        "file": "video-frames/quoted-15-16_2133884032416985088-f08-010.55s.jpg",
+        "timestamp_seconds": 10.55,
+        "relationship": "[keyframe of post-media/quoted-15-16_2133884032416985088.mp4]",
+        "sha256": "1034e540cf3bd2bde7fd437ceacf58e84764aac37f97f590e4d0eb68a11981d9",
+        "bytes": 22887
+      },
+      {
+        "file": "video-frames/quoted-15-16_2133884032416985088-f09-011.96s.jpg",
+        "timestamp_seconds": 11.957,
+        "relationship": "[keyframe of post-media/quoted-15-16_2133884032416985088.mp4]",
+        "sha256": "4053a7d41418575eae757278d954dc17d30850b09ab717927476240e84c3959e",
+        "bytes": 28225
+      }
+    ]
+  },
+  {
+    "file": "post-media/linked-00-3_2133346961583423488.jpg",
+    "media_key": "3_2133346961583423488",
+    "type": "photo",
+    "relationship": "[article linked in quoted article] — cover image in https://x.com/densancar/status/2133600992264380648",
+    "source_url": "https://pbs.twimg.com/media/HZsrwjPWwAA0X4a.jpg?name=orig",
+    "alt_text": null,
+    "api_width": 2500,
+    "api_height": 1000,
+    "variants": null,
+    "head_bytes": 57011,
+    "bytes": 57011,
+    "sha256": "3d0581c5c922925887bfb7dac6c8cec8a0b7f6ab4bc27ebed553b6f474004fcb",
+    "width": 2500,
+    "height": 1000
+  },
+  {
+    "file": "post-media/linked-01-13_2133347456947494912.mp4",
+    "media_key": "13_2133347456947494912",
+    "type": "video",
+    "relationship": "[article linked in quoted article] — inline media in https://x.com/densancar/status/2133600992264380648",
+    "source_url": "https://video.twimg.com/amplify_video/2133347456947494912/vid/avc1/1280x720/7UkJpnHhkzmbU-mi.mp4",
+    "alt_text": null,
+    "api_width": 1280,
+    "api_height": 720,
+    "variants": [
+      {
+        "bit_rate": 256000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2133347456947494912/vid/avc1/480x270/JDajYdYmJP3W9Scy.mp4"
+      },
+      {
+        "bit_rate": 832000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2133347456947494912/vid/avc1/640x360/24OzgB4Vgkg3S_pW.mp4"
+      },
+      {
+        "bit_rate": 2176000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2133347456947494912/vid/avc1/1280x720/7UkJpnHhkzmbU-mi.mp4"
+      },
+      {
+        "content_type": "application/x-mpegURL",
+        "url": "https://video.twimg.com/amplify_video/2133347456947494912/pl/MccVt7cv47hWdhOU.m3u8"
+      }
+    ],
+    "bitrate": 2176000,
+    "head_bytes": 929745,
+    "bytes": 929745,
+    "sha256": "5227891cd0fa70ac0431f4b55f0053048e84168c59449f4635e615d8b47f44e6",
+    "width": 1280,
+    "height": 720,
+    "duration_seconds": 9.4,
+    "has_audio": false,
+    "frames": [
+      {
+        "file": "video-frames/linked-01-13_2133347456947494912-f01-000.52s.jpg",
+        "timestamp_seconds": 0.522,
+        "relationship": "[keyframe of post-media/linked-01-13_2133347456947494912.mp4]",
+        "sha256": "ea01efb242c99057264851ca5deb3750d405f41144ef07bda205ccdf3ca87ddb",
+        "bytes": 12693
+      },
+      {
+        "file": "video-frames/linked-01-13_2133347456947494912-f02-001.57s.jpg",
+        "timestamp_seconds": 1.567,
+        "relationship": "[keyframe of post-media/linked-01-13_2133347456947494912.mp4]",
+        "sha256": "66cfe9e2022f216643bda70ef851c5904e819be9294fb06f37a520237d236a83",
+        "bytes": 24851
+      },
+      {
+        "file": "video-frames/linked-01-13_2133347456947494912-f03-002.61s.jpg",
+        "timestamp_seconds": 2.611,
+        "relationship": "[keyframe of post-media/linked-01-13_2133347456947494912.mp4]",
+        "sha256": "97412fce2f3e67b8cc373461b3ab7c8c0ad34f83c5c5ae717d752c2e8183d7e0",
+        "bytes": 32805
+      },
+      {
+        "file": "video-frames/linked-01-13_2133347456947494912-f04-003.66s.jpg",
+        "timestamp_seconds": 3.656,
+        "relationship": "[keyframe of post-media/linked-01-13_2133347456947494912.mp4]",
+        "sha256": "e9bc4fd350e288c13abffa35e566353207630aeaa82fdc4f2287fefb79244995",
+        "bytes": 30361
+      },
+      {
+        "file": "video-frames/linked-01-13_2133347456947494912-f05-004.70s.jpg",
+        "timestamp_seconds": 4.7,
+        "relationship": "[keyframe of post-media/linked-01-13_2133347456947494912.mp4]",
+        "sha256": "26c1a21c3e523f292b7266ccc8da52a8cc1ab2c43e670f09bf5773ffc114237d",
+        "bytes": 34848
+      },
+      {
+        "file": "video-frames/linked-01-13_2133347456947494912-f06-005.74s.jpg",
+        "timestamp_seconds": 5.744,
+        "relationship": "[keyframe of post-media/linked-01-13_2133347456947494912.mp4]",
+        "sha256": "313a5e0d16af9a28bd33e9d53aad1928dd3182186cb8904a517dd6faca3341a9",
+        "bytes": 59119
+      },
+      {
+        "file": "video-frames/linked-01-13_2133347456947494912-f07-006.79s.jpg",
+        "timestamp_seconds": 6.789,
+        "relationship": "[keyframe of post-media/linked-01-13_2133347456947494912.mp4]",
+        "sha256": "e497ada7a9720b9fb5bd2139ca2dbfcbd002d47b19c9d75ffb62577fd19d9a36",
+        "bytes": 63780
+      },
+      {
+        "file": "video-frames/linked-01-13_2133347456947494912-f08-007.83s.jpg",
+        "timestamp_seconds": 7.833,
+        "relationship": "[keyframe of post-media/linked-01-13_2133347456947494912.mp4]",
+        "sha256": "d2190237e981b523bbb8e030bdbcd484bd1d5794ca13d8b28de4113060c28502",
+        "bytes": 70403
+      },
+      {
+        "file": "video-frames/linked-01-13_2133347456947494912-f09-008.88s.jpg",
+        "timestamp_seconds": 8.878,
+        "relationship": "[keyframe of post-media/linked-01-13_2133347456947494912.mp4]",
+        "sha256": "176cd57f8cc07ec06f6da92e209e1d133f4f0adddb0c9f8c7a45ae2f60fcc88c",
+        "bytes": 74787
+      }
+    ]
+  },
+  {
+    "file": "post-media/linked-02-3_2133347020035223552.jpg",
+    "media_key": "3_2133347020035223552",
+    "type": "photo",
+    "relationship": "[article linked in quoted article] — inline media in https://x.com/densancar/status/2133600992264380648",
+    "source_url": "https://pbs.twimg.com/media/HZsrz8_WcAARy6W.jpg?name=orig",
+    "alt_text": null,
+    "api_width": 1852,
+    "api_height": 296,
+    "variants": null,
+    "head_bytes": 22030,
+    "bytes": 22030,
+    "sha256": "2a6a5f60d2f868b345c65126bdf66d27ab4f5a0da3a3a5290db65e28975caf70",
+    "width": 1852,
+    "height": 296
+  },
+  {
+    "file": "post-media/linked-03-13_2133347267859845120.mp4",
+    "media_key": "13_2133347267859845120",
+    "type": "video",
+    "relationship": "[article linked in quoted article] — inline media in https://x.com/densancar/status/2133600992264380648",
+    "source_url": "https://video.twimg.com/amplify_video/2133347267859845120/vid/avc1/640x360/TCUiMn3oJm7KqB7f.mp4",
+    "alt_text": null,
+    "api_width": 640,
+    "api_height": 360,
+    "variants": [
+      {
+        "bit_rate": 256000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2133347267859845120/vid/avc1/480x270/rvSX0euOcnYXntuw.mp4"
+      },
+      {
+        "bit_rate": 832000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2133347267859845120/vid/avc1/640x360/TCUiMn3oJm7KqB7f.mp4"
+      },
+      {
+        "content_type": "application/x-mpegURL",
+        "url": "https://video.twimg.com/amplify_video/2133347267859845120/pl/LpZv6mRQboPxd_r_.m3u8"
+      }
+    ],
+    "bitrate": 832000,
+    "head_bytes": 386371,
+    "bytes": 386371,
+    "sha256": "e6d77670014b9485231a8627f5898c47b61dda4aecd57c754fe0844ce947fa91",
+    "width": 640,
+    "height": 360,
+    "duration_seconds": 8.8,
+    "has_audio": false,
+    "frames": [
+      {
+        "file": "video-frames/linked-03-13_2133347267859845120-f01-000.49s.jpg",
+        "timestamp_seconds": 0.489,
+        "relationship": "[keyframe of post-media/linked-03-13_2133347267859845120.mp4]",
+        "sha256": "ba49ec1a4156982cb337e64ecfc92c487d6f4e563b0ea272f87788234f87231d",
+        "bytes": 4511
+      },
+      {
+        "file": "video-frames/linked-03-13_2133347267859845120-f02-001.47s.jpg",
+        "timestamp_seconds": 1.467,
+        "relationship": "[keyframe of post-media/linked-03-13_2133347267859845120.mp4]",
+        "sha256": "23a50a1255224a2ecf283d2444c54212bd22ad56a0f98a9932409fa00c7c9043",
+        "bytes": 7845
+      },
+      {
+        "file": "video-frames/linked-03-13_2133347267859845120-f03-002.44s.jpg",
+        "timestamp_seconds": 2.444,
+        "relationship": "[keyframe of post-media/linked-03-13_2133347267859845120.mp4]",
+        "sha256": "84e34861b3efdf0b56e80de09431dbe3c9368b58ecf016107f5a092c9480e860",
+        "bytes": 11570
+      },
+      {
+        "file": "video-frames/linked-03-13_2133347267859845120-f04-003.42s.jpg",
+        "timestamp_seconds": 3.422,
+        "relationship": "[keyframe of post-media/linked-03-13_2133347267859845120.mp4]",
+        "sha256": "dc7d3a3e2cc5bf3b3b2a5d916f379bd7a70df9679ed4def46af2af02874afbe0",
+        "bytes": 17377
+      },
+      {
+        "file": "video-frames/linked-03-13_2133347267859845120-f05-004.40s.jpg",
+        "timestamp_seconds": 4.4,
+        "relationship": "[keyframe of post-media/linked-03-13_2133347267859845120.mp4]",
+        "sha256": "c106456f45ccc72c9bfdb5c4435b7fa2fa15094b0640c7a6ab89281b9ea1eea5",
+        "bytes": 24822
+      },
+      {
+        "file": "video-frames/linked-03-13_2133347267859845120-f06-005.38s.jpg",
+        "timestamp_seconds": 5.378,
+        "relationship": "[keyframe of post-media/linked-03-13_2133347267859845120.mp4]",
+        "sha256": "7a0097dfc3c8dfb331e39d5c4ef72051e63ed0dda88c008bf73cbbcc5c4dfa91",
+        "bytes": 25760
+      },
+      {
+        "file": "video-frames/linked-03-13_2133347267859845120-f07-006.36s.jpg",
+        "timestamp_seconds": 6.356,
+        "relationship": "[keyframe of post-media/linked-03-13_2133347267859845120.mp4]",
+        "sha256": "111897a3621b906992bff12a7affcbf0e8ff00e436fffedab52c5cbf5bbe0d74",
+        "bytes": 29438
+      },
+      {
+        "file": "video-frames/linked-03-13_2133347267859845120-f08-007.33s.jpg",
+        "timestamp_seconds": 7.333,
+        "relationship": "[keyframe of post-media/linked-03-13_2133347267859845120.mp4]",
+        "sha256": "5b550bdd39561b9c58b619a7d366534f4e2ca09192c635825e1067dc4209d071",
+        "bytes": 27562
+      },
+      {
+        "file": "video-frames/linked-03-13_2133347267859845120-f09-008.31s.jpg",
+        "timestamp_seconds": 8.311,
+        "relationship": "[keyframe of post-media/linked-03-13_2133347267859845120.mp4]",
+        "sha256": "3b755d3b39bea0c7fa52f98a5388404ce34fa9b0e68128d0d99d9b634e5f642d",
+        "bytes": 27436
+      }
+    ]
+  },
+  {
+    "file": "post-media/linked-04-3_2133347699697070080.jpg",
+    "media_key": "3_2133347699697070080",
+    "type": "photo",
+    "relationship": "[article linked in quoted article] — inline media in https://x.com/densancar/status/2133600992264380648",
+    "source_url": "https://pbs.twimg.com/media/HZssbg7XMAApipn.jpg?name=orig",
+    "alt_text": null,
+    "api_width": 1610,
+    "api_height": 480,
+    "variants": null,
+    "head_bytes": 116070,
+    "bytes": 116070,
+    "sha256": "79bb1b07de5d52648f7028419f5d322e58e30202a5a3e0825b513a5c6634d9fb",
+    "width": 1610,
+    "height": 480
+  },
+  {
+    "file": "post-media/linked-05-13_2133347362957348864.mp4",
+    "media_key": "13_2133347362957348864",
+    "type": "video",
+    "relationship": "[article linked in quoted article] — inline media in https://x.com/densancar/status/2133600992264380648",
+    "source_url": "https://video.twimg.com/amplify_video/2133347362957348864/vid/avc1/640x360/8zLS-0UMODlWElTE.mp4",
+    "alt_text": null,
+    "api_width": 640,
+    "api_height": 360,
+    "variants": [
+      {
+        "bit_rate": 256000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2133347362957348864/vid/avc1/480x270/fJ25XsjzVokRT-dh.mp4"
+      },
+      {
+        "bit_rate": 832000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2133347362957348864/vid/avc1/640x360/8zLS-0UMODlWElTE.mp4"
+      },
+      {
+        "content_type": "application/x-mpegURL",
+        "url": "https://video.twimg.com/amplify_video/2133347362957348864/pl/7_Dq6vjwb_4d9-rW.m3u8"
+      }
+    ],
+    "bitrate": 832000,
+    "head_bytes": 408924,
+    "bytes": 408924,
+    "sha256": "d2b75ff0db106b3fe1af53644e544234e9cef508ced07303452281f3ec12e0d9",
+    "width": 640,
+    "height": 360,
+    "duration_seconds": 9.2,
+    "has_audio": false,
+    "frames": [
+      {
+        "file": "video-frames/linked-05-13_2133347362957348864-f01-000.51s.jpg",
+        "timestamp_seconds": 0.511,
+        "relationship": "[keyframe of post-media/linked-05-13_2133347362957348864.mp4]",
+        "sha256": "e7694de9ea85a42e40e2d0d42b64319f4cfcfc207be612a20752595dd691b587",
+        "bytes": 8982
+      },
+      {
+        "file": "video-frames/linked-05-13_2133347362957348864-f02-001.53s.jpg",
+        "timestamp_seconds": 1.533,
+        "relationship": "[keyframe of post-media/linked-05-13_2133347362957348864.mp4]",
+        "sha256": "a46d09f5a31c30bc175fecff59bfa3f03ad06326e4a9b91466225eabdab616bb",
+        "bytes": 13138
+      },
+      {
+        "file": "video-frames/linked-05-13_2133347362957348864-f03-002.56s.jpg",
+        "timestamp_seconds": 2.556,
+        "relationship": "[keyframe of post-media/linked-05-13_2133347362957348864.mp4]",
+        "sha256": "f6f831b35d0a4407119a1e240265a91d9398bac383dff05c9dd45e0975c58275",
+        "bytes": 18817
+      },
+      {
+        "file": "video-frames/linked-05-13_2133347362957348864-f04-003.58s.jpg",
+        "timestamp_seconds": 3.578,
+        "relationship": "[keyframe of post-media/linked-05-13_2133347362957348864.mp4]",
+        "sha256": "3910ed84602bdbb8cde76d2923d9df25d368fa051ffe592742d74b3d5148779a",
+        "bytes": 17477
+      },
+      {
+        "file": "video-frames/linked-05-13_2133347362957348864-f05-004.60s.jpg",
+        "timestamp_seconds": 4.6,
+        "relationship": "[keyframe of post-media/linked-05-13_2133347362957348864.mp4]",
+        "sha256": "d12d2d7f0c314f6e70c9a51016157d76e395be6d6c24988340e63c5c307492df",
+        "bytes": 9306
+      },
+      {
+        "file": "video-frames/linked-05-13_2133347362957348864-f06-005.62s.jpg",
+        "timestamp_seconds": 5.622,
+        "relationship": "[keyframe of post-media/linked-05-13_2133347362957348864.mp4]",
+        "sha256": "8f6f2cdceef89c67bd70f1f4786fb83ec9fbf30864a88eb100f7a3366431f091",
+        "bytes": 11680
+      },
+      {
+        "file": "video-frames/linked-05-13_2133347362957348864-f07-006.64s.jpg",
+        "timestamp_seconds": 6.644,
+        "relationship": "[keyframe of post-media/linked-05-13_2133347362957348864.mp4]",
+        "sha256": "99c401a29e09693e4f6d44d0fb6b91c273de443ba3937ac056824eb3c385d05c",
+        "bytes": 11570
+      },
+      {
+        "file": "video-frames/linked-05-13_2133347362957348864-f08-007.67s.jpg",
+        "timestamp_seconds": 7.667,
+        "relationship": "[keyframe of post-media/linked-05-13_2133347362957348864.mp4]",
+        "sha256": "318da6f52604356c6160477a02ba0d3d2907bd46f93f7dc8f39507923f06717d",
+        "bytes": 23069
+      },
+      {
+        "file": "video-frames/linked-05-13_2133347362957348864-f09-008.69s.jpg",
+        "timestamp_seconds": 8.689,
+        "relationship": "[keyframe of post-media/linked-05-13_2133347362957348864.mp4]",
+        "sha256": "14cdf5d3104da95a90fbb88437a15e1150b552f89946f6a603fbae677d65f2f3",
+        "bytes": 32347
+      }
+    ]
+  }
+]

@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "original_filename": "hook13-1-13_2115208863225954304.mp4",
+      "original_path": "post-media/hook13-1-13_2115208863225954304.mp4",
+      "mime_type": "video/mp4",
+      "size_bytes": 271696090,
+      "sha256": "6736118d824cd69a10beb5ca29415f424fbc489d5677a857b7cdaf4a11599e2b",
+      "compression": "gzip",
+      "compression_level": 9,
+      "encoding": "binary",
+      "packed_size_bytes": 271670014,
+      "part_size_bytes": 24000000,
+      "part_count": 12,
+      "parts": [
+        {
+          "index": 1,
+          "file": "hook13-1-13_2115208863225954304.mp4.part001",
+          "size_bytes": 24000000,
+          "sha256": "2b4d71dca680fbfe84a43c02eed8f5199e9f4a0c6b53afecb20bab57fa96ccca"
+        },
+        {
+          "index": 2,
+          "file": "hook13-1-13_2115208863225954304.mp4.part002",
+          "size_bytes": 24000000,
+          "sha256": "cb9a59bb32f9eb05147e368b2f7b25d02275c712358cecf357592cb41d353285"
+        },
+        {
+          "index": 3,
+          "file": "hook13-1-13_2115208863225954304.mp4.part003",
+          "size_bytes": 24000000,
+          "sha256": "a2a848bb4700a4a263d9c6d1c541180b65ebb37f21e1a800d3de332ebdf28685"
+        },
+        {
+          "index": 4,
+          "file": "hook13-1-13_2115208863225954304.mp4.part004",
+          "size_bytes": 24000000,
+          "sha256": "c4a2c5bfc794fabc991cd597e4b9254c8b420809a10f2e5764b5124fe03134e2"
+        },
+        {
+          "index": 5,
+          "file": "hook13-1-13_2115208863225954304.mp4.part005",
+          "size_bytes": 24000000,
+          "sha256": "bf80b1e38d069d73f29cd98ae3dee3265adfbcb0229bda361807362454d4daf4"
+        },
+        {
+          "index": 6,
+          "file": "hook13-1-13_2115208863225954304.mp4.part006",
+          "size_bytes": 24000000,
+          "sha256": "327103effee028b8c53ad1e736bb96bdc552c81e82d5ba0ba5b30431e78e6b90"
+        },
+        {
+          "index": 7,
+          "file": "hook13-1-13_2115208863225954304.mp4.part007",
+          "size_bytes": 24000000,
+          "sha256": "78d28543928e33f013bb87914818e4bd16438dd9ae5f4b74a002b9ab1bf8588f"
+        },
+        {
+          "index": 8,
+          "file": "hook13-1-13_2115208863225954304.mp4.part008",
+          "size_bytes": 24000000,
+          "sha256": "65cdab06bb42ab8e49181f846c6e6860cb4a3e07d2e90c965e5f44f911ee743d"
+        },
+        {
+          "index": 9,
+          "file": "hook13-1-13_2115208863225954304.mp4.part009",
+          "size_bytes": 24000000,
+          "sha256": "87c2a8cb70db742eebfbdc7b49b0603a9058799e9e1bc27be5ab2b4ac51c9280"
+        },
+        {
+          "index": 10,
+          "file": "hook13-1-13_2115208863225954304.mp4.part010",
+          "size_bytes": 24000000,
+          "sha256": "aee1c59e4516cfbad4c58ba3191ce4e578ded6b6a482679861a5e652619ed830"
+        },
+        {
+          "index": 11,
+          "file": "hook13-1-13_2115208863225954304.mp4.part011",
+          "size_bytes": 24000000,
+          "sha256": "3d5809e80b79b01f1abd7276a6a964f0a0aaf0c4aa18572a07be49599d7db924"
+        },
+        {
+          "index": 12,
+          "file": "hook13-1-13_2115208863225954304.mp4.part012",
+          "size_bytes": 7670014,
+          "sha256": "7f2eebf7f3774992ce4f93e6e5d73e2f24b6a136be54a6562bba42f01edae746"
+        }
+      ],
+      "packed_at": "2026-12-30T23:38:58+00:00",
+      "tool": "scripts/pack_media.py v1"
+    },
+    {
+      "original_filename": "hook36-1-13_2120445986522677248.mp4",
+      "original_path": "post-media/hook36-1-13_2120445986522677248.mp4",
+      "mime_type": "video/mp4",
+      "size_bytes": 46071334,
+      "sha256": "0b2cddad9f05a1f5fa1d3bb96e9fb76bdbda8f963de8e265d101a13786ea76e8",
+      "compression": "gzip",
+      "compression_level": 9,
+      "encoding": "binary",
+      "packed_size_bytes": 45969185,
+      "part_size_bytes": 24000000,
+      "part_count": 2,
+      "parts": [
+        {
+          "index": 1,
+          "file": "hook36-1-13_2120445986522677248.mp4.part001",
+          "size_bytes": 24000000,
+          "sha256": "dbd5833fa49570ef2760a8d9a0536d022f635fee54388fe62f205ead5d6fab8a"
+        },
+        {
+          "index": 2,
+          "file": "hook36-1-13_2120445986522677248.mp4.part002",
+          "size_bytes": 21969185,
+          "sha256": "51437440d725cfd7e28be1ab922568bdb0b8e5bad4ac8588e56f8b96d4f2294c"
+        }
+      ],
+      "packed_at": "2026-12-30T23:39:00+00:00",
+      "tool": "scripts/pack_media.py v1"
+    }
+  ]
+}

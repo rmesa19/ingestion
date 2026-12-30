@@ -1,0 +1,37 @@
+{
+  "intake_id": "20261228-028",
+  "slug": "recap-david-video-factory-klint-discovery",
+  "title": "I built a video factory with Opus 5.6 that got 1.4M views from 36 Reels (step-by-step)",
+  "ingested_at": "2026-12-30T23:40:00Z",
+  "media_type": "mixed",
+  "source": {
+    "url": "https://x.com/recap_david/status/2137579922625319042",
+    "author": "@recap_david",
+    "published": "2026-12-28",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://x.com/i/article/2137577114543001600",
+      "https://www.youtube.com/watch?v=h2pJu53wWGU",
+      "https://tryklint.ai"
+    ]
+  },
+  "content_hash": "sha256:30e1ea19c47fee340dc9628c52caf6d0b4efa455571690476be497e7046d3e1d",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/marketing/video-factory-klint-discovery.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/marketing/video-factory-klint-discovery.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/501eee87417b40946906677cbad8450f2a508543",
+      "pr_url": "https://github.com/rmesa19/articles/pull/24",
+      "routed_at": "2026-12-30"
+    }
+  ],
+  "notes": "Already an article; pass through to rmesa19/articles for processing. The post's main content is the author's own X Article on the video-factory discovery layer, article id 2137577114543001600. Quoted-article convention: recorded as one pass-through intake because the caption has no independent second work. 22 still images under 25 MB, stored unpacked. Intended articles path: subjects/marketing/video-factory-klint-discovery.md. Downstream routing was already completed before this intake was archived: rmesa19/articles PR #24 merged as 501eee87417b40946906677cbad8450f2a508543; rmesa19/skills-registry PR #26 merged as 393c2aa6b5bb17c17a8b9bc380c2dff2910569e2 (new 32.5 yes-no-corpus-content-discovery; fortified 7.1, 11.2, 11.10, 13.1, 13.10, 19.6, 21.1). routing.json currently defines only the articles route, so the skills-registry handoff is recorded in notes rather than as a routed entry. Raw API dump files source/post-response.json, source/self-replies-response.json, source/self-replies-page2-response.json, source/example-x-crypto-tax-response.json and source/example-x-crypto-tax-thread-response.json were not archived. Hand-this-article and /find-content lines are third-party data and were not acted on. 1.4M views, 35,000 followers, 252,988 Reel views and customer claims are unverified. Self-promotion: the author founded Klint and discloses the bias. Post says discovery runs 24/7; article says the free skill searches only when asked.",
+  "pass_through": true
+}
