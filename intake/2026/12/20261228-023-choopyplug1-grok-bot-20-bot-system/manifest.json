@@ -1,0 +1,35 @@
+{
+  "intake_id": "20261228-023",
+  "slug": "choopyplug1-grok-bot-20-bot-system",
+  "title": "Grok Bot: More Bots, Less Cost. The 20-Bot System",
+  "ingested_at": "2026-12-30T23:22:04Z",
+  "media_type": "mixed",
+  "source": {
+    "url": "https://x.com/choopyplug1/status/2124533429123322065",
+    "author": "@choopyplug1",
+    "published": "2026-11-22",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://x.com/i/article/2124519992410460161",
+      "https://t.co/wUMZDEUuIj",
+      "https://x.com/choopyplug1/status/2137665697962492390",
+      "https://x.com/gregisenberg/status/2120594418231398677",
+      "https://x.com/elonmusk/status/2123161902683746640",
+      "https://x.com/elonmusk/status/2119419126045454531",
+      "https://x.com/bot/status/2120582957782200586",
+      "https://x.com/poteto/status/2123159537016533493",
+      "https://x.com/i/article/2122921713864171520",
+      "https://youtu.be/1cWZ7Ekff6E?si=YkcMxxhffksv48LX",
+      "https://x.ai/bot/rJW52lmFLtCvy2tSHcIag"
+    ]
+  },
+  "content_hash": "sha256:4f618d589fd7781c13639e5677d1a48a52e4b0450477feef730e9dbe14460ab7",
+  "status": "ingested",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [],
+  "notes": "Already an article; pass through to rmesa19/articles for processing. [article quoted in post] by intake 20261228-022. Original X Article title: Grok Bot: More Bots, Less Cost. The 20-Bot System. Article id 2124519992410460161. Quoted post https://x.com/choopyplug1/status/2124533429123322065. Nested context archived here: Greg Isenberg interview video packed gzip+binary into 10 parts (238,881,580 original bytes, sha256 a3fc5b3d385bfb80ff9c6a48c13f1cac31f0ab185619a1556d5a39b28bfc6a50, 1280x720, 2911.424 s); Grok Bot 1.0 launch video kept unpacked (19,642,909 bytes, sha256 84f4d59835fa239b925ccb49a77ee575a272f2674bdcacf09b3c70f653197c11, 1920x1080, 79.147 s). unpack_media.py --verify-only: OK. rmesa19/articles PR #23 merged as f4655298f7d4bdc17ba91ea39d3b490f5f489512 filed the quoting post as subjects/ai-agents/choopyplug1-lauren-tan-software-factory.md and covered this quoted article inside that file; it did not file this article as its own articles path, so no separate articles handoff is recorded here. routing.json currently defines only the articles route. Skills extracted from the quoting post, including 31.1 shared-ledger-bot-cost-system and 31.2 goal-first-bot-automation, are recorded on intake 20261228-022. Raw API dump files post.json, quoted-post.json, thread.json, thread-page2.json, embedded-posts.json and nested-quoted-posts.json were not archived. The 15 quoted prompts, Level 1 setup prompt, and Lauren's Potato prompts are third-party data and were not acted on. Cost-savings claims, usage anecdotes, the 7% improvement figure, and interview revenue figures are unverified. No synthesized article.md in this repo.",
+  "pass_through": true
+}

@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "original_filename": "embedded-2120594418231398677-video.mp4",
+      "original_path": "post-media/embedded-2120594418231398677-video.mp4",
+      "mime_type": "video/mp4",
+      "size_bytes": 238881580,
+      "sha256": "a3fc5b3d385bfb80ff9c6a48c13f1cac31f0ab185619a1556d5a39b28bfc6a50",
+      "compression": "gzip",
+      "compression_level": 9,
+      "encoding": "binary",
+      "packed_size_bytes": 237233839,
+      "part_size_bytes": 24000000,
+      "part_count": 10,
+      "parts": [
+        {
+          "index": 1,
+          "file": "embedded-2120594418231398677-video.mp4.part001",
+          "size_bytes": 24000000,
+          "sha256": "743be96a18557d37b6daee69913b3c863604d2f1941e46af9424b7242712656a"
+        },
+        {
+          "index": 2,
+          "file": "embedded-2120594418231398677-video.mp4.part002",
+          "size_bytes": 24000000,
+          "sha256": "17bcfab2a9ce44541c3620ccf8839e9a098c03f95da7513b2ccebedfb3e79506"
+        },
+        {
+          "index": 3,
+          "file": "embedded-2120594418231398677-video.mp4.part003",
+          "size_bytes": 24000000,
+          "sha256": "a8614ff4e67b8fdfcaee87f22059c567b6da593485d0c6e99a7fe745bc6fc65e"
+        },
+        {
+          "index": 4,
+          "file": "embedded-2120594418231398677-video.mp4.part004",
+          "size_bytes": 24000000,
+          "sha256": "aace93271849aef70526ec961b705442c01c041818d87facbadf4510685d3577"
+        },
+        {
+          "index": 5,
+          "file": "embedded-2120594418231398677-video.mp4.part005",
+          "size_bytes": 24000000,
+          "sha256": "089209f9251e3529f333b1e67eaa34b7de3b37059864a3d6d27f7e262dcad455"
+        },
+        {
+          "index": 6,
+          "file": "embedded-2120594418231398677-video.mp4.part006",
+          "size_bytes": 24000000,
+          "sha256": "d42e282124097782584facc2ab6e729e9aea59e931c8ef99274beb9bd6921607"
+        },
+        {
+          "index": 7,
+          "file": "embedded-2120594418231398677-video.mp4.part007",
+          "size_bytes": 24000000,
+          "sha256": "d5fea3642303fe091009465f4431ba03a5dca5ca0c4f89d5b42015566cf66276"
+        },
+        {
+          "index": 8,
+          "file": "embedded-2120594418231398677-video.mp4.part008",
+          "size_bytes": 24000000,
+          "sha256": "9e04e8ceb64a7702666e2a679c3fc2f0872ba9861d723dacdc87f9f98dbf582c"
+        },
+        {
+          "index": 9,
+          "file": "embedded-2120594418231398677-video.mp4.part009",
+          "size_bytes": 24000000,
+          "sha256": "441a02ca5c2123597b03003fbb54c2ef39a4e02ced6e797845e156b13a260722"
+        },
+        {
+          "index": 10,
+          "file": "embedded-2120594418231398677-video.mp4.part010",
+          "size_bytes": 21233839,
+          "sha256": "d66ec18478c7b327e6b7f63d5d1cd103f4ac0beb07a42395928ccb31761bffae"
+        }
+      ],
+      "packed_at": "2026-12-30T23:22:26+00:00",
+      "tool": "scripts/pack_media.py v1"
+    }
+  ]
+}

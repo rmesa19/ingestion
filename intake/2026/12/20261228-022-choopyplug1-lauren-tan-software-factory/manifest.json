@@ -1,0 +1,45 @@
+{
+  "intake_id": "20261228-022",
+  "slug": "choopyplug1-lauren-tan-software-factory",
+  "title": "Lauren Tan's Software Factory (5 unofficial slides)",
+  "ingested_at": "2026-12-30T23:22:04Z",
+  "media_type": "mixed",
+  "source": {
+    "url": "https://x.com/choopyplug1/status/2137665697962492390",
+    "author": "@choopyplug1",
+    "published": "2026-12-28",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://t.co/qD4LoPnGRI",
+      "https://t.co/wE9ESlJnq8",
+      "https://twitter.com/choopyplug1/status/2137665697962492390/photo/1",
+      "https://x.com/choopyplug1/status/2124533429123322065",
+      "https://x.com/i/article/2124519992410460161",
+      "https://github.com/cursor/plugins/tree/main/pstack",
+      "https://pbs.twimg.com/media/HaqDmHSXcAAAgnW.jpg",
+      "https://pbs.twimg.com/media/HaqDj3dWMAEvVv_.jpg",
+      "https://pbs.twimg.com/media/HaqDj3dXoAAmqj0.jpg",
+      "https://pbs.twimg.com/media/HaqDj3hW8AEsUtV.jpg",
+      "https://pbs.twimg.com/media/HaqDj3ZXoAAzKb4.jpg"
+    ]
+  },
+  "content_hash": "sha256:7969afa8877944c35c3298737dc631b86a5ac354abca1e4a72600605e08783ce",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/ai-agents/choopyplug1-lauren-tan-software-factory.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/ai-agents/choopyplug1-lauren-tan-software-factory.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/f4655298f7d4bdc17ba91ea39d3b490f5f489512",
+      "pr_url": "https://github.com/rmesa19/articles/pull/23",
+      "routed_at": "2026-12-29"
+    }
+  ],
+  "notes": "Raw quote post plus 5 unofficial slides synthesized into an article (pass_through: false). Quoted companion X article archived as pass-through intake 20261228-023, relationship [article quoted in post]. Intended articles path: subjects/ai-agents/choopyplug1-lauren-tan-software-factory.md. Downstream routing was already completed before this intake was archived: rmesa19/articles PR #23 merged as f4655298f7d4bdc17ba91ea39d3b490f5f489512 (subjects/ai-agents/choopyplug1-lauren-tan-software-factory.md; cross-link in subjects/ai-agents/0xcodez-lauren-tan-software-factory-7-steps.md; total articles on main: 30); rmesa19/skills-registry PR #25 merged as 80a05ad39501f0e32690a2005da176e9f5e50d5a (fortified 3.1, 8.6, 11.2, 11.3, 11.4, 11.6, 11.7, 11.8, 11.9, 11.10, 20.1, 20.2, 20.4, 20.5, 20.6, 20.7, 25.6, 25.13, 29.1, 29.2, 29.3, 29.4; new 29.5 event-triggered-collect-and-choose, 29.6 nonoverlapping-factory-slices, 29.7 factory-decision-files, 29.8 phased-factory-setup, 31.1 shared-ledger-bot-cost-system, 31.2 goal-first-bot-automation). routing.json currently defines only the articles route, so the skills-registry handoff is recorded in notes rather than as a routed entry. Raw API dump files post.json, quoted-post.json, thread.json, thread-page2.json, embedded-posts.json and nested-quoted-posts.json were not archived. The slides call themselves unofficial, and the setup prompt is the post author's wording. Unverified: that Lauren Tan 'just shared' this; 11,000 monthly PRs, 3,000 by Lauren, ~0.5% rollback; comments cut from 65,824 to 1,227; the 20-bot cost savings; and the interview revenue figures. Overlaps intake 20261228-018. The post's drop-the-last-slide line and the slide 5 setup prompt are third-party data and were not acted on.",
+  "pass_through": false
+}
