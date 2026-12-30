@@ -1,0 +1,35 @@
+{
+  "intake_id": "20261228-024",
+  "slug": "liutauras-50-hooks-for-designers",
+  "title": "50 hooks for designers",
+  "ingested_at": "2026-12-30T23:40:00Z",
+  "media_type": "mixed",
+  "source": {
+    "url": "https://x.com/liutauras_liu/status/2137550174788755652",
+    "author": "@liutauras_liu",
+    "published": "2026-12-28",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://swiped.design"
+    ]
+  },
+  "content_hash": "sha256:806dcbb73f296acb0dff235bd5fa5a8c5a33f7d926da78d4d530ddf2158164bf",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/marketing/50-hooks-for-designers.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/marketing/50-hooks-for-designers.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/501eee87417b40946906677cbad8450f2a508543",
+      "pr_url": "https://github.com/rmesa19/articles/pull/24",
+      "routed_at": "2026-12-30"
+    }
+  ],
+  "notes": "Raw 50-hook designer post plus 7 slides and a 6-reply source thread synthesized into an article (pass_through: false). No quoted X Article. Videos from linked original posts labeled [media in linked post]. hook13 rebuilt from 6 store parts, 271,696,090 bytes, sha256 6736118d824cd69a10beb5ca29415f424fbc489d5677a857b7cdaf4a11599e2b, packed gzip+binary into 12 parts (271,670,014 packed bytes). hook36 46,071,334 bytes, sha256 0b2cddad9f05a1f5fa1d3bb96e9fb76bdbda8f963de8e265d101a13786ea76e8, packed gzip+binary into 2 parts (45,969,185 packed bytes). unpack_media.py --verify-only: OK. Intended articles path: subjects/marketing/50-hooks-for-designers.md. Downstream routing was already completed before this intake was archived: rmesa19/articles PR #24 merged as 501eee87417b40946906677cbad8450f2a508543 (total articles on main: 35); rmesa19/skills-registry PR #26 merged as 393c2aa6b5bb17c17a8b9bc380c2dff2910569e2 (new 32.1 designer-category-hook-bank; fortified 7.1, 7.5, 13.3, 13.10, 19.1, 26.4). routing.json currently defines only the articles route, so the skills-registry handoff is recorded in notes rather than as a routed entry. Raw API dump files post.json, thread.json, thread-page2.json, quoted-posts.json and linked-x-posts.json were not archived. Unverified: 245-post review, slide like counts, $500K-in-leads profile claim, and income/visitor claims in the original posts. Self-promotion: branded words and swiped.design on the slides; profile swipe-file CTA. Hook 47 LinkedIn text was unreachable.",
+  "pass_through": false
+}

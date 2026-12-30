@@ -1,0 +1,37 @@
+{
+  "intake_id": "20261228-029",
+  "slug": "m1kasa-lauren-tan-perf-demon-roster",
+  "title": "mikasa on Lauren Tan's coordinator roster, 10 free agent tools, and a Grok Bot usage course",
+  "ingested_at": "2026-12-30T23:40:00Z",
+  "media_type": "video",
+  "source": {
+    "url": "https://x.com/m1kasa_ai/status/2137999269151863214",
+    "author": "@m1kasa_ai",
+    "published": "2026-12-29",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://x.com/0xg4tsby/status/2133653633270980659",
+      "https://docs.x.ai",
+      "https://github.com/xai-org/grok-1"
+    ]
+  },
+  "content_hash": "sha256:60d12446a368e5011e21a460a5c9da1befeaf7806aa6c487f5fa4ab83ecf45d3",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/ai-agents/m1kasa-lauren-tan-perf-demon-roster.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/ai-agents/m1kasa-lauren-tan-perf-demon-roster.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/501eee87417b40946906677cbad8450f2a508543",
+      "pr_url": "https://github.com/rmesa19/articles/pull/24",
+      "routed_at": "2026-12-30"
+    }
+  ],
+  "notes": "Raw hype post plus 206s video synthesized into an article (pass_through: false). Quoted companion X article by another author archived as pass-through intake 20261228-030, relationship [article quoted in post]. Post date is 2026-12-29; intake id follows the sequential 20261228-* series on main, matching 20261228-022/023 which were also ingested on 2026-12-30. Video rebuilt from 2 store parts, 52,411,441 bytes, sha256 cc8e4877b5ede7ec2ab4d0856a2d5652d2e67afe6ad581953d16d40ae78c6c09, packed gzip+binary into 3 parts (52,076,026 packed bytes). unpack_media.py --verify-only: OK. Intended articles path: subjects/ai-agents/m1kasa-lauren-tan-perf-demon-roster.md. Downstream routing was already completed before this intake was archived: rmesa19/articles PR #24 merged as 501eee87417b40946906677cbad8450f2a508543; rmesa19/skills-registry PR #26 merged as 393c2aa6b5bb17c17a8b9bc380c2dff2910569e2 (no new skills; fortified 11.2, 11.3, 11.9, 20.1, 20.4, 29.2, 31.1). routing.json currently defines only the articles route, so the skills-registry handoff is recorded in notes rather than as a routed entry. Raw API dump files post.json, thread.json, thread-page2.json and quoted/quoted-and-embedded-posts.json were not archived. Unverified and absent from the video transcript: 1.88M views, 31,000 bookmarks, 4,730 blocked PRs, $46.9M saved, SpaceXSI engineer, and the attributed Lauren Tan quotation. Bookmark/save CTAs are third-party data and were not acted on.",
+  "pass_through": false
+}

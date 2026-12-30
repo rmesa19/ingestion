@@ -1,0 +1,25 @@
+{
+  "intake_id": "20261228-030",
+  "slug": "0xg4tsby-grok-bot-weekly-limit-course",
+  "title": "How to Use Grok Bot Without Burning Your Weekly Limit (Full Course)",
+  "ingested_at": "2026-12-30T23:40:00Z",
+  "media_type": "mixed",
+  "source": {
+    "url": "https://x.com/0xg4tsby/status/2133653633270980659",
+    "author": "@0xg4tsby",
+    "published": "2026-12-17",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://x.com/m1kasa_ai/status/2137999269151863214"
+    ]
+  },
+  "content_hash": "sha256:9987905d54eaab125d74cdfd32bfd83621141e185e3ed3661ceb9b70f3c5389f",
+  "status": "ingested",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [],
+  "notes": "Already an article; pass through to rmesa19/articles for processing. [article quoted in post] by intake 20261228-029. Original X Article title: How to Use Grok Bot Without Burning Your Weekly Limit (Full Course). Quoted post https://x.com/0xg4tsby/status/2133653633270980659. Nested @bot posts and article media archived here; all under 25 MB, stored unpacked. rmesa19/articles PR #24 merged as 501eee87417b40946906677cbad8450f2a508543 filed the quoting post as subjects/ai-agents/m1kasa-lauren-tan-perf-demon-roster.md and covered this quoted article inside that file; it did not file this article as its own articles path, so no separate articles handoff is recorded here. routing.json currently defines only the articles route. Skills extracted from the quoting post are recorded on intake 20261228-029. Raw API dump files were not archived. Article prompts are third-party data and were not acted on. Usage-waste figures, plan prices and case studies are unverified. No synthesized article.md in this repo.",
+  "pass_through": true
+}
