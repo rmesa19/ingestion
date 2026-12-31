@@ -3,7 +3,7 @@
   "updated": "2026-12-31",
   "counts": {
     "ingested": 3,
-    "article-created": 1,
+    "article-created": 2,
     "routed": 36
   },
   "routes": {
@@ -2935,6 +2935,55 @@
         }
       ],
       "pass_through": true
+    },
+    {
+      "intake_id": "20261231-001",
+      "title": "React Bits: Free Animated React Components, Backgrounds and Agent Skill",
+      "slug": "react-bits-animated-react-components",
+      "path": "intake/2026/12/20261231-001-react-bits-animated-react-components",
+      "media_type": "text",
+      "status": "article-created",
+      "ingested_at": "2026-12-31T14:17:04Z",
+      "source": {
+        "url": "https://github.com/DavidHDev/react-bits",
+        "author": "David Haz (@DavidHDev)",
+        "published": null,
+        "platform": "GitHub"
+      },
+      "content_hash": "sha256:1e3c9b4f3a9ba9da79cfdfbce4aebdb947ffa4af1873743db855e99af73e23c4",
+      "analysis": "intake/2026/12/20261231-001-react-bits-animated-react-components/analysis.md",
+      "article": "intake/2026/12/20261231-001-react-bits-animated-react-components/article.md",
+      "subject": "software-engineering",
+      "tags": [
+        "react",
+        "react-bits",
+        "animated-components",
+        "ui-components",
+        "shadcn-registry",
+        "tailwind",
+        "mcp",
+        "landing-pages",
+        "commons-clause"
+      ],
+      "raw_files": [
+        "intake/2026/12/20261231-001-react-bits-animated-react-components/raw/repo/CONTRIBUTING.md",
+        "intake/2026/12/20261231-001-react-bits-animated-react-components/raw/repo/LICENSE.md",
+        "intake/2026/12/20261231-001-react-bits-animated-react-components/raw/repo/README.md",
+        "intake/2026/12/20261231-001-react-bits-animated-react-components/raw/repo/package.json",
+        "intake/2026/12/20261231-001-react-bits-animated-react-components/raw/repo/public-assets-readme/hero-light.webp",
+        "intake/2026/12/20261231-001-react-bits-animated-react-components/raw/repo/skills/react-bits/SKILL.md",
+        "intake/2026/12/20261231-001-react-bits-animated-react-components/raw/repo/skills/react-bits/references/art-direction.md",
+        "intake/2026/12/20261231-001-react-bits-animated-react-components/raw/repo/skills/react-bits/references/backgrounds.md",
+        "intake/2026/12/20261231-001-react-bits-animated-react-components/raw/repo/skills/react-bits/references/installation.md",
+        "intake/2026/12/20261231-001-react-bits-animated-react-components/raw/repo/skills/react-bits/references/interactions.md",
+        "intake/2026/12/20261231-001-react-bits-animated-react-components/raw/repo-component-listing.txt"
+      ],
+      "packed_media": [],
+      "destinations": [
+        "articles"
+      ],
+      "routed": [],
+      "pass_through": false
     }
   ]
 }

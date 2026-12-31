@@ -1,0 +1,23 @@
+{
+  "intake_id": "20261231-001",
+  "slug": "react-bits-animated-react-components",
+  "title": "React Bits: Free Animated React Components, Backgrounds and Agent Skill",
+  "ingested_at": "2026-12-31T14:17:04Z",
+  "media_type": "text",
+  "source": {
+    "url": "https://github.com/DavidHDev/react-bits",
+    "author": "David Haz (@DavidHDev)",
+    "published": null,
+    "platform": "GitHub",
+    "description": null,
+    "related_links": []
+  },
+  "content_hash": "sha256:1e3c9b4f3a9ba9da79cfdfbce4aebdb947ffa4af1873743db855e99af73e23c4",
+  "status": "article-created",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [],
+  "notes": "Shallow clone at commit 9dccc7e; only descriptive files archived (whole checkout ~520 MB). Component listing in raw/ is generated.",
+  "pass_through": false
+}
