@@ -3,8 +3,8 @@
   "updated": "2026-12-31",
   "counts": {
     "ingested": 3,
-    "article-created": 2,
-    "routed": 36
+    "article-created": 1,
+    "routed": 37
   },
   "routes": {
     "articles": "rmesa19/articles"
@@ -2942,7 +2942,7 @@
       "slug": "react-bits-animated-react-components",
       "path": "intake/2026/12/20261231-001-react-bits-animated-react-components",
       "media_type": "text",
-      "status": "article-created",
+      "status": "routed",
       "ingested_at": "2026-12-31T14:17:04Z",
       "source": {
         "url": "https://github.com/DavidHDev/react-bits",
@@ -2982,7 +2982,17 @@
       "destinations": [
         "articles"
       ],
-      "routed": [],
+      "routed": [
+        {
+          "route": "articles",
+          "target_repo": "rmesa19/articles",
+          "target_path": "subjects/software-engineering/react-bits-animated-react-components.md",
+          "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/software-engineering/react-bits-animated-react-components.md",
+          "commit_url": "https://github.com/rmesa19/articles/commit/dc678333aa5ff7bc6cca97c5a74dd77ad470e961",
+          "pr_url": null,
+          "routed_at": "2026-12-31"
+        }
+      ],
       "pass_through": false
     }
   ]

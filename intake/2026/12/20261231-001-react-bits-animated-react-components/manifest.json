@@ -13,11 +13,21 @@
     "related_links": []
   },
   "content_hash": "sha256:1e3c9b4f3a9ba9da79cfdfbce4aebdb947ffa4af1873743db855e99af73e23c4",
-  "status": "article-created",
+  "status": "routed",
   "destinations": [
     "articles"
   ],
-  "routed": [],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/software-engineering/react-bits-animated-react-components.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/software-engineering/react-bits-animated-react-components.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/dc678333aa5ff7bc6cca97c5a74dd77ad470e961",
+      "pr_url": null,
+      "routed_at": "2026-12-31"
+    }
+  ],
   "notes": "Shallow clone at commit 9dccc7e; only descriptive files archived (whole checkout ~520 MB). Component listing in raw/ is generated.",
   "pass_through": false
 }
