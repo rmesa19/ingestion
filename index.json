@@ -4,7 +4,7 @@
   "counts": {
     "ingested": 3,
     "article-created": 1,
-    "routed": 34
+    "routed": 36
   },
   "routes": {
     "articles": "rmesa19/articles"
@@ -2805,6 +2805,132 @@
           "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/startups/how-people-will-make-money-with-ai-2027.md",
           "commit_url": "https://github.com/rmesa19/articles/commit/4e3375b37eab191d1f7ac7da140494ced803ab5a",
           "pr_url": "https://github.com/rmesa19/articles/pull/25",
+          "routed_at": "2026-12-31"
+        }
+      ],
+      "pass_through": true
+    },
+    {
+      "intake_id": "20261228-033",
+      "title": "Ten-Step Prompt for a 7-Second Reaction App Ad",
+      "slug": "maubaron-25k-app-marketing-reaction-prompt",
+      "path": "intake/2026/12/20261228-033-maubaron-25k-app-marketing-reaction-prompt",
+      "media_type": "mixed",
+      "status": "routed",
+      "ingested_at": "2026-12-31T03:55:00Z",
+      "source": {
+        "url": "https://x.com/maubaron/status/2138369308161896804",
+        "author": "@maubaron",
+        "published": "2026-12-30",
+        "platform": "X"
+      },
+      "content_hash": "sha256:b919d4c4d910dd77a10faffa1a51d4762aafba41ea60e95b01ede2550cb1de2a",
+      "analysis": "intake/2026/12/20261228-033-maubaron-25k-app-marketing-reaction-prompt/analysis.md",
+      "article": "intake/2026/12/20261228-033-maubaron-25k-app-marketing-reaction-prompt/article.md",
+      "subject": "marketing",
+      "tags": [
+        "reaction-videos",
+        "seven-second-ads",
+        "prayer-lock",
+        "hooks",
+        "screen-recording",
+        "cost-per-paying-user",
+        "spark-ads",
+        "maubaron"
+      ],
+      "raw_files": [
+        "intake/2026/12/20261228-033-maubaron-25k-app-marketing-reaction-prompt/raw/README.md",
+        "intake/2026/12/20261228-033-maubaron-25k-app-marketing-reaction-prompt/raw/external/README.md",
+        "intake/2026/12/20261228-033-maubaron-25k-app-marketing-reaction-prompt/raw/external/avatarfactory-home.md",
+        "intake/2026/12/20261228-033-maubaron-25k-app-marketing-reaction-prompt/raw/external/avatarfactory-tracked-link.md",
+        "intake/2026/12/20261228-033-maubaron-25k-app-marketing-reaction-prompt/raw/external/prayerlock-home.md",
+        "intake/2026/12/20261228-033-maubaron-25k-app-marketing-reaction-prompt/raw/external/tiktok-spark-ads.md",
+        "intake/2026/12/20261228-033-maubaron-25k-app-marketing-reaction-prompt/raw/media-inventory.json",
+        "intake/2026/12/20261228-033-maubaron-25k-app-marketing-reaction-prompt/raw/media-text.md",
+        "intake/2026/12/20261228-033-maubaron-25k-app-marketing-reaction-prompt/raw/post-media/post-01.jpg",
+        "intake/2026/12/20261228-033-maubaron-25k-app-marketing-reaction-prompt/raw/post-media/quoted-article-01.jpg",
+        "intake/2026/12/20261228-033-maubaron-25k-app-marketing-reaction-prompt/raw/post-media/quoted-article-02.jpg",
+        "intake/2026/12/20261228-033-maubaron-25k-app-marketing-reaction-prompt/raw/post-media/quoted-article-03.jpg",
+        "intake/2026/12/20261228-033-maubaron-25k-app-marketing-reaction-prompt/raw/post-media/quoted-article-04.jpg",
+        "intake/2026/12/20261228-033-maubaron-25k-app-marketing-reaction-prompt/raw/post-media/quoted-article-05.jpg",
+        "intake/2026/12/20261228-033-maubaron-25k-app-marketing-reaction-prompt/raw/post-media/quoted-article-cover.jpg",
+        "intake/2026/12/20261228-033-maubaron-25k-app-marketing-reaction-prompt/raw/post-media/quoted-article-video-01.mp4",
+        "intake/2026/12/20261228-033-maubaron-25k-app-marketing-reaction-prompt/raw/post-media/quoted-article-video-02.mp4",
+        "intake/2026/12/20261228-033-maubaron-25k-app-marketing-reaction-prompt/raw/post.md",
+        "intake/2026/12/20261228-033-maubaron-25k-app-marketing-reaction-prompt/raw/quoted/2137945264514121834-article-plain.txt",
+        "intake/2026/12/20261228-033-maubaron-25k-app-marketing-reaction-prompt/raw/quoted/2137945264514121834-article.md",
+        "intake/2026/12/20261228-033-maubaron-25k-app-marketing-reaction-prompt/raw/thread.md",
+        "intake/2026/12/20261228-033-maubaron-25k-app-marketing-reaction-prompt/raw/transcript.md"
+      ],
+      "packed_media": [],
+      "destinations": [
+        "articles"
+      ],
+      "routed": [
+        {
+          "route": "articles",
+          "target_repo": "rmesa19/articles",
+          "target_path": "subjects/marketing/25k-app-marketing-reaction-prompt.md",
+          "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/marketing/25k-app-marketing-reaction-prompt.md",
+          "commit_url": "https://github.com/rmesa19/articles/commit/21a6961013624cf5d1277cac45164bbae775f06f",
+          "pr_url": "https://github.com/rmesa19/articles/pull/26",
+          "routed_at": "2026-12-31"
+        }
+      ],
+      "pass_through": false
+    },
+    {
+      "intake_id": "20261228-034",
+      "title": "How I scale apps to $25k/mo with reaction videos",
+      "slug": "maubaron-scale-apps-25k-reaction-videos",
+      "path": "intake/2026/12/20261228-034-maubaron-scale-apps-25k-reaction-videos",
+      "media_type": "mixed",
+      "status": "routed",
+      "ingested_at": "2026-12-31T03:55:00Z",
+      "source": {
+        "url": "https://x.com/maubaron/status/2137945264514121834",
+        "author": "@maubaron",
+        "published": "2026-12-29",
+        "platform": "X"
+      },
+      "content_hash": "sha256:ca1c9aeab272195d4659d352adc6e76a2287b066344a5565a933c6a2d1bbeade",
+      "analysis": "intake/2026/12/20261228-034-maubaron-scale-apps-25k-reaction-videos/analysis.md",
+      "article": null,
+      "subject": null,
+      "tags": [],
+      "raw_files": [
+        "intake/2026/12/20261228-034-maubaron-scale-apps-25k-reaction-videos/raw/README.md",
+        "intake/2026/12/20261228-034-maubaron-scale-apps-25k-reaction-videos/raw/external/README.md",
+        "intake/2026/12/20261228-034-maubaron-scale-apps-25k-reaction-videos/raw/external/avatarfactory-home.md",
+        "intake/2026/12/20261228-034-maubaron-scale-apps-25k-reaction-videos/raw/external/avatarfactory-tracked-link.md",
+        "intake/2026/12/20261228-034-maubaron-scale-apps-25k-reaction-videos/raw/external/prayerlock-home.md",
+        "intake/2026/12/20261228-034-maubaron-scale-apps-25k-reaction-videos/raw/external/tiktok-spark-ads.md",
+        "intake/2026/12/20261228-034-maubaron-scale-apps-25k-reaction-videos/raw/media-inventory.json",
+        "intake/2026/12/20261228-034-maubaron-scale-apps-25k-reaction-videos/raw/media-text.md",
+        "intake/2026/12/20261228-034-maubaron-scale-apps-25k-reaction-videos/raw/post-media/quoted-article-01.jpg",
+        "intake/2026/12/20261228-034-maubaron-scale-apps-25k-reaction-videos/raw/post-media/quoted-article-02.jpg",
+        "intake/2026/12/20261228-034-maubaron-scale-apps-25k-reaction-videos/raw/post-media/quoted-article-03.jpg",
+        "intake/2026/12/20261228-034-maubaron-scale-apps-25k-reaction-videos/raw/post-media/quoted-article-04.jpg",
+        "intake/2026/12/20261228-034-maubaron-scale-apps-25k-reaction-videos/raw/post-media/quoted-article-05.jpg",
+        "intake/2026/12/20261228-034-maubaron-scale-apps-25k-reaction-videos/raw/post-media/quoted-article-cover.jpg",
+        "intake/2026/12/20261228-034-maubaron-scale-apps-25k-reaction-videos/raw/post-media/quoted-article-video-01.mp4",
+        "intake/2026/12/20261228-034-maubaron-scale-apps-25k-reaction-videos/raw/post-media/quoted-article-video-02.mp4",
+        "intake/2026/12/20261228-034-maubaron-scale-apps-25k-reaction-videos/raw/quoted/2137945264514121834-article-plain.txt",
+        "intake/2026/12/20261228-034-maubaron-scale-apps-25k-reaction-videos/raw/quoted/2137945264514121834-article.md",
+        "intake/2026/12/20261228-034-maubaron-scale-apps-25k-reaction-videos/raw/transcript.md"
+      ],
+      "packed_media": [],
+      "destinations": [
+        "articles"
+      ],
+      "routed": [
+        {
+          "route": "articles",
+          "target_repo": "rmesa19/articles",
+          "target_path": "subjects/marketing/scale-apps-25k-reaction-videos.md",
+          "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/marketing/scale-apps-25k-reaction-videos.md",
+          "commit_url": "https://github.com/rmesa19/articles/commit/21a6961013624cf5d1277cac45164bbae775f06f",
+          "pr_url": "https://github.com/rmesa19/articles/pull/26",
           "routed_at": "2026-12-31"
         }
       ],
