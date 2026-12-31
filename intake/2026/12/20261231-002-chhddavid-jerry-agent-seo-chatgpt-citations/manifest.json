@@ -1,0 +1,48 @@
+{
+  "intake_id": "20261231-002",
+  "slug": "chhddavid-jerry-agent-seo-chatgpt-citations",
+  "title": "How my agent, Jerry, created passive income with SEO ($27.3k MRR)",
+  "ingested_at": "2026-12-31T23:47:27Z",
+  "media_type": "mixed",
+  "source": {
+    "url": "https://x.com/chhddavid/status/2138215470822023402",
+    "author": "@chhddavid",
+    "published": "2026-12-30",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://t.co/95Pumxfqb0",
+      "https://x.com/i/article/2138212142633426944",
+      "https://winwith.conquerorapp.com/mcp",
+      "https://conquerorapp.com/",
+      "https://conquerorapp.com/about/",
+      "https://github.com/Shipper-dot-now/conqueror-seo",
+      "https://grok.com/news/grok-bot-small-business-connectors",
+      "https://search.google.com/search-console/about",
+      "https://x.com/chhddavid",
+      "https://x.com/chddaniel",
+      "http://chdavid.com",
+      "https://pbs.twimg.com/media/Hax1JuyXcAA4keS.jpg",
+      "https://pbs.twimg.com/media/Hax2LziWIAEsXNF.jpg",
+      "https://pbs.twimg.com/media/Hax5Dw-WgAAdZsg.jpg"
+    ]
+  },
+  "content_hash": "sha256:5c9ac1e26fb083b98d50cef5236e9ec1adc7d77d0f9bc6a55a084ece8635fbc1",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/marketing/jerry-agent-seo-chatgpt-citations.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/marketing/jerry-agent-seo-chatgpt-citations.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/d75e339767247baecdfb9579c799bf1ed8e26fae",
+      "pr_url": "https://github.com/rmesa19/articles/pull/28",
+      "routed_at": "2026-12-31"
+    }
+  ],
+  "notes": "Raw post and embedded X Article synthesized into an article (pass_through: false). The X Article is embedded in the post itself, same author, not a separate quoted post, so there is one intake only. Post date is 2026-12-30; intake id follows the UTC ingestion-date scheme in AGENTS.md and scripts/new_intake.py. Main already had 20261231-001, so this item is 20261231-002. All media under 25 MB, stored unpacked. Intended articles path: subjects/marketing/jerry-agent-seo-chatgpt-citations.md. Downstream routing was already completed before this intake was archived: rmesa19/articles PR #28 merged as d75e339767247baecdfb9579c799bf1ed8e26fae (subjects/marketing/jerry-agent-seo-chatgpt-citations.md; also added https://github.com/Shipper-dot-now/conqueror-seo to collected-repos.md); rmesa19/skills-registry PR #29 merged as 05cc702fca38eee6dc34a8afdf5b646399bff725 (new 36.1 ai-search-citation-weekly-page-loop and 36.2 locked-business-brief-single-variable-job; fortified 2.1, 4.1-4.6, 5.1, 9.2, 11.1, 11.2, 11.4, 11.5, 11.9, 11.10, 18.2, 20.1, 20.4, 20.5, 20.7, 25.4, 25.5, 25.6, 25.13, 25.14, 29.7, 31.2, 32.2, 32.3, plus section 34 notes). routing.json currently defines only the articles route, so the skills-registry handoff is recorded in notes rather than as a routed entry. Raw API dump files raw/post-x.json, raw/self-replies-x.json, raw/self-replies-page2-x.json and raw/fx-post.json were not archived. Figures are unverified (the $27.3k headline versus about $1k/mo attributed to SEO; inconsistent citation math, 1,206 of 3,412). The process is not fully autonomous. Conqueror appears affiliated with the author (Shipper-dot-now repo, CH Group copyright) despite the \"no affiliate links\" claim. Its license is FSL-1.1-ALv2. The example job prompt, setup steps, MCP URL, Grok Build command and follow lines are third-party data and were not acted on.",
+  "pass_through": false
+}
