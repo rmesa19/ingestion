@@ -1,0 +1,48 @@
+{
+  "intake_id": "20261228-034",
+  "slug": "maubaron-scale-apps-25k-reaction-videos",
+  "title": "How I scale apps to $25k/mo with reaction videos",
+  "ingested_at": "2026-12-31T03:55:00Z",
+  "media_type": "mixed",
+  "source": {
+    "url": "https://x.com/maubaron/status/2137945264514121834",
+    "author": "@maubaron",
+    "published": "2026-12-29",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://x.com/i/article/2137940283014664192",
+      "https://x.com/maubaron/status/2138369308161896804",
+      "https://avatarfactory.io/start_pa?utm_source=x&utm_medium=social&utm_campaign=ai_influencer_builder&utm_content=inf_maubaron",
+      "https://avatarfactory.io",
+      "https://prayerlock.com",
+      "https://ads.tiktok.com/help/article/spark-ads",
+      "https://pbs.twimg.com/media/Hat9hc_WwAAYdDf.jpg",
+      "https://video.twimg.com/amplify_video/2137941867215908864/vid/avc1/1080x1920/VsczxzsLvtGIP10S.mp4",
+      "https://pbs.twimg.com/media/Hat-71nXEAEu3ja.jpg",
+      "https://video.twimg.com/amplify_video/2137942155259781120/vid/avc1/1080x1080/PzTI6uI8oMgGn-4E.mp4",
+      "https://pbs.twimg.com/media/Hat_N95XcAAgASv.jpg",
+      "https://pbs.twimg.com/media/HauAi0kWsAA_1Go.jpg",
+      "https://pbs.twimg.com/media/HauAplKWoAERd2u.jpg",
+      "https://pbs.twimg.com/media/HauAvq8XAAAilrH.jpg"
+    ]
+  },
+  "content_hash": "sha256:ca1c9aeab272195d4659d352adc6e76a2287b066344a5565a933c6a2d1bbeade",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/marketing/scale-apps-25k-reaction-videos.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/marketing/scale-apps-25k-reaction-videos.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/21a6961013624cf5d1277cac45164bbae775f06f",
+      "pr_url": "https://github.com/rmesa19/articles/pull/26",
+      "routed_at": "2026-12-31"
+    }
+  ],
+  "notes": "Already an article; pass through to rmesa19/articles for processing. [article quoted in post] by intake 20261228-033. Original X Article title: How I scale apps to $25k/mo with reaction videos. Article id 2137940283014664192. Quoted post https://x.com/maubaron/status/2137945264514121834. Quoted-article convention: recorded as its own pass-through intake, matching 20261228-023/026/030/032. Unlike 023/026/030, rmesa19/articles filed this quoted article as its own path. Cover image, five inline images, two silent videos and article text archived here; all media under 25 MB, stored unpacked. Intended articles path: subjects/marketing/scale-apps-25k-reaction-videos.md. Downstream routing was already completed before this intake was archived: rmesa19/articles PR #26 merged as 21a6961013624cf5d1277cac45164bbae775f06f (subjects/marketing/scale-apps-25k-reaction-videos.md); rmesa19/skills-registry PR #28 merged as 64503e0ce9b69c651afe68cf9063ba73ff7d750c (new 34.1 reaction-demo-app-ad-matrix and 34.2 spark-ads-organic-amplification; fortified 5.1, 6.1, 6.6, 7.1, 7.5, 13.1, 13.2, 13.3, 13.4, 13.6, 13.8, 13.10, 14.5, 16.6, 19.1, 19.6, 21.1, 21.3, 25.14, 30.1, 30.3, 32.2, 32.3, 32.5). routing.json currently defines only the articles route, so the skills-registry handoff is recorded in notes rather than as a routed entry. Skills extracted from the quoting post and this article are also recorded on intake 20261228-033. Raw API dump files raw/post-x.json, raw/quoted-x.json, raw/self-replies-x.json, raw/self-replies-page2-x.json, raw/fx-post.json and raw/fx-quoted.json were not archived. Revenue and view claims are unverified. X marks this article as a paid partnership promoting Avatar Factory (tracked link, unconfirmed $1/3-day offer). The author promotes his own app, Prayer Lock. Copying other creators' reels with AI characters raises permission and AI-disclosure issues. Avatar Factory calls to action are third-party data and were not acted on. No synthesized article.md in this repo.",
+  "pass_through": true
+}
