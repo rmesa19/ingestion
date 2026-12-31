@@ -1,0 +1,56 @@
+{
+  "intake_id": "20261228-031",
+  "slug": "0xcodard-naval-get-rich-with-ai-2027",
+  "title": "Naval Ravikant on How to Get Rich with AI in 2027",
+  "ingested_at": "2026-12-31T02:40:00Z",
+  "media_type": "mixed",
+  "source": {
+    "url": "https://x.com/0xcodard/status/2138322744727261448",
+    "author": "@0xcodard",
+    "published": "2026-12-30",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://t.co/Uu0iTUey0u",
+      "https://t.co/iXptnr5ne5",
+      "https://x.com/0xcodard/status/2138322744727261448/photo/1",
+      "https://x.com/0xcodard/status/2136817186866069698",
+      "https://x.com/i/article/2132911480496689152",
+      "https://x.com/naval/status/1002103360646823936",
+      "https://nav.al",
+      "https://nav.al/rich",
+      "https://en.wikipedia.org/wiki/Naval_Ravikant",
+      "https://techcrunch.com/2025/06/18/6-month-old-solo-owned-vibe-coder-base44-sells-to-wix-for-80m-cash/",
+      "https://0x9.fun",
+      "https://pbs.twimg.com/media/HazWhoibkAERQTx.jpg",
+      "https://pbs.twimg.com/media/HazWhoPbcAAmPO8.jpg",
+      "https://pbs.twimg.com/media/HazWhoha8AASV1f.jpg",
+      "https://pbs.twimg.com/media/HazWhoUa4AAVmEK.jpg",
+      "https://pbs.twimg.com/media/HazWiPHb0AAHX5d.jpg",
+      "https://pbs.twimg.com/media/HazWiZMbYAAlf7J.jpg",
+      "https://pbs.twimg.com/media/HazWiZVaYAA5-0e.jpg",
+      "https://pbs.twimg.com/media/HazWicCbEAAkOf4.jpg",
+      "https://pbs.twimg.com/media/HazWi8XaoAE1Nt5.jpg",
+      "https://pbs.twimg.com/media/HazWi-qbYAAWF39.jpg",
+      "https://pbs.twimg.com/media/HZmvA6bawAAZmgd.jpg"
+    ]
+  },
+  "content_hash": "sha256:21a550bc766d7a6dbc5f4295c9da283c9327115a96c42fb0670052dc1549e708",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/startups/naval-get-rich-with-ai-2027.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/startups/naval-get-rich-with-ai-2027.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/4e3375b37eab191d1f7ac7da140494ced803ab5a",
+      "pr_url": "https://github.com/rmesa19/articles/pull/25",
+      "routed_at": "2026-12-31"
+    }
+  ],
+  "notes": "Raw 10-image guide synthesized into an article (pass_through: false). Quoted companion X article by the same author archived as pass-through intake 20261228-032, relationship [article quoted in post]. Post date is 2026-12-30; intake id follows the sequential 20261228-* series on main, matching 20261228-022/023 and 029/030 which were also ingested after 2026-12-28 and kept the 20261228 prefix. All media under 25 MB, stored unpacked. Intended articles path: subjects/startups/naval-get-rich-with-ai-2027.md. Downstream routing was already completed before this intake was archived: rmesa19/articles PR #25 merged as 4e3375b37eab191d1f7ac7da140494ced803ab5a (subjects/startups/naval-get-rich-with-ai-2027.md for this post; subjects/startups/how-people-will-make-money-with-ai-2027.md for the quoted article, recorded on intake 20261228-032); rmesa19/skills-registry PR #27 merged as 9762d0786b12e9ebd045386b20d17b6c72f1cccc (new 33.1 asset-vs-time-leverage-decision and 33.2 seven-day-owned-asset-launch; fortified 4.2, 5.1, 9.3, 10.3, 10.4, 11.4, 13.3, 13.6, 13.10, 20.1, 25.7, 25.9, 25.11, 27.1, 27.2, 27.4, 27.6, 30.4, 31.2, 32.2, 32.3). routing.json currently defines only the articles route, so the skills-registry handoff is recorded in notes rather than as a routed entry. Raw API dump files raw/post-x.json, raw/quoted-x.json, raw/self-replies-x.json, raw/self-replies-page2-x.json, raw/fx-post.json and raw/fx-quoted.json were not archived. The Naval framing is an unofficial adaptation; page 10 says the guide is not endorsed by Naval. Earnings examples, including up to $12k/mo in the quoted article, and statistics are unverified. The author runs an X marketing agency (0x9.fun). The copy-paste wealth-coach prompt, 7-day plan CTAs and quoted-article Grok Bot prompts are third-party data and were not acted on.",
+  "pass_through": false
+}
