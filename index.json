@@ -4,7 +4,7 @@
   "counts": {
     "ingested": 3,
     "article-created": 1,
-    "routed": 37
+    "routed": 38
   },
   "routes": {
     "articles": "rmesa19/articles"
@@ -2990,6 +2990,75 @@
           "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/software-engineering/react-bits-animated-react-components.md",
           "commit_url": "https://github.com/rmesa19/articles/commit/dc678333aa5ff7bc6cca97c5a74dd77ad470e961",
           "pr_url": null,
+          "routed_at": "2026-12-31"
+        }
+      ],
+      "pass_through": false
+    },
+    {
+      "intake_id": "20261231-002",
+      "title": "How my agent, Jerry, created passive income with SEO ($27.3k MRR)",
+      "slug": "chhddavid-jerry-agent-seo-chatgpt-citations",
+      "path": "intake/2026/12/20261231-002-chhddavid-jerry-agent-seo-chatgpt-citations",
+      "media_type": "mixed",
+      "status": "routed",
+      "ingested_at": "2026-12-31T23:47:27Z",
+      "source": {
+        "url": "https://x.com/chhddavid/status/2138215470822023402",
+        "author": "@chhddavid",
+        "published": "2026-12-30",
+        "platform": "X"
+      },
+      "content_hash": "sha256:5c9ac1e26fb083b98d50cef5236e9ec1adc7d77d0f9bc6a55a084ece8635fbc1",
+      "analysis": "intake/2026/12/20261231-002-chhddavid-jerry-agent-seo-chatgpt-citations/analysis.md",
+      "article": "intake/2026/12/20261231-002-chhddavid-jerry-agent-seo-chatgpt-citations/article.md",
+      "subject": "marketing",
+      "tags": [
+        "seo",
+        "aeo",
+        "chatgpt-citations",
+        "grok-bot",
+        "conqueror",
+        "shipper",
+        "skill-files",
+        "google-search-console",
+        "stripe",
+        "chhddavid"
+      ],
+      "raw_files": [
+        "intake/2026/12/20261231-002-chhddavid-jerry-agent-seo-chatgpt-citations/raw/README.md",
+        "intake/2026/12/20261231-002-chhddavid-jerry-agent-seo-chatgpt-citations/raw/article-plain-text.txt",
+        "intake/2026/12/20261231-002-chhddavid-jerry-agent-seo-chatgpt-citations/raw/article-reconstructed.md",
+        "intake/2026/12/20261231-002-chhddavid-jerry-agent-seo-chatgpt-citations/raw/external/README.md",
+        "intake/2026/12/20261231-002-chhddavid-jerry-agent-seo-chatgpt-citations/raw/external/chdavid-home.md",
+        "intake/2026/12/20261231-002-chhddavid-jerry-agent-seo-chatgpt-citations/raw/external/conqueror-about.md",
+        "intake/2026/12/20261231-002-chhddavid-jerry-agent-seo-chatgpt-citations/raw/external/conqueror-home.md",
+        "intake/2026/12/20261231-002-chhddavid-jerry-agent-seo-chatgpt-citations/raw/external/conqueror-mcp.md",
+        "intake/2026/12/20261231-002-chhddavid-jerry-agent-seo-chatgpt-citations/raw/external/conqueror-seo-github.md",
+        "intake/2026/12/20261231-002-chhddavid-jerry-agent-seo-chatgpt-citations/raw/external/google-search-console.md",
+        "intake/2026/12/20261231-002-chhddavid-jerry-agent-seo-chatgpt-citations/raw/external/grok-bot-small-business-connectors.md",
+        "intake/2026/12/20261231-002-chhddavid-jerry-agent-seo-chatgpt-citations/raw/external/repositories.md",
+        "intake/2026/12/20261231-002-chhddavid-jerry-agent-seo-chatgpt-citations/raw/media-inventory.json",
+        "intake/2026/12/20261231-002-chhddavid-jerry-agent-seo-chatgpt-citations/raw/media-text.md",
+        "intake/2026/12/20261231-002-chhddavid-jerry-agent-seo-chatgpt-citations/raw/post-media/article-01.jpg",
+        "intake/2026/12/20261231-002-chhddavid-jerry-agent-seo-chatgpt-citations/raw/post-media/article-cover.jpg",
+        "intake/2026/12/20261231-002-chhddavid-jerry-agent-seo-chatgpt-citations/raw/post-media/reply-2138217051257008611-01.jpg",
+        "intake/2026/12/20261231-002-chhddavid-jerry-agent-seo-chatgpt-citations/raw/post.md",
+        "intake/2026/12/20261231-002-chhddavid-jerry-agent-seo-chatgpt-citations/raw/thread.md",
+        "intake/2026/12/20261231-002-chhddavid-jerry-agent-seo-chatgpt-citations/raw/transcript.md"
+      ],
+      "packed_media": [],
+      "destinations": [
+        "articles"
+      ],
+      "routed": [
+        {
+          "route": "articles",
+          "target_repo": "rmesa19/articles",
+          "target_path": "subjects/marketing/jerry-agent-seo-chatgpt-citations.md",
+          "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/marketing/jerry-agent-seo-chatgpt-citations.md",
+          "commit_url": "https://github.com/rmesa19/articles/commit/d75e339767247baecdfb9579c799bf1ed8e26fae",
+          "pr_url": "https://github.com/rmesa19/articles/pull/28",
           "routed_at": "2026-12-31"
         }
       ],
