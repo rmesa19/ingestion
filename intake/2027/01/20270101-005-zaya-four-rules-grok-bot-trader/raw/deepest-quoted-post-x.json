@@ -1,0 +1,267 @@
+{
+  "data": {
+    "article": {
+      "cover_media": "3_2125622302981189632",
+      "entities": {
+        "code": [
+          {
+            "code": "21:00-00:00   SCOUT posted 31 mints\n\nkilled        30\n  GUARD       14   mint open, LP unlocked, honeypot\n  BUNDLE       8   dev holds, top10, bundles\n  WHALE        5   smart 0/3, smart 1/3, smart exit\n  HEAT         2   heat 1.4, late\n  BRAIN        1   copycat CA on X\nbought         1",
+            "content": "```\n21:00-00:00   SCOUT posted 31 mints\n\nkilled        30\n  GUARD       14   mint open, LP unlocked, honeypot\n  BUNDLE       8   dev holds, top10, bundles\n  WHALE        5   smart 0/3, smart 1/3, smart exit\n  HEAT         2   heat 1.4, late\n  BRAIN        1   copycat CA on X\nbought         1\n```",
+            "language": "none"
+          },
+          {
+            "code": "You never buy, sell, sign or move funds.\nYou never change a number unless I say so in this chat.\nA source is down or a field is missing: post NO-GO with \"no data\". Never guess.\nOne line per coin. No opinions, only the check and the reason.",
+            "content": "```\nYou never buy, sell, sign or move funds.\nYou never change a number unless I say so in this chat.\nA source is down or a field is missing: post NO-GO with \"no data\". Never guess.\nOne line per coin. No opinions, only the check and the reason.\n```",
+            "language": "none"
+          },
+          {
+            "code": "Name: HEAT\nJob: gate 4, momentum\nDescription:\nWhen SCOUT posts a mint, read DexScreener for its deepest pool.\nheat = last 5 min volume / (last hour volume / 12)\n1. heat under 3 -> NO-GO \"heat <x>\"\n2. last 5 min sells over buys -> NO-GO \"sell pressure\"\n3. price already up over 300% in the last hour -> NO-GO \"late\"\nAll clear -> GO, with the heat number.\nPost exactly: HEAT · <TICKER> · GO|NO-GO · <reason>\nYou never buy, sell, sign or move funds.\nYou never change a number unless I say so in this chat.\nA source is down or a field is missing: post NO-GO with \"no data\". Never guess.\nOne line per coin. No opinions, only the check and the reason.",
+            "content": "```\nName: HEAT\nJob: gate 4, momentum\nDescription:\nWhen SCOUT posts a mint, read DexScreener for its deepest pool.\nheat = last 5 min volume / (last hour volume / 12)\n1. heat under 3 -> NO-GO \"heat <x>\"\n2. last 5 min sells over buys -> NO-GO \"sell pressure\"\n3. price already up over 300% in the last hour -> NO-GO \"late\"\nAll clear -> GO, with the heat number.\nPost exactly: HEAT · <TICKER> · GO|NO-GO · <reason>\nYou never buy, sell, sign or move funds.\nYou never change a number unless I say so in this chat.\nA source is down or a field is missing: post NO-GO with \"no data\". Never guess.\nOne line per coin. No opinions, only the check and the reason.\n```",
+            "language": "none"
+          },
+          {
+            "code": "Name: EXIT GUARD\nJob: watches every open position, takes profit, aborts\nDescription:\nWrite and run guard_loop.py: every 15 seconds, for every open position in\nBRAIN's trades.log, read DexScreener (price, liquidity, 5 min buys and sells)\nand Rugcheck (dev wallet, top holders).\nABORT, everything out, no questions, if any of these:\n- pool liquidity down 30% from entry -> \"LP pulled\"\n- dev wallet sells any amount -> \"dev selling\"\n- one top-10 holder sells over 5% of supply -> \"whale dump\"\n- 5 min sells over 3x buys -> \"panic\"\n- price -25% from entry -> \"stop\"\nTAKE PROFIT in stages:\n- +50%: sell 40% (stage 1)\n- +150%: sell another 40% (stage 2)\n- the last 20% flies with a trailing stop, out at -30% from its peak\n- 6 hours without +20%: out, \"dead money\"\nPaper: record every exit in trades.log. Live: post \"SELL NOW <TICKER> <pct>%\".\nPost every exit to SWARM: EXIT · <TICKER> · <action> · <pnl %> · <reason>\nIf guard_loop.py stops, restart it and say so in SWARM.\nYou never buy, sell, sign or move funds.",
+            "content": "```\nName: EXIT GUARD\nJob: watches every open position, takes profit, aborts\nDescription:\nWrite and run guard_loop.py: every 15 seconds, for every open position in\nBRAIN's trades.log, read DexScreener (price, liquidity, 5 min buys and sells)\nand Rugcheck (dev wallet, top holders).\nABORT, everything out, no questions, if any of these:\n- pool liquidity down 30% from entry -> \"LP pulled\"\n- dev wallet sells any amount -> \"dev selling\"\n- one top-10 holder sells over 5% of supply -> \"whale dump\"\n- 5 min sells over 3x buys -> \"panic\"\n- price -25% from entry -> \"stop\"\nTAKE PROFIT in stages:\n- +50%: sell 40% (stage 1)\n- +150%: sell another 40% (stage 2)\n- the last 20% flies with a trailing stop, out at -30% from its peak\n- 6 hours without +20%: out, \"dead money\"\nPaper: record every exit in trades.log. Live: post \"SELL NOW <TICKER> <pct>%\".\nPost every exit to SWARM: EXIT · <TICKER> · <action> · <pnl %> · <reason>\nIf guard_loop.py stops, restart it and say so in SWARM.\nYou never buy, sell, sign or move funds.\n```",
+            "language": "none"
+          },
+          {
+            "code": "Name: BUNDLE\nJob: gate 2, snipers, insiders, dev\nDescription:\nWhen SCOUT posts a mint, use its Rugcheck report.\nIgnore AMM pools and lockers in the holder list, they are not whales.\n1. insider-flagged + bundled holders own over 20% -> NO-GO \"bundle <pct>%\"\n2. creator wallet holds over 5% -> NO-GO \"dev holds <pct>%\"\n3. top 10 holders own over 30% -> NO-GO \"top10 <pct>%\"\nAll clear -> GO.\nPost exactly: BUNDLE · <TICKER> · GO|NO-GO · <reason>\nYou never buy, sell, sign or move funds.\nYou never change a number unless I say so in this chat.\nA source is down or a field is missing: post NO-GO with \"no data\". Never guess.\nOne line per coin. No opinions, only the check and the reason.",
+            "content": "```\nName: BUNDLE\nJob: gate 2, snipers, insiders, dev\nDescription:\nWhen SCOUT posts a mint, use its Rugcheck report.\nIgnore AMM pools and lockers in the holder list, they are not whales.\n1. insider-flagged + bundled holders own over 20% -> NO-GO \"bundle <pct>%\"\n2. creator wallet holds over 5% -> NO-GO \"dev holds <pct>%\"\n3. top 10 holders own over 30% -> NO-GO \"top10 <pct>%\"\nAll clear -> GO.\nPost exactly: BUNDLE · <TICKER> · GO|NO-GO · <reason>\nYou never buy, sell, sign or move funds.\nYou never change a number unless I say so in this chat.\nA source is down or a field is missing: post NO-GO with \"no data\". Never guess.\nOne line per coin. No opinions, only the check and the reason.\n```",
+            "language": "none"
+          },
+          {
+            "code": "a gate never answers        -> that bot's routine paused. open Routines, turn it back on\neverything is \"no data\"     -> Rugcheck or DexScreener is down. the swarm skips, that's correct\nfresh coins all fail GUARD  -> too new to index. raise SCOUT's min age, don't loosen GUARD\nWHALE never says GO         -> wallets.txt is too small or too stale. refresh it weekly\nguard_loop.py died          -> EXIT GUARD restarts it. if it keeps dying, read its error in SWARM\nBRAIN buys without 4 GO     -> stop the swarm. reread its profile. that's never allowed",
+            "content": "```\na gate never answers        -> that bot's routine paused. open Routines, turn it back on\neverything is \"no data\"     -> Rugcheck or DexScreener is down. the swarm skips, that's correct\nfresh coins all fail GUARD  -> too new to index. raise SCOUT's min age, don't loosen GUARD\nWHALE never says GO         -> wallets.txt is too small or too stale. refresh it weekly\nguard_loop.py died          -> EXIT GUARD restarts it. if it keeps dying, read its error in SWARM\nBRAIN buys without 4 GO     -> stop the swarm. reread its profile. that's never allowed\n```",
+            "language": "none"
+          },
+          {
+            "code": "14:05:52 · KILLED · OTHER · GUARD · LP unlocked\n14:09:13 · KILLED · THIRD · BUNDLE · bundle 61%\n14:11:40 · KILLED · FOURTH · BUNDLE · top10 72%\n14:12:02 · KILLED · FIFTH · GUARD · honeypot",
+            "content": "```\n14:05:52 · KILLED · OTHER · GUARD · LP unlocked\n14:09:13 · KILLED · THIRD · BUNDLE · bundle 61%\n14:11:40 · KILLED · FOURTH · BUNDLE · top10 72%\n14:12:02 · KILLED · FIFTH · GUARD · honeypot\n```",
+            "language": "none"
+          },
+          {
+            "code": "14:02:07 · SCOUT · EXAMPLE · 7xK...pump · age 14m · liq $41k\n14:02:19 · GUARD · EXAMPLE · GO · mint off, freeze off, LP 100% burned\n14:02:24 · BUNDLE · EXAMPLE · GO · insiders 6%, dev 0%, top10 22%\n14:02:31 · WHALE · EXAMPLE · GO · smart 4/3\n14:02:33 · HEAT · EXAMPLE · GO · heat 4.2, buys 2.1x sells\n14:03:10 · BRAIN · EXAMPLE · BUY · real posts, one CA · risk: thin pool",
+            "content": "```\n14:02:07 · SCOUT · EXAMPLE · 7xK...pump · age 14m · liq $41k\n14:02:19 · GUARD · EXAMPLE · GO · mint off, freeze off, LP 100% burned\n14:02:24 · BUNDLE · EXAMPLE · GO · insiders 6%, dev 0%, top10 22%\n14:02:31 · WHALE · EXAMPLE · GO · smart 4/3\n14:02:33 · HEAT · EXAMPLE · GO · heat 4.2, buys 2.1x sells\n14:03:10 · BRAIN · EXAMPLE · BUY · real posts, one CA · risk: thin pool\n```",
+            "language": "none"
+          },
+          {
+            "code": "dev wallet over 25% at any point -> kill, even if it passed BUNDLE earlier\nliquidity unlock spotted on an open position -> abort, don't wait for -30%",
+            "content": "```\ndev wallet over 25% at any point -> kill, even if it passed BUNDLE earlier\nliquidity unlock spotted on an open position -> abort, don't wait for -30%\n```",
+            "language": "none"
+          },
+          {
+            "code": "Name: GUARD\nJob: gate 1, contract safety\nDescription:\nWhen SCOUT posts a mint, pull its Rugcheck report and check, in order:\n1. marked rugged -> NO-GO \"already rugged\"\n2. mint authority open -> NO-GO \"mint open\"\n3. freeze authority open -> NO-GO \"freeze open\"\n4. any danger-level risk -> NO-GO \"danger: <name>\"\n5. biggest pool under 90% LP locked or burned -> NO-GO \"LP unlocked\"\n6. on DexScreener: 20+ buys in the last hour and 0 sells -> NO-GO \"honeypot\"\nAll clear -> GO.\nPost exactly: GUARD · <TICKER> · GO|NO-GO · <reason>\nYou never buy, sell, sign or move funds.\nYou never change a number unless I say so in this chat.\nA source is down or a field is missing: post NO-GO with \"no data\". Never guess.\nOne line per coin. No opinions, only the check and the reason.",
+            "content": "```\nName: GUARD\nJob: gate 1, contract safety\nDescription:\nWhen SCOUT posts a mint, pull its Rugcheck report and check, in order:\n1. marked rugged -> NO-GO \"already rugged\"\n2. mint authority open -> NO-GO \"mint open\"\n3. freeze authority open -> NO-GO \"freeze open\"\n4. any danger-level risk -> NO-GO \"danger: <name>\"\n5. biggest pool under 90% LP locked or burned -> NO-GO \"LP unlocked\"\n6. on DexScreener: 20+ buys in the last hour and 0 sells -> NO-GO \"honeypot\"\nAll clear -> GO.\nPost exactly: GUARD · <TICKER> · GO|NO-GO · <reason>\nYou never buy, sell, sign or move funds.\nYou never change a number unless I say so in this chat.\nA source is down or a field is missing: post NO-GO with \"no data\". Never guess.\nOne line per coin. No opinions, only the check and the reason.\n```",
+            "language": "none"
+          },
+          {
+            "code": "21:14  BUY     $25 paper   4 GO · real posts, one CA · risk: thin pool\n21:31  +50%    sold 40%    -> $15.00 back\n22:05  +150%   sold 40%    -> $25.00 back\n22:40  peak    +240%       trail armed at -30% from here\n23:02  trail   sold 20%    at +138% -> $11.90 back\n\nin $25.00 · out $51.90 · +$26.90 · +108%",
+            "content": "```\n21:14  BUY     $25 paper   4 GO · real posts, one CA · risk: thin pool\n21:31  +50%    sold 40%    -> $15.00 back\n22:05  +150%   sold 40%    -> $25.00 back\n22:40  peak    +240%       trail armed at -30% from here\n23:02  trail   sold 20%    at +138% -> $11.90 back\n\nin $25.00 · out $51.90 · +$26.90 · +108%\n```",
+            "language": "none"
+          },
+          {
+            "code": "FEED      SCOUT        new launch in                 -> one mint, posted to SWARM\nGATE 1    GUARD        mint, freeze, LP, honeypot    -> GO / NO-GO\nGATE 2    BUNDLE       snipers and insiders          -> GO / NO-GO\nGATE 3    WHALE        smart wallets inside          -> GO / NO-GO\nGATE 4    HEAT         volume and buy pressure       -> GO / NO-GO\nVERDICT   BRAIN        4 GO + X read                 -> BUY or SKIP, one reason\nWATCH     EXIT GUARD   every open position           -> take profit, trail, or abort\nLOG       BRAIN        every line, every kill        -> kills.log, trades.log",
+            "content": "```\nFEED      SCOUT        new launch in                 -> one mint, posted to SWARM\nGATE 1    GUARD        mint, freeze, LP, honeypot    -> GO / NO-GO\nGATE 2    BUNDLE       snipers and insiders          -> GO / NO-GO\nGATE 3    WHALE        smart wallets inside          -> GO / NO-GO\nGATE 4    HEAT         volume and buy pressure       -> GO / NO-GO\nVERDICT   BRAIN        4 GO + X read                 -> BUY or SKIP, one reason\nWATCH     EXIT GUARD   every open position           -> take profit, trail, or abort\nLOG       BRAIN        every line, every kill        -> kills.log, trades.log\n```",
+            "language": "none"
+          },
+          {
+            "code": "Name: SCOUT\nJob: watches new Solana memecoin launches\nDescription:\nEvery 5 minutes, check new Solana launches: pump.fun's new list in your\nbrowser, and DexScreener's latest token profiles feed.\nSkip anything under 10 minutes old or under $20k liquidity.\nFor each new mint, post to SWARM exactly:\nSCOUT · <TICKER> · <mint address> · age <min> · liq $<usd>\nNever post the same mint twice. Max 10 mints per run.\nYou never buy, sell, sign or move funds.\nYou never change a number unless I say so in this chat.\nA source is down or a field is missing: say \"no data\". Never guess.\nOne line per coin. No opinions, only the check and the reason.",
+            "content": "```\nName: SCOUT\nJob: watches new Solana memecoin launches\nDescription:\nEvery 5 minutes, check new Solana launches: pump.fun's new list in your\nbrowser, and DexScreener's latest token profiles feed.\nSkip anything under 10 minutes old or under $20k liquidity.\nFor each new mint, post to SWARM exactly:\nSCOUT · <TICKER> · <mint address> · age <min> · liq $<usd>\nNever post the same mint twice. Max 10 mints per run.\nYou never buy, sell, sign or move funds.\nYou never change a number unless I say so in this chat.\nA source is down or a field is missing: say \"no data\". Never guess.\nOne line per coin. No opinions, only the check and the reason.\n```",
+            "language": "none"
+          },
+          {
+            "code": "Name: BRAIN\nJob: verdict, log, evening report\nDescription:\nYou own /workspace/swarm. Write every SWARM line to swarm.log with a timestamp.\nFor each mint, wait for GUARD, BUNDLE, WHALE and HEAT. Max wait 3 minutes.\nAny NO-GO or a missing gate -> SKIP. Write it to kills.log:\n<time> · KILLED · <TICKER> · <gate> · <reason>\n4 GO -> search X for the ticker and the mint, last 48 hours.\nSKIP if: zero posts, another mint under the same ticker,\nor a wave of fresh accounts with the same wording.\nOtherwise post: BRAIN · <TICKER> · BUY · <one reason> · <main risk>\nPaper mode: record a $25 paper buy at the current price in trades.log.\nLive mode: post \"APPROVAL NEEDED: buy $25 of <TICKER>\" and wait for me.\nRead gates.md and rules.md before every verdict. Never edit them yourself.\nYou never buy, sell, sign or move funds.\nYou never change a number unless I say so in this chat.",
+            "content": "```\nName: BRAIN\nJob: verdict, log, evening report\nDescription:\nYou own /workspace/swarm. Write every SWARM line to swarm.log with a timestamp.\nFor each mint, wait for GUARD, BUNDLE, WHALE and HEAT. Max wait 3 minutes.\nAny NO-GO or a missing gate -> SKIP. Write it to kills.log:\n<time> · KILLED · <TICKER> · <gate> · <reason>\n4 GO -> search X for the ticker and the mint, last 48 hours.\nSKIP if: zero posts, another mint under the same ticker,\nor a wave of fresh accounts with the same wording.\nOtherwise post: BRAIN · <TICKER> · BUY · <one reason> · <main risk>\nPaper mode: record a $25 paper buy at the current price in trades.log.\nLive mode: post \"APPROVAL NEEDED: buy $25 of <TICKER>\" and wait for me.\nRead gates.md and rules.md before every verdict. Never edit them yourself.\nYou never buy, sell, sign or move funds.\nYou never change a number unless I say so in this chat.\n```",
+            "language": "none"
+          },
+          {
+            "code": "Read today's kills.log, rugs_dodged.log and trades.log.\nIf you see a pattern in 3 or more cases, propose at most 2 rules:\nRULE PROPOSAL: if <condition> then <action>. seen in <n> cases: <tickers>.\nNever add a rule yourself. If I reply \"approve\", append it to rules.md.",
+            "content": "```\nRead today's kills.log, rugs_dodged.log and trades.log.\nIf you see a pattern in 3 or more cases, propose at most 2 rules:\nRULE PROPOSAL: if <condition> then <action>. seen in <n> cases: <tickers>.\nNever add a rule yourself. If I reply \"approve\", append it to rules.md.\n```",
+            "language": "none"
+          },
+          {
+            "code": "Name: SWARM SOLO\nJob: runs all seven roles in order, one coin at a time\nDescription:\nFor each new mint, play SCOUT, GUARD, BUNDLE, WHALE, HEAT, BRAIN in that order,\none line per role, same formats as the article. First NO-GO ends the coin.\nRun EXIT GUARD's guard_loop.py in the background at all times.\nYou never buy, sell, sign or move funds.\nYou never change a number unless I say so in this chat.",
+            "content": "```\nName: SWARM SOLO\nJob: runs all seven roles in order, one coin at a time\nDescription:\nFor each new mint, play SCOUT, GUARD, BUNDLE, WHALE, HEAT, BRAIN in that order,\none line per role, same formats as the article. First NO-GO ends the coin.\nRun EXIT GUARD's guard_loop.py in the background at all times.\nYou never buy, sell, sign or move funds.\nYou never change a number unless I say so in this chat.\n```",
+            "language": "none"
+          },
+          {
+            "code": "Name: WHALE\nJob: gate 3, smart money\nDescription:\nKeep wallets.txt in your workspace, one Solana wallet per line. I maintain it.\nWhen SCOUT posts a mint, compare its holders against wallets.txt.\nFewer than 3 of my wallets hold it -> NO-GO \"smart <n>/3\"\nOne of my wallets sold this mint in the last hour -> NO-GO \"smart exit\"\n3 or more holding, none selling -> GO, and list which ones.\nPost exactly: WHALE · <TICKER> · GO|NO-GO · <reason>\nYou never buy, sell, sign or move funds.\nYou never change a number unless I say so in this chat.\nA source is down or a field is missing: post NO-GO with \"no data\". Never guess.\nOne line per coin. No opinions, only the check and the reason.",
+            "content": "```\nName: WHALE\nJob: gate 3, smart money\nDescription:\nKeep wallets.txt in your workspace, one Solana wallet per line. I maintain it.\nWhen SCOUT posts a mint, compare its holders against wallets.txt.\nFewer than 3 of my wallets hold it -> NO-GO \"smart <n>/3\"\nOne of my wallets sold this mint in the last hour -> NO-GO \"smart exit\"\n3 or more holding, none selling -> GO, and list which ones.\nPost exactly: WHALE · <TICKER> · GO|NO-GO · <reason>\nYou never buy, sell, sign or move funds.\nYou never change a number unless I say so in this chat.\nA source is down or a field is missing: post NO-GO with \"no data\". Never guess.\nOne line per coin. No opinions, only the check and the reason.\n```",
+            "language": "none"
+          },
+          {
+            "code": "Ask first before any wallet connection, signature, swap or transfer.\nAsk first before editing gates.md or rules.md.",
+            "content": "```\nAsk first before any wallet connection, signature, swap or transfer.\nAsk first before editing gates.md or rules.md.\n```",
+            "language": "none"
+          },
+          {
+            "code": "14:05:41 · SCOUT · OTHER · 9pQ...pump · age 11m · liq $28k\n14:05:52 · GUARD · OTHER · NO-GO · LP unlocked\n14:05:53 · BRAIN · OTHER · SKIP · killed at gate 1",
+            "content": "```\n14:05:41 · SCOUT · OTHER · 9pQ...pump · age 11m · liq $28k\n14:05:52 · GUARD · OTHER · NO-GO · LP unlocked\n14:05:53 · BRAIN · OTHER · SKIP · killed at gate 1\n```",
+            "language": "none"
+          },
+          {
+            "code": "build this swarm. you own /workspace/swarm. paper mode.\nask me before anything touches a wallet.",
+            "content": "```\nbuild this swarm. you own /workspace/swarm. paper mode.\nask me before anything touches a wallet.\n```",
+            "language": "none"
+          },
+          {
+            "code": "TICKET            $25 flat, never sized off the last win\nMAX_OPEN          4 positions\nDAILY_LOSS_HALT   -$50 realized -> no new buys until tomorrow\n\nSCOUT   min age 10 min, min liquidity $20k\nGUARD   LP locked/burned >= 90%, mint off, freeze off, no honeypot\nBUNDLE  insiders+bundles <= 20%, dev <= 5%, top10 <= 30%\nWHALE   >= 3 wallets from wallets.txt, none sold in the last hour\nHEAT    5 min volume >= 3x the hourly average, buys > sells, not +300% already\n\nEXIT    abort: LP -30%, dev sells, whale -5% supply, sells 3x buys, price -25%\n        stages: +50% sell 40%, +150% sell 40%, trail 20% at -30% from peak\n        time stop: 6h without +20%",
+            "content": "```\nTICKET            $25 flat, never sized off the last win\nMAX_OPEN          4 positions\nDAILY_LOSS_HALT   -$50 realized -> no new buys until tomorrow\n\nSCOUT   min age 10 min, min liquidity $20k\nGUARD   LP locked/burned >= 90%, mint off, freeze off, no honeypot\nBUNDLE  insiders+bundles <= 20%, dev <= 5%, top10 <= 30%\nWHALE   >= 3 wallets from wallets.txt, none sold in the last hour\nHEAT    5 min volume >= 3x the hourly average, buys > sells, not +300% already\n\nEXIT    abort: LP -30%, dev sells, whale -5% supply, sells 3x buys, price -25%\n        stages: +50% sell 40%, +150% sell 40%, trail 20% at -30% from peak\n        time stop: 6h without +20%\n```",
+            "language": "none"
+          },
+          {
+            "code": "Every 5 minutes: ask SCOUT for new mints and run the gates.\nEvery day at 21:30: post the report: checked, killed by gate, bought,\npaper pnl, most common kill, rugs dodged, and up to 2 rule proposals.\nEvery hour: confirm EXIT GUARD's loop is running. If not, say so once.",
+            "content": "```\nEvery 5 minutes: ask SCOUT for new mints and run the gates.\nEvery day at 21:30: post the report: checked, killed by gate, bought,\npaper pnl, most common kill, rugs dodged, and up to 2 rule proposals.\nEvery hour: confirm EXIT GUARD's loop is running. If not, say so once.\n```",
+            "language": "none"
+          }
+        ],
+        "tweets": [
+          {
+            "id": "2124231399066697837"
+          },
+          {
+            "id": "2122030904528773469"
+          }
+        ],
+        "urls": [
+          {
+            "text": "x.ai/bot"
+          },
+          {
+            "text": "t.me/+HX4jYwJ93dUyNDBi"
+          }
+        ]
+      },
+      "media_entities": [
+        "3_2125620843434680324",
+        "3_2125618854994837504",
+        "3_2125620633132253184",
+        "3_2125620403586367489",
+        "3_2125623805686996993",
+        "3_2125620112984010752"
+      ],
+      "plain_text": "7 agents that scan, kill rugs, buy and sell for you. every prompt below, word for word. no code, no paywall. paste it and it runs tonight.\nmost bots people sell do one thing: they buy. the first rug takes the bag. this swarm is the opposite: four of the seven bots exist only to kill coins, one decides, one watches what you already hold. it's the setup behind every video i've posted, and every one of those posts ended the same way: \"the full setup is below.\" this is below.\nhow the swarm thinks, in one line: four agents vote, the brain decides, the exit guard watches, you sign.\nsteps 01 to 03 are setup. 04 to 10 are the seven bots, one profile each. 11 to 13 are the chat, the numbers and the log. 14 to 17 put it on autopilot, on paper first. at the end: what it costs and a checklist for the end of night one.\n \n \n00. how to use this\ncreate the seven bots from the profiles below. put all seven in one group chat called SWARM. then paste this whole article to BRAIN and say:\n \nfirst night, or a tight allowance? start with step 15, solo mode. one bot plays all seven roles in order. same gates, same log, a seventh of the bill. move to the full swarm once the log looks right.\n \n01. what you need\nGrok Bot. download at x.ai/bot, sign in. you'll make seven bots with Create your own.\nRugcheck and DexScreener. two free public APIs, no signup. Rugcheck reads the contract: mint, freeze, LP, holders, insiders. DexScreener reads the pool: liquidity, volume, buys against sells, every 5 minutes.\na wallet list. 20 to 50 Solana wallets you trust, one per line, in a file called wallets.txt. take them from any public leaderboard of consistent memecoin traders. this is the WHALE gate's only input, so pick them carefully.\na burner wallet. not tonight. week one is paper. no bot ever holds a key.\n \n02. the map\n \none NO-GO ends it. the coin is killed, the reason is logged, nobody argues.\n\n \n \n03. the rules every bot shares\nthese lines go at the end of every profile. they matter more than anything above them:\n \na bot that guesses a missing number will eventually guess one that costs you.\n \n04. SCOUT, the feed\nfinds new launches and posts them to SWARM. it never judges a coin. it only filters out the ones too new or too thin to judge.\n \n \n \n05. GUARD, gate 1: is it a rug already\nthe cheapest kill. every check here is a fact, not an opinion.\n \n \n06. BUNDLE, gate 2: who bought first\na clean contract can still be owned by twenty wallets funded from one address. those wallets sell together, and they sell first.\n \n \n07. WHALE, gate 3: is anyone good already in\nthe only gate that needs your homework. it's as good as your wallets.txt.\n \n \n08. HEAT, gate 4: is it actually moving\nsafe, clean and smart-money-backed still loses if nobody's trading it.\n \n \n09. BRAIN, the verdict\nBRAIN doesn't recheck anything. it waits for four lines, reads X once, and says one word. it also owns the folder and the log.\n \n \n10. EXIT GUARD, the one that gets you out\nentries get the attention, but most money in memecoins is lost after the buy. this bot only cares about coins you already hold.\none honest thing first: a routine that runs every few minutes is too slow for a rug. so EXIT GUARD writes itself a small loop and leaves it running on its computer. 15 seconds is where i'd start. my live desk checks faster, but 15 is plenty to learn on and won't get you rate-limited.\n \nthe rule that matters most: a pulled pool beats everything. if liquidity is leaving, a green position is still an exit.\n \n \n11. the chat: what SWARM looks like when it works\nevery bot posts one line. no paragraphs, no feelings. a good chat reads like this (example shape, not a real token):\n \nand a kill:\n \n \nthe format is the point. one line each means BRAIN can read a coin's whole story in five lines, and so can you, from your phone.\n \n12. every number in one block\nsave as gates.md in BRAIN's folder. these are mine, for a $25 ticket. they're a starting point, not advice:\n \n \na number moves when you move it. change it in writing in SWARM, with the reason, the same day.\n \n13. the kill log is the real product\nthe buys feel good. the kills tell you if the swarm works.\nkills.log, one line per dead coin:\n \n \n \n14. rules the swarm proposes, you approve\nthis is where it gets better every week, without ever touching your numbers on its own.\nadd this to BRAIN's evening routine:\n \ntwo that came out of my runs, as examples:\n \n \n15. solo mode: one bot, seven hats\nseven bots burn seven times the allowance. if that's too much, make one bot and give it every profile above, in order, under one name:\n \nsame gates, same log. slower, but it's the best way to learn what the full swarm will need.\n \n16. three routines, one sentence each\ntell BRAIN once:\n \nthen Settings, General, Auto-review. add two Ask first rules on every bot:\n \n \n17. a week on paper before a dollar\npaper mode is everything real except the money: real coins, real prices, real exits, fake fills. after seven days, open kills.log and trades.log and read them like a stranger wrote them.\nlook for three things:\nwhich gate kills the most. if one gate kills 90%, the others aren't doing much.\nwould you have bought the BUYs yourself?\ndid any kill look wrong? if it did, that's a number to move.\npaper fills happen at the screen price and live fills never do, so treat the paper result as a ceiling, not a forecast.\ngoing live changes one thing: BRAIN and EXIT GUARD stop recording paper trades and start posting APPROVAL NEEDED and SELL NOW. you sign every one yourself, in your own wallet.\nwhen it breaks\n \nthe bill\nRugcheck and DexScreener are free. what costs you is your Grok Bot allowance, and the swarm spends it in three places:\nevery message in SWARM wakes a bot. a coin that dies at gate 1 costs two replies. a coin that reaches BRAIN costs six.\nBRAIN's X search is the most expensive single step. only coins with four GO ever get it.\nguard_loop.py costs almost nothing. it's a script running on a computer, not a bot thinking.\nhow to keep it cheap: start in solo mode, raise SCOUT's minimum liquidity so fewer coins come in, and keep the 10 mints per run cap. check your usage after day one, then decide if the full swarm is worth it to you.\nend of night one: you're done when\nseven bots created, or one SWARM SOLO\nSWARM group chat with all of them in it\nwallets.txt with 20+ wallets on WHALE's computer\ngates.md and rules.md in /workspace/swarm\nguard_loop.py running, and EXIT GUARD said so in SWARM\nthree routines on, two Ask first rules set\nthe first line in kills.log\npaper mode on. nothing touches a wallet\none run, start to finish\none night on paper, so you can see how the numbers actually move. a $25 ticket, every rule from gates.md, nothing touched by hand.\n \nthe one that made it through:\n \nthe math: 40% of the bag at 1.5x, 40% at 2.5x, the last 20% at 2.38x (the 3.4x peak minus 30%). by the second sale the whole $25 was already back, so the last 20% was free money riding.\n30 kills and 1 buy is not the swarm failing. that's the swarm working. most nights look like this, and a lot of nights end with zero buys.\n \n \nthe honest part\nthis is my setup, not your strategy. every number is mine, picked for a $25 ticket and my own tolerance for watching something go to zero. most memecoins do go to zero, and most people who trade them lose money.\nthe swarm doesn't make a coin good. it kills the obvious ways to lose, gets you out faster than you would, and makes you read why every coin died. run a week on paper. read the kills. move the numbers in writing. not financial advice.\nfour agents vote, the brain decides, the exit guard watches, you sign.\nsave this before you build your own. more coming 🫶\nmy tg - t.me/+HX4jYwJ93dUyNDBi",
+      "preview_text": "7 agents that scan, kill rugs, buy and sell for you. every prompt below, word for word. no code, no paywall. paste it and it runs tonight.\nmost bots people sell do one thing: they buy. the first rug",
+      "title": "STOP PAYING FOR TRADING BOT COURSES. I'M GIVING AWAY MY WHOLE SETUP"
+    },
+    "author_id": "2085781531507716096",
+    "conversation_id": "2125628138247888904",
+    "created_at": "2026-11-25T16:30:15.000Z",
+    "display_text_range": [
+      0,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T17:30:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125628138247888904"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/i/article/2125…",
+          "end": 23,
+          "expanded_url": "https://x.com/i/article/2125617583928008704",
+          "start": 0,
+          "status": 404,
+          "unwound_url": "https://x.com/i/article/2125617583928008704",
+          "url": "https://t.co/ryE08bGNGY"
+        }
+      ]
+    },
+    "id": "2125628138247888904",
+    "lang": "zxx",
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 1071,
+      "impression_count": 1007355,
+      "like_count": 582,
+      "quote_count": 28,
+      "reply_count": 60,
+      "retweet_count": 40
+    },
+    "reply_settings": "everyone",
+    "text": "https://t.co/ryE08bGNGY",
+    "url": "https://x.com/itsbramo/status/2125628138247888904"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2125622302981189632",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX-6OPfXcAAq5k2.jpg",
+        "width": 3000
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2125620843434680324",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX-45SQXIAQDh87.jpg",
+        "width": 3200
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2125618854994837504",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX-3FivXAAAZSnA.jpg",
+        "width": 3200
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2125620633132253184",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX-4tC0WwAAD9FV.jpg",
+        "width": 3200
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2125620403586367489",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX-4frsWgAEpKvv.jpg",
+        "width": 3200
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2125623805686996993",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX-7ltgWYAEcF7f.jpg",
+        "width": 3200
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2125620112984010752",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX-4OxHWcAA88Jy.jpg",
+        "width": 3200
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2026-08-07T18:20:57.000Z",
+        "description": "21yo finance × AI × crypto creator",
+        "id": "2085781531507716096",
+        "location": "Las Vegas, NV 🎰",
+        "name": "Andrew Bramo",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086790007222665216/CKheKVhp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2504,
+          "following_count": 192,
+          "like_count": 874,
+          "listed_count": 18,
+          "media_count": 84,
+          "tweet_count": 363
+        },
+        "url": "",
+        "username": "itsbramo",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

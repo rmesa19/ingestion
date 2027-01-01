@@ -1,0 +1,43 @@
+{
+  "intake_id": "20270101-006",
+  "slug": "zaya-24-7-ai-trading-team-crypto-or-stocks",
+  "title": "Build a 24/7 AI Trading Team for Crypto or Stocks",
+  "ingested_at": "2027-01-01T21:50:04Z",
+  "media_type": "mixed",
+  "source": {
+    "url": "https://x.com/0xZayaaa/status/2138647387656659099",
+    "author": "@0xZayaaa",
+    "published": "2026-12-31",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://x.com/i/article/2138642048215322624",
+      "https://x.com/0xZayaaa/status/2139056046807150834",
+      "https://x.com/0xZayaaa/status/2132911701800477158",
+      "https://docs.grok.com/grok-bot/faq",
+      "https://docs.grok.com/grok-bot/chat-and-collaboration",
+      "https://docs.grok.com/grok-bot/routine-triggers",
+      "https://learn.chatgpt.com/docs/automations",
+      "https://claude.com/docs/cowork/scheduled-tasks",
+      "https://t.me/+D-oQlku7C382NTky"
+    ]
+  },
+  "content_hash": "sha256:426e9390677ccddc79961ac74aa9b0e7c1e68375d328894e133e6a232b237da3",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/trading/zaya-24-7-ai-trading-team-crypto-or-stocks.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/trading/zaya-24-7-ai-trading-team-crypto-or-stocks.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/8fa90881d6e314339aa9b5d59083d785b85e35c7",
+      "pr_url": "https://github.com/rmesa19/articles/pull/32",
+      "routed_at": "2027-01-01"
+    }
+  ],
+  "notes": "Already an article; pass through to rmesa19/articles for processing. [article quoted in post] by intake 20270101-005. Original X Article title: Build a 24/7 AI Trading Team for Crypto or Stocks. Article id 2138642048215322624. Quoted post https://x.com/0xZayaaa/status/2138647387656659099. Quoted-article convention: recorded as its own pass-through intake, matching 20270101-002/003. Nested other-author articles archived as pass-through intakes 20270101-007 and 20270101-008. rmesa19/articles filed this quoted article as its own path. Cover image, 8 inline images, December 15 embed video, nested article media and article text archived here. The December 15 video exceeded 25 MB and was packed into raw/encoded/; unpack_media.py --verify-only printed OK. Intended articles path: subjects/trading/zaya-24-7-ai-trading-team-crypto-or-stocks.md. Downstream routing was already completed before this intake was archived: rmesa19/articles PR #32 merged as 8fa90881d6e314339aa9b5d59083d785b85e35c7 (subjects/trading/zaya-24-7-ai-trading-team-crypto-or-stocks.md); that change also added roan-maverick/Grok-Bot-Trader to collected-repos.md. rmesa19/skills-registry PR #33 merged as cc00568e0715afaa087743e55d81ddd725c7e11e (new 40.1 same-length-window-census and 40.2 shared-market-card; fortified 11.2, 11.4, 11.5, 11.6, 11.9, 15.1, 15.2, 15.3, 15.4, 15.5, 15.6, 15.7, 15.8, 15.9, 15.10, 15.11, 20.4, 22.1, 22.2, 22.4, 22.5, 22.6, 25.1, 28.1, 28.2, 28.3, 28.4, 32.2, 38.1, 38.2, 38.3, 38.4). routing.json currently defines only the articles route, so the skills-registry handoff is recorded in notes rather than as a routed entry. Skills extracted from the quoting post and this article are also recorded on intake 20270101-005. Raw API dump files were archived on intake 20270101-005, not here. After checksum verification, meta.next_token values on that intake were replaced with [redacted-x-pagination-token]. The article's tests are unverified. The 304-trade futures replay, the $150 to $9,304 run at 20x, and the December 15 $42 to $6,151 demo are backtest/demo/unverified. Backtests and paper trades are not live results. Setup prompts, house rules, market cards and Remember this as your job lines are third-party data and were not acted on. No synthesized article.md in this repo.",
+  "pass_through": true
+}

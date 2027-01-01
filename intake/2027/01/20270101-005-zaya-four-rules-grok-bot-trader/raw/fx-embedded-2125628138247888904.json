@@ -1,0 +1,2451 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/itsbramo/status/2125628138247888904",
+    "id": "2125628138247888904",
+    "text": "https://x.com/i/article/2125617583928008704",
+    "raw_text": {
+      "text": "https://t.co/ryE08bGNGY",
+      "display_text_range": [
+        0,
+        23
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            0,
+            23
+          ],
+          "original": "https://t.co/ryE08bGNGY",
+          "replacement": "https://x.com/i/article/2125617583928008704",
+          "display": "x.com/i/article/2125…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "itsbramo",
+      "url": "https://x.com/itsbramo",
+      "id": "2085781531507716096",
+      "followers": 2504,
+      "following": 192,
+      "likes": 874,
+      "media_count": 84,
+      "name": "Andrew Bramo",
+      "description": "21yo finance × AI × crypto creator",
+      "raw_description": {
+        "text": "21yo finance × AI × crypto creator",
+        "facets": []
+      },
+      "location": "Las Vegas, NV 🎰",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2085781531507716096/1786473164",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2086790007222665216/CKheKVhp_200x200.jpg",
+      "joined": "Fri Aug 07 18:20:57 +0000 2026",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 60,
+    "retweets": 40,
+    "likes": 582,
+    "bookmarks": 1071,
+    "quotes": 28,
+    "created_at": "Wed Nov 25 16:30:15 +0000 2026",
+    "created_timestamp": 1795624215,
+    "possibly_sensitive": false,
+    "views": 1007357,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "article": {
+      "created_at": "2026-11-25T16:30:14.000Z",
+      "modified_at": "2026-11-25T16:30:14.000Z",
+      "id": "2125617583928008704",
+      "title": "STOP PAYING FOR TRADING BOT COURSES. I'M GIVING AWAY MY WHOLE SETUP",
+      "preview_text": "7 agents that scan, kill rugs, buy and sell for you. every prompt below, word for word. no code, no paywall. paste it and it runs tonight.\nmost bots people sell do one thing: they buy. the first rug",
+      "cover_media": {
+        "id": "QXBpTWVkaWE6DAAFCgABHX+6OPfXcAAKAAIc8i9AgJZwAAAA",
+        "media_id": "2125622302981189632",
+        "media_info": {
+          "__typename": "ApiImage",
+          "color_info": {
+            "palette": [
+              {
+                "percentage": 68.15,
+                "rgb": {
+                  "blue": 12,
+                  "green": 14,
+                  "red": 12
+                }
+              },
+              {
+                "percentage": 12.85,
+                "rgb": {
+                  "blue": 205,
+                  "green": 210,
+                  "red": 208
+                }
+              },
+              {
+                "percentage": 6.19,
+                "rgb": {
+                  "blue": 45,
+                  "green": 194,
+                  "red": 151
+                }
+              },
+              {
+                "percentage": 4.09,
+                "rgb": {
+                  "blue": 23,
+                  "green": 76,
+                  "red": 60
+                }
+              },
+              {
+                "percentage": 0.92,
+                "rgb": {
+                  "blue": 55,
+                  "green": 245,
+                  "red": 191
+                }
+              }
+            ]
+          },
+          "original_img_height": 1200,
+          "original_img_url": "https://pbs.twimg.com/media/HX-6OPfXcAAq5k2.jpg",
+          "original_img_width": 3000
+        },
+        "media_key": "3_2125622302981189632"
+      },
+      "content": {
+        "blocks": [
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d0c9j",
+            "text": "7 agents that scan, kill rugs, buy and sell for you. every prompt below, word for word. no code, no paywall. paste it and it runs tonight.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "e27n2",
+            "text": "most bots people sell do one thing: they buy. the first rug takes the bag. this swarm is the opposite: four of the seven bots exist only to kill coins, one decides, one watches what you already hold. it's the setup behind every video i've posted, and every one of those posts ended the same way: \"the full setup is below.\" this is below.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 70,
+                "offset": 35,
+                "style": "Bold"
+              }
+            ],
+            "key": "e896o",
+            "text": "how the swarm thinks, in one line: four agents vote, the brain decides, the exit guard watches, you sign.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d4aqi",
+            "text": "steps 01 to 03 are setup. 04 to 10 are the seven bots, one profile each. 11 to 13 are the chat, the numbers and the log. 14 to 17 put it on autopilot, on paper first. at the end: what it costs and a checklist for the end of night one.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 0,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "cgk97",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 1,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "cg3l2",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dbi7f",
+            "text": "00. how to use this",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ebhe3",
+            "text": "create the seven bots from the profiles below. put all seven in one group chat called SWARM. then paste this whole article to BRAIN and say:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 2,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "fhvav",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "eihqb",
+            "text": "first night, or a tight allowance? start with step 15, solo mode. one bot plays all seven roles in order. same gates, same log, a seventh of the bill. move to the full swarm once the log looks right.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 3,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "9d2a8",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "elnv7",
+            "text": "01. what you need",
+            "type": "header-two"
+          },
+          {
+            "data": {
+              "urls": [
+                {
+                  "fromIndex": 22,
+                  "text": "x.ai/bot",
+                  "toIndex": 30
+                }
+              ]
+            },
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 9,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "b6ncu",
+            "text": "Grok Bot. download at x.ai/bot, sign in. you'll make seven bots with Create your own.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 25,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "cejut",
+            "text": "Rugcheck and DexScreener. two free public APIs, no signup. Rugcheck reads the contract: mint, freeze, LP, holders, insiders. DexScreener reads the pool: liquidity, volume, buys against sells, every 5 minutes.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 14,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "2btrp",
+            "text": "a wallet list. 20 to 50 Solana wallets you trust, one per line, in a file called wallets.txt. take them from any public leaderboard of consistent memecoin traders. this is the WHALE gate's only input, so pick them carefully.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 29,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "7sb0a",
+            "text": "a burner wallet. not tonight. week one is paper. no bot ever holds a key.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 4,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "7as4d",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5s9ob",
+            "text": "02. the map",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 5,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "1ejsq",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4pt38",
+            "text": "one NO-GO ends it. the coin is killed, the reason is logged, nobody argues.\n",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 6,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "1cq37",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 7,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "dv95r",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7ibsj",
+            "text": "03. the rules every bot shares",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "11phs",
+            "text": "these lines go at the end of every profile. they matter more than anything above them:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 8,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "6pahe",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "899jc",
+            "text": "a bot that guesses a missing number will eventually guess one that costs you.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 9,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "6k38r",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5i7f5",
+            "text": "04. SCOUT, the feed",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9lood",
+            "text": "finds new launches and posts them to SWARM. it never judges a coin. it only filters out the ones too new or too thin to judge.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 10,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "d9og",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 11,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "dkm3c",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 12,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "aocbm",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7p50p",
+            "text": "05. GUARD, gate 1: is it a rug already",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4tfmv",
+            "text": "the cheapest kill. every check here is a fact, not an opinion.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 13,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "2707f",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 14,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "botpr",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ak37s",
+            "text": "06. BUNDLE, gate 2: who bought first",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bdlu4",
+            "text": "a clean contract can still be owned by twenty wallets funded from one address. those wallets sell together, and they sell first.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 15,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "9un68",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 16,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "1ro1g",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "qa0h",
+            "text": "07. WHALE, gate 3: is anyone good already in",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "62s3",
+            "text": "the only gate that needs your homework. it's as good as your wallets.txt.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 17,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "e7m7r",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 18,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "bh151",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "78fig",
+            "text": "08. HEAT, gate 4: is it actually moving",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8d276",
+            "text": "safe, clean and smart-money-backed still loses if nobody's trading it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 19,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "epfqr",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 20,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "5ko5r",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "46jvg",
+            "text": "09. BRAIN, the verdict",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6i76g",
+            "text": "BRAIN doesn't recheck anything. it waits for four lines, reads X once, and says one word. it also owns the folder and the log.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 21,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "afrn5",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 22,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "71l3m",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "af7r5",
+            "text": "10. EXIT GUARD, the one that gets you out",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "apsal",
+            "text": "entries get the attention, but most money in memecoins is lost after the buy. this bot only cares about coins you already hold.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "68eui",
+            "text": "one honest thing first: a routine that runs every few minutes is too slow for a rug. so EXIT GUARD writes itself a small loop and leaves it running on its computer. 15 seconds is where i'd start. my live desk checks faster, but 15 is plenty to learn on and won't get you rate-limited.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 23,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "67rcb",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 31,
+                "offset": 28,
+                "style": "Bold"
+              }
+            ],
+            "key": "987lr",
+            "text": "the rule that matters most: a pulled pool beats everything. if liquidity is leaving, a green position is still an exit.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 24,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "7gtpp",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 25,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "cu1un",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "csoig",
+            "text": "11. the chat: what SWARM looks like when it works",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "81khb",
+            "text": "every bot posts one line. no paragraphs, no feelings. a good chat reads like this (example shape, not a real token):",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 26,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "fo132",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9jo11",
+            "text": "and a kill:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 27,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "e4j33",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 28,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "eums7",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "h4jj",
+            "text": "the format is the point. one line each means BRAIN can read a coin's whole story in five lines, and so can you, from your phone.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 29,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "5n9j0",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d8smo",
+            "text": "12. every number in one block",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2l65t",
+            "text": "save as gates.md in BRAIN's folder. these are mine, for a $25 ticket. they're a starting point, not advice:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 30,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "1t5aq",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 31,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "7vnup",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 32,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "9t74l",
+            "text": "a number moves when you move it. change it in writing in SWARM, with the reason, the same day.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 32,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "66hci",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3bkl",
+            "text": "13. the kill log is the real product",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4480i",
+            "text": "the buys feel good. the kills tell you if the swarm works.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5dpnh",
+            "text": "kills.log, one line per dead coin:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 33,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "d7odc",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 34,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "dpeqa",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 35,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "5bl5d",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "77i61",
+            "text": "14. rules the swarm proposes, you approve",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "88fc",
+            "text": "this is where it gets better every week, without ever touching your numbers on its own.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8pvvs",
+            "text": "add this to BRAIN's evening routine:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 36,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "35u0e",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "apa5b",
+            "text": "two that came out of my runs, as examples:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 37,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "3uer2",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 38,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "bbctc",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "38kls",
+            "text": "15. solo mode: one bot, seven hats",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ldfh",
+            "text": "seven bots burn seven times the allowance. if that's too much, make one bot and give it every profile above, in order, under one name:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 39,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "4cv8r",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7usaj",
+            "text": "same gates, same log. slower, but it's the best way to learn what the full swarm will need.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 40,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "4j4sr",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "b6eop",
+            "text": "16. three routines, one sentence each",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ft7cg",
+            "text": "tell BRAIN once:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 41,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "9epd2",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4aho9",
+            "text": "then Settings, General, Auto-review. add two Ask first rules on every bot:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 42,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "3q2db",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 43,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "7ohjl",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1q128",
+            "text": "17. a week on paper before a dollar",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "19qbp",
+            "text": "paper mode is everything real except the money: real coins, real prices, real exits, fake fills. after seven days, open kills.log and trades.log and read them like a stranger wrote them.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3bllc",
+            "text": "look for three things:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 26,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "691nf",
+            "text": "which gate kills the most. if one gate kills 90%, the others aren't doing much.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 40,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "fpa0k",
+            "text": "would you have bought the BUYs yourself?",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 24,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "b79s",
+            "text": "did any kill look wrong? if it did, that's a number to move.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "birti",
+            "text": "paper fills happen at the screen price and live fills never do, so treat the paper result as a ceiling, not a forecast.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6qer2",
+            "text": "going live changes one thing: BRAIN and EXIT GUARD stop recording paper trades and start posting APPROVAL NEEDED and SELL NOW. you sign every one yourself, in your own wallet.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "e94oc",
+            "text": "when it breaks",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 44,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "65oic",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9qr71",
+            "text": "the bill",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "b5gsr",
+            "text": "Rugcheck and DexScreener are free. what costs you is your Grok Bot allowance, and the swarm spends it in three places:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 35,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "2ru1",
+            "text": "every message in SWARM wakes a bot. a coin that dies at gate 1 costs two replies. a coin that reaches BRAIN costs six.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 51,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "20frm",
+            "text": "BRAIN's X search is the most expensive single step. only coins with four GO ever get it.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 35,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "brp0q",
+            "text": "guard_loop.py costs almost nothing. it's a script running on a computer, not a bot thinking.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6qoui",
+            "text": "how to keep it cheap: start in solo mode, raise SCOUT's minimum liquidity so fewer coins come in, and keep the 10 mints per run cap. check your usage after day one, then decide if the full swarm is worth it to you.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "97bin",
+            "text": "end of night one: you're done when",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6tol0",
+            "text": "seven bots created, or one SWARM SOLO",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "f58lf",
+            "text": "SWARM group chat with all of them in it",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "g5ds",
+            "text": "wallets.txt with 20+ wallets on WHALE's computer",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5f9n2",
+            "text": "gates.md and rules.md in /workspace/swarm",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "26v1u",
+            "text": "guard_loop.py running, and EXIT GUARD said so in SWARM",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fq8qa",
+            "text": "three routines on, two Ask first rules set",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bi5i5",
+            "text": "the first line in kills.log",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "45tv2",
+            "text": "paper mode on. nothing touches a wallet",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ap4gc",
+            "text": "one run, start to finish",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1c126",
+            "text": "one night on paper, so you can see how the numbers actually move. a $25 ticket, every rule from gates.md, nothing touched by hand.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 45,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "ecaa",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "39vd5",
+            "text": "the one that made it through:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 46,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "b3ofe",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "e8spj",
+            "text": "the math: 40% of the bag at 1.5x, 40% at 2.5x, the last 20% at 2.38x (the 3.4x peak minus 30%). by the second sale the whole $25 was already back, so the last 20% was free money riding.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "clc55",
+            "text": "30 kills and 1 buy is not the swarm failing. that's the swarm working. most nights look like this, and a lot of nights end with zero buys.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 47,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "5kb5v",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 48,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "a9gp",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4q9lg",
+            "text": "the honest part",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "eiuhr",
+            "text": "this is my setup, not your strategy. every number is mine, picked for a $25 ticket and my own tolerance for watching something go to zero. most memecoins do go to zero, and most people who trade them lose money.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cfv83",
+            "text": "the swarm doesn't make a coin good. it kills the obvious ways to lose, gets you out faster than you would, and makes you read why every coin died. run a week on paper. read the kills. move the numbers in writing. not financial advice.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8eid4",
+            "text": "four agents vote, the brain decides, the exit guard watches, you sign.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "f0ef3",
+            "text": "save this before you build your own. more coming 🫶",
+            "type": "unstyled"
+          },
+          {
+            "data": {
+              "urls": [
+                {
+                  "fromIndex": 8,
+                  "text": "t.me/+HX4jYwJ93dUyNDBi",
+                  "toIndex": 30
+                }
+              ]
+            },
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "42gtc",
+            "text": "my tg - t.me/+HX4jYwJ93dUyNDBi",
+            "type": "unstyled"
+          }
+        ],
+        "entityMap": [
+          {
+            "key": "45",
+            "value": {
+              "data": {
+                "markdown": "```\n21:00-00:00   SCOUT posted 31 mints\n\nkilled        30\n  GUARD       14   mint open, LP unlocked, honeypot\n  BUNDLE       8   dev holds, top10, bundles\n  WHALE        5   smart 0/3, smart 1/3, smart exit\n  HEAT         2   heat 1.4, late\n  BRAIN        1   copycat CA on X\nbought         1\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "34",
+            "value": {
+              "data": {
+                "entityKey": "8c505ec0-3512-41cb-ac69-f53cf5cc00a6",
+                "mediaItems": [
+                  {
+                    "localMediaId": "13",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2125620843434680324"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "12",
+            "value": {
+              "data": {},
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "8",
+            "value": {
+              "data": {
+                "markdown": "```\nYou never buy, sell, sign or move funds.\nYou never change a number unless I say so in this chat.\nA source is down or a field is missing: post NO-GO with \"no data\". Never guess.\nOne line per coin. No opinions, only the check and the reason.\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "19",
+            "value": {
+              "data": {
+                "markdown": "```\nName: HEAT\nJob: gate 4, momentum\nDescription:\nWhen SCOUT posts a mint, read DexScreener for its deepest pool.\nheat = last 5 min volume / (last hour volume / 12)\n1. heat under 3 -> NO-GO \"heat <x>\"\n2. last 5 min sells over buys -> NO-GO \"sell pressure\"\n3. price already up over 300% in the last hour -> NO-GO \"late\"\nAll clear -> GO, with the heat number.\nPost exactly: HEAT · <TICKER> · GO|NO-GO · <reason>\nYou never buy, sell, sign or move funds.\nYou never change a number unless I say so in this chat.\nA source is down or a field is missing: post NO-GO with \"no data\". Never guess.\nOne line per coin. No opinions, only the check and the reason.\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "23",
+            "value": {
+              "data": {
+                "markdown": "```\nName: EXIT GUARD\nJob: watches every open position, takes profit, aborts\nDescription:\nWrite and run guard_loop.py: every 15 seconds, for every open position in\nBRAIN's trades.log, read DexScreener (price, liquidity, 5 min buys and sells)\nand Rugcheck (dev wallet, top holders).\nABORT, everything out, no questions, if any of these:\n- pool liquidity down 30% from entry -> \"LP pulled\"\n- dev wallet sells any amount -> \"dev selling\"\n- one top-10 holder sells over 5% of supply -> \"whale dump\"\n- 5 min sells over 3x buys -> \"panic\"\n- price -25% from entry -> \"stop\"\nTAKE PROFIT in stages:\n- +50%: sell 40% (stage 1)\n- +150%: sell another 40% (stage 2)\n- the last 20% flies with a trailing stop, out at -30% from its peak\n- 6 hours without +20%: out, \"dead money\"\nPaper: record every exit in trades.log. Live: post \"SELL NOW <TICKER> <pct>%\".\nPost every exit to SWARM: EXIT · <TICKER> · <action> · <pnl %> · <reason>\nIf guard_loop.py stops, restart it and say so in SWARM.\nYou never buy, sell, sign or move funds.\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "4",
+            "value": {
+              "data": {},
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "40",
+            "value": {
+              "data": {},
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "15",
+            "value": {
+              "data": {
+                "markdown": "```\nName: BUNDLE\nJob: gate 2, snipers, insiders, dev\nDescription:\nWhen SCOUT posts a mint, use its Rugcheck report.\nIgnore AMM pools and lockers in the holder list, they are not whales.\n1. insider-flagged + bundled holders own over 20% -> NO-GO \"bundle <pct>%\"\n2. creator wallet holds over 5% -> NO-GO \"dev holds <pct>%\"\n3. top 10 holders own over 30% -> NO-GO \"top10 <pct>%\"\nAll clear -> GO.\nPost exactly: BUNDLE · <TICKER> · GO|NO-GO · <reason>\nYou never buy, sell, sign or move funds.\nYou never change a number unless I say so in this chat.\nA source is down or a field is missing: post NO-GO with \"no data\". Never guess.\nOne line per coin. No opinions, only the check and the reason.\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "11",
+            "value": {
+              "data": {
+                "entityKey": "6e2c3d00-1900-450a-8bfb-f2b99c791efb",
+                "mediaItems": [
+                  {
+                    "localMediaId": "16",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2125623805686996993"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "9",
+            "value": {
+              "data": {},
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "44",
+            "value": {
+              "data": {
+                "markdown": "```\na gate never answers        -> that bot's routine paused. open Routines, turn it back on\neverything is \"no data\"     -> Rugcheck or DexScreener is down. the swarm skips, that's correct\nfresh coins all fail GUARD  -> too new to index. raise SCOUT's min age, don't loosen GUARD\nWHALE never says GO         -> wallets.txt is too small or too stale. refresh it weekly\nguard_loop.py died          -> EXIT GUARD restarts it. if it keeps dying, read its error in SWARM\nBRAIN buys without 4 GO     -> stop the swarm. reread its profile. that's never allowed\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "33",
+            "value": {
+              "data": {
+                "markdown": "```\n14:05:52 · KILLED · OTHER · GUARD · LP unlocked\n14:09:13 · KILLED · THIRD · BUNDLE · bundle 61%\n14:11:40 · KILLED · FOURTH · BUNDLE · top10 72%\n14:12:02 · KILLED · FIFTH · GUARD · honeypot\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "22",
+            "value": {
+              "data": {},
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "26",
+            "value": {
+              "data": {
+                "markdown": "```\n14:02:07 · SCOUT · EXAMPLE · 7xK...pump · age 14m · liq $41k\n14:02:19 · GUARD · EXAMPLE · GO · mint off, freeze off, LP 100% burned\n14:02:24 · BUNDLE · EXAMPLE · GO · insiders 6%, dev 0%, top10 22%\n14:02:31 · WHALE · EXAMPLE · GO · smart 4/3\n14:02:33 · HEAT · EXAMPLE · GO · heat 4.2, buys 2.1x sells\n14:03:10 · BRAIN · EXAMPLE · BUY · real posts, one CA · risk: thin pool\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "37",
+            "value": {
+              "data": {
+                "markdown": "```\ndev wallet over 25% at any point -> kill, even if it passed BUNDLE earlier\nliquidity unlock spotted on an open position -> abort, don't wait for -30%\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "13",
+            "value": {
+              "data": {
+                "markdown": "```\nName: GUARD\nJob: gate 1, contract safety\nDescription:\nWhen SCOUT posts a mint, pull its Rugcheck report and check, in order:\n1. marked rugged -> NO-GO \"already rugged\"\n2. mint authority open -> NO-GO \"mint open\"\n3. freeze authority open -> NO-GO \"freeze open\"\n4. any danger-level risk -> NO-GO \"danger: <name>\"\n5. biggest pool under 90% LP locked or burned -> NO-GO \"LP unlocked\"\n6. on DexScreener: 20+ buys in the last hour and 0 sells -> NO-GO \"honeypot\"\nAll clear -> GO.\nPost exactly: GUARD · <TICKER> · GO|NO-GO · <reason>\nYou never buy, sell, sign or move funds.\nYou never change a number unless I say so in this chat.\nA source is down or a field is missing: post NO-GO with \"no data\". Never guess.\nOne line per coin. No opinions, only the check and the reason.\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "46",
+            "value": {
+              "data": {
+                "markdown": "```\n21:14  BUY     $25 paper   4 GO · real posts, one CA · risk: thin pool\n21:31  +50%    sold 40%    -> $15.00 back\n22:05  +150%   sold 40%    -> $25.00 back\n22:40  peak    +240%       trail armed at -30% from here\n23:02  trail   sold 20%    at +138% -> $11.90 back\n\nin $25.00 · out $51.90 · +$26.90 · +108%\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "24",
+            "value": {
+              "data": {
+                "entityKey": "66fc64ed-5929-4448-b1a3-e72f915a3aaf",
+                "mediaItems": [
+                  {
+                    "localMediaId": "7",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2125620112984010752"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "35",
+            "value": {
+              "data": {},
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "16",
+            "value": {
+              "data": {},
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "5",
+            "value": {
+              "data": {
+                "markdown": "```\nFEED      SCOUT        new launch in                 -> one mint, posted to SWARM\nGATE 1    GUARD        mint, freeze, LP, honeypot    -> GO / NO-GO\nGATE 2    BUNDLE       snipers and insiders          -> GO / NO-GO\nGATE 3    WHALE        smart wallets inside          -> GO / NO-GO\nGATE 4    HEAT         volume and buy pressure       -> GO / NO-GO\nVERDICT   BRAIN        4 GO + X read                 -> BUY or SKIP, one reason\nWATCH     EXIT GUARD   every open position           -> take profit, trail, or abort\nLOG       BRAIN        every line, every kill        -> kills.log, trades.log\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "10",
+            "value": {
+              "data": {
+                "markdown": "```\nName: SCOUT\nJob: watches new Solana memecoin launches\nDescription:\nEvery 5 minutes, check new Solana launches: pump.fun's new list in your\nbrowser, and DexScreener's latest token profiles feed.\nSkip anything under 10 minutes old or under $20k liquidity.\nFor each new mint, post to SWARM exactly:\nSCOUT · <TICKER> · <mint address> · age <min> · liq $<usd>\nNever post the same mint twice. Max 10 mints per run.\nYou never buy, sell, sign or move funds.\nYou never change a number unless I say so in this chat.\nA source is down or a field is missing: say \"no data\". Never guess.\nOne line per coin. No opinions, only the check and the reason.\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "48",
+            "value": {
+              "data": {},
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "21",
+            "value": {
+              "data": {
+                "markdown": "```\nName: BRAIN\nJob: verdict, log, evening report\nDescription:\nYou own /workspace/swarm. Write every SWARM line to swarm.log with a timestamp.\nFor each mint, wait for GUARD, BUNDLE, WHALE and HEAT. Max wait 3 minutes.\nAny NO-GO or a missing gate -> SKIP. Write it to kills.log:\n<time> · KILLED · <TICKER> · <gate> · <reason>\n4 GO -> search X for the ticker and the mint, last 48 hours.\nSKIP if: zero posts, another mint under the same ticker,\nor a wave of fresh accounts with the same wording.\nOtherwise post: BRAIN · <TICKER> · BUY · <one reason> · <main risk>\nPaper mode: record a $25 paper buy at the current price in trades.log.\nLive mode: post \"APPROVAL NEEDED: buy $25 of <TICKER>\" and wait for me.\nRead gates.md and rules.md before every verdict. Never edit them yourself.\nYou never buy, sell, sign or move funds.\nYou never change a number unless I say so in this chat.\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "43",
+            "value": {
+              "data": {},
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "32",
+            "value": {
+              "data": {},
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "6",
+            "value": {
+              "data": {
+                "entityKey": "093e40d7-f968-4d28-878c-f5eda1ce7ac6",
+                "mediaItems": [
+                  {
+                    "localMediaId": "5",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2125618854994837504"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "36",
+            "value": {
+              "data": {
+                "markdown": "```\nRead today's kills.log, rugs_dodged.log and trades.log.\nIf you see a pattern in 3 or more cases, propose at most 2 rules:\nRULE PROPOSAL: if <condition> then <action>. seen in <n> cases: <tickers>.\nNever add a rule yourself. If I reply \"approve\", append it to rules.md.\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "1",
+            "value": {
+              "data": {},
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "39",
+            "value": {
+              "data": {
+                "markdown": "```\nName: SWARM SOLO\nJob: runs all seven roles in order, one coin at a time\nDescription:\nFor each new mint, play SCOUT, GUARD, BUNDLE, WHALE, HEAT, BRAIN in that order,\none line per role, same formats as the article. First NO-GO ends the coin.\nRun EXIT GUARD's guard_loop.py in the background at all times.\nYou never buy, sell, sign or move funds.\nYou never change a number unless I say so in this chat.\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "17",
+            "value": {
+              "data": {
+                "markdown": "```\nName: WHALE\nJob: gate 3, smart money\nDescription:\nKeep wallets.txt in your workspace, one Solana wallet per line. I maintain it.\nWhen SCOUT posts a mint, compare its holders against wallets.txt.\nFewer than 3 of my wallets hold it -> NO-GO \"smart <n>/3\"\nOne of my wallets sold this mint in the last hour -> NO-GO \"smart exit\"\n3 or more holding, none selling -> GO, and list which ones.\nPost exactly: WHALE · <TICKER> · GO|NO-GO · <reason>\nYou never buy, sell, sign or move funds.\nYou never change a number unless I say so in this chat.\nA source is down or a field is missing: post NO-GO with \"no data\". Never guess.\nOne line per coin. No opinions, only the check and the reason.\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "25",
+            "value": {
+              "data": {},
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "14",
+            "value": {
+              "data": {},
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "47",
+            "value": {
+              "data": {
+                "tweetId": "2124231399066697837"
+              },
+              "mutability": "Immutable",
+              "type": "TWEET"
+            }
+          },
+          {
+            "key": "31",
+            "value": {
+              "data": {
+                "entityKey": "d79b6da1-3290-4afc-b84b-66255a2bddf3",
+                "mediaItems": [
+                  {
+                    "localMediaId": "11",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2125620633132253184"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "42",
+            "value": {
+              "data": {
+                "markdown": "```\nAsk first before any wallet connection, signature, swap or transfer.\nAsk first before editing gates.md or rules.md.\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "0",
+            "value": {
+              "data": {
+                "tweetId": "2122030904528773469"
+              },
+              "mutability": "Immutable",
+              "type": "TWEET"
+            }
+          },
+          {
+            "key": "20",
+            "value": {
+              "data": {},
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "27",
+            "value": {
+              "data": {
+                "markdown": "```\n14:05:41 · SCOUT · OTHER · 9pQ...pump · age 11m · liq $28k\n14:05:52 · GUARD · OTHER · NO-GO · LP unlocked\n14:05:53 · BRAIN · OTHER · SKIP · killed at gate 1\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "2",
+            "value": {
+              "data": {
+                "markdown": "```\nbuild this swarm. you own /workspace/swarm. paper mode.\nask me before anything touches a wallet.\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "38",
+            "value": {
+              "data": {},
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "18",
+            "value": {
+              "data": {},
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "30",
+            "value": {
+              "data": {
+                "markdown": "```\nTICKET            $25 flat, never sized off the last win\nMAX_OPEN          4 positions\nDAILY_LOSS_HALT   -$50 realized -> no new buys until tomorrow\n\nSCOUT   min age 10 min, min liquidity $20k\nGUARD   LP locked/burned >= 90%, mint off, freeze off, no honeypot\nBUNDLE  insiders+bundles <= 20%, dev <= 5%, top10 <= 30%\nWHALE   >= 3 wallets from wallets.txt, none sold in the last hour\nHEAT    5 min volume >= 3x the hourly average, buys > sells, not +300% already\n\nEXIT    abort: LP -30%, dev sells, whale -5% supply, sells 3x buys, price -25%\n        stages: +50% sell 40%, +150% sell 40%, trail 20% at -30% from peak\n        time stop: 6h without +20%\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "7",
+            "value": {
+              "data": {},
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "29",
+            "value": {
+              "data": {},
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "41",
+            "value": {
+              "data": {
+                "markdown": "```\nEvery 5 minutes: ask SCOUT for new mints and run the gates.\nEvery day at 21:30: post the report: checked, killed by gate, bought,\npaper pnl, most common kill, rugs dodged, and up to 2 rule proposals.\nEvery hour: confirm EXIT GUARD's loop is running. If not, say so once.\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "3",
+            "value": {
+              "data": {},
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "28",
+            "value": {
+              "data": {
+                "entityKey": "fa6861c2-6f35-4226-bd46-82becfeca769",
+                "mediaItems": [
+                  {
+                    "localMediaId": "9",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2125620403586367489"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          }
+        ]
+      },
+      "media_entities": [
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHX+45SQXIAQKAAIc8i9AgJZwAAAA",
+          "media_id": "2125620843434680324",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 87.74,
+                  "rgb": {
+                    "blue": 17,
+                    "green": 13,
+                    "red": 12
+                  }
+                },
+                {
+                  "percentage": 2.45,
+                  "rgb": {
+                    "blue": 18,
+                    "green": 48,
+                    "red": 38
+                  }
+                },
+                {
+                  "percentage": 1.87,
+                  "rgb": {
+                    "blue": 43,
+                    "green": 183,
+                    "red": 143
+                  }
+                },
+                {
+                  "percentage": 1.71,
+                  "rgb": {
+                    "blue": 33,
+                    "green": 27,
+                    "red": 71
+                  }
+                },
+                {
+                  "percentage": 1.06,
+                  "rgb": {
+                    "blue": 69,
+                    "green": 56,
+                    "red": 238
+                  }
+                }
+              ]
+            },
+            "original_img_height": 2000,
+            "original_img_url": "https://pbs.twimg.com/media/HX-45SQXIAQDh87.jpg",
+            "original_img_width": 3200
+          },
+          "media_key": "3_2125620843434680324"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHX+3FivXAAAKAAIc8i9AgJZwAAAA",
+          "media_id": "2125618854994837504",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 85.84,
+                  "rgb": {
+                    "blue": 11,
+                    "green": 11,
+                    "red": 10
+                  }
+                },
+                {
+                  "percentage": 4.51,
+                  "rgb": {
+                    "blue": 176,
+                    "green": 177,
+                    "red": 176
+                  }
+                },
+                {
+                  "percentage": 2.42,
+                  "rgb": {
+                    "blue": 24,
+                    "green": 20,
+                    "red": 65
+                  }
+                },
+                {
+                  "percentage": 1.65,
+                  "rgb": {
+                    "blue": 20,
+                    "green": 61,
+                    "red": 48
+                  }
+                },
+                {
+                  "percentage": 1.19,
+                  "rgb": {
+                    "blue": 53,
+                    "green": 43,
+                    "red": 179
+                  }
+                }
+              ]
+            },
+            "original_img_height": 2000,
+            "original_img_url": "https://pbs.twimg.com/media/HX-3FivXAAAZSnA.jpg",
+            "original_img_width": 3200
+          },
+          "media_key": "3_2125618854994837504"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHX+4tC0WwAAKAAIc8i9AgJZwAAAA",
+          "media_id": "2125620633132253184",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 84.33,
+                  "rgb": {
+                    "blue": 22,
+                    "green": 18,
+                    "red": 17
+                  }
+                },
+                {
+                  "percentage": 7.71,
+                  "rgb": {
+                    "blue": 56,
+                    "green": 251,
+                    "red": 195
+                  }
+                },
+                {
+                  "percentage": 2.57,
+                  "rgb": {
+                    "blue": 174,
+                    "green": 175,
+                    "red": 175
+                  }
+                },
+                {
+                  "percentage": 1.97,
+                  "rgb": {
+                    "blue": 36,
+                    "green": 142,
+                    "red": 111
+                  }
+                },
+                {
+                  "percentage": 1.18,
+                  "rgb": {
+                    "blue": 21,
+                    "green": 70,
+                    "red": 54
+                  }
+                }
+              ]
+            },
+            "original_img_height": 2000,
+            "original_img_url": "https://pbs.twimg.com/media/HX-4tC0WwAAD9FV.jpg",
+            "original_img_width": 3200
+          },
+          "media_key": "3_2125620633132253184"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHX+4frsWgAEKAAIc8i9AgJZwAAAA",
+          "media_id": "2125620403586367489",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 89.15,
+                  "rgb": {
+                    "blue": 22,
+                    "green": 18,
+                    "red": 17
+                  }
+                },
+                {
+                  "percentage": 2.34,
+                  "rgb": {
+                    "blue": 186,
+                    "green": 187,
+                    "red": 187
+                  }
+                },
+                {
+                  "percentage": 2.15,
+                  "rgb": {
+                    "blue": 35,
+                    "green": 28,
+                    "red": 77
+                  }
+                },
+                {
+                  "percentage": 1.46,
+                  "rgb": {
+                    "blue": 21,
+                    "green": 63,
+                    "red": 49
+                  }
+                },
+                {
+                  "percentage": 1.22,
+                  "rgb": {
+                    "blue": 45,
+                    "green": 190,
+                    "red": 148
+                  }
+                }
+              ]
+            },
+            "original_img_height": 2000,
+            "original_img_url": "https://pbs.twimg.com/media/HX-4frsWgAEpKvv.jpg",
+            "original_img_width": 3200
+          },
+          "media_key": "3_2125620403586367489"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHX+7ltgWYAEKAAIc8i9AgJZwAAAA",
+          "media_id": "2125623805686996993",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 92.98,
+                  "rgb": {
+                    "blue": 17,
+                    "green": 13,
+                    "red": 12
+                  }
+                },
+                {
+                  "percentage": 1.95,
+                  "rgb": {
+                    "blue": 46,
+                    "green": 189,
+                    "red": 148
+                  }
+                },
+                {
+                  "percentage": 1.88,
+                  "rgb": {
+                    "blue": 20,
+                    "green": 59,
+                    "red": 46
+                  }
+                },
+                {
+                  "percentage": 1.35,
+                  "rgb": {
+                    "blue": 176,
+                    "green": 176,
+                    "red": 176
+                  }
+                },
+                {
+                  "percentage": 0.66,
+                  "rgb": {
+                    "blue": 31,
+                    "green": 118,
+                    "red": 92
+                  }
+                }
+              ]
+            },
+            "original_img_height": 2000,
+            "original_img_url": "https://pbs.twimg.com/media/HX-7ltgWYAEcF7f.jpg",
+            "original_img_width": 3200
+          },
+          "media_key": "3_2125623805686996993"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHX+4OxHWcAAKAAIc8i9AgJZwAAAA",
+          "media_id": "2125620112984010752",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 71.83,
+                  "rgb": {
+                    "blue": 17,
+                    "green": 14,
+                    "red": 17
+                  }
+                },
+                {
+                  "percentage": 8.33,
+                  "rgb": {
+                    "blue": 28,
+                    "green": 62,
+                    "red": 50
+                  }
+                },
+                {
+                  "percentage": 5.71,
+                  "rgb": {
+                    "blue": 33,
+                    "green": 32,
+                    "red": 66
+                  }
+                },
+                {
+                  "percentage": 5.22,
+                  "rgb": {
+                    "blue": 54,
+                    "green": 241,
+                    "red": 188
+                  }
+                },
+                {
+                  "percentage": 4.33,
+                  "rgb": {
+                    "blue": 36,
+                    "green": 129,
+                    "red": 101
+                  }
+                }
+              ]
+            },
+            "original_img_height": 2000,
+            "original_img_url": "https://pbs.twimg.com/media/HX-4OxHWcAA88Jy.jpg",
+            "original_img_width": 3200
+          },
+          "media_key": "3_2125620112984010752"
+        }
+      ]
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  }
+}

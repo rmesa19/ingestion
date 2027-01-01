@@ -1,0 +1,120 @@
+From your very first Grok bot to a 7-bot trading desk that works while you sleep. Every prompt word for word, every click on a screenshot. Free, no code.
+$75 → $8,640 in one night. Seven Grok bots checked 3,268 new coins, threw out 3,238 traps and bought 30 while I was asleep.
+This article is everything I'd hand a friend who has never traded and wants to start with Grok: what it can and can't do, your first bot, one prompt to check any coin, alerts, safety rules, and the full 7-bot desk. Already trading? Skip to LV 5.
+My story: the night that started all of this
+A few months ago, at 2 AM, I put $300 into a coin called $HONK because forty accounts on my timeline were screaming "next 100x". Forty seconds later the dev dumped 12% of the supply, and my $300 was $11. 💀
+That night I went through every memecoin that had ever taken money from me. There were 31, and they all died in the same seven ways, every one visible before I clicked buy. I didn't need a $999 course. I needed someone checking for me all night. So I built one Grok bot for each of the seven.
+ 
+How to read this: 8 levels
+ 
+Never traded before? Go in order and stop at any level. Each one works on its own. Already trading? Read LV 4, then jump to LV 5.
+LV 0. What Grok can (and can't) do for your trading
+Grok Bot isn't a chatbot you visit. It's a team of AI teammates. Each bot has its own chat and its own memory, and all your bots share one cloud computer, so they can open websites, read files and keep logs for each other.
+For trading, that means a bot can:
+watch thousands of new coins and throw out the obvious traps
+read a coin's contract, its holders and its dev wallet in seconds
+read X and tell real people from bot farms
+run on a schedule and message you only when something happens
+keep a log of every trade and every coin it rejected, with the reason
+trade on paper so you can test everything with zero risk
+What it can't do: see the future, make a bad coin good, or guarantee a single green trade. And ⚠️ it should never hold your keys. Until you decide otherwise, no bot touches a wallet and you confirm every real trade yourself. How to switch the desk to full auto later is in LV 4.
+Five words you'll see a lot:
+ 
+LV 1. Your first Grok bot, click by click
+Your first bot is SCOPE. For now it only watches: once an hour it tells you which new coins are actually alive. No buying, no risk. Just a feel for what thousands of new coins a day look like.
+Step 1. Open Grok Bot and click + (or press ⌘N). Pick a color and a shape, name it SCOPE, press Get started.
+ 
+Step 2. There's no settings page for a bot's job. You give it the job in the first message and ask it to remember. Paste this:
+ 
+ 
+That HOUSE RULES block goes at the end of every bot in this article. The third rule is the one that saves you: a bot that fills gaps with guesses will one day guess wrong with your money.
+LV 2. Check any coin with one prompt
+Someone in your timeline shills a coin. Before you even think about it, paste this into any Grok chat. It's the single most useful prompt in this article, and it takes 30 seconds:
+ 
+You'll be surprised how many "next 100x" coins come back RED on line 1. Those six lines are exactly what the 7 bots in LV 6 do automatically, one line per bot.
+LV 3. Alerts that wake you up only when it matters
+The worst thing for a beginner is staring at charts. A bot can stare for you and stay quiet until something actually happens.
+Tell your bot in plain words how often to run. It becomes a routine, and you can press Test to run it once right now:
+ 
+ 
+Honest note: every bot reply and every scheduled run counts toward your Grok Bot usage. 15 minutes is a good start. Check your usage after day one.
+LV 4. Safety rules: nothing touches money without you
+Do this before anything else in this article. Settings → General → Auto-review. Turn it on and add three Ask first rules. If an Ask first rule and an allow rule ever collide, Ask first wins:
+ 
+ 
+From now on, if a bot ever tries to touch money, it stops and waits for your click:
+ 
+And never paste a password or a seed phrase into a chat. If a site needs a login, the bot asks you to take over and you do it yourself.
+Wait, didn't you say it trades while you sleep? It does, once you trust it. Start with Ask first, let the desk run for a week or two and read its logs. When they make sense to you, give ENTRY its own wallet with only the money you're ready to trade, and change the swap rule to Allow automatically. From that night on, the desk really does trade while you sleep, and EXIT GUARD still watches every position.
+LV 5. The belt: why one bot loses and seven win
+Most people build one bot that finds a coin, believes its own hype, buys it and grades its own trade. That's not a trader. That's a gambler with a fast mouse.
+The fix is a conveyor belt. Every new coin gets dropped on it. Seven bots stand along the belt, and each checks exactly one thing. The first NO throws the coin off and writes the reason in a log.
+ 
+Seven bots say no. One says buy. You have the final word.
+Put the six gate bots in one group called BELT (a group holds two to six bots). EXIT GUARD stays outside and gets messages directly. Coins move by handoff: each bot passes a coin to the next one only on GO.
+ 
+LV 6. Meet the 7 bots
+Each bot exists because of one specific way people lose money. Create each one the same way as SCOPE in LV 1 and paste its prompt as the first message.
+1. SCOPE, the front door
+ 
+The loss it stops: you buy the top of a three-minute candle, and ten minutes later there's nobody left to sell to. Upgrade your LV 1 SCOPE with this prompt, and it stops reporting to you and starts feeding the belt:
+ 
+Last night: 3,268 coins knocked on the door, 431 got in. The most boring bot on the desk does 87% of the work.
+2. RUG CHECK, the guardian
+ 
+The loss it stops: green candle, green candle, green candle, not one red. That's not a strong coin. That's a coin where selling is switched off.
+ 
+Last night: 285 kills, most of them "LP not locked".
+3. DEV WATCH, the watcher
+ 
+The loss it stops: the contract is spotless, but the dev sits on 12% of the supply. He doesn't need a rug function, just one sell button. DEV WATCH is the only bot with two jobs: it checks the dev before you buy, and keeps staring at him after.
+ 
+ 
+Last night: 72 kills before the buy, and one save after it. Nobody on the human side was awake.
+4. SKEPTIC, the detective
+ 
+The loss it stops: forty accounts posting the same coin in ten minutes isn't a community. It's one guy with forty accounts.
+ 
+The bot that finds a trade should never be the bot that approves it.
+Last night: 23 kills. Favourite: 60 posts in 15 minutes, all from accounts created the same week.
+5. WHALES, the tracker
+ 
+The loss it stops: 400 holders looks spread out, until you check who funded the top 20 and it's the same address every time.
+ 
+Its whole brain is your wallets.txt: 20 to 50 wallets of traders who are consistently good, not lucky once, from public leaderboards. Refresh it every week.
+6. ENTRY, the banker
+ 
+The loss it stops: the one right after a win, when you feel unstoppable and go in with four times your normal size. ENTRY is the only bot that can say BUY, and none of its rules are about the coin. They're all about you.
+ 
+7. EXIT GUARD, the bodyguard
+ 
+The loss it stops: +300%, you screenshot it, you don't sell because what if it does 10x. Two hours later you're at −60%. A rug takes seconds, so EXIT GUARD doesn't wait for a schedule: it writes a tiny watcher script and leaves it running. A loop, not a brain.
+ 
+ 
+The rule above all rules: if the pool is draining, you leave. Even if you're green. Especially if you're green.
+LV 7. Run it
+Three schedules, said in plain words to the bot that owns each job:
+ 
+Every coin ends up as a little receipt in the log. You can read its whole life in seven lines, half asleep, from your phone:
+ 
+One full night, start to finish
+22:30 to 06:40, $25 per trade, every rule above, nobody touching anything. This is the night from my second video 👇
+ 
+ 
+ 
+The honest read: $ZORP alone made $435 of that. Take it out and the night is +$550. This was a good night. Plenty of nights end with zero buys, and that's the belt doing its job. In the videos the trade size grows with the balance instead of a flat $25, which is why the numbers on screen are bigger. Don't start there.
+Your first week
+ 
+After day 7, change one number, write down why, and run another week. That's the whole method.
+Not just memecoins: BTC, ETH and SOL
+The seven losses don't care what you trade. On majors nobody rugs you, but you can still buy dead volume, trade a fake story, walk into a token unlock, size like a hero and ride a winner back to zero. You don't need new bots, send this to the same desk:
+ 
+What this won't do
+It won't make a bad coin good, and it won't make you rich by itself. In real trading you never get the exact price you see on screen, so treat a test week as the best case, not a forecast. Most memecoins go to zero, and most people who trade them lose money. Grok doesn't change that math. It takes you out of the seven most common ways to be on the wrong side of it.
+Your move
+Ten minutes from now you can have your first bot running. Two weeks from now you can have a desk that checks thousands of coins a night, never gets greedy, never panics and never forgets a single rule.
+Most people will save this and never open Grok. Be the one who builds it tonight. Start with LV 1. One bot. Ten minutes.
+Seven bots say no. One says buy. You have the final word.
+Save this so you don't lose it 🔖 and tell me in the replies which level you're starting from. I'll tell you which bot to build first.
+Prompts and full night logs in my Telegram 👉 t.me/+ZFzYdswxl0QxZjIy
+Good luck! 🍀

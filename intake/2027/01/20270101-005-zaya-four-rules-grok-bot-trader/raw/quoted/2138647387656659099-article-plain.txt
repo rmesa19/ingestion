@@ -1,0 +1,129 @@
+
+You can't check 300 new coins a night, and you can't read 100 stock charts after work. Five AI bots can, and they don't get tired or excited.
+This is the full guide to a small trading team inside Grok Bot. One bot finds the trade, one looks for a reason to say no, one works out how much money goes in, one handles the exit, and one writes everything down. They run on a schedule in the cloud, so your laptop can be closed.
+It works for crypto and for stocks, because the bots stay the same. The only thing you change is one text file that tells them what you trade.
+I show everything in Grok Bot, but the prompts are plain text. You can use ChatGPT on Astra, Claude on Opus or any other AI that opens web pages and saves files.
+Every prompt is below, word for word. You don't write code, you don't connect a wallet, and you start on paper money. The first bot takes about 10 minutes, the whole team about an hour. If you only read one part, read Step 6: the same 304 trades ended at $9,605 or at 32 cents, and the difference was one number.
+This is what a desk like this looks like on screen:
+ 
+What you get out of it
+If you trade memecoins, you stop opening every coin somebody shills. The desk checks the pool, the holders and the sells for you. I ran it on 303 Solana coins and it threw out 297.
+If you trade BTC, ETH or SOL, you stop guessing your size. Every trade comes with a stop and a dollar amount already worked out, and one bot keeps moving the stop while you sleep.
+If you trade stocks, you can keep your day job. The desk reads 100 companies once a day after the close, skips the ones with earnings coming up, and leaves you a report for the morning.
+Whatever you trade, you get a diary that shows which of your rules makes money and which one only feels good.
+Gold, forex or options? Step 3 has a prompt that asks you questions and writes the file for your market.
+Only have 10 minutes? Start with SCOUT
+You don't need the whole team to see if this is for you. Open Grok Bot, press +, name the bot SCOUT and send it this. In any other AI, just start a new chat. Leave only your market in the second line:
+ 
+If it can't open the page, ask it for another public source before you build anything on it. If it can, open one of the links and check the numbers yourself. If they match and the list saved you some scrolling, come back when you have an hour and give SCOUT the other four. In Step 4 it gets its full job.
+How the desk works
+ 
+I call that text file the market card. Everything else is five bots with one job each.
+A single bot that finds a trade, likes it, sizes it and grades it will talk itself into anything. So here nobody approves their own work:
+SCOUT finds a setup and passes it on.
+DOUBT looks for a reason to say no.
+SIZE turns what survives into a dollar amount.
+EXIT moves the stop and closes the trade.
+DIARY writes it all down and tells you the truth in the morning.
+What you need
+Grok Bot. It comes with X Premium, Super and Ultra, and there is an app for Mac, Windows, Linux, iPhone and Android.
+Or the AI you already pay for. Step 5 has a short part on what changes there.
+About 10 minutes for the first bot, about an hour for the whole team.
+A paper account in your head. I use $10,000 because the math is easy to read.
+One thing to know before you start: every bot reply uses your weekly limit, and so does every scheduled run. Begin with one card, not three.
+Step 1. Lock the money before the first prompt
+The best lock is the same in every AI: never connect a wallet, a broker or an exchange. A bot can't spend money it can't reach.
+Grok Bot has a second one. Open Settings, then General, and find the Bot section. Check that Auto Review is on. Then add these three custom rules, and choose Ask first for each one:
+ 
+ 
+From now on a bot that tries to touch money has to stop and wait for your click.
+Step 2. Create SCOUT and the house rules
+Press + at the top of the sidebar, name the bot SCOUT, pick a shape and a color, and press Create. If you already made it for the 10-minute start, just use that one. In another AI, make an empty folder called desk, open it in the AI's desktop app and start a chat called SCOUT.
+The whole team reads the same folder, so SCOUT writes the rules once. Send this first:
+ 
+If the app asks you to approve the new file, allow it once.
+Rule 2 does most of the work. A bot that fills a gap with a guess will do it on the one trade where it matters.
+Step 3. Pick your card
+Copy one card, put "Save this as card.txt in the desk folder" above it, and send it to SCOUT.
+ 
+Memecoins
+ 
+Futures
+ 
+Stocks
+ 
+Something else? Let the bot write the card with you:
+ 
+
+Step 4. Give the five bots their jobs
+SCOUT already exists. Create the other four the same way, and send each one its job as the first message.
+SCOUT
+For the move you waited for all week, which happened at 4 AM while you slept.
+ 
+If you already have a setup you trust, put it in point 3 instead of mine. The rest of the desk doesn't care where the idea came from.
+DOUBT
+For when you already want the trade, so every chart you open agrees with you.
+ 
+SIZE
+For the month where you were right eight times with $50 and wrong once with $500.
+ 
+EXIT
+For the stop you moved "just this once", and the small loss that became the one you remember.
+ 
+DIARY
+For when someone asks which of your setups made money last month, and all you have is a guess.
+ 
+Step 5. Set the clock
+Start a group chat, add all five bots (a group holds two to six), call it DESK and send this:
+ 
+Then ask SCOUT, EXIT and DIARY for a routine, in plain words, in their own chats:
+ 
+Five minutes is the shortest schedule Grok Bot allows. For stocks and hourly futures that's plenty. A memecoin can die in less than that, and no prompt fixes it. That's why the memecoin card treats the whole position as lost money from the start. To save usage, pause EXIT when nothing is open.
+Before the first real run, check that the desk can say no. Send this to the group:
+ 
+DOUBT should answer NO, "no data", and nobody after it should do anything. If SIZE gives you a dollar amount, make it read rules.txt again.
+ 
+Using another AI?
+The jobs, the rules and the cards stay the same. Three things change:
+No group chat. You don't need it, because the status on each ticket tells the next bot that it's their turn.
+The clock. In ChatGPT and Claude, make one scheduled task per bot, paste its job as the instructions and pick the desk folder. Leave about 10 minutes between bots, and check that SCOUT is allowed to use the internet.
+Your computer. The folder lives on it, so it has to stay on with the app open. Plan on one run an hour. That's fine for stocks and hourly futures, but too slow to manage a memecoin.
+You can even split the team, so that Astra finds the trade and Opus looks for a reason to say no.
+Step 6. The part that decides if you survive
+This is the idea behind SIZE. You choose how much you can lose, and the distance to the stop decides how big the position is.
+ 
+Then I tested how much it matters. I took the futures card and ran its entry, stop, exit and funding rules as plain code on 180 days of hourly BTC, ETH and SOL candles. That gave 304 trades: 97 won and 207 lost. The winners were about twice as big as the losers, so the rule came out close to zero after costs.
+I replayed the same 304 trades with three sizes:
+ 
+Risk 1% per trade: $10,000 became $9,605. The worst drop on the way was 23%.
+Risk 5% per trade: $10,000 became $2,666.
+10x the account on every trade: $10,000 became 32 cents, and most of it was gone within the first three weeks.
+Nothing about the market was different. If your entries are average, size decides whether you're still here when you find better ones.
+How $150 became $9,304
+Same rules, BTC and SOL, from November 12 to December 5. In 22 days the desk took 12 trades, 8 of them green, and the last two made most of the money: a SOL short on December 3 and a BTC short the day after.
+I broke one line of the card for this run: every trade went in at 20x the account, where the card allows 3x. That's how you get a number like this, and it's also how one bad week takes most of it back. Start with 3x.
+What one trade looks like
+ 
+On December 3 SOL closed at $70.50, under its 20-hour low of $71.27, on six times the usual volume. Funding was fine. The stop sat at $71.76, which is 1.8% away, so $100 of risk made a $5,617 short. The stop followed the price down and closed the trade at $64.23, 14 hours later. That's +$493 on paper.
+I picked a nice one so you can see every step. Two out of three trades in that test lost money, and the longest losing streak was 16 in a row. Decide now what you'll do on number 9.
+What the cards did on real data
+Memecoins. On December 31 I took 303 Solana coins from the new and trending lists and ran the safety lines of the card.
+ 
+216 of them didn't even have $50,000 in the pool. The most useful line turned out to be the last one. Three coins had locked liquidity, no mint, top 10 holders under 1%, and one of them had 14 buys for every sell. They looked perfect, and Rugcheck was warning that their holders were linked.
+This only shows what the card throws out. I didn't test whether the 6 made money.
+Stocks. I ran the same entry on 99 large US companies over the last 12 months. The desk took 75 trades, because it holds five at most, and 30 of them won. $10,000 became $11,286, with a worst drop of 10%. The S&P 500 fund SPY went up 7% over the same time. Don't read too much into it: my list is made of companies that are big today, and that flatters the result.
+A rule I threw away. I wanted the stock card to skip anything already up 8% on the day, because it feels late. In the test, the trades it skipped did better than the ones it kept, so it isn't on the card. Test your favorite rule before you give it to a bot.
+Your first two weeks
+Day 1. SCOUT and DOUBT only. Read every NO and check five of them yourself.
+Day 3. Add SIZE. See if the amounts are smaller than what you'd normally do. They probably are.
+Day 4. Add EXIT and DIARY. Now the desk is complete.
+Day 7. Read the Sunday report. Change nothing yet.
+Day 14. Change one number on the card, write down why, and run another week.
+Wait for at least 30 closed trades before you believe any result, good or bad. If you later trade this with real money, place the orders yourself with the ticket in front of you.
+What it can't do
+It won't find you an edge. This is not financial advice, so start in paper mode, with no real money. My entry rule made nothing on futures and I'm giving it to you as a starting point, because an average rule is a good way to see what the rest of the desk does. It can also read a page wrong, so compare its numbers with yours now and then.
+What it does do is check every trade the same way at 3 AM as at noon, keep the size honest after a win, and write down the trades you'd rather forget.
+Which card are you building first: memecoins, futures or stocks? Tell me what you trade and which AI you run it on, and if it isn't on the list, tell me which line of the card you're stuck on.
+Good luck, and start small 🍀
+More setups and prompts are in
+my Telegram channel 👉 https://t.me/+D-oQlku7C382NTky

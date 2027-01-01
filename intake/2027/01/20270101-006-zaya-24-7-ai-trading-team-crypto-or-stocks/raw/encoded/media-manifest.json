@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "original_filename": "embedded-2132911701800477158-video.mp4",
+      "original_path": "post-media/embedded-2132911701800477158-video.mp4",
+      "mime_type": "video/mp4",
+      "size_bytes": 26882514,
+      "sha256": "f5004525d5ffa5e657db5eb5c6e1e89a38068bb84641f0e2418a13ac3202dc4b",
+      "compression": "gzip",
+      "compression_level": 9,
+      "encoding": "binary",
+      "packed_size_bytes": 26846699,
+      "part_size_bytes": 24000000,
+      "part_count": 2,
+      "parts": [
+        {
+          "index": 1,
+          "file": "embedded-2132911701800477158-video.mp4.part001",
+          "size_bytes": 24000000,
+          "sha256": "d596e369276db5c76c84a8f82555b20932baf39c316f692b8995e680496fcfed"
+        },
+        {
+          "index": 2,
+          "file": "embedded-2132911701800477158-video.mp4.part002",
+          "size_bytes": 2846699,
+          "sha256": "8d23b23f694edff5e2b6a72b014f7cb9b97557aaba2cbf1bdb7081a5bcb26bd7"
+        }
+      ],
+      "packed_at": "2027-01-01T21:50:20+00:00",
+      "tool": "scripts/pack_media.py v1"
+    }
+  ]
+}
