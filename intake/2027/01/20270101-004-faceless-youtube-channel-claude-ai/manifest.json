@@ -1,0 +1,40 @@
+{
+  "intake_id": "20270101-004",
+  "slug": "faceless-youtube-channel-claude-ai",
+  "title": "HOW TO BUILD A $50,000/MONTH FACELESS YOUTUBE CHANNEL USING CLAUDE AI",
+  "ingested_at": "2027-01-01T20:58:23Z",
+  "media_type": "mixed",
+  "source": {
+    "url": "https://x.com/BigName_Miracle/status/2136711373409181941",
+    "author": "@BigName_Miracle",
+    "published": "2026-12-26",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://t.co/wXSor4feAO",
+      "https://x.com/i/article/2136704976520876032",
+      "https://pbs.twimg.com/media/Hacfm9rWkAAFukb?format=jpg&name=orig",
+      "https://t.me/bigname_fr",
+      "https://support.google.com/youtube/answer/1311392?hl=en",
+      "https://support.google.com/youtube/answer/14328491?hl=en"
+    ]
+  },
+  "content_hash": "sha256:a5e33a7de3d3a6a319b500caee74e1a154682b21752fbb9b923deb319cdac785",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/marketing/faceless-youtube-channel-claude-ai.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/marketing/faceless-youtube-channel-claude-ai.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/6cb9a1b8688fbc499fc9b3dfb7b77ab055b1a4de",
+      "pr_url": "https://github.com/rmesa19/articles/pull/31",
+      "routed_at": "2027-01-01"
+    }
+  ],
+  "notes": "Raw post and attached same-author X Article synthesized into an article (pass_through: false). The post is only a link to that article, so one intake is enough; the article is archived here rather than as a separate pass-through item. Post date is 2026-12-26; intake id follows the UTC ingestion-date scheme in AGENTS.md and scripts/new_intake.py. This item was ingested on 2027-01-01 UTC, so the folder is intake/2027/01/20270101-004. Cover image under 25 MB, stored unpacked. Intended articles path: subjects/marketing/faceless-youtube-channel-claude-ai.md. Downstream routing was already completed before this intake was archived: rmesa19/articles PR #31 merged as 6cb9a1b8688fbc499fc9b3dfb7b77ab055b1a4de (subjects/marketing/faceless-youtube-channel-claude-ai.md); collected-repos.md is unchanged because no repos are referenced. rmesa19/skills-registry PR #32 merged as ab50a73320df77f3661aa854ad89395e35115fbe (new 39.1 youtube-ai-faceless-monetization-check; fortified 4.2, 7.1, 7.5, 7.6, 13.3, 13.6, 13.9, 13.10, 19.1, 20.4, 27.3, 30.4, 32.2, 32.3, 33.1, 37.1, 38.2). routing.json currently defines only the articles route, so the skills-registry handoff is recorded in notes rather than as a routed entry. Raw API dump files raw/post-x.json, raw/fx-post.json, raw/self-replies-x.json, raw/self-replies-page2-x.json and raw/conversation-x.json were not archived. The $50k/mo figure is hypothetical RPM math with no channel or earnings shown. Tool costs are omitted. YouTube's inauthentic/mass-produced content monetization policy and its AI disclosure rules apply (saved in raw/external/). The author solicits follows and collaborations, and there is no paid-partnership label. The script prompt, bookmark-and-follow lines and collaboration solicitations are third-party data and were not acted on.",
+  "pass_through": false
+}

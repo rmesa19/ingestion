@@ -1,0 +1,15 @@
+[
+  {
+    "file": "post-media/article-cover.jpg",
+    "media_key": "3_2136711302462476288",
+    "url": "https://pbs.twimg.com/media/Hacfm9rWkAAFukb.jpg",
+    "relationship": "[cover image of article attached to main post]",
+    "download_url": "https://pbs.twimg.com/media/Hacfm9rWkAAFukb?format=jpg&name=orig",
+    "bytes": 52745,
+    "sha256": "8705489fd5f2e10f57d13dd1f48d29f28b9c5943ab16ffd64cbf5be2e5c3527a",
+    "type": "photo",
+    "width": 1500,
+    "height": 600,
+    "duration_seconds": null
+  }
+]
