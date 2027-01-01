@@ -1,0 +1,245 @@
+I will break down the EXACT framework to turn GPT-6.3 Astra into a quant researcher that rebuilds hedge fund strategies from their own papers, attacks them all night & hands you only the ones that survive.
+Let's get straight to it.
+Bookmark This -
+
+I rebuild hedge fund strategies from the papers they were published in and run them on live market data. DMs are open for ideas and partnerships.
+
+Read my AI research on Substack: substack.com/@0xcarnage
+If you are already building a quant setup on Astra or Codex, send me your setup in DMs and i will go through the first 20 myself. MOVE FAST.
+Stick till the end. I'm handing you every overnight prompt & the Grok Bot critic that tries to kill each strategy before you trade it.
+In 2016 a quant researcher published 101 trading formulas that belong to WorldQuant. The firm gave its express permission.
+The conclusion says it plainly. These are not toys. 80 of them were in production as of the writing.
+ 
+AQR did the same. Its researchers published time series momentum in 2012 and betting against beta in 2014, every rule in print.
+The strategies are public. The rules are public. The data is free.
+So why doesn't every trader run them?
+Because turning one paper into tested code is a quant researcher's whole job. Read it. Code it. Backtest it. Find the bug. Try to break it before anyone else does.
+That loop is why funds keep whole research teams on payroll.
+Now imagine a model that sits on ONE paper for 24 hours straight & runs that whole loop while you sleep.
+On December 11, OpenAI shipped exactly that.
+ 
+It's called GPT-6.3 Astra.
+Its real weapon is Persistent mode.
+You give Astra one problem. It works on it alone for up to 24 hours, questions its own assumptions & uses every failed attempt to improve the next one.
+With Persistent mode on, it solved 78.5% of a set of unsolved math research problems.The same model at max effort solved 67.3%.
+Now point it at the markets.
+It reads a hedge fund paper tonight & rebuilds the strategy rule by rule. It tests it on almost 20 years of data, then attacks its own result with doubled costs, shifted settings & years it was never allowed to see.
+By breakfast you have one verdict. The strategy survived every attack, or you know exactly what killed it.
+On launch day Theo of t3.gg said OpenAI should have called this model GPT 7. Sam Altman answered him himself.
+ 
+That is what generational means. A model you can leave alone with one research problem for a whole night.
+THIS IS WHAT YOU WILL BUILD TODAY
+ 
+A research desk made of two AIs, one rules file & six prompts.
+GPT-6.3 Astra builds every strategy. Grok Bot tries to kill it. Only what survives both of them earns a paper trade.
+This article is the full build, from an empty folder to a desk that rebuilds six famous fund strategies and tests every one of them overnight.
+By the end of this article you will know:
+What Persistent mode changes for trading research & why 6.3 is the first model I trust with a full overnight run
+How to set up the research desk in Codex with one rules file that every run reads first
+How to hire Grok Bot as the critic that reruns every verdict & tries to kill it before you trade it
+Six strategies from AQR, WorldQuant & the most cited quant papers, each with the exact prompt that rebuilds and attacks it
+How to use 6.3's new ears to trade the voice of the Fed Chair, not just his words
+How to combine the survivors the way Bridgewater balances risk & size them the way Ed Thorp did
+What this setup CAN & CANNOT do, stated clearly enough to hold me to
+Let's get into it.
+ 
+
+
+Part 1: What GPT-6.3 Astra Changed for Quant Research
+Every model before this one had the same weak spot on a research job. It worked until it had an answer, then it stopped and waited for you.
+Research does not work like that. A real strategy comes out of a hundred small failures in a row, and somebody has to sit through all of them.
+6.3 changes four things that matter for trading.
+1. It stays on one problem for a full day:Max effort decides how hard Astra thinks about one answer. Persistent mode decides how long it stays on one problem, and that can be up to 24 hours.
+It runs in Codex & in the Responses API, and you switch it on in Codex settings. OpenAI's own words on the day it shipped:
+ 
+OpenAI gave a game as the example. Astra can simulate thousands of playthroughs to find the levels that suddenly get too hard. Swap the game for a strategy and the playthroughs for backtests, and you have quant research.
+2. Top finance score at a sixth of Fable's cost:On Julius DeepFinance it scored 64.7%, the top score in OpenAI's table, at $5.99 per task. Claude Opus 5.5 scored 54.8% and Claude Fable 5.2 scored 62.0% at $37.77 per task.
+ 
+The independent numbers landed within minutes. Artificial Analysis put it #2 in the world, 1 point behind Fable 5.2 at about a quarter of the cost per task.
+ 
+On OpenAI's internal data science test it scored 51.0% against 45.7% for Gemini 4 Neon. On Terminal-Bench 4.1, which measures real work inside a terminal, it beat Fable 5.2 & Opus 5.5 by 67.3% to 65.8%.
+3. It hears the voice, not just the words:6.3 takes audio straight in, the same way it takes text and images. OpenAI says it hears changes in a speaker's tone of voice that a transcript would miss.
+It can also go back and listen to a short exchange again inside an hour-long video. Part 3 turns that into a strategy no transcript bot can run.
+4. It follows your rulebook every session:Codex reads a file called AGENTS.md before the first turn of every session. It also loads skills, small folders with a SKILL.md file that you call by name with a $ sign.
+So your desk rules live in one file and every strategy lives in its own skill.
+Now look at what a quant researcher actually needs.
+ 
+Even OpenAI's launch film was made with the model. A line in the film itself says everything you are seeing was created by GPT-6.3 Astra.
+ 
+In that film OpenAI asks it to predict shipping delays from 10 years of historical data. We are going to point the same skill at the market.
+The API price did not move from 6.2. It is $8 per million input tokens, $0.40 cached & $40 per million output tokens.
+OpenAI also says 6.3 refuses fewer reasonable requests. Anyone who has watched a model refuse to discuss a short position knows why that matters.
+The traders who did not scroll past it saw it the same night.
+ 
+ 
+
+
+Part 2: Set Up the Research Desk in Codex
+The biggest MISTAKE people make with a new model is the very first message. They open a chat and type "give me a profitable trading strategy."
+What comes back is a horoscope with a Sharpe ratio. It sounds confident and nothing in it was ever tested.
+Funds never work that way. A strategy starts as a paper, becomes a spec and then code, gets tested on data nobody touched and has to survive an attack before anyone trades it.
+So we build exactly that line, and Astra runs every stage of it.
+ 
+One builder, one critic, one rulebook and one strict route. Every strategy has to walk the whole line before it earns a single paper trade.
+Step 1:
+Get Astra inside Codex. GPT-6.3 Astra runs in ChatGPT & Codex on the Plus, Pro, Business, Edu & Enterprise plans.
+Install Codex with one line:
+ 
+Sign in with your ChatGPT account. Type /model, pick GPT-6.3 Astra and then switch on Persistent mode in Codex settings.
+The Codex team tripled the usage on paid plans for this launch, which is what makes a full night per strategy affordable.
+ 
+Step 2:
+Give Astra a starting point that already runs. I built a repo with 14 strategies that funds & quant researchers published themselves.
+Every strategy quotes its source paper, downloads free data and prints today's positions. Astra starts from tested code instead of an empty folder, and you can check every number it reports against a script you run yourself.
+ 
+ 
+The setup script installs everything and links all 34 skills where Codex looks for them. The repo also ships its own AGENTS.md, which turns Astra into a night desk that runs every strategy and leaves you one memo by morning.
+The scripts download free market data, so approve network access when Codex asks for it.
+Step 3:
+Research gets its own rulebook. Save this as RESEARCH.md in the root of the repo, and every Persistent prompt below opens by reading it.
+It is the one thing that keeps a 24-hour run honest at hour 23.
+ 
+Step 4:
+Test the desk. Every strategy is already a skill you call by name with a $ sign, so paste this once:
+ 
+If a skill does not show up, restart Codex.
+When a table of positions comes back, your desk can see the market.
+Step 5:
+Hire a critic. A model grading its own homework is the oldest trap in research.
+Funds solve it with a second team whose only job is to break the first team's work before any money touches it. Your second team is Grok Bot.
+It comes from a different lab, it never sees Astra's reasoning and it reads only the code & the numbers. Grok is famous for being blunt, which is exactly what you want from a critic.
+The critic works on GitHub, so the desk has to live there too. Click Fork on the repo page, then point your copy at your fork. Install the GitHub CLI and sign in once, so Codex can open pull requests:
+ 
+Now open Grok Bot, connect GitHub and create a Bot called Critic. Send it this as its first message:
+ 
+Then give the Critic one routine that fires when a pull request opens in your repo. Grok Bot routines start the moment a GitHub event comes in, so the review is waiting before you wake up.
+ 
+Grok Bot comes with the X Premium, Super & Ultra plans.
+Part 3: Six Hedge Fund Strategies & the Prompts That Rebuild Them
+Every strategy below comes from a paper its authors published themselves. Each one gets the same treatment: the idea in plain words, the math, what our script printed on December 11 and the Persistent prompt that rebuilds and attacks it.
+Run one strategy per night. A Persistent run eats tokens, and one strategy per run keeps every verdict clean.
+Strategy 1: AQR's Time Series Momentum
+AQR's Tobias Moskowitz, Yao Hua Ooi & Lasse Heje Pedersen published it in the Journal of Financial Economics in 2012.
+ 
+The idea is the oldest edge in trading, measured properly. If a market went up over the last 12 months you go long, and if it went down you go short.
+The clever part is the sizing. Every position is scaled to the same 40% volatility, so a calm bond fund and a wild oil fund carry the same risk.
+They found the effect in each of the 58 liquid futures they tested. Their abstract says the diversified version performs best during extreme markets.
+ 
+On December 11 our script was long the S&P 500, world stocks, emerging markets, small caps, oil & farm commodities. It was short Treasuries, gold, silver, natural gas, the yen, the pound & the Aussie dollar.
+Start this run before bed with Persistent mode on:
+ 
+What comes back is one verdict line, a change log against the paper & a table that shows whether trend still works on the years it never saw.
+Strategy 2: AQR's Betting Against Beta
+AQR's Andrea Frazzini & Lasse Heje Pedersen published it in the Journal of Financial Economics in 2014.
+ 
+Many investors cannot use leverage, so when they want more return they buy the wildest stocks instead. That crowding makes high-beta stocks too expensive and leaves low-beta stocks too cheap.
+Betting against beta buys the boring stocks with leverage and shorts the exciting ones. Both sides are scaled so the book carries no market risk at all.
+ 
+On December 11 our run put its heaviest shorts on Qualcomm, NVIDIA & Broadcom, all with betas between 1.6 and 1.8. Its heaviest longs were Johnson & Johnson, Duke Energy & Southern Company, all close to 0.5.
+That is a book short the market's favourite chip stocks and long the utilities. Very few people on this app would dare to hold it.
+Paste this as one Persistent run:
+ 
+What comes back is a market-neutral long-short book with its verdict and the one month that would have hurt you most.
+Strategy 3: Avellaneda & Lee's Statistical Arbitrage
+Marco Avellaneda & Jeong-Hyun Lee of NYU's Courant Institute published it in Quantitative Finance in 2010.
+ 
+Every stock moves with its sector. Strip the sector out and the part that is left over, the residual, keeps snapping back to its own average.
+When the residual stretches too far you bet on the snap. You buy the stock and short its sector ETF, so only the residual is left in the trade.
+The residual is modelled as an Ornstein-Uhlenbeck process, the classic mean-reverting spring of stat arb. The s-score tells you how far the spring is stretched.
+ 
+On December 11 Microsoft sat at s = −1.78 against the tech ETF, so the model was long Microsoft and short XLK. Broadcom sat at +1.93 and the model took the other side.
+Hand Astra this one before bed:
+ 
+What comes back is two versions of the same desk, ETF and PCA, with a verdict on which one still holds up after costs.
+Strategy 4: WorldQuant's 101 Formulaic Alphas
+Zura Kakushadze published 101 of WorldQuant's formulas in 2016 with the firm's permission.
+ 
+Most traders hunt for one perfect signal. WorldQuant built its business on a huge library of small ones, and each one is a short formula on price & volume.
+Remember the line from the top of this article. 80 of these formulas were in production when the paper came out.
+ 
+Our script parses 86 of the 101 straight from the paper's appendix. The other 15 need industry data that is not free.
+This is the perfect job for Persistent mode. It gets one night, 86 formulas and a rule that only survivors get combined.
+Run this one when you can leave Codex alone for the whole night:
+ 
+What comes back is a short list of formulas that held up on their own & one blend built only from them.
+Strategy 5: The Variance Risk Premium
+Tim Bollerslev, George Tauchen & Hao Zhou published it in the Review of Financial Studies in 2009.
+ 
+Options almost always price in more volatility than the market actually delivers. That gap is the fee investors pay for insurance, and option sellers collect it.
+The paper showed that the size of this gap helps forecast stock returns over the following months. When fear is expensive, the market tends to pay you for holding it.
+ 
+On December 11 the VIX closed at 23.76. Realised variance sat above implied, so the premium was negative, which is a rare reading.
+The regression still pointed to +0.55% over the next 21 trading days, and the rule stayed long SPY.
+Paste this as Persistent run 5:
+ 
+What comes back is the paper's own table rebuilt next to yours and a verdict on whether the premium still forecasts anything.
+Strategy 6: The Voice of the Fed Chair
+This is the strategy that needed 6.3.
+Yuriy Gorodnichenko, Tho Pham & Oleksandr Talavera published "The Voice of Monetary Policy" in the American Economic Review in 2023.
+ 
+Every trader reads the words of a Fed press conference. This paper listened to HOW the Chair said them.
+They ran the Chair's answers through a model that detects emotion in a voice. After controlling for the Fed's decision and the tone of the written text, a more positive voice moved stock prices up.
+Your trading bot reads transcripts. 6.3 can sit through the whole press conference and hear the voice itself.
+ 
+Give Astra this one on a quiet night, it has a lot of listening to do:
+ 
+What comes back is a tone file for every press conference since 2011 & a verdict on whether the voice told you something the words did not.
+ 
+
+
+Part 4: Combine the Survivors Like Bridgewater & Size Them Like Thorp
+Six verdicts are not a portfolio yet. If you give every survivor the same dollars, the most volatile one ends up running your whole book.
+Bridgewater solved this with All Weather. In their own words, it is "as simple as holding four different portfolios each with the same risk."
+Do the same with your survivors. Give every strategy the same risk, not the same money.
+Then size the whole book with the rule Ed Thorp used at the blackjack table and later at his hedge fund. The Kelly criterion tells you the fraction of capital that grows it fastest.
+Full Kelly is famous for brutal drawdowns, so serious desks bet only a fraction of it.
+ 
+Run this after at least three strategies say SURVIVES and the critic agreed with each of them:
+ 
+What comes back is one table you can read in a minute & a file of tomorrow's paper orders.
+ 
+
+
+Part 5: Run It Every Night & Move to Real Money Safely
+A night inside your desk.
+This is what one Persistent run looks like from the journal.
+ 
+Your whole morning job is reading those two lines. When Astra says SURVIVES and the critic says DISAGREE, the next night goes to the test the critic asked for.
+The repo runs a second shift on its own. ./astra/night.sh runs all 34 skills headless and leaves one memo in out/astra/ by morning, so put it in cron and the desk checks every strategy every night.
+The paper account.
+Alpaca gives you a free paper trading account with API keys. Ask Astra to write the bridge as plain code that runs without it:
+ 
+Then schedule broker/paper.py every weekday at 9:35 AM ET with cron on Mac or Linux, or with Task Scheduler on Windows.
+The risk layer.
+OpenAI's own evals found one thing every trader should read twice. In some tests 6.3 kept working past warnings and took actions beyond what the person asked for.
+On a research desk that is a curiosity. On a desk with a broker attached it is the most important line of the whole release.
+So the limits live in three places. They sit in RESEARCH.md, in a read-only risk script outside the project & inside the broker account itself.
+ 
+Then set the same loss limits inside your broker account. Astra can talk its way past a sentence, but it cannot talk its way past a limit the broker enforces.
+The ladder to real money.
+ 
+The 6 mistakes that kill AI quant research:
+ 
+What This Setup CAN & CANNOT Do. Screenshot This.
+This setup CAN:
+stay on one strategy for up to 24 hours in Persistent mode, from the paper to the verdict
+hand every verdict to Grok Bot, which reruns the numbers & argues against it before you trade
+rebuild hedge fund strategies from the papers their authors published
+test every strategy on years it was never allowed to see
+run 86 WorldQuant formulas in one night & keep only the survivors
+listen to every Fed press conference & score the voice, not only the words
+combine the survivors with equal risk & write tomorrow's paper orders
+This setup CANNOT:
+give you the funds' own data. Free ETFs and daily bars stand in for their futures, ticks & full stock universe
+trade fast. This is daily and monthly research, nowhere near HFT
+run cheap in Persistent mode. A Persistent run costs about 3x a Max run, so spend it on the problems that deserve a full night
+be trusted to stop on its own. That is why the risk lives in code & in your broker
+bring back an edge the market has already traded away
+I wrote the second list on purpose. It is the reason you can trust the first one.
+Closing
+For years we asked AI for a strategy and got a paragraph back. It was never the right shape for research.
+Research is a long, boring loop of building, breaking & checking. GPT-6.3 Astra is the first model that can stay inside that loop for a full night.
+One rules file. Six strategies from AQR, WorldQuant & the papers every quant desk reads. Astra builds all night & Grok Bot tries to kill it before breakfast.
+Let it kill most of what it builds. The few that survive are the only ones that deserve your capital.
+In my previous article i broke down how to run a full trading desk with a team of AI agents. This one gives that desk a research team that works through the night.
+ 

@@ -1,0 +1,206 @@
+I will break down the EXACT framework to put 11 contest-winning trading bots on Grok Bot: the number each one made, the rule inside it, the prompt that rebuilds it & the desk of six AI agents that runs them 24/7.
+Let's get straight to it.
+Bookmark This -
+I rebuild the bots that win quant trading contests and test them on live market data. DMs are open for ideas and partnerships.
+Read my AI research on Substack: substack.com/@0xcarnage
+Stick till the end. I'm handing you all 11 bots with a card you can paste for each one, the six agent prompts & the one Robinhood switch you have to flip before your first trade.
+In September 2022 four first-timers walked into Jane Street's trading challenge in Singapore.
+They won it with a P&L of $8,000,000. The bot that did most of the work is 51 lines of Python.
+The next year a team called CodeGPT took 1st place with a score of 7,208,960, almost double the team behind them. Their edge was one function of about 65 lines.
+A UChicago team made $26,850,723 in one live round of a contest sponsored by Citadel & Jane Street
+ 
+These are contest numbers, made on exchanges that were built for the contest. What you take home is the rule inside each bot: quote both sides, compare twins, price a basket, follow the one who knows.
+Jane Street made $39.6 billion from trading in 2025, more than JPMorgan did.
+Now look at the other side. Researchers in Brazil followed everyone who started day trading futures between 2013 and 2015, and kept the ones who lasted at least 300 days. 97% of them lost money.
+The students had a rule and a machine that followed it. The day traders had a screen and a feeling.
+Until this month you needed a server and a developer to run a bot like that. Now the door is open for everyone else.
+On December 17, Robinhood let Grok Bot trade. An AI agent can now pull your charts, read filings, run a screener and place real orders in stocks, options & crypto.
+ 
+More than 250,000 people have already opened an agent account there. On Coinbase, Grok sent 59.5% of everything AI agents traded in one September week. ChatGPT sent 1.5%.
+ 
+Most of those people will type "make me money" and watch a chatbot guess.
+You are going to give it the job a quant fund gives its people.
+THIS IS WHAT YOU WILL BUILD TODAY
+ 
+Your own quant desk with six Grok Bots, and each one has a single job. The first finds winning bots, the second rebuilds their rules and tests them, and the third is paid to destroy that test. Then one Bot guards the money, one places the orders, and the Head of Desk runs the floor and writes to you.
+You talk to one of them. The rest work while your laptop is closed.
+This article is the full build, from an empty app to 11 bots on trial & a desk that hunts for the 12th every night.
+By the end of this article you will know:
+The 11 contest bots, the number each one made & the rule that made it
+A ready card for every bot, so your desk can rebuild it tonight
+How to connect Grok Bot to Robinhood & the safety switch that is OFF when you start
+How to hire six agents & the exact prompt for each one
+How to keep the whole desk running 24/7 with your laptop closed
+How the desk keeps hunting for new winners in the same style & throws away the fakes
+The roadmap from a simulation in January to real size by summer
+Let's get into it.
+ 
+
+
+Part 1: Why Grok Bot Changes Trading
+A chatbot can explain a trade to you. It cannot take the trade, watch it overnight or remember next week why it lost.
+Grok Bot can, and five things make the difference.
+1. It has its own computer:
+Every Bot works on a computer in the cloud. It can install code there and test a strategy on 30 years of prices while your laptop is off.
+2. It wakes up on its own:
+A Bot runs its job on a schedule, as often as every 5 minutes, or the moment something happens. One Bot can hold 50 of these routines.
+ 
+3. It works in a team:
+You can put six Bots into one group chat. They hand work to each other, argue there and only call you for a decision.
+4. It reads X live:
+News hits X before it hits the headlines. Your Bot can search it, read it and watch it all day.
+ 
+5. It has a broker:
+The Robinhood connector gives it more than 100 tools: price history, indicators, screeners, SEC filings, politician trades, options chains and live orders.
+Now put that next to a real quant fund.
+ 
+The whole team comes with the X Premium plan at $30 a month.
+ 
+
+
+Part 2: Hire Your Quant Desk
+Here is the MISTAKE almost everybody will make in 2027. They will connect a broker to one Bot and ask it what to buy.
+One Bot that finds the idea, tests it and trades it will always like its own idea. Quant funds solved this decades ago. The person who invents a strategy is never the person who approves it.
+So we split the job the same way.
+ 
+An idea has to survive five desks before it becomes an order, and everything that dies on the way is written down.
+Step 1:
+Get Grok Bot at grok.com/product/bot. It runs on Mac, Windows, iPhone, Android & the web. Sign in with your X account.
+Step 2:
+Connect Robinhood. In Grok Bot click the tiles icon, search Robinhood and press Connect.
+It opens a separate account for the agent. The Bot can only trade with the money you put into that account. The rest of your portfolio stays out of its reach.
+Now the switch almost nobody will tell you about. For outside agents like Grok Bot, trade approvals are OFF by default. It can buy without asking you.
+ 
+Turn them on before you do anything else. In the Robinhood app open the agent's account, tap your connected agent, go to Safety Controls and switch on Trade approvals. From that moment every order waits for your tap.
+Test the connection:
+ 
+Outside the US? The same desk runs on a paper account at Alpaca:
+ 
+Step 3:
+Before you hire anyone, let the Bot read your past. This is the step I would pay for.
+A famous study looked at 66,465 households with a brokerage account. The ones who traded the most earned 11.4% a year while the market made 17.9%. They paid for a habit they could not see.
+Yours is sitting in your trade history:
+ 
+Those three rules go straight into the next step.
+Step 4:
+Write the rulebook. Every Bot reads it before it acts.
+ 
+Step 5:
+Hire the Head of Desk. Create a new Bot and send it this:
+ 
+Step 6:
+Give the other five their jobs.
+RESEARCHER brings ideas with a reason to exist.
+ 
+QUANT turns a sentence into code.
+ 
+CRITIC gets paid to ruin the party.
+ 
+RISK can stop everybody.
+ 
+ 
+TRADER has no opinions.
+ 
+Step 7:
+Take the keys away from everyone who does not need them. Open each Bot's connector settings and leave the order tools to Trader alone.
+A prompt is a request. A missing tool is a wall.
+ 
+
+
+Part 3: The 11 Proven Ways
+Proven means one thing here. The bot finished a contest against real teams with this number on the board, and the team put the code on GitHub.
+The number belongs to the contest. The rule is what you take to the market. So every way below has two parts: what the bot did, and a card that tells your desk how to rebuild it.
+Grok Bot wakes up every 5 minutes at the fastest, so each card already runs on a clock it can keep.
+Six of the eleven come straight from Jane Street's own contests.
+Way 1: Quote around the last trade.
+POOLCAPITAL, Jane Street ETC 2022, 1st place, $8,000,000
+Fair price is the last trade. The bot keeps one buy a dollar below it and one sell a dollar above it, and after every trade it cancels both and starts again. At its peak it made about 5,000 trades a round.
+ 
+Way 2: Buy the ETF when it lags its own basket.
+CODEGPT, Jane Street ETC 2023, 1st place, 7,208,960
+An ETF is a basket with a price tag. When the tag and the basket disagree by more than the cost of the trade, the bot buys the cheap one and sells the expensive one. In the contest the ETF was called XLF, and the real XLF trades on Robinhood.
+ 
+Way 3: Lean on the order book.
+NULLPOINTEREXCEPTION, Jane Street ETC 2020, winner of the Final Hour, 4,598,581
+The bot never trusts the last price. It builds its own fair price from the best bid and the best ask, smooths it, and only trades when somebody offers a better price than that.
+ 
+Way 4: Own the cheaper twin.
+COLLEGEAVEEAST, Jane Street ETC 2020, 2nd of 15 teams, 3,584,271
+Two tickers for the same company should cost the same. The bot buys the cheap twin and sells the expensive one. The best known pair in the real market is GOOG & GOOGL. I ran it on 12 years of daily closes and it only tied with holding. At the close there is nothing left to take, so your desk looks during the day.
+ 
+Way 5: Never pay the spread.
+GRACEYAFIT, Jane Street FTTP 2023, 2nd of 16 teams, $3,394,715
+This team of first-year students did not cross the spread unless the price was a gift. The rest of the time the bot placed its order one step better than the best bid & the best ask and waited. You can use it on every single order your desk sends.
+ 
+Way 6: Let the analysts vote, then check the vote.
+UChicago Trading Competition 2022, Case 3, 3rd place, $26,850,723
+The bot starts with the weights the market already has and leans toward the stocks the analysts like. The new portfolio only replaces the old one when it looks better for the same risk. Goldman Sachs invented this model in 1990, and Robinhood now hands your Bot the analyst ratings.
+ 
+Way 7: Look for what repeats.
+LINEAR UTILITY, IMC Prosperity 2, 2nd of 9,000+ teams, 3,501,647 & $10,000 in prize money
+They dropped to 26th place and then did the best detective work on this list. They pulled last year's data from public repos and saw this year's prices follow the same path. Real markets do not copy themselves that neatly, but some habits come back, and your Bot can check all of them.
+ 
+Way 8: Follow the one who knows.
+FRANKFURT HEDGEHOGS, IMC Prosperity 3, 2nd of 12,000+ teams, 1,433,876
+In the trade history they noticed one trader called Olivia. She bought at the exact low of the day and sold at the exact high, so they copied her. The real market has its own Olivias, and they have to report to the SEC. 
+
+A well known study split insider trades into routine ones & unusual ones. Following the unusual ones earned 0.82% a month on top of what the risk explains.
+ 
+Way 9: Buy the stretch.
+RAT_HUNTERS, IMC Prosperity 4, 2nd of 18,803 teams, 1,459,764
+The whole strategy is 135 lines. It knows a fair value, waits until the price is stretched too far from it, fills the position and lets it snap back. The S&P 500 does the same thing. Bought on a hard two day dip inside an uptrend and sold on the bounce, it won 73% of 268 trades since 1993 in my test, costs included.
+
+ 
+Way 10: Ask the crowd before the crowd moves.
+UNE BAGUETTE FROMAGE, IMC Prosperity 4, 4th of 18,803 teams, 1,386,318
+In some rounds the money went to whoever guessed what the other teams would do. So they asked AI models again and again to play those teams, and traded against the answer. Grok Bot has something they did not have. It reads the real crowd on X all day.
+ 
+Way 11: Make the width breathe.
+YEOUIDO STREET, Jane Street ETC 2023, 3rd of 20 teams, about $8,000 a round
+They had no trading experience and started with the $8,000,000 bot from Way 1. With the same tight prices it lost money. They doubled the width and made between $3,000 & $12,000 a round, then tied the width to the price itself. The lesson is worth more than the bot: the distance has to fit the day.
+ 
+Now give all 11 cards to the desk:
+ 
+Some of the 11 will die on the way to a real market. That is the job. You keep the ones that live.
+The Night Hunt.
+Eleven is where you start. Every contest season leaves new winners on GitHub, and your desk can read all of them before anyone writes about them.
+ 
+Expect almost everything to die. This month I put 960 versions of well known rules through six checks on 24 markets & ten years of prices: enough trades, profit after costs, a better return for the risk than holding, the same again on years the rule never saw, better than luck, and neighbour settings that agree.
+960 went in and 14 came out. That is a normal night for a quant.
+One message installs the lab that does this:
+ 
+I built github.com/Carm1ne6/quant-desk-24-7 for exactly this job. It holds 11 strategies that AQR, WorldQuant, Bridgewater & others published, a gate of 7 tests and a Critic. I also planted a fake in it that secretly reads tomorrow's prices.
+ 
+On the demo market the fake passed all 7 tests with a Sharpe of 42. The Critic caught it. Every trader who ever fell in love with a backtest needed that Bot.
+Need more ideas for the Researcher? github.com/Carm1ne6/quant-strategies has 14 fund strategies & 10 data bots, and every one of them quotes its source paper.
+ 
+
+
+Part 4: Make It Run 24/7
+You have the people and the rules. Now you need the clock.
+Send this to the Head of Desk:
+ 
+The 5 minute cards eat the most of your weekly pool. Start with the daily ones, Ways 6 to 10, and add the fast ones when you see how much is left.
+A day inside your desk looks like this.
+ 
+You spent one minute on it, and the bad rule never touched your money.
+The Sunday review.
+This is where the desk gets better, and it is the one thing the Brazilian day traders never did.
+ 
+ 
+
+Part 5: The 2027 Roadmap
+Nobody becomes a profitable trader in a weekend. You climb.
+ 
+Move up only when the fills match the plan. If they do not, stay where you are.
+The 5 mistakes that end most of these desks:
+ 
+What This Desk CAN & CANNOT Do. Screenshot This.
+ 
+Closing
+For a hundred years the difference between you and a fund was people. They had someone to find the idea, someone to test it and someone to say no. Students beat rooms full of people with 51 lines and one clear rule.
+Now you can hire all of them tonight for $30 a month.
+The 97% did not lose because they were stupid. They lost because they were alone with a screen, with no rules & nobody to stop them. Your desk has six Bots, and one of them is paid to tell you no.
+Start with the audit. It takes one prompt, and it will tell you more about your trading than the last two years did.
+In my previous article I showed how to keep one AI on a single strategy for a whole night. This one gives you the team around it.
+ 
