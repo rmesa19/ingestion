@@ -1,0 +1,28 @@
+{
+  "retrieved": "2027-01-01",
+  "note": "Short links in replies by other accounts, resolved with curl because the X conversation response omitted their URL entities.",
+  "links": [
+    {
+      "post": "2139054249203950030",
+      "url": "https://t.co/QjQxvl1jfI",
+      "destination": "https://en.rattibha.com/thread/2139025045112688855#media"
+    },
+    {
+      "post": "2139096003429163143",
+      "url": "https://t.co/0Yv0xcBlMj",
+      "attached_media": "3_2139095989906550784",
+      "note": "Inferred to be the reply's attached image."
+    },
+    {
+      "post": "2139125779598614738",
+      "url": "https://t.co/VJHZf6ER7v",
+      "destination": "https://onlyfans.com/alt_angel_roxie/c203",
+      "note": "Unrelated adult-content spam; destination not fetched."
+    },
+    {
+      "post": "2139125779598614738",
+      "url": "https://t.co/YBPKJCJsAr",
+      "destination": "https://twitter.com/Sophraar4mgk/status/2139125779598614738/photo/1"
+    }
+  ]
+}

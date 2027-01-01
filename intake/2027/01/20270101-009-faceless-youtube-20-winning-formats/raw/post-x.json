@@ -1,0 +1,411 @@
+{
+  "data": {
+    "attachments": {
+      "media_keys": [
+        "3_2139024992771911680",
+        "3_2139024996043530240",
+        "3_2139024999055052800",
+        "3_2139025001693241344",
+        "3_2139025004323078144",
+        "3_2139025006906793984",
+        "3_2139025009360457728",
+        "3_2139025012015435777",
+        "3_2139025014611738624",
+        "3_2139025017103122432",
+        "3_2139025019862974465",
+        "3_2139025022413119488",
+        "3_2139025025181335552",
+        "3_2139025027823755265",
+        "3_2139025030436810752",
+        "3_2139025032907231232",
+        "3_2139025035264454656",
+        "3_2139025037684527104",
+        "3_2139025040251469824",
+        "3_2139025042734546945"
+      ]
+    },
+    "author_id": "2018763729585033217",
+    "conversation_id": "2139025045112688855",
+    "created_at": "2027-01-01T15:44:46.000Z",
+    "display_text_range": [
+      0,
+      88
+    ],
+    "edit_controls": {
+      "editable_until": "2027-01-01T16:44:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2139025045112688855"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/7aHcdCDb6Q",
+          "end": 112,
+          "expanded_url": "https://x.com/facelessdevon/status/2139025045112688855/photo/1",
+          "media_key": "3_2139024992771911680",
+          "start": 89,
+          "url": "https://t.co/7aHcdCDb6Q"
+        },
+        {
+          "display_url": "pic.x.com/7aHcdCDb6Q",
+          "end": 112,
+          "expanded_url": "https://x.com/facelessdevon/status/2139025045112688855/photo/2",
+          "media_key": "3_2139024996043530240",
+          "start": 89,
+          "url": "https://t.co/7aHcdCDb6Q"
+        },
+        {
+          "display_url": "pic.x.com/7aHcdCDb6Q",
+          "end": 112,
+          "expanded_url": "https://x.com/facelessdevon/status/2139025045112688855/photo/3",
+          "media_key": "3_2139024999055052800",
+          "start": 89,
+          "url": "https://t.co/7aHcdCDb6Q"
+        },
+        {
+          "display_url": "pic.x.com/7aHcdCDb6Q",
+          "end": 112,
+          "expanded_url": "https://x.com/facelessdevon/status/2139025045112688855/photo/4",
+          "media_key": "3_2139025001693241344",
+          "start": 89,
+          "url": "https://t.co/7aHcdCDb6Q"
+        },
+        {
+          "display_url": "pic.x.com/7aHcdCDb6Q",
+          "end": 112,
+          "expanded_url": "https://x.com/facelessdevon/status/2139025045112688855/photo/5",
+          "media_key": "3_2139025004323078144",
+          "start": 89,
+          "url": "https://t.co/7aHcdCDb6Q"
+        },
+        {
+          "display_url": "pic.x.com/7aHcdCDb6Q",
+          "end": 112,
+          "expanded_url": "https://x.com/facelessdevon/status/2139025045112688855/photo/6",
+          "media_key": "3_2139025006906793984",
+          "start": 89,
+          "url": "https://t.co/7aHcdCDb6Q"
+        },
+        {
+          "display_url": "pic.x.com/7aHcdCDb6Q",
+          "end": 112,
+          "expanded_url": "https://x.com/facelessdevon/status/2139025045112688855/photo/7",
+          "media_key": "3_2139025009360457728",
+          "start": 89,
+          "url": "https://t.co/7aHcdCDb6Q"
+        },
+        {
+          "display_url": "pic.x.com/7aHcdCDb6Q",
+          "end": 112,
+          "expanded_url": "https://x.com/facelessdevon/status/2139025045112688855/photo/8",
+          "media_key": "3_2139025012015435777",
+          "start": 89,
+          "url": "https://t.co/7aHcdCDb6Q"
+        },
+        {
+          "display_url": "pic.x.com/7aHcdCDb6Q",
+          "end": 112,
+          "expanded_url": "https://x.com/facelessdevon/status/2139025045112688855/photo/9",
+          "media_key": "3_2139025014611738624",
+          "start": 89,
+          "url": "https://t.co/7aHcdCDb6Q"
+        },
+        {
+          "display_url": "pic.x.com/7aHcdCDb6Q",
+          "end": 112,
+          "expanded_url": "https://x.com/facelessdevon/status/2139025045112688855/photo/10",
+          "media_key": "3_2139025017103122432",
+          "start": 89,
+          "url": "https://t.co/7aHcdCDb6Q"
+        },
+        {
+          "display_url": "pic.x.com/7aHcdCDb6Q",
+          "end": 112,
+          "expanded_url": "https://x.com/facelessdevon/status/2139025045112688855/photo/11",
+          "media_key": "3_2139025019862974465",
+          "start": 89,
+          "url": "https://t.co/7aHcdCDb6Q"
+        },
+        {
+          "display_url": "pic.x.com/7aHcdCDb6Q",
+          "end": 112,
+          "expanded_url": "https://x.com/facelessdevon/status/2139025045112688855/photo/12",
+          "media_key": "3_2139025022413119488",
+          "start": 89,
+          "url": "https://t.co/7aHcdCDb6Q"
+        },
+        {
+          "display_url": "pic.x.com/7aHcdCDb6Q",
+          "end": 112,
+          "expanded_url": "https://x.com/facelessdevon/status/2139025045112688855/photo/13",
+          "media_key": "3_2139025025181335552",
+          "start": 89,
+          "url": "https://t.co/7aHcdCDb6Q"
+        },
+        {
+          "display_url": "pic.x.com/7aHcdCDb6Q",
+          "end": 112,
+          "expanded_url": "https://x.com/facelessdevon/status/2139025045112688855/photo/14",
+          "media_key": "3_2139025027823755265",
+          "start": 89,
+          "url": "https://t.co/7aHcdCDb6Q"
+        },
+        {
+          "display_url": "pic.x.com/7aHcdCDb6Q",
+          "end": 112,
+          "expanded_url": "https://x.com/facelessdevon/status/2139025045112688855/photo/15",
+          "media_key": "3_2139025030436810752",
+          "start": 89,
+          "url": "https://t.co/7aHcdCDb6Q"
+        },
+        {
+          "display_url": "pic.x.com/7aHcdCDb6Q",
+          "end": 112,
+          "expanded_url": "https://x.com/facelessdevon/status/2139025045112688855/photo/16",
+          "media_key": "3_2139025032907231232",
+          "start": 89,
+          "url": "https://t.co/7aHcdCDb6Q"
+        },
+        {
+          "display_url": "pic.x.com/7aHcdCDb6Q",
+          "end": 112,
+          "expanded_url": "https://x.com/facelessdevon/status/2139025045112688855/photo/17",
+          "media_key": "3_2139025035264454656",
+          "start": 89,
+          "url": "https://t.co/7aHcdCDb6Q"
+        },
+        {
+          "display_url": "pic.x.com/7aHcdCDb6Q",
+          "end": 112,
+          "expanded_url": "https://x.com/facelessdevon/status/2139025045112688855/photo/18",
+          "media_key": "3_2139025037684527104",
+          "start": 89,
+          "url": "https://t.co/7aHcdCDb6Q"
+        },
+        {
+          "display_url": "pic.x.com/7aHcdCDb6Q",
+          "end": 112,
+          "expanded_url": "https://x.com/facelessdevon/status/2139025045112688855/photo/19",
+          "media_key": "3_2139025040251469824",
+          "start": 89,
+          "url": "https://t.co/7aHcdCDb6Q"
+        },
+        {
+          "display_url": "pic.x.com/7aHcdCDb6Q",
+          "end": 112,
+          "expanded_url": "https://x.com/facelessdevon/status/2139025045112688855/photo/20",
+          "media_key": "3_2139025042734546945",
+          "start": 89,
+          "url": "https://t.co/7aHcdCDb6Q"
+        }
+      ]
+    },
+    "id": "2139025045112688855",
+    "lang": "en",
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 1455,
+      "impression_count": 46128,
+      "like_count": 654,
+      "quote_count": 0,
+      "reply_count": 11,
+      "retweet_count": 56
+    },
+    "reply_settings": "everyone",
+    "text": "If you run a faceless YouTube channel, I'm begging you to study these 20 winning formats https://t.co/7aHcdCDb6Q",
+    "url": "https://x.com/facelessdevon/status/2139025045112688855"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2400,
+        "media_key": "3_2139024992771911680",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha9X5dvaMAA5jGV.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1568,
+        "media_key": "3_2139024996043530240",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha9X5p7bIAA8MQn.jpg",
+        "width": 706
+      },
+      {
+        "height": 1568,
+        "media_key": "3_2139024999055052800",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha9X51JbUAA8SJj.jpg",
+        "width": 706
+      },
+      {
+        "height": 1568,
+        "media_key": "3_2139025001693241344",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha9X5--a4AA4Tsw.jpg",
+        "width": 706
+      },
+      {
+        "height": 1568,
+        "media_key": "3_2139025004323078144",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha9X6IxbAAAA3sh.jpg",
+        "width": 706
+      },
+      {
+        "height": 1568,
+        "media_key": "3_2139025006906793984",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha9X6SZbYAAh1vK.jpg",
+        "width": 706
+      },
+      {
+        "height": 1568,
+        "media_key": "3_2139025009360457728",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha9X6bibUAAaFFk.jpg",
+        "width": 706
+      },
+      {
+        "height": 1568,
+        "media_key": "3_2139025012015435777",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha9X6lbbEAE1yqe.jpg",
+        "width": 706
+      },
+      {
+        "height": 1568,
+        "media_key": "3_2139025014611738624",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha9X6vGbgAAdz2a.jpg",
+        "width": 706
+      },
+      {
+        "height": 2400,
+        "media_key": "3_2139025017103122432",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha9X64YbAAAKFRH.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1568,
+        "media_key": "3_2139025019862974465",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha9X7CqbAAEN2QZ.jpg",
+        "width": 706
+      },
+      {
+        "height": 1568,
+        "media_key": "3_2139025022413119488",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha9X7MKbIAAw4JD.jpg",
+        "width": 706
+      },
+      {
+        "height": 1568,
+        "media_key": "3_2139025025181335552",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha9X7WeawAASN4Y.jpg",
+        "width": 706
+      },
+      {
+        "height": 1568,
+        "media_key": "3_2139025027823755265",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha9X7gUa4AEIkGo.jpg",
+        "width": 706
+      },
+      {
+        "height": 1568,
+        "media_key": "3_2139025030436810752",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha9X7qDa8AAJEqO.jpg",
+        "width": 706
+      },
+      {
+        "height": 1568,
+        "media_key": "3_2139025032907231232",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha9X7zQakAAeO8B.jpg",
+        "width": 706
+      },
+      {
+        "height": 1568,
+        "media_key": "3_2139025035264454656",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha9X78Ca8AA1c3y.jpg",
+        "width": 706
+      },
+      {
+        "height": 1568,
+        "media_key": "3_2139025037684527104",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha9X8FDaUAAarLd.jpg",
+        "width": 706
+      },
+      {
+        "height": 1568,
+        "media_key": "3_2139025040251469824",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha9X8OnawAA5hVq.jpg",
+        "width": 706
+      },
+      {
+        "height": 1568,
+        "media_key": "3_2139025042734546945",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha9X8X3bgAE8kPV.jpg",
+        "width": 706
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2026-02-03T19:09:23.000Z",
+        "description": "@devoncnp spam account\n\nMade over 3 million with faceless YouTube\n\nHave taught over 1200 students how to get Lowkey Rich",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 9,
+                "start": 0,
+                "username": "devoncnp"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "facelesschannelacademy.com/apply-to-fca-s…",
+                "end": 23,
+                "expanded_url": "https://www.facelesschannelacademy.com/apply-to-fca-s?sl=salx",
+                "start": 0,
+                "url": "https://t.co/yoxJUbwELH"
+              }
+            ]
+          }
+        },
+        "id": "2018763729585033217",
+        "location": "Link to book a call 👇 ",
+        "name": "Devon Canup",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2018764012176203777/vLqra0Z7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17038,
+          "following_count": 2,
+          "like_count": 4458,
+          "listed_count": 33,
+          "media_count": 621,
+          "tweet_count": 2434
+        },
+        "url": "https://t.co/yoxJUbwELH",
+        "username": "facelessdevon",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
