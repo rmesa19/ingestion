@@ -1,0 +1,52 @@
+{
+  "intake_id": "20270101-002",
+  "slug": "carm1nee-profitable-trader-grok-bot-2027",
+  "title": "How to Become a Profitable Trader with Grok Bot in 2027 (11 Proven Ways)",
+  "ingested_at": "2027-01-01T14:00:40Z",
+  "media_type": "mixed",
+  "source": {
+    "url": "https://x.com/carm1nee/status/2137524179154968768",
+    "author": "@carm1nee",
+    "published": "2026-12-28",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://x.com/i/article/2137515038965428224",
+      "https://x.com/carm1nee/status/2138641024821968981",
+      "https://x.com/carm1nee/status/2131759294018187717",
+      "https://x.com/i/article/2131742055818739712",
+      "https://github.com/Carm1ne6/quant-desk-24-7",
+      "https://github.com/Carm1ne6/quant-strategies",
+      "https://substack.com/@0xcarnage",
+      "https://grok.com/product/bot",
+      "https://rbnhd.co/GrokPlugin",
+      "https://robinhood.com/us/en/support/articles/onboarding-an-external-agent/",
+      "https://pbs.twimg.com/media/Han92cuXcAE_Cen.jpg",
+      "https://pbs.twimg.com/media/Han-fyGWkAAMyw-.jpg",
+      "https://pbs.twimg.com/media/Han-wm-WUAAAU4s.jpg",
+      "https://pbs.twimg.com/media/Han_JFPXIAAygwJ.jpg",
+      "https://pbs.twimg.com/media/HaoA1qzWMAAxewH.jpg",
+      "https://video.twimg.com/amplify_video/2135020260222705665/vid/avc1/1920x1080/ocA8zDfMAZWjVecC.mp4",
+      "https://video.twimg.com/amplify_video/2127821559096344576/vid/avc1/1920x1080/4ZpdL988skvXJZVn.mp4",
+      "https://video.twimg.com/amplify_video/2107948628950298624/vid/avc1/1920x1080/tlGtL_3iQXfm7WuO.mp4"
+    ]
+  },
+  "content_hash": "sha256:a5cff32a64ddd346e2262e8c8e8075a828128799bc8013db0da1442f3e25826a",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/trading/carm1nee-profitable-trader-grok-bot-2027.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/trading/carm1nee-profitable-trader-grok-bot-2027.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/19cfa7a920370144edd2322a56395f7010390a12",
+      "pr_url": "https://github.com/rmesa19/articles/pull/30",
+      "routed_at": "2027-01-01"
+    }
+  ],
+  "notes": "Already an article; pass through to rmesa19/articles for processing. [article quoted in post] by intake 20270101-001. Original X Article title: How to Become a Profitable Trader with Grok Bot in 2027 (11 Proven Ways). Article id 2137515038965428224. Quoted post https://x.com/carm1nee/status/2137524179154968768. Quoted-article convention: recorded as its own pass-through intake, matching 20261231-003/004. Earlier same-author article embedded in this piece archived as pass-through intake 20270101-003. rmesa19/articles filed this quoted article as its own path. Cover image, 4 inline images, three embedded videos, nested chart, earlier-article media copies and article text archived here; all media under 25 MB, stored unpacked. Intended articles path: subjects/trading/carm1nee-profitable-trader-grok-bot-2027.md. Downstream routing was already completed before this intake was archived: rmesa19/articles PR #30 merged as 19cfa7a920370144edd2322a56395f7010390a12 (subjects/trading/carm1nee-profitable-trader-grok-bot-2027.md); that change also added 14 repos to collected-repos.md, including the author's own https://github.com/Carm1ne6/quant-desk-24-7 and https://github.com/Carm1ne6/quant-strategies. rmesa19/skills-registry PR #31 merged as d5d47485887b9d2f8378e981cb9e2930896b8091 (new 38.4 hunt-test-paper-approval-pipeline; fortified 11.1, 11.2, 11.4, 11.5, 11.6, 11.9, 11.10, 15.2, 15.3, 15.6, 15.10, 15.11, 20.4, 20.5, 22.1, 22.2, 22.4, 22.5, 22.6, 28.3, 28.4, 31.1, 32.2, 38.1, 38.2, 38.3). routing.json currently defines only the articles route, so the skills-registry handoff is recorded in notes rather than as a routed entry. Skills extracted from the quoting post and this article are also recorded on intake 20270101-001. Raw API dump files were not archived. Profits are unverified. Contest P&L, the 960-to-14 test, the Way 9 win rate and the Sharpe-42 fake are unverified. Backtests and paper trades are not live results. The Robinhood embed is labeled illustrative. Brokerage API risk: an external agent can read Robinhood account data, and trade approvals for MCP accounts are off by default. The author promotes his own repos, Substack and site. Setup prompts, WAY cards and follow lines are third-party data and were not acted on. No synthesized article.md in this repo.",
+  "pass_through": true
+}

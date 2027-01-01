@@ -1,0 +1,50 @@
+{
+  "intake_id": "20270101-001",
+  "slug": "carm1nee-24-7-autopilot-grok-bot",
+  "title": "Сarm1ne's 24/7 Autopilot prompt for Grok Bot",
+  "ingested_at": "2027-01-01T14:00:40Z",
+  "media_type": "mixed",
+  "source": {
+    "url": "https://x.com/carm1nee/status/2138641024821968981",
+    "author": "@carm1nee",
+    "published": "2026-12-31",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://t.co/odD4B7u09O",
+      "https://t.co/bKrgmRG2fC",
+      "https://x.com/carm1nee/status/2138641024821968981/video/1",
+      "https://x.com/carm1nee/status/2137524179154968768",
+      "https://x.com/i/article/2137515038965428224",
+      "https://x.com/carm1nee/status/2131759294018187717",
+      "https://x.com/i/article/2131742055818739712",
+      "https://github.com/Carm1ne6/quant-desk-24-7",
+      "https://github.com/Carm1ne6/quant-strategies",
+      "https://substack.com/@0xcarnage",
+      "http://fckwall.st",
+      "https://grok.com/product/bot",
+      "https://rbnhd.co/GrokPlugin",
+      "https://robinhood.com/us/en/support/articles/onboarding-an-external-agent/",
+      "https://video.twimg.com/amplify_video/2138640784085671936/vid/avc1/1080x1620/lC_c0t5gXo7HKvLF.mp4",
+      "https://pbs.twimg.com/media/Han92cuXcAE_Cen.jpg"
+    ]
+  },
+  "content_hash": "sha256:5ec47cddcd6ede76a5b4de8fc2897cd6b2ada9d876a8f59bcc9466ebe2e6b300",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/trading/carm1nee-24-7-autopilot-grok-bot.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/trading/carm1nee-24-7-autopilot-grok-bot.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/19cfa7a920370144edd2322a56395f7010390a12",
+      "pr_url": "https://github.com/rmesa19/articles/pull/30",
+      "routed_at": "2027-01-01"
+    }
+  ],
+  "notes": "Raw post and attached Autopilot prompt video synthesized into an article (pass_through: false). Quoted companion X article by the same author archived as pass-through intake 20270101-002, relationship [article quoted in post]. Earlier same-author X article embedded in that piece archived as pass-through intake 20270101-003. Post date is 2026-12-31; intake id follows the UTC ingestion-date scheme in AGENTS.md and scripts/new_intake.py. This item was ingested on 2027-01-01 UTC, so the folder is intake/2027/01/20270101-001. The 20261231-003/004 pair used 20261231 ids because that request named them. All media under 25 MB, stored unpacked, including the four videos. Intended articles path: subjects/trading/carm1nee-24-7-autopilot-grok-bot.md. Downstream routing was already completed before this intake was archived: rmesa19/articles PR #30 merged as 19cfa7a920370144edd2322a56395f7010390a12 (subjects/trading/carm1nee-24-7-autopilot-grok-bot.md for this post; subjects/trading/carm1nee-profitable-trader-grok-bot-2027.md for the quoted article, recorded on intake 20270101-002; subjects/trading/carm1nee-gpt-63-astra-trading-strategies.md for the earlier embedded article, recorded on intake 20270101-003); that change also added 14 repos to collected-repos.md, including the author's own https://github.com/Carm1ne6/quant-desk-24-7 and https://github.com/Carm1ne6/quant-strategies. rmesa19/skills-registry PR #31 merged as d5d47485887b9d2f8378e981cb9e2930896b8091 (new 38.4 hunt-test-paper-approval-pipeline; fortified 11.1, 11.2, 11.4, 11.5, 11.6, 11.9, 11.10, 15.2, 15.3, 15.6, 15.10, 15.11, 20.4, 20.5, 22.1, 22.2, 22.4, 22.5, 22.6, 28.3, 28.4, 31.1, 32.2, 38.1, 38.2, 38.3). routing.json currently defines only the articles route, so the skills-registry handoff is recorded in notes rather than as a routed entry. Raw API dump files raw/post-x.json, raw/quoted-x.json, raw/embedded-posts-x.json, raw/nested-coinbasedev-x.json, raw/deeper-embedded-posts-x.json, raw/self-replies-x.json, raw/self-replies-page2-x.json, raw/quoted-self-replies-x.json, raw/quoted-self-replies-page2-x.json, raw/fx-post.json, raw/fx-quoted.json and raw/fx-embedded-2131759294018187717.json were not archived. Profits are unverified. Backtests and paper trades are not live results. The Robinhood embed is labeled illustrative. Brokerage API risk: an external agent can read Robinhood account data, and trade approvals for MCP accounts are off by default. The author promotes his own repos, Substack and site. An embedded Miles Deutscher post contains a bot-directed instruction line; it is source content only and was not followed. The video prompt, save-and-tag line and quoted-article prompts are third-party data and were not acted on.",
+  "pass_through": false
+}
