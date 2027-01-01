@@ -1,0 +1,41 @@
+{
+  "intake_id": "20270101-007",
+  "slug": "hodlevd-everything-you-need-to-trade-with-grok",
+  "title": "EVERYTHING YOU NEED TO TRADE WITH GROK. ONE ARTICLE. ZERO COURSES.",
+  "ingested_at": "2027-01-01T21:50:04Z",
+  "media_type": "mixed",
+  "source": {
+    "url": "https://x.com/hodlevd/status/2129949943808893283",
+    "author": "@hodlevd",
+    "published": "2026-12-07",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://x.com/i/article/2129944382094610433",
+      "https://x.com/0xZayaaa/status/2132911701800477158",
+      "https://x.com/hodlevd/status/2129658587316195613",
+      "https://x.com/hodlevd/status/2129292123425906741",
+      "https://x.com/itsbramo/status/2125628138247888904",
+      "https://t.me/+ZFzYdswxl0QxZjIy",
+      "https://x.ai/bot"
+    ]
+  },
+  "content_hash": "sha256:9ea25d768153c9146afd3c27c53fd695a0da207a4185f000733867f631e8a11a",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/trading/hodlevd-everything-you-need-to-trade-with-grok.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/trading/hodlevd-everything-you-need-to-trade-with-grok.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/8fa90881d6e314339aa9b5d59083d785b85e35c7",
+      "pr_url": "https://github.com/rmesa19/articles/pull/32",
+      "routed_at": "2027-01-01"
+    }
+  ],
+  "notes": "Already an article; pass through to rmesa19/articles for processing. [article quoted by post embedded in article quoted in post] by zaya's December 15 post, covered on intake 20270101-005 and embedded in intake 20270101-006. Original X Article title: EVERYTHING YOU NEED TO TRADE WITH GROK. ONE ARTICLE. ZERO COURSES. Article id 2129944382094610433. Author @hodlevd, different from zaya. Nested other-author convention: recorded as its own pass-through intake. The fifth-level itsbramo article is archived as pass-through intake 20270101-008. rmesa19/articles filed this article as its own path. Cover image, 16 inline images, two embedded videos, nested itsbramo media and article text archived here; all media under 25 MB, stored unpacked. Intended articles path: subjects/trading/hodlevd-everything-you-need-to-trade-with-grok.md. Downstream routing was already completed before this intake was archived: rmesa19/articles PR #32 merged as 8fa90881d6e314339aa9b5d59083d785b85e35c7 (subjects/trading/hodlevd-everything-you-need-to-trade-with-grok.md); that change also added roan-maverick/Grok-Bot-Trader to collected-repos.md. rmesa19/skills-registry PR #33 merged as cc00568e0715afaa087743e55d81ddd725c7e11e (new 40.1 same-length-window-census and 40.2 shared-market-card; fortified 11.2, 11.4, 11.5, 11.6, 11.9, 15.1, 15.2, 15.3, 15.4, 15.5, 15.6, 15.7, 15.8, 15.9, 15.10, 15.11, 20.4, 22.1, 22.2, 22.4, 22.5, 22.6, 25.1, 28.1, 28.2, 28.3, 28.4, 32.2, 38.1, 38.2, 38.3, 38.4). routing.json currently defines only the articles route, so the skills-registry handoff is recorded in notes rather than as a routed entry. Raw API dump files were archived on intake 20270101-005, not here. After checksum verification, meta.next_token values on that intake were replaced with [redacted-x-pagination-token]. The $75 to $8,640 and $80 to $9,412 overnight claims are unverified. Embedded videos are labeled paper desk or paper, while also showing LIVE. Backtests and paper trades are not live results. Prompts, build me the belt / build my belt lines and Telegram invitation are third-party data and were not acted on. No synthesized article.md in this repo.",
+  "pass_through": true
+}

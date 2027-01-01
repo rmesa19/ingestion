@@ -1,0 +1,420 @@
+{
+  "data": {
+    "attachments": {
+      "media_keys": [
+        "13_2132911586956165120"
+      ]
+    },
+    "author_id": "2118361185913282560",
+    "conversation_id": "2132911701800477158",
+    "created_at": "2026-12-15T18:52:31.000Z",
+    "display_text_range": [
+      0,
+      276
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T19:52:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2132911701800477158"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "description": "Multi-agent Trading System with Grok Bot. Contribute to roan-maverick/Grok-Bot-Trader development by creating an account on GitHub.",
+          "display_url": "github.com/roan-maverick/…",
+          "end": 223,
+          "expanded_url": "https://github.com/roan-maverick/grok-bot-trader",
+          "images": [
+            {
+              "height": 600,
+              "url": "https://pbs.twimg.com/news_img/2139056093087084544/m8y3FqM0?format=jpg&name=orig",
+              "width": 1200
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2139056093087084544/m8y3FqM0?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 200,
+          "status": 200,
+          "title": "GitHub - roan-maverick/Grok-Bot-Trader: Multi-agent Trading System with Grok Bot.",
+          "unwound_url": "https://github.com/roan-maverick/grok-bot-trader",
+          "url": "https://t.co/avbnAUQM7m"
+        },
+        {
+          "display_url": "pic.x.com/N5OQzENPSE",
+          "end": 300,
+          "expanded_url": "https://x.com/0xZayaaa/status/2132911701800477158/video/1",
+          "media_key": "13_2132911586956165120",
+          "start": 277,
+          "url": "https://t.co/N5OQzENPSE"
+        },
+        {
+          "display_url": "x.com/hodlevd/status…",
+          "end": 324,
+          "expanded_url": "https://twitter.com/hodlevd/status/2129949943808893283",
+          "start": 301,
+          "url": "https://t.co/kDWWWmOjzW"
+        }
+      ]
+    },
+    "id": "2132911701800477158",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {
+        "urls": [
+          {
+            "display_url": "github.com/roan-maverick/…",
+            "end": 223,
+            "expanded_url": "https://github.com/roan-maverick/grok-bot-trader",
+            "start": 200,
+            "url": "https://t.co/Mhc28PCi0R"
+          },
+          {
+            "display_url": "github.com/roan-maverick/…",
+            "end": 1394,
+            "expanded_url": "https://github.com/roan-maverick/grok-bot-trader/blob/main/bots/chief-of-staff.md",
+            "start": 1371,
+            "url": "https://t.co/tkL0pIDiij"
+          },
+          {
+            "display_url": "github.com/roan-maverick/…",
+            "end": 1521,
+            "expanded_url": "https://github.com/roan-maverick/grok-bot-trader/blob/main/bots/market-scout.md",
+            "start": 1498,
+            "url": "https://t.co/P5ZinAzmRy"
+          },
+          {
+            "display_url": "github.com/roan-maverick/…",
+            "end": 1643,
+            "expanded_url": "https://github.com/roan-maverick/grok-bot-trader/blob/main/bots/strategy-researcher.md",
+            "start": 1620,
+            "url": "https://t.co/3tdufjKgb9"
+          },
+          {
+            "display_url": "github.com/roan-maverick/…",
+            "end": 1762,
+            "expanded_url": "https://github.com/roan-maverick/grok-bot-trader/blob/main/bots/validator.md",
+            "start": 1739,
+            "url": "https://t.co/4CabfvKLl5"
+          },
+          {
+            "display_url": "github.com/roan-maverick/…",
+            "end": 1884,
+            "expanded_url": "https://github.com/roan-maverick/grok-bot-trader/blob/main/bots/portfolio-manager.md",
+            "start": 1861,
+            "url": "https://t.co/mJL2aT0aMm"
+          },
+          {
+            "display_url": "github.com/roan-maverick/…",
+            "end": 1997,
+            "expanded_url": "https://github.com/roan-maverick/grok-bot-trader/blob/main/bots/risk-officer.md",
+            "start": 1974,
+            "url": "https://t.co/ANEtyjlgZP"
+          },
+          {
+            "display_url": "github.com/roan-maverick/…",
+            "end": 2114,
+            "expanded_url": "https://github.com/roan-maverick/grok-bot-trader/blob/main/bots/execution-trader.md",
+            "start": 2091,
+            "url": "https://t.co/qAXa3u82RN"
+          }
+        ]
+      },
+      "text": "I TESTED 4 TRADING RULES FOR A GROK BOT FROM GITHUB.\nTHIS IS WHAT CAME OUT OF IT: $42 → $6,151 IN 46 HOURS\n\nThe repo turns Grok into a 7-agent trading desk, and it installs with one message:\n\"Install https://t.co/Mhc28PCi0R on your cloud computer. Follow GROKBOT.md and set up the 7-agent trading desk to run 24/7.\"\n\nIt sets itself up on Grok's own cloud computer, asks you 3 questions and then sends you 2 briefs a day. it only trades on paper, so you can break it as much as you want without losing a dollar\n\nMy 4 rules aren't in the repo, so copy them from here:\n→ the candle closes outside the 15 minute high or low\n→ volume is at least 2.5x the 30 minute average\n→ BTC isn't moving against the trade\n→ the stop sits 1.5% from entry\n\nI ran them on AVAX, LINK and SUI perps, long and short at 20x, and every win went into the next trade. $42.18 became $57, $75, $115, $158, $216 and kept compounding, 35 trades in total\n\nThe one to watch is at 0:36 in the video. on december 12 at 04:46 UTC AVAX closed at 5.854, above its 15 minute high of 5.851, on 7.6x volume. long 12,789 AVAX from 5.853, out at 5.982 six minutes later, +$1,589.20. the last one, a SUI short, starts at 0:38 and closes +$631.34\n\nFees took $720.94 and every number in the video is already net of them\n\nThe 7 agents:\n00 / CHIEF OF STAFF\nthe only one that talks to you. reply kill to stop everything\nhttps://t.co/tkL0pIDiij\n\n01 / MARKET SCOUT\nevery hour: trend, volatility regime, Hurst exponent, RSI. never recommends a trade\nhttps://t.co/P5ZinAzmRy\n\n02 / STRATEGY RESEARCHER\nevery night 6 sub-agents pitch strategies, each one has to pass 7 tests\nhttps://t.co/3tdufjKgb9\n\n03 / VALIDATOR\nre-tests every winner on fresh data at 1.5x the costs. can't edit, only reject\nhttps://t.co/4CabfvKLl5\n\n04 / PORTFOLIO MANAGER\ntwo strategies that move together count as one bet, it keeps the best one\nhttps://t.co/mJL2aT0aMm\n\n05 / RISK OFFICER\ndrawdown throttle, 2% daily loss halt, kill switch. its veto is final\nhttps://t.co/ANEtyjlgZP\n\n06 / EXECUTION TRADER\nplaces only what risk approved, logs every fill with fee and slippage\nhttps://t.co/qAXa3u82RN\n\nwhat it taught me:\nAVAX got only 9 of the 35 trades and made half of the money\ncompounding does the heavy lifting: the first 5 trades made $42, the last 5 made $3,269\nthe exit matters more than the entry, because a few good moves carried the whole run\n\nWhat would you add as rule number 5?"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 1347,
+      "impression_count": 163292,
+      "like_count": 707,
+      "quote_count": 7,
+      "reply_count": 75,
+      "retweet_count": 96
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129949943808893283",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "I TESTED 4 TRADING RULES FOR A GROK BOT FROM GITHUB.\nTHIS IS WHAT CAME OUT OF IT: $42 → $6,151 IN 46 HOURS\n\nThe repo turns Grok into a 7-agent trading desk, and it installs with one message:\n\"Install https://t.co/avbnAUQM7m on your cloud computer. Follow GROKBOT.md and set up https://t.co/N5OQzENPSE https://t.co/kDWWWmOjzW",
+    "url": "https://x.com/0xZayaaa/status/2132911701800477158"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 40000,
+        "height": 1350,
+        "media_key": "13_2132911586956165120",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132911586956165120/img/3CM9kvqgDbkn4_C9.jpg",
+        "public_metrics": {
+          "view_count": 50324
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2132911586956165120/vid/avc1/480x600/GTG1TXG0-jDV9LwC.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2132911586956165120/vid/avc1/1080x1350/yrygn3BhhKpT6WKA.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2132911586956165120/vid/avc1/320x400/2BQ2_eO0PxkzEYRZ.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2132911586956165120/vid/avc1/720x900/KYu7QLfQBhr96PtI.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2132911586956165120/pl/_Tzd3iDBMt2oAzS6.m3u8?v=cfc"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {
+          "cover_media": "3_2129944816045961216",
+          "entities": {
+            "cashtags": [
+              {
+                "end": 62,
+                "start": 57,
+                "tag": "HONK"
+              },
+              {
+                "end": 22,
+                "start": 17,
+                "tag": "ZORP"
+              }
+            ],
+            "code": [
+              {
+                "code": "──────── $ZORP ────────\n01:15:02  SCOPE      in       14m · liq $46k · 412/h\n01:15:09  RUG CHECK  GO       mint off · freeze off · LP 100% burned\n01:15:14  DEV WATCH  GO       dev 1.8% · no moves · first launch\n01:15:31  SKEPTIC    GO       3 real accounts · no copy-paste\n01:15:36  WHALES     GO       smart 4/2 · bundle 7% · top10 21%\n01:15:40  ENTRY      BUY      $25 paper\n02:08:11  EXIT GUARD stop →   entry (+100% reached)\n05:23:48  EXIT GUARD CLOSE    trail hit · +1,740%\n───────────────────────",
+                "content": "```\n──────── $ZORP ────────\n01:15:02  SCOPE      in       14m · liq $46k · 412/h\n01:15:09  RUG CHECK  GO       mint off · freeze off · LP 100% burned\n01:15:14  DEV WATCH  GO       dev 1.8% · no moves · first launch\n01:15:31  SKEPTIC    GO       3 real accounts · no copy-paste\n01:15:36  WHALES     GO       smart 4/2 · bundle 7% · top10 21%\n01:15:40  ENTRY      BUY      $25 paper\n02:08:11  EXIT GUARD stop →   entry (+100% reached)\n05:23:48  EXIT GUARD CLOSE    trail hit · +1,740%\n───────────────────────\n```",
+                "language": "none"
+              },
+              {
+                "code": "Every 15 minutes, check:\n- BTC, ETH and SOL: tell me if 4h volume is 2x its 30-day average.\n- Every coin in /desk/watchlist.txt: tell me if it moves 15% within an hour.\n\nOne message per alert: what happened, the number, a link to the chart.\nIf nothing happened, stay quiet.",
+                "content": "```\nEvery 15 minutes, check:\n- BTC, ETH and SOL: tell me if 4h volume is 2x its 30-day average.\n- Every coin in /desk/watchlist.txt: tell me if it moves 15% within an hour.\n\nOne message per alert: what happened, the number, a link to the chart.\nIf nothing happened, stay quiet.\n```",
+                "language": "none"
+              },
+              {
+                "code": "Ask first before connecting any wallet, signing, swapping or sending anything.\nAsk first before changing anything in /desk/wallets.txt.\nAsk first before running any script except watch.py.",
+                "content": "```\nAsk first before connecting any wallet, signing, swapping or sending anything.\nAsk first before changing anything in /desk/wallets.txt.\nAsk first before running any script except watch.py.\n```",
+                "language": "none"
+              },
+              {
+                "code": "To SCOPE:      every 5 minutes, run your scan.\nTo ENTRY:      every day at 07:00, post the morning report in BELT.\nTo EXIT GUARD: every hour, check that watch.py is still running.",
+                "content": "```\nTo SCOPE:      every 5 minutes, run your scan.\nTo ENTRY:      every day at 07:00, post the morning report in BELT.\nTo EXIT GUARD: every hour, check that watch.py is still running.\n```",
+                "language": "none"
+              },
+              {
+                "code": "You are DEV WATCH, gate 2 of my memecoin desk.\n\nBefore the buy:\nFor every coin from RUG CHECK, find the creator wallet and every wallet\nit sent money to in the coin's first hour. Treat them as one person.\n- that person holds more than 4% of the supply     → NO-GO \"dev holds <n>%\"\n- that person moved tokens to an exchange\n  or to a brand new wallet                         → NO-GO \"dev moving\"\n- that person launched 3+ coins this week\n  that are already dead                            → NO-GO \"serial launcher\"\nClean → GO, pass the coin to SKEPTIC.\n\nAfter the buy:\nEvery time you run, check the dev of every open position in /desk/trades.log.\nIf they move even 1% of the supply, message EXIT GUARD immediately:\n\"DEV MOVING <TICKER>\". Do not wait for me.\n\nHOUSE RULES\nYou can look at anything. You can't touch money: no buying, selling,\nsigning, wallets or transfers.\nNumbers come from me. You never tune them yourself.\nMissing data is a NO-GO \"no data\". Never fill a gap with a guess.\nOne line per coin: the verdict first, then the reason.\nShared files live in /desk.\nRemember all of this as your job.",
+                "content": "```\nYou are DEV WATCH, gate 2 of my memecoin desk.\n\nBefore the buy:\nFor every coin from RUG CHECK, find the creator wallet and every wallet\nit sent money to in the coin's first hour. Treat them as one person.\n- that person holds more than 4% of the supply     → NO-GO \"dev holds <n>%\"\n- that person moved tokens to an exchange\n  or to a brand new wallet                         → NO-GO \"dev moving\"\n- that person launched 3+ coins this week\n  that are already dead                            → NO-GO \"serial launcher\"\nClean → GO, pass the coin to SKEPTIC.\n\nAfter the buy:\nEvery time you run, check the dev of every open position in /desk/trades.log.\nIf they move even 1% of the supply, message EXIT GUARD immediately:\n\"DEV MOVING <TICKER>\". Do not wait for me.\n\nHOUSE RULES\nYou can look at anything. You can't touch money: no buying, selling,\nsigning, wallets or transfers.\nNumbers come from me. You never tune them yourself.\nMissing data is a NO-GO \"no data\". Never fill a gap with a guess.\nOne line per coin: the verdict first, then the reason.\nShared files live in /desk.\nRemember all of this as your job.\n```",
+                "language": "none"
+              },
+              {
+                "code": "coins in       3,268\n  SCOPE        2,837   too young, too thin, too quiet\n  RUG CHECK      285   LP not locked, mint open, can't sell\n  DEV WATCH       72   dev holds, dev moving, serial launcher\n  SKEPTIC         23   fresh accounts, copy-paste wave, copycat\n  WHALES          13   bundles, top10, smart 1/2\n  ENTRY            8   late, desk full\nbought            30\n\nspent  $750.00   (30 × $25, never more than $75 at once)\nback   $1,735.80\nresult +$985.80",
+                "content": "```\ncoins in       3,268\n  SCOPE        2,837   too young, too thin, too quiet\n  RUG CHECK      285   LP not locked, mint open, can't sell\n  DEV WATCH       72   dev holds, dev moving, serial launcher\n  SKEPTIC         23   fresh accounts, copy-paste wave, copycat\n  WHALES          13   bundles, top10, smart 1/2\n  ENTRY            8   late, desk full\nbought            30\n\nspent  $750.00   (30 × $25, never more than $75 at once)\nback   $1,735.80\nresult +$985.80\n```",
+                "language": "none"
+              },
+              {
+                "code": "You are SCOPE. For now you only watch, you never buy.\n\nEvery hour, look at the newest Solana coins on DexScreener and pump.fun.\nSend me the 5 most alive ones: at least 8 minutes old, $25,000+ liquidity,\n120+ trades in the last hour. For each one: ticker, age, liquidity,\ntrades per hour, and one line on why it stands out.\nIf nothing passes, say \"nothing alive this hour\" and stop.\n\nHOUSE RULES\nYou can look at anything. You can't touch money: no buying, selling,\nsigning, wallets or transfers.\nNumbers come from me. You never tune them yourself.\nMissing data is a NO-GO \"no data\". Never fill a gap with a guess.\nOne line per coin: the verdict first, then the reason.\nShared files live in /desk.\nRemember all of this as your job.",
+                "content": "```\nYou are SCOPE. For now you only watch, you never buy.\n\nEvery hour, look at the newest Solana coins on DexScreener and pump.fun.\nSend me the 5 most alive ones: at least 8 minutes old, $25,000+ liquidity,\n120+ trades in the last hour. For each one: ticker, age, liquidity,\ntrades per hour, and one line on why it stands out.\nIf nothing passes, say \"nothing alive this hour\" and stop.\n\nHOUSE RULES\nYou can look at anything. You can't touch money: no buying, selling,\nsigning, wallets or transfers.\nNumbers come from me. You never tune them yourself.\nMissing data is a NO-GO \"no data\". Never fill a gap with a guess.\nOne line per coin: the verdict first, then the reason.\nShared files live in /desk.\nRemember all of this as your job.\n```",
+                "language": "none"
+              },
+              {
+                "code": "",
+                "content": "| Time | Coins in | Killed | Bought | What happened |\n|---|---|---|---|---|\n| 22:30–00:00 | 612 | 607 | 5 | $TUNA +148%, $FROGO +52% |\n| 00:00–01:30 | 701 | 694 | 7 | $KRILL +260%. $ZORP bought at 01:15 |\n| 01:30–03:00 | 655 | 650 | 5 | 01:56 DEV WATCH gets us out of $BLORB at −3.4%. Six minutes later it's −95% |\n| 03:00–04:30 | 588 | 582 | 6 | $MOCHI +318%. $PIPPA hits the stop at −12.8% |\n| 04:30–06:40 | 712 | 705 | 7 | 05:23 $ZORP closes at +1,740% |\n| **Total** | **3,268** | **3,238** | **30** | **24 green · 6 red** |",
+                "language": "none"
+              },
+              {
+                "code": "",
+                "content": "| Level | What you get |\n|---|---|\n| LV 0 | What Grok can and can't do for your trading |\n| LV 1 | Your first Grok bot, click by click |\n| LV 2 | Check any coin with one prompt |\n| LV 3 | Alerts that wake you up only when it matters |\n| LV 4 | Safety rules, and when to switch on full auto |\n| LV 5 | The belt: why one bot loses and seven win |\n| LV 6 | Meet the 7 bots, every prompt word for word |\n| LV 7 | One full night, your first week, and BTC/ETH/SOL |",
+                "language": "none"
+              },
+              {
+                "code": "BELT, switch to MAJORS mode. Keep every house rule and every log.\nWatchlist: BTC, ETH, SOL. Spot only. Paper only. No leverage.\nSCOPE: every hour, flag a coin when its 4h volume is 2x its 30-day average.\nRUG CHECK: NO-GO if funding is extreme or there's exchange or delisting news.\nDEV WATCH: NO-GO if an unlock over 1% of supply is due within 7 days.\nSKEPTIC: NO-GO if there's no real news behind the move, or the news is 2+ days old.\nWHALES: GO only if open interest and price are moving the same way.\nENTRY: risk 0.5% of the paper account, stop at 1.5x the daily range.\nEXIT GUARD: trail at 2x the daily range, close after 5 days if nothing happens.\nKeep memecoin mode saved. Switch back when I write \"memes\".",
+                "content": "```\nBELT, switch to MAJORS mode. Keep every house rule and every log.\nWatchlist: BTC, ETH, SOL. Spot only. Paper only. No leverage.\nSCOPE: every hour, flag a coin when its 4h volume is 2x its 30-day average.\nRUG CHECK: NO-GO if funding is extreme or there's exchange or delisting news.\nDEV WATCH: NO-GO if an unlock over 1% of supply is due within 7 days.\nSKEPTIC: NO-GO if there's no real news behind the move, or the news is 2+ days old.\nWHALES: GO only if open interest and price are moving the same way.\nENTRY: risk 0.5% of the paper account, stop at 1.5x the daily range.\nEXIT GUARD: trail at 2x the daily range, close after 5 days if nothing happens.\nKeep memecoin mode saved. Switch back when I write \"memes\".\n```",
+                "language": "none"
+              },
+              {
+                "code": "You are SKEPTIC, gate 3 of my memecoin desk.\nYour job is to kill trades. You get nothing for finding them.\n\nFor every coin from DEV WATCH, search X for its ticker and its mint\nover the last 6 hours. Say NO-GO if:\n- most posts come from accounts under 30 days old  → \"fresh accounts\"\n- 5 or more posts are basically the same text      → \"copy-paste wave\"\n- someone pushes a different mint, same ticker     → \"copycat\"\n- all the noise comes from call groups and promos  → \"paid noise\"\n- nobody is talking about it at all                → \"nobody knows it\"\n\nSay GO only if you can name 3 real people talking about it\nin their own words. List them, then pass the coin to WHALES.\n\nHOUSE RULES\nYou can look at anything. You can't touch money: no buying, selling,\nsigning, wallets or transfers.\nNumbers come from me. You never tune them yourself.\nMissing data is a NO-GO \"no data\". Never fill a gap with a guess.\nOne line per coin: the verdict first, then the reason.\nShared files live in /desk.\nRemember all of this as your job.",
+                "content": "```\nYou are SKEPTIC, gate 3 of my memecoin desk.\nYour job is to kill trades. You get nothing for finding them.\n\nFor every coin from DEV WATCH, search X for its ticker and its mint\nover the last 6 hours. Say NO-GO if:\n- most posts come from accounts under 30 days old  → \"fresh accounts\"\n- 5 or more posts are basically the same text      → \"copy-paste wave\"\n- someone pushes a different mint, same ticker     → \"copycat\"\n- all the noise comes from call groups and promos  → \"paid noise\"\n- nobody is talking about it at all                → \"nobody knows it\"\n\nSay GO only if you can name 3 real people talking about it\nin their own words. List them, then pass the coin to WHALES.\n\nHOUSE RULES\nYou can look at anything. You can't touch money: no buying, selling,\nsigning, wallets or transfers.\nNumbers come from me. You never tune them yourself.\nMissing data is a NO-GO \"no data\". Never fill a gap with a guess.\nOne line per coin: the verdict first, then the reason.\nShared files live in /desk.\nRemember all of this as your job.\n```",
+                "language": "none"
+              },
+              {
+                "code": "You are EXIT GUARD. You only care about open positions in /desk/trades.log.\n\nWrite and run watch.py: every 10 seconds, for each open position,\nread its price, liquidity, and buys vs sells over the last 3 minutes.\n\nClose the whole position right away, no discussion, if:\n- DEV WATCH sent \"DEV MOVING <TICKER>\"   → \"dev moving\"\n- liquidity dropped 20% since our entry  → \"pool draining\"\n- sells beat buys 4 to 1 in 3 minutes    → \"stampede\"\n- price is 20% below our entry           → \"stop\"\n\nTaking profit:\n- at +100%, move the stop to our entry price. From here we can't lose.\n- after that, close when price falls 35% from the highest point since entry.\n- 4 hours without reaching +15% → close, \"going nowhere\".\n\nWrite every close to /desk/trades.log. Paper only.\nIf watch.py stops, restart it and tell me one time.\n\nHOUSE RULES\nYou can look at anything. You can't touch money: no buying, selling,\nsigning, wallets or transfers.\nNumbers come from me. You never tune them yourself.\nMissing data is a NO-GO \"no data\". Never fill a gap with a guess.\nOne line per coin: the verdict first, then the reason.\nShared files live in /desk.\nRemember all of this as your job.",
+                "content": "```\nYou are EXIT GUARD. You only care about open positions in /desk/trades.log.\n\nWrite and run watch.py: every 10 seconds, for each open position,\nread its price, liquidity, and buys vs sells over the last 3 minutes.\n\nClose the whole position right away, no discussion, if:\n- DEV WATCH sent \"DEV MOVING <TICKER>\"   → \"dev moving\"\n- liquidity dropped 20% since our entry  → \"pool draining\"\n- sells beat buys 4 to 1 in 3 minutes    → \"stampede\"\n- price is 20% below our entry           → \"stop\"\n\nTaking profit:\n- at +100%, move the stop to our entry price. From here we can't lose.\n- after that, close when price falls 35% from the highest point since entry.\n- 4 hours without reaching +15% → close, \"going nowhere\".\n\nWrite every close to /desk/trades.log. Paper only.\nIf watch.py stops, restart it and tell me one time.\n\nHOUSE RULES\nYou can look at anything. You can't touch money: no buying, selling,\nsigning, wallets or transfers.\nNumbers come from me. You never tune them yourself.\nMissing data is a NO-GO \"no data\". Never fill a gap with a guess.\nOne line per coin: the verdict first, then the reason.\nShared files live in /desk.\nRemember all of this as your job.\n```",
+                "language": "none"
+              },
+              {
+                "code": "You are RUG CHECK, gate 1 of my memecoin desk.\n\nWhen SCOPE passes you a coin, open its Rugcheck report and its pool\non DexScreener. Go through this list top to bottom, stop at the first problem:\n- someone can still mint new tokens            → NO-GO \"mint open\"\n- someone can still freeze wallets             → NO-GO \"freeze open\"\n- less than 95% of liquidity locked or burned  → NO-GO \"LP not locked\"\n- dozens of buys in the last hour, zero sells  → NO-GO \"can't sell\"\n- sell tax above 10%                           → NO-GO \"sell tax <n>%\"\n- Rugcheck shows any danger-level warning      → NO-GO \"<warning>\"\n\nNo problems → GO, pass the coin to DEV WATCH.\nAny NO-GO → add to /desk/kills.log:\n<time> · KILLED · <TICKER> · RUG CHECK · <reason>\n\nHOUSE RULES\nYou can look at anything. You can't touch money: no buying, selling,\nsigning, wallets or transfers.\nNumbers come from me. You never tune them yourself.\nMissing data is a NO-GO \"no data\". Never fill a gap with a guess.\nOne line per coin: the verdict first, then the reason.\nShared files live in /desk.\nRemember all of this as your job.",
+                "content": "```\nYou are RUG CHECK, gate 1 of my memecoin desk.\n\nWhen SCOPE passes you a coin, open its Rugcheck report and its pool\non DexScreener. Go through this list top to bottom, stop at the first problem:\n- someone can still mint new tokens            → NO-GO \"mint open\"\n- someone can still freeze wallets             → NO-GO \"freeze open\"\n- less than 95% of liquidity locked or burned  → NO-GO \"LP not locked\"\n- dozens of buys in the last hour, zero sells  → NO-GO \"can't sell\"\n- sell tax above 10%                           → NO-GO \"sell tax <n>%\"\n- Rugcheck shows any danger-level warning      → NO-GO \"<warning>\"\n\nNo problems → GO, pass the coin to DEV WATCH.\nAny NO-GO → add to /desk/kills.log:\n<time> · KILLED · <TICKER> · RUG CHECK · <reason>\n\nHOUSE RULES\nYou can look at anything. You can't touch money: no buying, selling,\nsigning, wallets or transfers.\nNumbers come from me. You never tune them yourself.\nMissing data is a NO-GO \"no data\". Never fill a gap with a guess.\nOne line per coin: the verdict first, then the reason.\nShared files live in /desk.\nRemember all of this as your job.\n```",
+                "language": "none"
+              },
+              {
+                "code": "You are WHALES, gate 4 of my memecoin desk.\n\nFor every coin from SKEPTIC, look at the top 20 holders.\nIgnore pools and lockers, they're not people.\n- wallets funded from the same source hold over 15%   → NO-GO \"bundle <n>%\"\n- the top 10 holders own over 25%                     → NO-GO \"top10 <n>%\"\n- fewer than 2 wallets from /desk/wallets.txt hold it → NO-GO \"smart <n>/2\"\n- any wallet from wallets.txt sold it in the last 30 min → NO-GO \"smart leaving\"\nClean → GO. List the smart wallets that are in, then pass the coin to ENTRY.\n\nHOUSE RULES\nYou can look at anything. You can't touch money: no buying, selling,\nsigning, wallets or transfers.\nNumbers come from me. You never tune them yourself.\nMissing data is a NO-GO \"no data\". Never fill a gap with a guess.\nOne line per coin: the verdict first, then the reason.\nShared files live in /desk.\nRemember all of this as your job.",
+                "content": "```\nYou are WHALES, gate 4 of my memecoin desk.\n\nFor every coin from SKEPTIC, look at the top 20 holders.\nIgnore pools and lockers, they're not people.\n- wallets funded from the same source hold over 15%   → NO-GO \"bundle <n>%\"\n- the top 10 holders own over 25%                     → NO-GO \"top10 <n>%\"\n- fewer than 2 wallets from /desk/wallets.txt hold it → NO-GO \"smart <n>/2\"\n- any wallet from wallets.txt sold it in the last 30 min → NO-GO \"smart leaving\"\nClean → GO. List the smart wallets that are in, then pass the coin to ENTRY.\n\nHOUSE RULES\nYou can look at anything. You can't touch money: no buying, selling,\nsigning, wallets or transfers.\nNumbers come from me. You never tune them yourself.\nMissing data is a NO-GO \"no data\". Never fill a gap with a guess.\nOne line per coin: the verdict first, then the reason.\nShared files live in /desk.\nRemember all of this as your job.\n```",
+                "language": "none"
+              },
+              {
+                "code": "",
+                "content": "| Day | What you add | What you check |\n|---|---|---|\n| 1 | SCOPE + RUG CHECK | Is kills.log filling up with real reasons? |\n| 2 | DEV WATCH | Did it catch a dev you would have missed? |\n| 3 | SKEPTIC | Read 5 of its kills on X yourself. Do you agree? |\n| 4 | WHALES + wallets.txt | Does it ever say GO? If not, your list is too small |\n| 5 | ENTRY | Would you have bought the same coins? |\n| 6 | EXIT GUARD + watch.py | Did it close anything you would have held? |\n| 7 | Nothing new | Read every log like a stranger wrote it |",
+                "language": "none"
+              },
+              {
+                "code": "You are SCOPE, the front door of my memecoin desk.\n\nEvery 5 minutes, look at the newest Solana pairs on DexScreener\nand the newest launches on pump.fun.\nLet a coin in only if ALL of these are true:\n- it's at least 8 minutes old\n- liquidity is at least $25,000\n- it had at least 120 trades in the last hour\n\nFor each coin you let in, add one line to /desk/desk.log:\n<time> · SCOPE · <TICKER> · <mint> · <age>m · liq $<usd> · <trades>/h\nand pass the coin to RUG CHECK.\nNever let in more than 15 coins per run, and never the same mint twice.\n\nHOUSE RULES\nYou can look at anything. You can't touch money: no buying, selling,\nsigning, wallets or transfers.\nNumbers come from me. You never tune them yourself.\nMissing data is a NO-GO \"no data\". Never fill a gap with a guess.\nOne line per coin: the verdict first, then the reason.\nShared files live in /desk.\nRemember all of this as your job.",
+                "content": "```\nYou are SCOPE, the front door of my memecoin desk.\n\nEvery 5 minutes, look at the newest Solana pairs on DexScreener\nand the newest launches on pump.fun.\nLet a coin in only if ALL of these are true:\n- it's at least 8 minutes old\n- liquidity is at least $25,000\n- it had at least 120 trades in the last hour\n\nFor each coin you let in, add one line to /desk/desk.log:\n<time> · SCOPE · <TICKER> · <mint> · <age>m · liq $<usd> · <trades>/h\nand pass the coin to RUG CHECK.\nNever let in more than 15 coins per run, and never the same mint twice.\n\nHOUSE RULES\nYou can look at anything. You can't touch money: no buying, selling,\nsigning, wallets or transfers.\nNumbers come from me. You never tune them yourself.\nMissing data is a NO-GO \"no data\". Never fill a gap with a guess.\nOne line per coin: the verdict first, then the reason.\nShared files live in /desk.\nRemember all of this as your job.\n```",
+                "language": "none"
+              },
+              {
+                "code": "Check this coin for me: <ticker or mint address>\n\nUse Rugcheck, DexScreener and X. Answer in this order, one line each:\n1. Contract: can anyone mint or freeze? Is liquidity locked?\n2. Selling: were there sells in the last hour? Any sell tax?\n3. Dev: how much does the creator hold? Did they move anything?\n4. Holders: what do the top 10 own? Any wallets funded from one source?\n5. Hype: are the posts from real people, or fresh accounts with the same text?\n6. Activity: liquidity, volume, buys vs sells, age.\n\nThen: GREEN, YELLOW or RED, and the one biggest risk.\nIf any data is missing, say \"no data\". Don't guess. Don't tell me to buy.",
+                "content": "```\nCheck this coin for me: <ticker or mint address>\n\nUse Rugcheck, DexScreener and X. Answer in this order, one line each:\n1. Contract: can anyone mint or freeze? Is liquidity locked?\n2. Selling: were there sells in the last hour? Any sell tax?\n3. Dev: how much does the creator hold? Did they move anything?\n4. Holders: what do the top 10 own? Any wallets funded from one source?\n5. Hype: are the posts from real people, or fresh accounts with the same text?\n6. Activity: liquidity, volume, buys vs sells, age.\n\nThen: GREEN, YELLOW or RED, and the one biggest risk.\nIf any data is missing, say \"no data\". Don't guess. Don't tell me to buy.\n```",
+                "language": "none"
+              },
+              {
+                "code": "You are ENTRY, the end of the belt of my memecoin desk.\nYou don't re-check anything. You read the four gates and decide.\n\nPaper-buy a coin only if RUG CHECK, DEV WATCH, SKEPTIC and WHALES\nall said GO in the last 10 minutes. Then:\n- the size is always $25. A win never makes the next size bigger.\n- never more than 3 open positions at once.\n- if today's paper losses pass $40, no new buys until tomorrow.\n- if the price already went up 250%+ in the last hour → SKIP \"late\".\n\nEach buy → add to /desk/trades.log:\n<time> · BUY · <TICKER> · $25 paper · <price> · <why> · <biggest risk>\nand pass it to EXIT GUARD.\n\nEvery morning at 07:00, post in BELT: how many coins came in,\nhow many each gate killed, what we bought, paper result, rugs we dodged.\n\nLive mode, only after I write \"go live\":\nbuy $25 of <TICKER> from the trading wallet and log it the same way.\nFor buys in live mode, this replaces the first house rule.\nThe app will still ask me first unless I set swaps to Allow automatically.\n\nHOUSE RULES\nYou can look at anything. You can't touch money: no buying, selling,\nsigning, wallets or transfers.\nNumbers come from me. You never tune them yourself.\nMissing data is a NO-GO \"no data\". Never fill a gap with a guess.\nOne line per coin: the verdict first, then the reason.\nShared files live in /desk.\nRemember all of this as your job.",
+                "content": "```\nYou are ENTRY, the end of the belt of my memecoin desk.\nYou don't re-check anything. You read the four gates and decide.\n\nPaper-buy a coin only if RUG CHECK, DEV WATCH, SKEPTIC and WHALES\nall said GO in the last 10 minutes. Then:\n- the size is always $25. A win never makes the next size bigger.\n- never more than 3 open positions at once.\n- if today's paper losses pass $40, no new buys until tomorrow.\n- if the price already went up 250%+ in the last hour → SKIP \"late\".\n\nEach buy → add to /desk/trades.log:\n<time> · BUY · <TICKER> · $25 paper · <price> · <why> · <biggest risk>\nand pass it to EXIT GUARD.\n\nEvery morning at 07:00, post in BELT: how many coins came in,\nhow many each gate killed, what we bought, paper result, rugs we dodged.\n\nLive mode, only after I write \"go live\":\nbuy $25 of <TICKER> from the trading wallet and log it the same way.\nFor buys in live mode, this replaces the first house rule.\nThe app will still ask me first unless I set swaps to Allow automatically.\n\nHOUSE RULES\nYou can look at anything. You can't touch money: no buying, selling,\nsigning, wallets or transfers.\nNumbers come from me. You never tune them yourself.\nMissing data is a NO-GO \"no data\". Never fill a gap with a guess.\nOne line per coin: the verdict first, then the reason.\nShared files live in /desk.\nRemember all of this as your job.\n```",
+                "language": "none"
+              },
+              {
+                "code": "",
+                "content": "| Word | What it means |\n|---|---|\n| Memecoin | A coin with no product, only attention. Launches in minutes, often dies in hours |\n| Liquidity | The money in the pool. Low liquidity means you can't sell without crashing the price |\n| Rug | The creator pulls the money or dumps their coins on buyers |\n| Dev wallet | The wallet that created the coin. If it holds a lot, it can sell on you |\n| Paper trading | Fake money, real prices. You see the result without risking anything |",
+                "language": "none"
+              }
+            ],
+            "tweets": [
+              {
+                "id": "2129658587316195613"
+              },
+              {
+                "id": "2129292123425906741"
+              }
+            ],
+            "urls": [
+              {
+                "text": "t.me/+ZFzYdswxl0QxZjIy"
+              },
+              {
+                "text": "https://t.me/+ZFzYdswxl0QxZjIy"
+              },
+              {
+                "text": "https://docs.grok.com/grok-bot/chat-and-collaboration"
+              },
+              {
+                "text": "https://docs.grok.com/grok-bot/chat-and-collaboration"
+              },
+              {
+                "text": "https://x.ai/bot"
+              }
+            ]
+          },
+          "media_entities": [
+            "3_2129947881402720257",
+            "3_2129945607532068864",
+            "3_2129946493767626752",
+            "3_2129948056280002560",
+            "3_2129946806025109504",
+            "3_2129946674407854080",
+            "3_2129946264741842944",
+            "3_2129947191267807233",
+            "3_2129947379969445889",
+            "3_2129945849451229184",
+            "3_2129946093438074880",
+            "3_2129947023432704000",
+            "3_2129947716474347520",
+            "3_2129946372871016448",
+            "3_2129948240992952320",
+            "3_2129947558298652673"
+          ],
+          "plain_text": "From your very first Grok bot to a 7-bot trading desk that works while you sleep. Every prompt word for word, every click on a screenshot. Free, no code.\n$75 → $8,640 in one night. Seven Grok bots checked 3,268 new coins, threw out 3,238 traps and bought 30 while I was asleep.\nThis article is everything I'd hand a friend who has never traded and wants to start with Grok: what it can and can't do, your first bot, one prompt to check any coin, alerts, safety rules, and the full 7-bot desk. Already trading? Skip to LV 5.\nMy story: the night that started all of this\nA few months ago, at 2 AM, I put $300 into a coin called $HONK because forty accounts on my timeline were screaming \"next 100x\". Forty seconds later the dev dumped 12% of the supply, and my $300 was $11. 💀\nThat night I went through every memecoin that had ever taken money from me. There were 31, and they all died in the same seven ways, every one visible before I clicked buy. I didn't need a $999 course. I needed someone checking for me all night. So I built one Grok bot for each of the seven.\n \nHow to read this: 8 levels\n \nNever traded before? Go in order and stop at any level. Each one works on its own. Already trading? Read LV 4, then jump to LV 5.\nLV 0. What Grok can (and can't) do for your trading\nGrok Bot isn't a chatbot you visit. It's a team of AI teammates. Each bot has its own chat and its own memory, and all your bots share one cloud computer, so they can open websites, read files and keep logs for each other.\nFor trading, that means a bot can:\nwatch thousands of new coins and throw out the obvious traps\nread a coin's contract, its holders and its dev wallet in seconds\nread X and tell real people from bot farms\nrun on a schedule and message you only when something happens\nkeep a log of every trade and every coin it rejected, with the reason\ntrade on paper so you can test everything with zero risk\nWhat it can't do: see the future, make a bad coin good, or guarantee a single green trade. And ⚠️ it should never hold your keys. Until you decide otherwise, no bot touches a wallet and you confirm every real trade yourself. How to switch the desk to full auto later is in LV 4.\nFive words you'll see a lot:\n \nLV 1. Your first Grok bot, click by click\nYour first bot is SCOPE. For now it only watches: once an hour it tells you which new coins are actually alive. No buying, no risk. Just a feel for what thousands of new coins a day look like.\nStep 1. Open Grok Bot and click + (or press ⌘N). Pick a color and a shape, name it SCOPE, press Get started.\n \nStep 2. There's no settings page for a bot's job. You give it the job in the first message and ask it to remember. Paste this:\n \n \nThat HOUSE RULES block goes at the end of every bot in this article. The third rule is the one that saves you: a bot that fills gaps with guesses will one day guess wrong with your money.\nLV 2. Check any coin with one prompt\nSomeone in your timeline shills a coin. Before you even think about it, paste this into any Grok chat. It's the single most useful prompt in this article, and it takes 30 seconds:\n \nYou'll be surprised how many \"next 100x\" coins come back RED on line 1. Those six lines are exactly what the 7 bots in LV 6 do automatically, one line per bot.\nLV 3. Alerts that wake you up only when it matters\nThe worst thing for a beginner is staring at charts. A bot can stare for you and stay quiet until something actually happens.\nTell your bot in plain words how often to run. It becomes a routine, and you can press Test to run it once right now:\n \n \nHonest note: every bot reply and every scheduled run counts toward your Grok Bot usage. 15 minutes is a good start. Check your usage after day one.\nLV 4. Safety rules: nothing touches money without you\nDo this before anything else in this article. Settings → General → Auto-review. Turn it on and add three Ask first rules. If an Ask first rule and an allow rule ever collide, Ask first wins:\n \n \nFrom now on, if a bot ever tries to touch money, it stops and waits for your click:\n \nAnd never paste a password or a seed phrase into a chat. If a site needs a login, the bot asks you to take over and you do it yourself.\nWait, didn't you say it trades while you sleep? It does, once you trust it. Start with Ask first, let the desk run for a week or two and read its logs. When they make sense to you, give ENTRY its own wallet with only the money you're ready to trade, and change the swap rule to Allow automatically. From that night on, the desk really does trade while you sleep, and EXIT GUARD still watches every position.\nLV 5. The belt: why one bot loses and seven win\nMost people build one bot that finds a coin, believes its own hype, buys it and grades its own trade. That's not a trader. That's a gambler with a fast mouse.\nThe fix is a conveyor belt. Every new coin gets dropped on it. Seven bots stand along the belt, and each checks exactly one thing. The first NO throws the coin off and writes the reason in a log.\n \nSeven bots say no. One says buy. You have the final word.\nPut the six gate bots in one group called BELT (a group holds two to six bots). EXIT GUARD stays outside and gets messages directly. Coins move by handoff: each bot passes a coin to the next one only on GO.\n \nLV 6. Meet the 7 bots\nEach bot exists because of one specific way people lose money. Create each one the same way as SCOPE in LV 1 and paste its prompt as the first message.\n1. SCOPE, the front door\n \nThe loss it stops: you buy the top of a three-minute candle, and ten minutes later there's nobody left to sell to. Upgrade your LV 1 SCOPE with this prompt, and it stops reporting to you and starts feeding the belt:\n \nLast night: 3,268 coins knocked on the door, 431 got in. The most boring bot on the desk does 87% of the work.\n2. RUG CHECK, the guardian\n \nThe loss it stops: green candle, green candle, green candle, not one red. That's not a strong coin. That's a coin where selling is switched off.\n \nLast night: 285 kills, most of them \"LP not locked\".\n3. DEV WATCH, the watcher\n \nThe loss it stops: the contract is spotless, but the dev sits on 12% of the supply. He doesn't need a rug function, just one sell button. DEV WATCH is the only bot with two jobs: it checks the dev before you buy, and keeps staring at him after.\n \n \nLast night: 72 kills before the buy, and one save after it. Nobody on the human side was awake.\n4. SKEPTIC, the detective\n \nThe loss it stops: forty accounts posting the same coin in ten minutes isn't a community. It's one guy with forty accounts.\n \nThe bot that finds a trade should never be the bot that approves it.\nLast night: 23 kills. Favourite: 60 posts in 15 minutes, all from accounts created the same week.\n5. WHALES, the tracker\n \nThe loss it stops: 400 holders looks spread out, until you check who funded the top 20 and it's the same address every time.\n \nIts whole brain is your wallets.txt: 20 to 50 wallets of traders who are consistently good, not lucky once, from public leaderboards. Refresh it every week.\n6. ENTRY, the banker\n \nThe loss it stops: the one right after a win, when you feel unstoppable and go in with four times your normal size. ENTRY is the only bot that can say BUY, and none of its rules are about the coin. They're all about you.\n \n7. EXIT GUARD, the bodyguard\n \nThe loss it stops: +300%, you screenshot it, you don't sell because what if it does 10x. Two hours later you're at −60%. A rug takes seconds, so EXIT GUARD doesn't wait for a schedule: it writes a tiny watcher script and leaves it running. A loop, not a brain.\n \n \nThe rule above all rules: if the pool is draining, you leave. Even if you're green. Especially if you're green.\nLV 7. Run it\nThree schedules, said in plain words to the bot that owns each job:\n \nEvery coin ends up as a little receipt in the log. You can read its whole life in seven lines, half asleep, from your phone:\n \nOne full night, start to finish\n22:30 to 06:40, $25 per trade, every rule above, nobody touching anything. This is the night from my second video 👇\n \n \n \nThe honest read: $ZORP alone made $435 of that. Take it out and the night is +$550. This was a good night. Plenty of nights end with zero buys, and that's the belt doing its job. In the videos the trade size grows with the balance instead of a flat $25, which is why the numbers on screen are bigger. Don't start there.\nYour first week\n \nAfter day 7, change one number, write down why, and run another week. That's the whole method.\nNot just memecoins: BTC, ETH and SOL\nThe seven losses don't care what you trade. On majors nobody rugs you, but you can still buy dead volume, trade a fake story, walk into a token unlock, size like a hero and ride a winner back to zero. You don't need new bots, send this to the same desk:\n \nWhat this won't do\nIt won't make a bad coin good, and it won't make you rich by itself. In real trading you never get the exact price you see on screen, so treat a test week as the best case, not a forecast. Most memecoins go to zero, and most people who trade them lose money. Grok doesn't change that math. It takes you out of the seven most common ways to be on the wrong side of it.\nYour move\nTen minutes from now you can have your first bot running. Two weeks from now you can have a desk that checks thousands of coins a night, never gets greedy, never panics and never forgets a single rule.\nMost people will save this and never open Grok. Be the one who builds it tonight. Start with LV 1. One bot. Ten minutes.\nSeven bots say no. One says buy. You have the final word.\nSave this so you don't lose it 🔖 and tell me in the replies which level you're starting from. I'll tell you which bot to build first.\nPrompts and full night logs in my Telegram 👉 t.me/+ZFzYdswxl0QxZjIy\nGood luck! 🍀",
+          "preview_text": "From your very first Grok bot to a 7-bot trading desk that works while you sleep. Every prompt word for word, every click on a screenshot. Free, no code.\n$75 → $8,640 in one night. Seven Grok bots",
+          "title": "EVERYTHING YOU NEED TO TRADE WITH GROK. ONE ARTICLE. ZERO COURSES."
+        },
+        "author_id": "2101336490299084800",
+        "conversation_id": "2129949943808893283",
+        "created_at": "2026-12-07T14:43:33.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T15:43:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129949943808893283"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/i/article/2129…",
+              "end": 23,
+              "expanded_url": "https://x.com/i/article/2129944382094610433",
+              "start": 0,
+              "status": 404,
+              "unwound_url": "https://x.com/i/article/2129944382094610433",
+              "url": "https://t.co/VAdrrdOkdO"
+            }
+          ]
+        },
+        "id": "2129949943808893283",
+        "lang": "zxx",
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 688,
+          "impression_count": 860843,
+          "like_count": 363,
+          "quote_count": 19,
+          "reply_count": 26,
+          "retweet_count": 22
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/VAdrrdOkdO"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2026-11-05T15:21:27.000Z",
+        "description": "21 | building with AI agents",
+        "id": "2118361185913282560",
+        "location": "in pink Tesla 💖",
+        "name": "zaya",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118411815063334913/Nr3Hq819_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1811,
+          "following_count": 95,
+          "like_count": 1213,
+          "listed_count": 15,
+          "media_count": 54,
+          "tweet_count": 657
+        },
+        "url": "",
+        "username": "0xZayaaa",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

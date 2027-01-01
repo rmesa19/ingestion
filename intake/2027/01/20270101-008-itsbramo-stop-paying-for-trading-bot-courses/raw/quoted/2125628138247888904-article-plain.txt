@@ -1,0 +1,138 @@
+7 agents that scan, kill rugs, buy and sell for you. every prompt below, word for word. no code, no paywall. paste it and it runs tonight.
+most bots people sell do one thing: they buy. the first rug takes the bag. this swarm is the opposite: four of the seven bots exist only to kill coins, one decides, one watches what you already hold. it's the setup behind every video i've posted, and every one of those posts ended the same way: "the full setup is below." this is below.
+how the swarm thinks, in one line: four agents vote, the brain decides, the exit guard watches, you sign.
+steps 01 to 03 are setup. 04 to 10 are the seven bots, one profile each. 11 to 13 are the chat, the numbers and the log. 14 to 17 put it on autopilot, on paper first. at the end: what it costs and a checklist for the end of night one.
+ 
+ 
+00. how to use this
+create the seven bots from the profiles below. put all seven in one group chat called SWARM. then paste this whole article to BRAIN and say:
+ 
+first night, or a tight allowance? start with step 15, solo mode. one bot plays all seven roles in order. same gates, same log, a seventh of the bill. move to the full swarm once the log looks right.
+ 
+01. what you need
+Grok Bot. download at x.ai/bot, sign in. you'll make seven bots with Create your own.
+Rugcheck and DexScreener. two free public APIs, no signup. Rugcheck reads the contract: mint, freeze, LP, holders, insiders. DexScreener reads the pool: liquidity, volume, buys against sells, every 5 minutes.
+a wallet list. 20 to 50 Solana wallets you trust, one per line, in a file called wallets.txt. take them from any public leaderboard of consistent memecoin traders. this is the WHALE gate's only input, so pick them carefully.
+a burner wallet. not tonight. week one is paper. no bot ever holds a key.
+ 
+02. the map
+ 
+one NO-GO ends it. the coin is killed, the reason is logged, nobody argues.
+
+ 
+ 
+03. the rules every bot shares
+these lines go at the end of every profile. they matter more than anything above them:
+ 
+a bot that guesses a missing number will eventually guess one that costs you.
+ 
+04. SCOUT, the feed
+finds new launches and posts them to SWARM. it never judges a coin. it only filters out the ones too new or too thin to judge.
+ 
+ 
+ 
+05. GUARD, gate 1: is it a rug already
+the cheapest kill. every check here is a fact, not an opinion.
+ 
+ 
+06. BUNDLE, gate 2: who bought first
+a clean contract can still be owned by twenty wallets funded from one address. those wallets sell together, and they sell first.
+ 
+ 
+07. WHALE, gate 3: is anyone good already in
+the only gate that needs your homework. it's as good as your wallets.txt.
+ 
+ 
+08. HEAT, gate 4: is it actually moving
+safe, clean and smart-money-backed still loses if nobody's trading it.
+ 
+ 
+09. BRAIN, the verdict
+BRAIN doesn't recheck anything. it waits for four lines, reads X once, and says one word. it also owns the folder and the log.
+ 
+ 
+10. EXIT GUARD, the one that gets you out
+entries get the attention, but most money in memecoins is lost after the buy. this bot only cares about coins you already hold.
+one honest thing first: a routine that runs every few minutes is too slow for a rug. so EXIT GUARD writes itself a small loop and leaves it running on its computer. 15 seconds is where i'd start. my live desk checks faster, but 15 is plenty to learn on and won't get you rate-limited.
+ 
+the rule that matters most: a pulled pool beats everything. if liquidity is leaving, a green position is still an exit.
+ 
+ 
+11. the chat: what SWARM looks like when it works
+every bot posts one line. no paragraphs, no feelings. a good chat reads like this (example shape, not a real token):
+ 
+and a kill:
+ 
+ 
+the format is the point. one line each means BRAIN can read a coin's whole story in five lines, and so can you, from your phone.
+ 
+12. every number in one block
+save as gates.md in BRAIN's folder. these are mine, for a $25 ticket. they're a starting point, not advice:
+ 
+ 
+a number moves when you move it. change it in writing in SWARM, with the reason, the same day.
+ 
+13. the kill log is the real product
+the buys feel good. the kills tell you if the swarm works.
+kills.log, one line per dead coin:
+ 
+ 
+ 
+14. rules the swarm proposes, you approve
+this is where it gets better every week, without ever touching your numbers on its own.
+add this to BRAIN's evening routine:
+ 
+two that came out of my runs, as examples:
+ 
+ 
+15. solo mode: one bot, seven hats
+seven bots burn seven times the allowance. if that's too much, make one bot and give it every profile above, in order, under one name:
+ 
+same gates, same log. slower, but it's the best way to learn what the full swarm will need.
+ 
+16. three routines, one sentence each
+tell BRAIN once:
+ 
+then Settings, General, Auto-review. add two Ask first rules on every bot:
+ 
+ 
+17. a week on paper before a dollar
+paper mode is everything real except the money: real coins, real prices, real exits, fake fills. after seven days, open kills.log and trades.log and read them like a stranger wrote them.
+look for three things:
+which gate kills the most. if one gate kills 90%, the others aren't doing much.
+would you have bought the BUYs yourself?
+did any kill look wrong? if it did, that's a number to move.
+paper fills happen at the screen price and live fills never do, so treat the paper result as a ceiling, not a forecast.
+going live changes one thing: BRAIN and EXIT GUARD stop recording paper trades and start posting APPROVAL NEEDED and SELL NOW. you sign every one yourself, in your own wallet.
+when it breaks
+ 
+the bill
+Rugcheck and DexScreener are free. what costs you is your Grok Bot allowance, and the swarm spends it in three places:
+every message in SWARM wakes a bot. a coin that dies at gate 1 costs two replies. a coin that reaches BRAIN costs six.
+BRAIN's X search is the most expensive single step. only coins with four GO ever get it.
+guard_loop.py costs almost nothing. it's a script running on a computer, not a bot thinking.
+how to keep it cheap: start in solo mode, raise SCOUT's minimum liquidity so fewer coins come in, and keep the 10 mints per run cap. check your usage after day one, then decide if the full swarm is worth it to you.
+end of night one: you're done when
+seven bots created, or one SWARM SOLO
+SWARM group chat with all of them in it
+wallets.txt with 20+ wallets on WHALE's computer
+gates.md and rules.md in /workspace/swarm
+guard_loop.py running, and EXIT GUARD said so in SWARM
+three routines on, two Ask first rules set
+the first line in kills.log
+paper mode on. nothing touches a wallet
+one run, start to finish
+one night on paper, so you can see how the numbers actually move. a $25 ticket, every rule from gates.md, nothing touched by hand.
+ 
+the one that made it through:
+ 
+the math: 40% of the bag at 1.5x, 40% at 2.5x, the last 20% at 2.38x (the 3.4x peak minus 30%). by the second sale the whole $25 was already back, so the last 20% was free money riding.
+30 kills and 1 buy is not the swarm failing. that's the swarm working. most nights look like this, and a lot of nights end with zero buys.
+ 
+ 
+the honest part
+this is my setup, not your strategy. every number is mine, picked for a $25 ticket and my own tolerance for watching something go to zero. most memecoins do go to zero, and most people who trade them lose money.
+the swarm doesn't make a coin good. it kills the obvious ways to lose, gets you out faster than you would, and makes you read why every coin died. run a week on paper. read the kills. move the numbers in writing. not financial advice.
+four agents vote, the brain decides, the exit guard watches, you sign.
+save this before you build your own. more coming 🫶
+my tg - t.me/+HX4jYwJ93dUyNDBi

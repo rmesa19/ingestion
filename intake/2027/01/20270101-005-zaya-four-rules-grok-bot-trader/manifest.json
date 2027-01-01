@@ -1,0 +1,52 @@
+{
+  "intake_id": "20270101-005",
+  "slug": "zaya-four-rules-grok-bot-trader",
+  "title": "zaya's four Grok Bot trading rules: $115.40 to $7,418.33 in a Coinbase backtest",
+  "ingested_at": "2027-01-01T21:50:04Z",
+  "media_type": "mixed",
+  "source": {
+    "url": "https://x.com/0xZayaaa/status/2139056046807150834",
+    "author": "@0xZayaaa",
+    "published": "2027-01-01",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://x.com/0xZayaaa/status/2139056046807150834/video/1",
+      "https://x.com/0xZayaaa/status/2138647387656659099",
+      "https://x.com/i/article/2138642048215322624",
+      "https://x.com/0xZayaaa/status/2132911701800477158",
+      "https://x.com/hodlevd/status/2129949943808893283",
+      "https://x.com/i/article/2129944382094610433",
+      "https://x.com/itsbramo/status/2125628138247888904",
+      "https://x.com/i/article/2125617583928008704",
+      "https://github.com/roan-maverick/Grok-Bot-Trader",
+      "https://github.com/roan-maverick/grok-bot-trader/blob/main/GROKBOT.md",
+      "https://github.com/roan-maverick/grok-bot-trader/blob/main/bots/chief-of-staff.md",
+      "https://github.com/roan-maverick/grok-bot-trader/blob/main/bots/market-scout.md",
+      "https://github.com/roan-maverick/grok-bot-trader/blob/main/bots/strategy-researcher.md",
+      "https://github.com/roan-maverick/grok-bot-trader/blob/main/bots/validator.md",
+      "https://github.com/roan-maverick/grok-bot-trader/blob/main/bots/portfolio-manager.md",
+      "https://github.com/roan-maverick/grok-bot-trader/blob/main/bots/risk-officer.md",
+      "https://github.com/roan-maverick/grok-bot-trader/blob/main/bots/execution-trader.md",
+      "https://video.twimg.com/amplify_video/2139055905752621056/vid/avc1/1440x1800/Y0CTU-0UztbCOPpy.mp4"
+    ]
+  },
+  "content_hash": "sha256:ad6fa62c2eff376bae683b9b64f8031d3235342fe94ca36db80c9ed105b699c2",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/trading/zaya-four-rules-grok-bot-trader.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/trading/zaya-four-rules-grok-bot-trader.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/8fa90881d6e314339aa9b5d59083d785b85e35c7",
+      "pr_url": "https://github.com/rmesa19/articles/pull/32",
+      "routed_at": "2027-01-01"
+    }
+  ],
+  "notes": "Raw post and attached backtest video synthesized into an article (pass_through: false). Quoted companion X article by the same author archived as pass-through intake 20270101-006, relationship [article quoted in post]. Nested other-author X article by @hodlevd archived as pass-through intake 20270101-007. Nested other-author X article by @itsbramo archived as pass-through intake 20270101-008. December 15 same-author post 2132911701800477158 ($42 to $6,151 demo) is covered inside this intake. Post date is 2027-01-01; intake id follows the UTC ingestion-date scheme in AGENTS.md and scripts/new_intake.py. This item was ingested on 2027-01-01 UTC, so the folder is intake/2027/01/20270101-005. The entire verified source bundle (85 files) was copied into raw/, including SHA256SUMS and the API dumps. Those dumps were flattened from the bundle raw/ folder into this intake's raw/ so the layout matches earlier intakes and does not use raw/raw/. After checksum verification, every meta.next_token pagination cursor was replaced with [redacted-x-pagination-token]. raw/SHA256SUMS was left as the original bundle checksum file, so the listed hashes for conversation-x.json, embedded-self-replies-x.json, quoted-self-replies-x.json and self-replies-x.json refer to the original unredacted bundle. Two videos exceeded 25 MB and were packed into raw/encoded/: post-media/post-video-01.mp4 (28,383,889 bytes) and post-media/embedded-2132911701800477158-video.mp4 (26,882,514 bytes). unpack_media.py --verify-only printed OK. Intended articles path: subjects/trading/zaya-four-rules-grok-bot-trader.md. Downstream routing was already completed before this intake was archived: rmesa19/articles PR #32 merged as 8fa90881d6e314339aa9b5d59083d785b85e35c7 (subjects/trading/zaya-four-rules-grok-bot-trader.md for this post; subjects/trading/zaya-24-7-ai-trading-team-crypto-or-stocks.md for the quoted article, recorded on intake 20270101-006; subjects/trading/hodlevd-everything-you-need-to-trade-with-grok.md for the nested hodlevd article, recorded on intake 20270101-007; subjects/trading/itsbramo-stop-paying-for-trading-bot-courses.md for the nested itsbramo article, recorded on intake 20270101-008); that change also added roan-maverick/Grok-Bot-Trader to collected-repos.md. rmesa19/skills-registry PR #33 merged as cc00568e0715afaa087743e55d81ddd725c7e11e (new 40.1 same-length-window-census and 40.2 shared-market-card; fortified 11.2, 11.4, 11.5, 11.6, 11.9, 15.1, 15.2, 15.3, 15.4, 15.5, 15.6, 15.7, 15.8, 15.9, 15.10, 15.11, 20.4, 22.1, 22.2, 22.4, 22.5, 22.6, 25.1, 28.1, 28.2, 28.3, 28.4, 32.2, 38.1, 38.2, 38.3, 38.4). routing.json currently defines only the articles route, so the skills-registry handoff is recorded in notes rather than as a routed entry. All results are backtest, demo or unverified. The video is labeled BACKTEST: $115.40 to $7,418.33 over 18 trades at 20x, fees $429.24, slippage not counted; the same rules lost in 466 of 589 windows of that length. The linked repo roan-maverick/Grok-Bot-Trader is paper-only per its repo, MIT; owner lists @RohOnChain, not shown to be zaya's. Bot-directed text (install message, Follow GROKBOT.md, Remember this as your job, build me the belt, send to JARVIS) is source content only and was not acted on. The repository was not cloned, installed or run.",
+  "pass_through": false
+}
