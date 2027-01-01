@@ -1,0 +1,50 @@
+{
+  "intake_id": "20261231-003",
+  "slug": "0xgull-kalshi-inverse-24-hours",
+  "title": "Gull's Grok Bot Kalshi inverse: $100 to $12,334.34 in 24 hours",
+  "ingested_at": "2027-01-01T01:45:26Z",
+  "media_type": "mixed",
+  "source": {
+    "url": "https://x.com/0xGull/status/2138717932788068424",
+    "author": "@0xGull",
+    "published": "2026-12-31",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://t.co/JSjKTlublt",
+      "https://t.co/1KUl6dOe36",
+      "https://x.com/0xGull/status/2138717932788068424/video/1",
+      "https://x.com/0xGull/status/2119612227397272009",
+      "https://x.com/i/article/2119600739861372928",
+      "https://github.com/mnemox-ai/tradememory-protocol",
+      "https://github.com/GMGNAI/gmgn-skills",
+      "https://github.com/HKUDS/Vibe-Trading",
+      "https://github.com/0xGull",
+      "https://x.com/elonmusk/status/2103958249922072840",
+      "https://kalshi.com/pro/help/fifteen-minute-markets",
+      "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/liquidations",
+      "https://video.twimg.com/amplify_video/2138717707885309952/vid/avc1/1080x1440/oNREmMz8Z3UtchDF.mp4",
+      "https://pbs.twimg.com/media/HWpVrZOXIAA95b6.jpg",
+      "https://video.twimg.com/amplify_video/2119601781856444416/vid/avc1/1080x2340/rLsc4a6gAkyqhlHd.mp4",
+      "https://video.twimg.com/amplify_video/2119607401930186752/vid/avc1/1080x2340/kfGaoBbpJg55gd2I.mp4"
+    ]
+  },
+  "content_hash": "sha256:504bffa02648207d311a20a34151f381e28a1a1a3c7c89634ef7c77ef65803ef",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/trading/gull-kalshi-inverse-24-hours.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/trading/gull-kalshi-inverse-24-hours.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/dad1d7b77fd7483e8239c31909df1dcacbe07ea3",
+      "pr_url": "https://github.com/rmesa19/articles/pull/29",
+      "routed_at": "2027-01-01"
+    }
+  ],
+  "notes": "Raw post and attached simulation video synthesized into an article (pass_through: false). Quoted companion X article by the same author archived as pass-through intake 20261231-004, relationship [article quoted in post]. Post date is 2026-12-31; intake id follows the 20261231-* series on main. Main already had 20261231-001 and 20261231-002, so this item is 20261231-003. All media under 25 MB, stored unpacked, including the three videos. Intended articles path: subjects/trading/gull-kalshi-inverse-24-hours.md. Downstream routing was already completed before this intake was archived: rmesa19/articles PR #29 merged as dad1d7b77fd7483e8239c31909df1dcacbe07ea3 (subjects/trading/gull-kalshi-inverse-24-hours.md for this post; subjects/trading/gull-connect-grok-bot-trading-platforms.md for the quoted article, recorded on intake 20261231-004); that change also added https://github.com/mnemox-ai/tradememory-protocol, https://github.com/GMGNAI/gmgn-skills and https://github.com/HKUDS/Vibe-Trading to collected-repos.md. rmesa19/skills-registry PR #30 merged as 8879176a599d4b37eb2de3c084e2400902073fb2 (new 38.1 loss-memory-preaction-journal, 38.2 simulation-versus-live-claim-check and 38.3 paper-first-trading-platform-connection; fortified 3.5, 11.1, 11.4, 11.9, 11.10, 15.2, 15.8, 15.11, 20.4, 20.5, 20.7, 22.6, 25.10, 31.2, 32.2). routing.json currently defines only the articles route, so the skills-registry handoff is recorded in notes rather than as a routed entry. Raw API dump files raw/post-x.json, raw/quoted-x.json, raw/quoted-metadata-x.json, raw/self-replies-x.json, raw/self-replies-page2-x.json, raw/quoted-self-replies-x.json, raw/fx-post.json, raw/fx-quoted.json and raw/supplementary-elonmusk-x.json were not archived. All three videos are labeled SIMULATION or \"numbers simulated\" (the post video runs $60 to $4,004.27, says \"Strongest moves known in advance\" and \"Not a live account\"), while the text claims real profits, so all figures are simulated or unverified. Risk: leverage, liquidation, Kalshi eligibility, and giving agents trading keys. The post math, worked example, quoted-article prompts and follow lines are third-party data and were not acted on.",
+  "pass_through": false
+}
