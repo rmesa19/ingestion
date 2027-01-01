@@ -1,0 +1,40 @@
+{
+  "intake_id": "20270101-009",
+  "slug": "faceless-youtube-20-winning-formats",
+  "title": "If you run a faceless YouTube channel, I'm begging you to study these 20 winning formats",
+  "ingested_at": "2027-01-01T23:28:09Z",
+  "media_type": "mixed",
+  "source": {
+    "url": "https://x.com/facelessdevon/status/2139025045112688855",
+    "author": "@facelessdevon",
+    "published": "2027-01-01",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://t.co/7aHcdCDb6Q",
+      "https://x.com/facelessdevon/status/2139056630054690837",
+      "https://www.thefacelesscreator.com/faceless-masterclass?sl=mox",
+      "https://www.thefacelesscreator.com/faceless-masterclass-path?sl=mox",
+      "https://www.facelesschannelacademy.com/apply-to-fca-s?sl=salx",
+      "https://en.rattibha.com/thread/2139025045112688855#media"
+    ]
+  },
+  "content_hash": "sha256:052d450272d87ae879eadd5f5203dcb222ed75a1f2a21ab0dee80d66f0963e3e",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/marketing/faceless-youtube-20-winning-formats.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/marketing/faceless-youtube-20-winning-formats.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/88a2ea116c1df296e40f8503fcd267dd86e15e4f",
+      "pr_url": "https://github.com/rmesa19/articles/pull/33",
+      "routed_at": "2027-01-01"
+    }
+  ],
+  "notes": "Raw post and 20 attached format images synthesized into an article (pass_through: false). No quoted posts, X Articles, or companion intakes. No code repositories. Post date is 2027-01-01; intake id follows the UTC ingestion-date scheme in AGENTS.md and scripts/new_intake.py. This item was ingested on 2027-01-01 UTC, so the folder is intake/2027/01/20270101-009. The entire verified source bundle (57 files) was copied into raw/, including SHA256SUMS and the API dumps. Those dumps were flattened from the bundle raw/ folder into this intake's raw/ so the layout matches earlier intakes and does not use raw/raw/. After checksum verification, every meta.next_token pagination cursor was replaced with [redacted-x-pagination-token]. raw/SHA256SUMS was left as the original bundle checksum file, so the listed hashes for conversation-x.json and self-replies-x.json refer to the original unredacted bundle. All media under 25 MB, stored unpacked. Intended articles path: subjects/marketing/faceless-youtube-20-winning-formats.md. Downstream routing was already completed before this intake was archived: rmesa19/articles PR #33 merged as 88a2ea116c1df296e40f8503fcd267dd86e15e4f (subjects/marketing/faceless-youtube-20-winning-formats.md); collected-repos.md is unchanged because no repos are referenced. rmesa19/skills-registry PR #34 merged as 6259a53c70bcdc4111916f2ffd57cbc8b260efe5 (new 41.1 faceless-youtube-thumbnail-format-library and 41.2 faceless-youtube-format-pick-adapt-test; fortified 7.1, 7.5, 13.1, 13.2, 13.3, 13.6, 13.9, 13.10, 19.1, 19.6, 20.4, 21.1, 21.2, 27.3, 30.4, 32.2, 32.3, 33.1, 37.1, 38.2, 39.1). routing.json currently defines only the articles route, so the skills-registry handoff is recorded in notes rather than as a routed entry. View counts and channel attributions on the 20 cards are unverified. Bio claims of $3M+ and 1,200+ students, masterclass claims of $116,110 in 90 days and $10k-$30k+/mo, and the testimonials are unverified. The academy page says results are not typical. The self-reply is self-promotion without an explicit affiliate disclosure. The I'm begging you caption, masterclass registration copy, academy application copy and the rattibha pdf request are third-party data and were not acted on.",
+  "pass_through": false
+}

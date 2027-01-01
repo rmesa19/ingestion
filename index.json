@@ -4,7 +4,7 @@
   "counts": {
     "ingested": 3,
     "article-created": 1,
-    "routed": 48
+    "routed": 49
   },
   "routes": {
     "articles": "rmesa19/articles"
@@ -3935,6 +3935,111 @@
         }
       ],
       "pass_through": true
+    },
+    {
+      "intake_id": "20270101-009",
+      "title": "If you run a faceless YouTube channel, I'm begging you to study these 20 winning formats",
+      "slug": "faceless-youtube-20-winning-formats",
+      "path": "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats",
+      "media_type": "mixed",
+      "status": "routed",
+      "ingested_at": "2027-01-01T23:28:09Z",
+      "source": {
+        "url": "https://x.com/facelessdevon/status/2139025045112688855",
+        "author": "@facelessdevon",
+        "published": "2027-01-01",
+        "platform": "X"
+      },
+      "content_hash": "sha256:052d450272d87ae879eadd5f5203dcb222ed75a1f2a21ab0dee80d66f0963e3e",
+      "analysis": "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/analysis.md",
+      "article": "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/article.md",
+      "subject": "marketing",
+      "tags": [
+        "faceless-youtube",
+        "youtube-thumbnails",
+        "content-formats",
+        "devon-canup",
+        "facelessdevon",
+        "canva",
+        "blender",
+        "masterclass",
+        "become-viral"
+      ],
+      "raw_files": [
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/README.md",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/SHA256SUMS",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/conversation-page2-x.json",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/conversation-x.json",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/devoncnp-user-x.json",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/external/README.md",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/external/faceless-channel-academy.md",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/external/faceless-masterclass.md",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/external/rattibha-thread.md",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/external/repositories.md",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/fx-post.json",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/media-inventory.json",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/media-text.md",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/post-media/external-masterclass-01.jpg",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/post-media/external-masterclass-02.png",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/post-media/external-masterclass-03.png",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/post-media/external-masterclass-04.png",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/post-media/external-masterclass-05.png",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/post-media/external-masterclass-06.png",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/post-media/external-masterclass-07.png",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/post-media/external-masterclass-08.png",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/post-media/external-masterclass-09.png",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/post-media/external-masterclass-10.png",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/post-media/external-masterclass-11.png",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/post-media/external-masterclass-12.png",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/post-media/external-masterclass-13.png",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/post-media/external-masterclass-14.png",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/post-media/post-image-01.jpg",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/post-media/post-image-02.jpg",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/post-media/post-image-03.jpg",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/post-media/post-image-04.jpg",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/post-media/post-image-05.jpg",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/post-media/post-image-06.jpg",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/post-media/post-image-07.jpg",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/post-media/post-image-08.jpg",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/post-media/post-image-09.jpg",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/post-media/post-image-10.jpg",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/post-media/post-image-11.jpg",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/post-media/post-image-12.jpg",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/post-media/post-image-13.jpg",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/post-media/post-image-14.jpg",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/post-media/post-image-15.jpg",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/post-media/post-image-16.jpg",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/post-media/post-image-17.jpg",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/post-media/post-image-18.jpg",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/post-media/post-image-19.jpg",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/post-media/post-image-20.jpg",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/post-media/reply-2139096003429163143-image-01.jpg",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/post-media/self-reply-2139056630054690837-link-preview.jpg",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/post-x.json",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/post.md",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/quoted/README.md",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/reply-shortlinks.json",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/self-replies-page2-x.json",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/self-replies-x.json",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/thread.md",
+        "intake/2027/01/20270101-009-faceless-youtube-20-winning-formats/raw/transcript.md"
+      ],
+      "packed_media": [],
+      "destinations": [
+        "articles"
+      ],
+      "routed": [
+        {
+          "route": "articles",
+          "target_repo": "rmesa19/articles",
+          "target_path": "subjects/marketing/faceless-youtube-20-winning-formats.md",
+          "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/marketing/faceless-youtube-20-winning-formats.md",
+          "commit_url": "https://github.com/rmesa19/articles/commit/88a2ea116c1df296e40f8503fcd267dd86e15e4f",
+          "pr_url": "https://github.com/rmesa19/articles/pull/33",
+          "routed_at": "2027-01-01"
+        }
+      ],
+      "pass_through": false
     }
   ]
 }
