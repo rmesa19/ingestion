@@ -4,7 +4,7 @@
   "counts": {
     "ingested": 3,
     "article-created": 1,
-    "routed": 43
+    "routed": 44
   },
   "routes": {
     "articles": "rmesa19/articles"
@@ -3468,6 +3468,73 @@
         }
       ],
       "pass_through": true
+    },
+    {
+      "intake_id": "20270101-004",
+      "title": "HOW TO BUILD A $50,000/MONTH FACELESS YOUTUBE CHANNEL USING CLAUDE AI",
+      "slug": "faceless-youtube-channel-claude-ai",
+      "path": "intake/2027/01/20270101-004-faceless-youtube-channel-claude-ai",
+      "media_type": "mixed",
+      "status": "routed",
+      "ingested_at": "2027-01-01T20:58:23Z",
+      "source": {
+        "url": "https://x.com/BigName_Miracle/status/2136711373409181941",
+        "author": "@BigName_Miracle",
+        "published": "2026-12-26",
+        "platform": "X"
+      },
+      "content_hash": "sha256:a5e33a7de3d3a6a319b500caee74e1a154682b21752fbb9b923deb319cdac785",
+      "analysis": "intake/2027/01/20270101-004-faceless-youtube-channel-claude-ai/analysis.md",
+      "article": "intake/2027/01/20270101-004-faceless-youtube-channel-claude-ai/article.md",
+      "subject": "marketing",
+      "tags": [
+        "faceless-youtube",
+        "claude",
+        "elevenlabs",
+        "midjourney",
+        "flux",
+        "runway",
+        "pika",
+        "capcut",
+        "premiere-pro",
+        "youtube-rpm",
+        "batching",
+        "hooks",
+        "thumbnails",
+        "bigname-miracle"
+      ],
+      "raw_files": [
+        "intake/2027/01/20270101-004-faceless-youtube-channel-claude-ai/raw/README.md",
+        "intake/2027/01/20270101-004-faceless-youtube-channel-claude-ai/raw/article-plain-text.txt",
+        "intake/2027/01/20270101-004-faceless-youtube-channel-claude-ai/raw/article-reconstructed.md",
+        "intake/2027/01/20270101-004-faceless-youtube-channel-claude-ai/raw/external/README.md",
+        "intake/2027/01/20270101-004-faceless-youtube-channel-claude-ai/raw/external/author-telegram-supplementary.md",
+        "intake/2027/01/20270101-004-faceless-youtube-channel-claude-ai/raw/external/repositories.md",
+        "intake/2027/01/20270101-004-faceless-youtube-channel-claude-ai/raw/external/youtube-genai-disclosure-supplementary.md",
+        "intake/2027/01/20270101-004-faceless-youtube-channel-claude-ai/raw/external/youtube-monetization-policies-supplementary.md",
+        "intake/2027/01/20270101-004-faceless-youtube-channel-claude-ai/raw/media-inventory.json",
+        "intake/2027/01/20270101-004-faceless-youtube-channel-claude-ai/raw/media-text.md",
+        "intake/2027/01/20270101-004-faceless-youtube-channel-claude-ai/raw/post-media/article-cover.jpg",
+        "intake/2027/01/20270101-004-faceless-youtube-channel-claude-ai/raw/post.md",
+        "intake/2027/01/20270101-004-faceless-youtube-channel-claude-ai/raw/thread.md",
+        "intake/2027/01/20270101-004-faceless-youtube-channel-claude-ai/raw/transcript.md"
+      ],
+      "packed_media": [],
+      "destinations": [
+        "articles"
+      ],
+      "routed": [
+        {
+          "route": "articles",
+          "target_repo": "rmesa19/articles",
+          "target_path": "subjects/marketing/faceless-youtube-channel-claude-ai.md",
+          "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/marketing/faceless-youtube-channel-claude-ai.md",
+          "commit_url": "https://github.com/rmesa19/articles/commit/6cb9a1b8688fbc499fc9b3dfb7b77ab055b1a4de",
+          "pr_url": "https://github.com/rmesa19/articles/pull/31",
+          "routed_at": "2027-01-01"
+        }
+      ],
+      "pass_through": false
     }
   ]
 }
