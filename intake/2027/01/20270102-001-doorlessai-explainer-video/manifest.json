@@ -1,0 +1,26 @@
+{
+  "intake_id": "20270102-001",
+  "slug": "doorlessai-explainer-video",
+  "title": "Checking Explainer Video Layouts Before Rendering",
+  "ingested_at": "2027-01-02T01:46:42Z",
+  "media_type": "text",
+  "source": {
+    "url": "https://github.com/doorlessai/explainer-video",
+    "author": "@doorlessai",
+    "published": null,
+    "platform": "GitHub",
+    "description": null,
+    "related_links": [
+      "https://github.com/doorlessai/explainer-video/blob/main/skills/explainer-video/SKILL.md",
+      "https://github.com/doorlessai/.github/blob/main/profile/README.md"
+    ]
+  },
+  "content_hash": "sha256:62635774d93328d61a77e2e9c401383b529bdcbd485baf6f6635c09ce11dcb80",
+  "status": "article-created",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [],
+  "notes": "",
+  "pass_through": false
+}
