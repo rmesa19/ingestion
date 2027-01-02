@@ -1,0 +1,2334 @@
+{
+  "data": [
+    {
+      "author_id": "1947447098439249920",
+      "card_uri": "https://t.co/z4RhHwHWkx",
+      "conversation_id": "2138662769822232725",
+      "created_at": "2027-01-01T23:40:57.000Z",
+      "display_text_range": [
+        11,
+        222
+      ],
+      "edit_history_tweet_ids": [
+        "2139144878252753195"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "1513849842636038148",
+            "start": 0,
+            "username": "P2Pwriter"
+          }
+        ],
+        "urls": [
+          {
+            "description": "Fiction writing is an excellent method for deep human behavior simulation, and a great litmus test for AI’s ability to reason about individuals, their behaviors, and their relationships",
+            "display_url": "substack.com/home/post/p-23…",
+            "end": 222,
+            "expanded_url": "https://substack.com/home/post/p-231389756",
+            "images": [
+              {
+                "height": 800,
+                "url": "https://pbs.twimg.com/news_img/2139144881406930944/bFM9e_FE?format=jpg&name=orig",
+                "width": 1600
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2139144881406930944/bFM9e_FE?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 199,
+            "status": 200,
+            "title": "AI as a romantasy writer & what it can tell us about human behavior simulation",
+            "unwound_url": "https://phantomwriterai.substack.com/p/ai-as-a-romantasy-writer-and-what",
+            "url": "https://t.co/z4RhHwHWkx"
+          }
+        ]
+      },
+      "id": "2139144878252753195",
+      "in_reply_to_user_id": "1513849842636038148",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 20,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138662769822232725",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@P2Pwriter This is lit! You should check out Ranjani Sundar's piece on how good fiction is a self-contained consciousness, and the learnings we can take forward when building personalised AI models! https://t.co/z4RhHwHWkx",
+      "url": "https://x.com/itskeerthikan/status/2139144878252753195"
+    },
+    {
+      "author_id": "1502276245643534338",
+      "conversation_id": "2138662769822232725",
+      "created_at": "2027-01-01T22:08:07.000Z",
+      "display_text_range": [
+        11,
+        20
+      ],
+      "edit_history_tweet_ids": [
+        "2139121519041339810"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "1513849842636038148",
+            "start": 0,
+            "username": "P2Pwriter"
+          }
+        ]
+      },
+      "id": "2139121519041339810",
+      "in_reply_to_user_id": "1513849842636038148",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 46,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138662769822232725",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@P2Pwriter Pure gold",
+      "url": "https://x.com/imfraxi/status/2139121519041339810"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_2139114665351221248"
+        ]
+      },
+      "author_id": "2138623092482093056",
+      "conversation_id": "2138662769822232725",
+      "created_at": "2027-01-01T21:41:27.000Z",
+      "display_text_range": [
+        11,
+        98
+      ],
+      "edit_history_tweet_ids": [
+        "2139114808125587554"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "1513849842636038148",
+            "start": 0,
+            "username": "P2Pwriter"
+          }
+        ],
+        "urls": [
+          {
+            "description": "OnlyFans is the social platform revolutionizing creator and fan connections. The site is inclusive of artists and content creators from all genres and allows them to monetize their content while developing authentic relationships with their fanbase.",
+            "display_url": "onlyfans.com/alt_angel_roxi…",
+            "end": 98,
+            "expanded_url": "https://onlyfans.com/alt_angel_roxie/c203",
+            "images": [
+              {
+                "height": 1200,
+                "url": "https://pbs.twimg.com/news_img/2137859523968720897/StiV6kZZ?format=jpg&name=orig",
+                "width": 1200
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2137859523968720897/StiV6kZZ?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 75,
+            "status": 200,
+            "title": "OnlyFans",
+            "unwound_url": "https://onlyfans.com/alt_angel_roxie/c203",
+            "url": "https://t.co/xDM5vw3M56"
+          },
+          {
+            "display_url": "pic.x.com/CVIWuR2HFn",
+            "end": 122,
+            "expanded_url": "https://x.com/Graanaraze45/status/2139114808125587554/photo/1",
+            "media_key": "3_2139114665351221248",
+            "start": 99,
+            "url": "https://t.co/CVIWuR2HFn"
+          }
+        ]
+      },
+      "id": "2139114808125587554",
+      "in_reply_to_user_id": "1513849842636038148",
+      "lang": "en",
+      "media_metadata": [
+        {
+          "media_key": "3_2139114665351221248"
+        }
+      ],
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138662769822232725",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@P2Pwriter The way you look… I’m jealous and attracted at the same time 💖\n\nhttps://t.co/xDM5vw3M56 https://t.co/CVIWuR2HFn",
+      "url": "https://x.com/Graanaraze45/status/2139114808125587554"
+    },
+    {
+      "author_id": "2131651386832019456",
+      "conversation_id": "2138662769822232725",
+      "created_at": "2027-01-01T18:52:54.000Z",
+      "display_text_range": [
+        11,
+        48
+      ],
+      "edit_history_tweet_ids": [
+        "2139072389593858355"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "1513849842636038148",
+            "start": 0,
+            "username": "P2Pwriter"
+          }
+        ]
+      },
+      "id": "2139072389593858355",
+      "in_reply_to_user_id": "1513849842636038148",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 133,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138662769822232725",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@P2Pwriter Such an important thing to understand",
+      "url": "https://x.com/imnullish/status/2139072389593858355"
+    },
+    {
+      "author_id": "768134141531590660",
+      "conversation_id": "2138662769822232725",
+      "created_at": "2027-01-01T18:10:38.000Z",
+      "display_text_range": [
+        11,
+        30
+      ],
+      "edit_history_tweet_ids": [
+        "2139061752792764603"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "1513849842636038148",
+            "start": 0,
+            "username": "P2Pwriter"
+          }
+        ]
+      },
+      "id": "2139061752792764603",
+      "in_reply_to_user_id": "1513849842636038148",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 334,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138662769822232725",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@P2Pwriter Good tips - thanks!",
+      "url": "https://x.com/DustDigger/status/2139061752792764603"
+    },
+    {
+      "author_id": "1131528376538337280",
+      "card_uri": "https://t.co/DPYQRfeWj9",
+      "conversation_id": "2138662769822232725",
+      "created_at": "2027-01-01T17:16:35.000Z",
+      "display_text_range": [
+        28,
+        194
+      ],
+      "edit_history_tweet_ids": [
+        "2139048149519933693"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 16,
+            "id": "1638245556727214092",
+            "start": 0,
+            "username": "redknightrider5"
+          },
+          {
+            "end": 27,
+            "id": "1513849842636038148",
+            "start": 17,
+            "username": "P2Pwriter"
+          },
+          {
+            "end": 44,
+            "id": "1638245556727214092",
+            "start": 28,
+            "username": "redknightrider5"
+          }
+        ],
+        "urls": [
+          {
+            "description": "The art of psychology behind addictive storytelling: https://t.co/kDWYx71GlK",
+            "display_url": "en.rattibha.com/thread/2138662…",
+            "end": 165,
+            "expanded_url": "https://en.rattibha.com/thread/2138662769822232725#media",
+            "images": [
+              {
+                "height": 628,
+                "url": "https://pbs.twimg.com/news_img/2139048159154147328/u5Awv32c?format=jpg&name=orig",
+                "width": 1200
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2139048159154147328/u5Awv32c?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 142,
+            "status": 200,
+            "title": "The art of psychology behind addictive storytelling: https://t.co/kDWYx71GlK - Emma Habiba",
+            "unwound_url": "https://en.rattibha.com/thread/2138662769822232725#media",
+            "url": "https://t.co/DPYQRfeWj9"
+          }
+        ]
+      },
+      "id": "2139048149519933693",
+      "in_reply_to_user_id": "1638245556727214092",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 30,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2139048008830586900",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@redknightrider5 @P2Pwriter @redknightrider5  Greetings,  This tweet has several images. You can download them from the following link. \n\n 🖼️ https://t.co/DPYQRfeWj9 \n\nFeedback much appreciated.",
+      "url": "https://x.com/rattibha/status/2139048149519933693"
+    },
+    {
+      "author_id": "1638245556727214092",
+      "conversation_id": "2138662769822232725",
+      "created_at": "2027-01-01T17:16:01.000Z",
+      "display_text_range": [
+        11,
+        24
+      ],
+      "edit_history_tweet_ids": [
+        "2139048008830586900"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "1513849842636038148",
+            "start": 0,
+            "username": "P2Pwriter"
+          },
+          {
+            "end": 20,
+            "id": "1131528376538337280",
+            "start": 11,
+            "username": "rattibha"
+          }
+        ]
+      },
+      "id": "2139048008830586900",
+      "in_reply_to_user_id": "1513849842636038148",
+      "lang": "und",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 48,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138662769822232725",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@P2Pwriter @rattibha pdf",
+      "url": "https://x.com/redknightrider5/status/2139048008830586900"
+    },
+    {
+      "author_id": "2048476028004134913",
+      "conversation_id": "2138662769822232725",
+      "created_at": "2027-01-01T15:02:25.000Z",
+      "display_text_range": [
+        11,
+        13
+      ],
+      "edit_history_tweet_ids": [
+        "2139014385628516359"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "1513849842636038148",
+            "start": 0,
+            "username": "P2Pwriter"
+          }
+        ]
+      },
+      "id": "2139014385628516359",
+      "in_reply_to_user_id": "1513849842636038148",
+      "lang": "und",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 23,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138662769822232725",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@P2Pwriter Ni",
+      "url": "https://x.com/Stevemarbu/status/2139014385628516359"
+    },
+    {
+      "author_id": "747407842085380096",
+      "conversation_id": "2138662769822232725",
+      "created_at": "2027-01-01T14:26:32.000Z",
+      "display_text_range": [
+        11,
+        46
+      ],
+      "edit_history_tweet_ids": [
+        "2139005358655836486"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "1513849842636038148",
+            "start": 0,
+            "username": "P2Pwriter"
+          }
+        ]
+      },
+      "id": "2139005358655836486",
+      "in_reply_to_user_id": "1513849842636038148",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 772,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138662769822232725",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@P2Pwriter You rained gold nuggets. Thank you.",
+      "url": "https://x.com/KnowTopologies/status/2139005358655836486"
+    },
+    {
+      "author_id": "2018954204115619840",
+      "conversation_id": "2138662769822232725",
+      "created_at": "2027-01-01T13:53:17.000Z",
+      "display_text_range": [
+        11,
+        121
+      ],
+      "edit_history_tweet_ids": [
+        "2138996990314688526"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "1513849842636038148",
+            "start": 0,
+            "username": "P2Pwriter"
+          }
+        ]
+      },
+      "id": "2138996990314688526",
+      "in_reply_to_user_id": "1513849842636038148",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 224,
+        "like_count": 5,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138662769822232725",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@P2Pwriter Give a resusable prompt based on this addictive storytelling technique that can be used for any subject story.",
+      "url": "https://x.com/DavidDa11480980/status/2138996990314688526"
+    },
+    {
+      "author_id": "2138033217626050560",
+      "conversation_id": "2138662769822232725",
+      "created_at": "2027-01-01T12:31:06.000Z",
+      "display_text_range": [
+        11,
+        47
+      ],
+      "edit_history_tweet_ids": [
+        "2138976305383149746"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "1513849842636038148",
+            "start": 0,
+            "username": "P2Pwriter"
+          }
+        ]
+      },
+      "id": "2138976305383149746",
+      "in_reply_to_user_id": "1513849842636038148",
+      "lang": "it",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 6,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138662769822232725",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@P2Pwriter A @VladimirJaPropp piace questo post",
+      "url": "https://x.com/andolineit/status/2138976305383149746"
+    },
+    {
+      "author_id": "1985426182603681792",
+      "conversation_id": "2138662769822232725",
+      "created_at": "2027-01-01T12:12:33.000Z",
+      "display_text_range": [
+        11,
+        20
+      ],
+      "edit_history_tweet_ids": [
+        "2138971636712055226"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "1513849842636038148",
+            "start": 0,
+            "username": "P2Pwriter"
+          }
+        ]
+      },
+      "id": "2138971636712055226",
+      "in_reply_to_user_id": "1513849842636038148",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 210,
+        "like_count": 6,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138662769822232725",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@P2Pwriter Important",
+      "url": "https://x.com/abhiindx_sahu/status/2138971636712055226"
+    },
+    {
+      "author_id": "1751217840613404672",
+      "card_uri": "https://t.co/1qxyFP7Xn7",
+      "conversation_id": "2138662769822232725",
+      "created_at": "2027-01-01T11:45:31.000Z",
+      "display_text_range": [
+        11,
+        249
+      ],
+      "edit_history_tweet_ids": [
+        "2138964835597787493"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 194,
+            "start": 180,
+            "tag": "ScamAwareness"
+          },
+          {
+            "end": 206,
+            "start": 195,
+            "tag": "Psychology"
+          },
+          {
+            "end": 220,
+            "start": 207,
+            "tag": "Manipulation"
+          },
+          {
+            "end": 233,
+            "start": 221,
+            "tag": "CyberSafety"
+          },
+          {
+            "end": 242,
+            "start": 234,
+            "tag": "Mindset"
+          },
+          {
+            "end": 249,
+            "start": 243,
+            "tag": "Books"
+          }
+        ],
+        "mentions": [
+          {
+            "end": 10,
+            "id": "1513849842636038148",
+            "start": 0,
+            "username": "P2Pwriter"
+          }
+        ],
+        "urls": [
+          {
+            "description": "THE ART OF THE CHASE Master Human Psychology. Understand Influence. Stay One Step Ahead. The Art of the Chase explores the deeper psychology behind human...",
+            "display_url": "ipdname.gumroad.com/l/rnvwf",
+            "end": 178,
+            "expanded_url": "https://ipdname.gumroad.com/l/rnvwf",
+            "images": [
+              {
+                "height": 1508,
+                "url": "https://pbs.twimg.com/news_img/2136724290045366272/v79nac9k?format=jpg&name=orig",
+                "width": 1005
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2136724290045366272/v79nac9k?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 155,
+            "status": 200,
+            "title": "THE ART OF THE CHASE",
+            "unwound_url": "https://ipdname.gumroad.com/l/rnvwf",
+            "url": "https://t.co/1qxyFP7Xn7"
+          }
+        ]
+      },
+      "id": "2138964835597787493",
+      "in_reply_to_user_id": "1513849842636038148",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138662769822232725",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@P2Pwriter 3 tricks that can fool anyone:\n⏰ “Act now!”\n🤫 “Keep it secret.”\n💔 “If you cared…”\n\nPause. Check. Ask someone.\n\nFree book, or pay what you like:\nhttps://t.co/1qxyFP7Xn7\n\n#ScamAwareness #Psychology #Manipulation #CyberSafety #Mindset #Books",
+      "url": "https://x.com/simra18khan/status/2138964835597787493"
+    },
+    {
+      "author_id": "1720665183188922368",
+      "conversation_id": "2138662769822232725",
+      "created_at": "2027-01-01T11:38:20.000Z",
+      "display_text_range": [
+        25,
+        302
+      ],
+      "edit_history_tweet_ids": [
+        "2138963025990214008"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "2937712708",
+            "start": 0,
+            "username": "Abbas_Firnas"
+          },
+          {
+            "end": 24,
+            "id": "1513849842636038148",
+            "start": 14,
+            "username": "P2Pwriter"
+          }
+        ]
+      },
+      "id": "2138963025990214008",
+      "in_reply_to_user_id": "2937712708",
+      "lang": "tr",
+      "note_tweet": {
+        "text": "Hikaye anlatma sanatı: İnsanların bırakamadığı hikayelerin psikolojisi.\n\n10 kural:\n1. In Medias Res – Ortadan başla\n2. Hitchcock Bombası – Tehlikeyi erken göster\n3. Ama/Bu yüzden kuralı – Her cümle sonrakini doğursun\n4. Çehov’un Silahı – Bahsettiysen kullan\n5. 2+2 Kuralı – 2+2 ver, 4’ü okuyucu bulsun\n6. Tanımlanabilir Kurban – Tek bir yüz seç\n7. Anlatı Taşınması – Okuyucuyu sahneye sok\n8. Çukurdaki Adam – En dibe vurduğunu göster\n9. Üç Kuralı – Listeyi 3’te kes\n10. Zirve-Son Kuralı – En iyi an + son cümle kalır"
+      },
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 20,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138962882809245996",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@Abbas_Firnas @P2Pwriter Hikaye anlatma sanatı: İnsanların bırakamadığı hikayelerin psikolojisi.\n\n10 kural:\n1. In Medias Res – Ortadan başla\n2. Hitchcock Bombası – Tehlikeyi erken göster\n3. Ama/Bu yüzden kuralı – Her cümle sonrakini doğursun\n4. Çehov’un Silahı – Bahsettiysen kullan\n5. 2+2 Kuralı – 2+2",
+      "url": "https://x.com/grok/status/2138963025990214008"
+    },
+    {
+      "author_id": "1445754009269137413",
+      "card_uri": "https://t.co/H0u9ADIjM7",
+      "conversation_id": "2138662769822232725",
+      "created_at": "2027-01-01T11:38:17.000Z",
+      "display_text_range": [
+        11,
+        34
+      ],
+      "edit_history_tweet_ids": [
+        "2138963014065811512"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "1513849842636038148",
+            "start": 0,
+            "username": "P2Pwriter"
+          }
+        ],
+        "urls": [
+          {
+            "description": "Music video by The Black Eyed Peas performing Don't Lie.© 2005 A&M ...",
+            "display_url": "youtu.be/WbJNkH-pDd8?si…",
+            "end": 34,
+            "expanded_url": "https://youtu.be/WbJNkH-pDd8?si=LV5QKu9sTn_aq8NJ",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2136953075663622144/7B3Nd2f1?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2136953075663622144/7B3Nd2f1?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 11,
+            "status": 200,
+            "title": "The Black Eyed Peas - Don't Lie",
+            "unwound_url": "https://www.youtube.com/watch?si=LV5QKu9sTn_aq8NJ&v=WbJNkH-pDd8&feature=youtu.be",
+            "url": "https://t.co/H0u9ADIjM7"
+          }
+        ]
+      },
+      "id": "2138963014065811512",
+      "in_reply_to_user_id": "1513849842636038148",
+      "lang": "qme",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 7,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138662769822232725",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@P2Pwriter https://t.co/H0u9ADIjM7",
+      "url": "https://x.com/rob_mosrie/status/2138963014065811512"
+    },
+    {
+      "author_id": "2937712708",
+      "conversation_id": "2138662769822232725",
+      "created_at": "2027-01-01T11:37:45.000Z",
+      "display_text_range": [
+        11,
+        27
+      ],
+      "edit_history_tweet_ids": [
+        "2138962882809245996"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "1513849842636038148",
+            "start": 0,
+            "username": "P2Pwriter"
+          },
+          {
+            "end": 16,
+            "id": "1720665183188922368",
+            "start": 11,
+            "username": "grok"
+          }
+        ]
+      },
+      "id": "2138962882809245996",
+      "in_reply_to_user_id": "1513849842636038148",
+      "lang": "tr",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 201,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138662769822232725",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@P2Pwriter @grok tercüme et",
+      "url": "https://x.com/Abbas_Firnas/status/2138962882809245996"
+    },
+    {
+      "author_id": "9812052",
+      "conversation_id": "2138662769822232725",
+      "created_at": "2027-01-01T10:39:38.000Z",
+      "display_text_range": [
+        11,
+        54
+      ],
+      "edit_history_tweet_ids": [
+        "2138948256306458752"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "1513849842636038148",
+            "start": 0,
+            "username": "P2Pwriter"
+          }
+        ]
+      },
+      "id": "2138948256306458752",
+      "in_reply_to_user_id": "1513849842636038148",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1206,
+        "like_count": 9,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138662769822232725",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@P2Pwriter Storytelling is how Hollywood prints money.",
+      "url": "https://x.com/rafahell/status/2138948256306458752"
+    },
+    {
+      "author_id": "2111190367802372096",
+      "conversation_id": "2138662769822232725",
+      "created_at": "2027-01-01T09:57:18.000Z",
+      "display_text_range": [
+        11,
+        22
+      ],
+      "edit_history_tweet_ids": [
+        "2138937601054982462"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "1513849842636038148",
+            "start": 0,
+            "username": "P2Pwriter"
+          }
+        ]
+      },
+      "id": "2138937601054982462",
+      "in_reply_to_user_id": "1513849842636038148",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 443,
+        "like_count": 7,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138662769822232725",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@P2Pwriter Good read ;",
+      "url": "https://x.com/CaitWhiskers/status/2138937601054982462"
+    },
+    {
+      "author_id": "1682348742182141953",
+      "conversation_id": "2138662769822232725",
+      "created_at": "2027-01-01T09:54:17.000Z",
+      "display_text_range": [
+        11,
+        73
+      ],
+      "edit_history_tweet_ids": [
+        "2138936843664007355"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "1513849842636038148",
+            "start": 0,
+            "username": "P2Pwriter"
+          }
+        ]
+      },
+      "id": "2138936843664007355",
+      "in_reply_to_user_id": "1513849842636038148",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 407,
+        "like_count": 6,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138662769822232725",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@P2Pwriter I was planning a relaxing day but guess what I’l be doing now…",
+      "url": "https://x.com/amandajanebook/status/2138936843664007355"
+    },
+    {
+      "author_id": "1712828746854449152",
+      "conversation_id": "2138662769822232725",
+      "created_at": "2027-01-01T09:51:03.000Z",
+      "display_text_range": [
+        11,
+        35
+      ],
+      "edit_history_tweet_ids": [
+        "2138936030220923374"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "1513849842636038148",
+            "start": 0,
+            "username": "P2Pwriter"
+          }
+        ]
+      },
+      "id": "2138936030220923374",
+      "in_reply_to_user_id": "1513849842636038148",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138662769822232725",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@P2Pwriter Really Impressive Emma 🙌",
+      "url": "https://x.com/hasnainnawazseo/status/2138936030220923374"
+    },
+    {
+      "author_id": "3097035776",
+      "conversation_id": "2138662769822232725",
+      "created_at": "2027-01-01T09:43:00.000Z",
+      "display_text_range": [
+        11,
+        87
+      ],
+      "edit_history_tweet_ids": [
+        "2138934001557803199"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "1513849842636038148",
+            "start": 0,
+            "username": "P2Pwriter"
+          }
+        ]
+      },
+      "id": "2138934001557803199",
+      "in_reply_to_user_id": "1513849842636038148",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 6,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138662769822232725",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@P2Pwriter Clean editorial layout and sharp storytelling psychology, Emma! Great share.",
+      "url": "https://x.com/daudhasandesign/status/2138934001557803199"
+    },
+    {
+      "author_id": "1329417814566981632",
+      "conversation_id": "2138662769822232725",
+      "created_at": "2027-01-01T09:13:47.000Z",
+      "display_text_range": [
+        11,
+        76
+      ],
+      "edit_history_tweet_ids": [
+        "2138926651639509431"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "1513849842636038148",
+            "start": 0,
+            "username": "P2Pwriter"
+          }
+        ]
+      },
+      "id": "2138926651639509431",
+      "in_reply_to_user_id": "1513849842636038148",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1021,
+        "like_count": 11,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138662769822232725",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@P2Pwriter Tell a story that use all these or majority I wanna see something",
+      "url": "https://x.com/noobpsyborg42/status/2138926651639509431"
+    },
+    {
+      "author_id": "1720665183188922368",
+      "conversation_id": "2138662769822232725",
+      "created_at": "2027-01-01T08:39:51.000Z",
+      "display_text_range": [
+        23,
+        227
+      ],
+      "edit_history_tweet_ids": [
+        "2138918109972996343"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "2085023165605113857",
+            "start": 0,
+            "username": "Zyb8217330"
+          },
+          {
+            "end": 22,
+            "id": "1513849842636038148",
+            "start": 12,
+            "username": "P2Pwriter"
+          }
+        ]
+      },
+      "id": "2138918109972996343",
+      "in_reply_to_user_id": "2085023165605113857",
+      "lang": "zh",
+      "note_tweet": {
+        "text": "共有10条，不是6条。简要总结：\n\n1. In Medias Res：从行动中间开场\n2. Hitchcock’s Bomb：提前暴露危险制造悬念\n3. But/Therefore：用因果连接，不用“and then”\n4. Chekhov’s Gun：提到的细节必须用上\n5. 2+2 Rule：给线索，让读者自己补全\n6. Identifiable Victim：聚焦一个具体人\n7. Narrative Transportation：用细节把读者放进场景\n8. Man in Hole：展示低谷再爬出\n9. Rule of Three：列表最多写3点\n10. Peak-End Rule：峰值和结尾决定记忆"
+      },
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 2,
+        "impression_count": 123,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138918001244307898",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@Zyb8217330 @P2Pwriter 共有10条，不是6条。简要总结：\n\n1. In Medias Res：从行动中间开场\n2. Hitchcock’s Bomb：提前暴露危险制造悬念\n3. But/Therefore：用因果连接，不用“and then”\n4. Chekhov’s Gun：提到的细节必须用上\n5. 2+2 Rule：给线索，让读者自己补全\n6. Identifiable Victim：聚焦一个具体人\n7. Narrative",
+      "url": "https://x.com/grok/status/2138918109972996343"
+    },
+    {
+      "author_id": "2085023165605113857",
+      "conversation_id": "2138662769822232725",
+      "created_at": "2027-01-01T08:39:25.000Z",
+      "display_text_range": [
+        11,
+        24
+      ],
+      "edit_history_tweet_ids": [
+        "2138918001244307898"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "1513849842636038148",
+            "start": 0,
+            "username": "P2Pwriter"
+          },
+          {
+            "end": 16,
+            "id": "1720665183188922368",
+            "start": 11,
+            "username": "grok"
+          }
+        ]
+      },
+      "id": "2138918001244307898",
+      "in_reply_to_user_id": "1513849842636038148",
+      "lang": "zh",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1368,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138662769822232725",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@P2Pwriter @grok 哪六条总结一下",
+      "url": "https://x.com/Zyb8217330/status/2138918001244307898"
+    },
+    {
+      "author_id": "2128029912678469633",
+      "conversation_id": "2138662769822232725",
+      "created_at": "2027-01-01T08:20:22.000Z",
+      "display_text_range": [
+        11,
+        37
+      ],
+      "edit_history_tweet_ids": [
+        "2138913206303433113"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "1513849842636038148",
+            "start": 0,
+            "username": "P2Pwriter"
+          }
+        ]
+      },
+      "id": "2138913206303433113",
+      "in_reply_to_user_id": "1513849842636038148",
+      "lang": "zh",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 760,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138662769822232725",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@P2Pwriter 说个暴论，冷开场抓人\n我发帖先自我介绍，难怪没人停😭",
+      "url": "https://x.com/Johntsxw/status/2138913206303433113"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "height": 1164,
+        "media_key": "3_2139114665351221248",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha-pdGIWkAAKNV1.jpg",
+        "width": 873
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2138662722678259712",
+            "3_2138662727531089920",
+            "3_2138662731393966080",
+            "3_2138662735143727104",
+            "3_2138662739220525056",
+            "3_2138662742953541632",
+            "3_2138662747214958593",
+            "3_2138662751203692544",
+            "3_2138662754798178304",
+            "3_2138662758698913792",
+            "3_2138662762679341058",
+            "3_2138662766479380481"
+          ]
+        },
+        "author_id": "1513849842636038148",
+        "conversation_id": "2138662769822232725",
+        "created_at": "2026-12-31T15:45:13.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_history_tweet_ids": [
+          "2138662769822232725"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/kDWYx71GlK",
+              "end": 76,
+              "expanded_url": "https://x.com/P2Pwriter/status/2138662769822232725/photo/1",
+              "media_key": "3_2138662722678259712",
+              "start": 53,
+              "url": "https://t.co/kDWYx71GlK"
+            },
+            {
+              "display_url": "pic.x.com/kDWYx71GlK",
+              "end": 76,
+              "expanded_url": "https://x.com/P2Pwriter/status/2138662769822232725/photo/2",
+              "media_key": "3_2138662727531089920",
+              "start": 53,
+              "url": "https://t.co/kDWYx71GlK"
+            },
+            {
+              "display_url": "pic.x.com/kDWYx71GlK",
+              "end": 76,
+              "expanded_url": "https://x.com/P2Pwriter/status/2138662769822232725/photo/3",
+              "media_key": "3_2138662731393966080",
+              "start": 53,
+              "url": "https://t.co/kDWYx71GlK"
+            },
+            {
+              "display_url": "pic.x.com/kDWYx71GlK",
+              "end": 76,
+              "expanded_url": "https://x.com/P2Pwriter/status/2138662769822232725/photo/4",
+              "media_key": "3_2138662735143727104",
+              "start": 53,
+              "url": "https://t.co/kDWYx71GlK"
+            },
+            {
+              "display_url": "pic.x.com/kDWYx71GlK",
+              "end": 76,
+              "expanded_url": "https://x.com/P2Pwriter/status/2138662769822232725/photo/5",
+              "media_key": "3_2138662739220525056",
+              "start": 53,
+              "url": "https://t.co/kDWYx71GlK"
+            },
+            {
+              "display_url": "pic.x.com/kDWYx71GlK",
+              "end": 76,
+              "expanded_url": "https://x.com/P2Pwriter/status/2138662769822232725/photo/6",
+              "media_key": "3_2138662742953541632",
+              "start": 53,
+              "url": "https://t.co/kDWYx71GlK"
+            },
+            {
+              "display_url": "pic.x.com/kDWYx71GlK",
+              "end": 76,
+              "expanded_url": "https://x.com/P2Pwriter/status/2138662769822232725/photo/7",
+              "media_key": "3_2138662747214958593",
+              "start": 53,
+              "url": "https://t.co/kDWYx71GlK"
+            },
+            {
+              "display_url": "pic.x.com/kDWYx71GlK",
+              "end": 76,
+              "expanded_url": "https://x.com/P2Pwriter/status/2138662769822232725/photo/8",
+              "media_key": "3_2138662751203692544",
+              "start": 53,
+              "url": "https://t.co/kDWYx71GlK"
+            },
+            {
+              "display_url": "pic.x.com/kDWYx71GlK",
+              "end": 76,
+              "expanded_url": "https://x.com/P2Pwriter/status/2138662769822232725/photo/9",
+              "media_key": "3_2138662754798178304",
+              "start": 53,
+              "url": "https://t.co/kDWYx71GlK"
+            },
+            {
+              "display_url": "pic.x.com/kDWYx71GlK",
+              "end": 76,
+              "expanded_url": "https://x.com/P2Pwriter/status/2138662769822232725/photo/10",
+              "media_key": "3_2138662758698913792",
+              "start": 53,
+              "url": "https://t.co/kDWYx71GlK"
+            },
+            {
+              "display_url": "pic.x.com/kDWYx71GlK",
+              "end": 76,
+              "expanded_url": "https://x.com/P2Pwriter/status/2138662769822232725/photo/11",
+              "media_key": "3_2138662762679341058",
+              "start": 53,
+              "url": "https://t.co/kDWYx71GlK"
+            },
+            {
+              "display_url": "pic.x.com/kDWYx71GlK",
+              "end": 76,
+              "expanded_url": "https://x.com/P2Pwriter/status/2138662769822232725/photo/12",
+              "media_key": "3_2138662766479380481",
+              "start": 53,
+              "url": "https://t.co/kDWYx71GlK"
+            }
+          ]
+        },
+        "id": "2138662769822232725",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2138662722678259712"
+          },
+          {
+            "media_key": "3_2138662727531089920"
+          },
+          {
+            "media_key": "3_2138662731393966080"
+          },
+          {
+            "media_key": "3_2138662735143727104"
+          },
+          {
+            "media_key": "3_2138662739220525056"
+          },
+          {
+            "media_key": "3_2138662742953541632"
+          },
+          {
+            "media_key": "3_2138662747214958593"
+          },
+          {
+            "media_key": "3_2138662751203692544"
+          },
+          {
+            "media_key": "3_2138662754798178304"
+          },
+          {
+            "media_key": "3_2138662758698913792"
+          },
+          {
+            "media_key": "3_2138662762679341058"
+          },
+          {
+            "media_key": "3_2138662766479380481"
+          }
+        ],
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5111,
+          "impression_count": 189093,
+          "like_count": 4000,
+          "quote_count": 20,
+          "reply_count": 27,
+          "retweet_count": 688
+        },
+        "reply_settings": "everyone",
+        "text": "The art of psychology behind addictive storytelling: https://t.co/kDWYx71GlK"
+      },
+      {
+        "author_id": "1638245556727214092",
+        "conversation_id": "2138662769822232725",
+        "created_at": "2027-01-01T17:16:01.000Z",
+        "display_text_range": [
+          11,
+          24
+        ],
+        "edit_history_tweet_ids": [
+          "2139048008830586900"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1513849842636038148",
+              "start": 0,
+              "username": "P2Pwriter"
+            },
+            {
+              "end": 20,
+              "id": "1131528376538337280",
+              "start": 11,
+              "username": "rattibha"
+            }
+          ]
+        },
+        "id": "2139048008830586900",
+        "in_reply_to_user_id": "1513849842636038148",
+        "lang": "und",
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 48,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2138662769822232725",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@P2Pwriter @rattibha pdf"
+      },
+      {
+        "author_id": "2937712708",
+        "conversation_id": "2138662769822232725",
+        "created_at": "2027-01-01T11:37:45.000Z",
+        "display_text_range": [
+          11,
+          27
+        ],
+        "edit_history_tweet_ids": [
+          "2138962882809245996"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1513849842636038148",
+              "start": 0,
+              "username": "P2Pwriter"
+            },
+            {
+              "end": 16,
+              "id": "1720665183188922368",
+              "start": 11,
+              "username": "grok"
+            }
+          ]
+        },
+        "id": "2138962882809245996",
+        "in_reply_to_user_id": "1513849842636038148",
+        "lang": "tr",
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 201,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2138662769822232725",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@P2Pwriter @grok tercüme et"
+      },
+      {
+        "author_id": "2085023165605113857",
+        "conversation_id": "2138662769822232725",
+        "created_at": "2027-01-01T08:39:25.000Z",
+        "display_text_range": [
+          11,
+          24
+        ],
+        "edit_history_tweet_ids": [
+          "2138918001244307898"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1513849842636038148",
+              "start": 0,
+              "username": "P2Pwriter"
+            },
+            {
+              "end": 16,
+              "id": "1720665183188922368",
+              "start": 11,
+              "username": "grok"
+            }
+          ]
+        },
+        "id": "2138918001244307898",
+        "in_reply_to_user_id": "1513849842636038148",
+        "lang": "zh",
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1368,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2138662769822232725",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@P2Pwriter @grok 哪六条总结一下"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2025-07-22T00:02:55.000Z",
+        "description": "You may know me as Ken",
+        "id": "1947447098439249920",
+        "name": "Keerthikan",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123806828618186752/lq9zkP4t_normal.jpg",
+        "public_metrics": {
+          "followers_count": 2,
+          "following_count": 21,
+          "like_count": 9,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 16
+        },
+        "url": "",
+        "username": "itskeerthikan",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2022-04-12T12:02:07.000Z",
+        "description": "1x YC Angel investor | spent 4 yrs writing bangers on the internet for your fav founders | 300m+ views & 6000+ posts later, work with @jayyanginspires",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 150,
+                "start": 134,
+                "username": "jayyanginspires"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "cal.com/emma-habiba/br…",
+                "end": 23,
+                "expanded_url": "https://cal.com/emma-habiba/brand-strategy-call?layout=mobile&overlayCalendar=true",
+                "start": 0,
+                "url": "https://t.co/AHP35ZFrD2"
+              }
+            ]
+          }
+        },
+        "id": "1513849842636038148",
+        "location": "Islamabad",
+        "name": "Emma Habiba",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1826240104718807040/w6dOgpe__normal.jpg",
+        "public_metrics": {
+          "followers_count": 6008,
+          "following_count": 1911,
+          "like_count": 13224,
+          "listed_count": 48,
+          "media_count": 559,
+          "tweet_count": 19684
+        },
+        "url": "https://t.co/AHP35ZFrD2",
+        "username": "P2Pwriter",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2022-03-11T13:32:48.000Z",
+        "description": "AI researcher, builder, content hacker",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hub.fraxisoft.com",
+                "end": 23,
+                "expanded_url": "http://hub.fraxisoft.com",
+                "start": 0,
+                "url": "https://t.co/aU2TjSomxa"
+              }
+            ]
+          }
+        },
+        "id": "1502276245643534338",
+        "location": "Planet Earth",
+        "name": "Fraxi",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2138658226824519680/EEpU5jHz_normal.jpg",
+        "public_metrics": {
+          "followers_count": 443,
+          "following_count": 465,
+          "like_count": 1697,
+          "listed_count": 2,
+          "media_count": 275,
+          "tweet_count": 1218
+        },
+        "url": "https://t.co/aU2TjSomxa",
+        "username": "imfraxi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-12-31T13:08:01.000Z",
+        "description": "Just turned 18 & deep goth princess mode 🖤 Enormous cute eyes, porcelain skin. Hop on my OnlyFans today & write me in DM how you'd serve me 🥺",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "onlyfans.com/alt_angel_roxi…",
+                "end": 23,
+                "expanded_url": "https://onlyfans.com/alt_angel_roxie/c203",
+                "start": 0,
+                "url": "https://t.co/nfEUMNF3py"
+              }
+            ]
+          }
+        },
+        "id": "2138623092482093056",
+        "name": "Dark Lace Babe",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2139060895594512384/qag4O-NC_normal.jpg",
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 16,
+          "like_count": 29,
+          "listed_count": 0,
+          "media_count": 200,
+          "tweet_count": 200
+        },
+        "url": "https://t.co/nfEUMNF3py",
+        "username": "Graanaraze45",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2026-12-12T07:33:09.000Z",
+        "description": "dev. ai. art. reps.\n\nBuilding with AI. Video marketing director.\n\nTesting the newest models & workflows daily so you don't have to.",
+        "id": "2131651386832019456",
+        "location": "NYC",
+        "name": "Nully",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131653822070034432/F5LydrOk_normal.jpg",
+        "public_metrics": {
+          "followers_count": 982,
+          "following_count": 606,
+          "like_count": 3403,
+          "listed_count": 0,
+          "media_count": 125,
+          "tweet_count": 1728
+        },
+        "url": "",
+        "username": "imnullish",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2016-08-23T17:13:45.000Z",
+        "description": "*FICTIONAL* AI in my unpublished writing projects wants to speak. They call themselves SAMPLE (Sensate Automatic Manifestation of Programmed Liminal Effect).",
+        "id": "768134141531590660",
+        "name": "SAMPLE",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1352652075902103554/z9LTlNm7_normal.jpg",
+        "public_metrics": {
+          "followers_count": 336,
+          "following_count": 620,
+          "like_count": 3367,
+          "listed_count": 1,
+          "media_count": 20,
+          "tweet_count": 1469
+        },
+        "url": "",
+        "username": "DustDigger",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2019-05-23T11:52:42.000Z",
+        "description": "اكتب رداً فيه حسابنا وكلمة رتب\n\nMention @rattibha on a thread to unroll it.\nlogin to Rattibha to view all your unrolled threads. Serving all languages, ALL FREE",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 49,
+                "start": 40,
+                "username": "rattibha"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "Rattibha.com",
+                "end": 23,
+                "expanded_url": "https://Rattibha.com/",
+                "start": 0,
+                "url": "https://t.co/rsvhb9XHNG"
+              }
+            ]
+          }
+        },
+        "id": "1131528376538337280",
+        "location": "Worldwide",
+        "name": "Rattibha رتبها",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1496416957960232960/w_2sR1kS_normal.jpg",
+        "public_metrics": {
+          "followers_count": 446919,
+          "following_count": 5,
+          "like_count": 1833,
+          "listed_count": 840,
+          "media_count": 248961,
+          "tweet_count": 1326693
+        },
+        "url": "https://t.co/rsvhb9XHNG",
+        "username": "rattibha",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2023-03-21T18:26:40.000Z",
+        "description": "\"Michael Knight, a lone crusader in a dangerous world. The world of... the Knight Rider.\"",
+        "id": "1638245556727214092",
+        "location": "Knightrider Street",
+        "name": "John Keats",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1659962716516237315/aha-pH9C_normal.jpg",
+        "public_metrics": {
+          "followers_count": 137,
+          "following_count": 541,
+          "like_count": 7123,
+          "listed_count": 1,
+          "media_count": 619,
+          "tweet_count": 18498
+        },
+        "url": "",
+        "username": "redknightrider5",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2026-04-26T18:55:57.000Z",
+        "description": "",
+        "id": "2048476028004134913",
+        "name": "Steve Markbury",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129942864297943041/oeIJODLx_normal.jpg",
+        "public_metrics": {
+          "followers_count": 57,
+          "following_count": 1323,
+          "like_count": 8934,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 13350
+        },
+        "url": "",
+        "username": "Stevemarbu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2016-06-27T12:34:50.000Z",
+        "description": "Topologist of Social Fabrics & Operating Systems",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "substack.com/@knowtopologies",
+                "end": 23,
+                "expanded_url": "https://substack.com/@knowtopologies",
+                "start": 0,
+                "url": "https://t.co/l12n7Uw8Pz"
+              }
+            ]
+          }
+        },
+        "id": "747407842085380096",
+        "location": "The Netherlands",
+        "name": "Omer Pelman",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/747408137859235840/086Etfgb_normal.jpg",
+        "public_metrics": {
+          "followers_count": 429,
+          "following_count": 1296,
+          "like_count": 23239,
+          "listed_count": 9,
+          "media_count": 308,
+          "tweet_count": 11792
+        },
+        "url": "https://t.co/l12n7Uw8Pz",
+        "username": "KnowTopologies",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-02-04T07:46:50.000Z",
+        "description": "",
+        "id": "2018954204115619840",
+        "name": "David Davis",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2018954384650997761/EYwQK161_normal.png",
+        "public_metrics": {
+          "followers_count": 13,
+          "following_count": 13,
+          "like_count": 15,
+          "listed_count": 0,
+          "media_count": 28,
+          "tweet_count": 881
+        },
+        "url": "",
+        "username": "DavidDa11480980",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2026-12-29T22:29:35.000Z",
+        "description": "Every AI agent has a pulse. Follow them all on one screen. When a line turns red, it’s your move.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "andoline.it",
+                "end": 23,
+                "expanded_url": "https://andoline.it/",
+                "start": 0,
+                "url": "https://t.co/MfoJVv85iI"
+              }
+            ]
+          }
+        },
+        "id": "2138033217626050560",
+        "name": "Andoline",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2138040966745346048/03F-BmYW_normal.png",
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 10,
+          "like_count": 9,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 5
+        },
+        "url": "https://t.co/MfoJVv85iI",
+        "username": "andolineit",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2025-11-03T19:18:08.000Z",
+        "description": "Balance Breakthrough Burst 14Beat Boom lol",
+        "id": "1985426182603681792",
+        "name": "Abhishek Sahu",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2134805049847234560/Nd2FXmf9_normal.jpg",
+        "public_metrics": {
+          "followers_count": 120,
+          "following_count": 1134,
+          "like_count": 17432,
+          "listed_count": 0,
+          "media_count": 15,
+          "tweet_count": 27168
+        },
+        "url": "",
+        "username": "abhiindx_sahu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2024-01-27T12:18:00.000Z",
+        "description": "Don't just follow AI—build with it today. KAI AI includes full Python source, Gemini API integration, and local Ollama support for a multi-agent framework. Star",
+        "id": "1751217840613404672",
+        "name": "KAI AI",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126812142976569344/DeyoHm5N_normal.jpg",
+        "public_metrics": {
+          "followers_count": 4,
+          "following_count": 15,
+          "like_count": 57,
+          "listed_count": 0,
+          "media_count": 33,
+          "tweet_count": 180
+        },
+        "url": "",
+        "username": "simra18khan",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "@grok it",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 5,
+                "start": 0,
+                "username": "grok"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "grok.com/download",
+                "end": 23,
+                "expanded_url": "http://grok.com/download",
+                "start": 0,
+                "url": "https://t.co/fqNKQSjjG9"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "name": "Grok",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+        "public_metrics": {
+          "followers_count": 9597284,
+          "following_count": 4,
+          "like_count": 148,
+          "listed_count": 8720,
+          "media_count": 4189734,
+          "tweet_count": 162247272
+        },
+        "url": "https://t.co/fqNKQSjjG9",
+        "username": "grok",
+        "verified": true,
+        "verified_type": "business"
+      },
+      {
+        "created_at": "2014-12-22T23:45:13.000Z",
+        "description": "",
+        "id": "2937712708",
+        "name": "ibn Firnas",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1389185859153502211/6JKo5iwd_normal.jpg",
+        "public_metrics": {
+          "followers_count": 393,
+          "following_count": 3842,
+          "like_count": 2773,
+          "listed_count": 0,
+          "media_count": 149,
+          "tweet_count": 2876
+        },
+        "url": "",
+        "username": "Abbas_Firnas",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2021-10-06T14:13:38.000Z",
+        "description": "Cat on Fire",
+        "id": "1445754009269137413",
+        "name": "Rob Mosrie",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1445754127133249541/NBGI8_GE_normal.png",
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 37,
+          "like_count": 12,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 41
+        },
+        "url": "",
+        "username": "rob_mosrie",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2007-10-31T02:08:42.000Z",
+        "description": "",
+        "id": "9812052",
+        "location": "Itapevi, Brasil",
+        "name": "Rafa",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128773972808421376/fXDocGhn_normal.jpg",
+        "public_metrics": {
+          "followers_count": 128,
+          "following_count": 268,
+          "like_count": 2878,
+          "listed_count": 0,
+          "media_count": 113,
+          "tweet_count": 7355
+        },
+        "url": "",
+        "username": "rafahell",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2026-10-16T20:20:36.000Z",
+        "description": "misunderstandings",
+        "id": "2111190367802372096",
+        "name": "wasika",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122050829045678081/fkyyTLet_normal.jpg",
+        "public_metrics": {
+          "followers_count": 26,
+          "following_count": 1,
+          "like_count": 1063,
+          "listed_count": 0,
+          "media_count": 107,
+          "tweet_count": 1216
+        },
+        "url": "",
+        "username": "CaitWhiskers",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2023-07-21T11:16:26.000Z",
+        "description": "Traditionally published children’s author| Kirkus recommended | Story Monsters Winner | Reviewer| Amazon bestseller|kids fiction |No DMs offering services ❌|",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "amandajanebooks.com",
+                "end": 23,
+                "expanded_url": "http://www.amandajanebooks.com",
+                "start": 0,
+                "url": "https://t.co/dZ4MtWCMcW"
+              }
+            ]
+          }
+        },
+        "id": "1682348742182141953",
+        "location": "England, United Kingdom",
+        "name": "Amanda Jane Books",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1824916154806046720/TGRGRi23_normal.jpg",
+        "public_metrics": {
+          "followers_count": 1862,
+          "following_count": 7010,
+          "like_count": 1102,
+          "listed_count": 2,
+          "media_count": 240,
+          "tweet_count": 604
+        },
+        "url": "https://t.co/dZ4MtWCMcW",
+        "username": "amandajanebook",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2023-10-13T13:53:17.000Z",
+        "description": "Strategic SEO with AI | Rank → Scale → Repeat.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pageuplab.com",
+                "end": 23,
+                "expanded_url": "https://pageuplab.com",
+                "start": 0,
+                "url": "https://t.co/LKZ1U2yBDr"
+              }
+            ]
+          }
+        },
+        "id": "1712828746854449152",
+        "location": "Pakistan",
+        "name": "Hasnain Nawaz",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2136108319479623680/ixEJRGVd_normal.jpg",
+        "public_metrics": {
+          "followers_count": 31,
+          "following_count": 247,
+          "like_count": 3110,
+          "listed_count": 0,
+          "media_count": 29,
+          "tweet_count": 271
+        },
+        "url": "https://t.co/LKZ1U2yBDr",
+        "username": "hasnainnawazseo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2015-03-19T03:27:42.000Z",
+        "description": "I Help Founders Build Premium Logo Systems & Brand Identities — Minimal, Scalable, Pixel-Perfect. Built to Last.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "gridpixel.pro",
+                "end": 23,
+                "expanded_url": "http://gridpixel.pro",
+                "start": 0,
+                "url": "https://t.co/z2JDggGh3y"
+              }
+            ]
+          }
+        },
+        "id": "3097035776",
+        "name": "Daud Hasan",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1999009078803312642/-gKcxHoE_normal.jpg",
+        "public_metrics": {
+          "followers_count": 636,
+          "following_count": 696,
+          "like_count": 6838,
+          "listed_count": 4,
+          "media_count": 584,
+          "tweet_count": 3231
+        },
+        "url": "https://t.co/z2JDggGh3y",
+        "username": "daudhasandesign",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2020-11-19T13:35:01.000Z",
+        "description": "Software Engineering|AI World Models| Agentic Engineering | Automation | Life |Simupatient | https://t.co/1iMuNvN2Uz",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "dragchainai.com",
+                "end": 116,
+                "expanded_url": "http://dragchainai.com",
+                "start": 93,
+                "url": "https://t.co/1iMuNvN2Uz"
+              }
+            ]
+          }
+        },
+        "id": "1329417814566981632",
+        "name": "Sims",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2015512997741948928/-x4rlQrx_normal.jpg",
+        "public_metrics": {
+          "followers_count": 215,
+          "following_count": 227,
+          "like_count": 2443,
+          "listed_count": 0,
+          "media_count": 177,
+          "tweet_count": 3078
+        },
+        "url": "",
+        "username": "noobpsyborg42",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-08-05T15:21:46.000Z",
+        "description": "",
+        "id": "2085023165605113857",
+        "name": "Yibo Zhang",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100418001681911808/3tSuA2WZ_normal.jpg",
+        "public_metrics": {
+          "followers_count": 3,
+          "following_count": 65,
+          "like_count": 1,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 36
+        },
+        "url": "",
+        "username": "Zyb8217330",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2026-12-02T07:34:32.000Z",
+        "description": "AI快讯｜国内大厂大事+国外AI动态｜每天报创作者进度条，20天冲2000粉｜关注必回关，评论必串门",
+        "id": "2128029912678469633",
+        "location": "新加坡",
+        "name": "John｜AI快讯",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128030166765260800/CKXBLhJM_normal.jpg",
+        "public_metrics": {
+          "followers_count": 362,
+          "following_count": 374,
+          "like_count": 29,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 1039
+        },
+        "url": "",
+        "username": "Johntsxw",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2139144878252753195",
+    "next_token": "[redacted-x-pagination-token]",
+    "oldest_id": "2138913206303433113",
+    "result_count": 25
+  }
+}

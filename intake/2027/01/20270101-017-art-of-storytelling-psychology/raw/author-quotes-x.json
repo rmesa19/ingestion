@@ -1,0 +1,176 @@
+{
+  "data": [
+    {
+      "attachments": {
+        "media_keys": [
+          "3_2138662722678259712",
+          "3_2138662727531089920",
+          "3_2138662731393966080",
+          "3_2138662735143727104",
+          "3_2138662739220525056",
+          "3_2138662742953541632",
+          "3_2138662747214958593",
+          "3_2138662751203692544",
+          "3_2138662754798178304",
+          "3_2138662758698913792",
+          "3_2138662762679341058",
+          "3_2138662766479380481"
+        ]
+      },
+      "author_id": "1513849842636038148",
+      "created_at": "2026-12-31T15:45:13.000Z",
+      "edit_history_tweet_ids": [
+        "2138662769822232725"
+      ],
+      "id": "2138662769822232725",
+      "public_metrics": {
+        "bookmark_count": 5115,
+        "impression_count": 189114,
+        "like_count": 4002,
+        "quote_count": 20,
+        "reply_count": 27,
+        "retweet_count": 688
+      },
+      "text": "The art of psychology behind addictive storytelling: https://t.co/kDWYx71GlK",
+      "url": "https://x.com/P2Pwriter/status/2138662769822232725"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "height": 2700,
+        "media_key": "3_2138662722678259712",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha4OakebgAAx-aW.png",
+        "width": 2160
+      },
+      {
+        "height": 2700,
+        "media_key": "3_2138662727531089920",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha4Oa2jb0AAsk4m.png",
+        "width": 2160
+      },
+      {
+        "height": 2700,
+        "media_key": "3_2138662731393966080",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha4ObE8aoAAMMZa.png",
+        "width": 2160
+      },
+      {
+        "height": 2700,
+        "media_key": "3_2138662735143727104",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha4ObS6bcAABp0x.png",
+        "width": 2160
+      },
+      {
+        "height": 2700,
+        "media_key": "3_2138662739220525056",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha4ObiGacAArrFV.png",
+        "width": 2160
+      },
+      {
+        "height": 2700,
+        "media_key": "3_2138662742953541632",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha4ObwAbwAABS1Y.png",
+        "width": 2160
+      },
+      {
+        "height": 2700,
+        "media_key": "3_2138662747214958593",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha4Ob_4b0AEJluO.png",
+        "width": 2160
+      },
+      {
+        "height": 2700,
+        "media_key": "3_2138662751203692544",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha4OcOvbEAAYxpu.png",
+        "width": 2160
+      },
+      {
+        "height": 2700,
+        "media_key": "3_2138662754798178304",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha4OccIakAAT1n7.png",
+        "width": 2160
+      },
+      {
+        "height": 2700,
+        "media_key": "3_2138662758698913792",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha4OcqqbEAAlQXi.png",
+        "width": 2160
+      },
+      {
+        "height": 2700,
+        "media_key": "3_2138662762679341058",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha4Oc5fbkAIbWwl.png",
+        "width": 2160
+      },
+      {
+        "height": 2700,
+        "media_key": "3_2138662766479380481",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha4OdHpbkAEMYJg.png",
+        "width": 2160
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2022-04-12T12:02:07.000Z",
+        "description": "1x YC Angel investor | spent 4 yrs writing bangers on the internet for your fav founders | 300m+ views & 6000+ posts later, work with @jayyanginspires",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 150,
+                "start": 134,
+                "username": "jayyanginspires"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "cal.com/emma-habiba/br…",
+                "end": 23,
+                "expanded_url": "https://cal.com/emma-habiba/brand-strategy-call?layout=mobile&overlayCalendar=true",
+                "start": 0,
+                "url": "https://t.co/AHP35ZFrD2"
+              }
+            ]
+          }
+        },
+        "id": "1513849842636038148",
+        "location": "Islamabad",
+        "name": "Emma Habiba",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1826240104718807040/w6dOgpe__normal.jpg",
+        "public_metrics": {
+          "followers_count": 6008,
+          "following_count": 1911,
+          "like_count": 13224,
+          "listed_count": 48,
+          "media_count": 559,
+          "tweet_count": 19684
+        },
+        "url": "https://t.co/AHP35ZFrD2",
+        "username": "P2Pwriter",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2138662769822232725",
+    "next_token": "[redacted-x-pagination-token]",
+    "oldest_id": "2138662769822232725",
+    "result_count": 1
+  }
+}

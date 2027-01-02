@@ -1,0 +1,44 @@
+{
+  "data": {
+    "created_at": "2022-04-12T12:02:07.000Z",
+    "description": "1x YC Angel investor | spent 4 yrs writing bangers on the internet for your fav founders | 300m+ views & 6000+ posts later, work with @jayyanginspires",
+    "entities": {
+      "description": {
+        "mentions": [
+          {
+            "end": 150,
+            "start": 134,
+            "username": "jayyanginspires"
+          }
+        ]
+      },
+      "url": {
+        "urls": [
+          {
+            "display_url": "cal.com/emma-habiba/br…",
+            "end": 23,
+            "expanded_url": "https://cal.com/emma-habiba/brand-strategy-call?layout=mobile&overlayCalendar=true",
+            "start": 0,
+            "url": "https://t.co/AHP35ZFrD2"
+          }
+        ]
+      }
+    },
+    "id": "1513849842636038148",
+    "location": "Islamabad",
+    "name": "Emma Habiba",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1826240104718807040/w6dOgpe__normal.jpg",
+    "public_metrics": {
+      "followers_count": 6008,
+      "following_count": 1911,
+      "like_count": 13224,
+      "listed_count": 48,
+      "media_count": 559,
+      "tweet_count": 19684
+    },
+    "url": "https://t.co/AHP35ZFrD2",
+    "username": "P2Pwriter",
+    "verified": true,
+    "verified_type": "blue"
+  }
+}
