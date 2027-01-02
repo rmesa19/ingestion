@@ -1,0 +1,49 @@
+[
+  {
+    "file": "post-media/post-article-cover.jpg",
+    "post_id": "2135161389144825861",
+    "media_key": "3_2135159822425169920",
+    "url": "https://pbs.twimg.com/media/HaGci8JWoAAiO6o.jpg",
+    "relationship": "[cover image of X article published as main post]",
+    "download_url": "https://pbs.twimg.com/media/HaGci8JWoAAiO6o?format=jpg&name=orig",
+    "bytes": 36458,
+    "sha256": "3e0a78d2920f9c72372079f8eb2bbbd25ba74c868cfcf66b8c4bdcb8010f0d8a",
+    "type": "photo",
+    "width": 832,
+    "height": 480,
+    "duration_seconds": null,
+    "over_25_mb": false
+  },
+  {
+    "file": "post-media/quoting-2136340344539398224-video.mp4",
+    "post_id": "2136340344539398224",
+    "media_key": "13_2136340303401324544",
+    "url": "https://video.twimg.com/amplify_video/2136340303401324544/vid/avc1/1920x1080/inThjm2vh3M1xxg-.mp4",
+    "relationship": "[video 1 of 1 attached to later post by same author quoting the main post]",
+    "download_url": "https://video.twimg.com/amplify_video/2136340303401324544/vid/avc1/1920x1080/inThjm2vh3M1xxg-.mp4",
+    "bytes": 10781860,
+    "sha256": "6a9d81e49c6df07f5e2d07357746c488f4d4b153485d9de1eeb44409143194b8",
+    "type": "video",
+    "width": 1920,
+    "height": 1080,
+    "duration_seconds": 56.9,
+    "has_audio": true,
+    "codec": "h264",
+    "over_25_mb": false
+  },
+  {
+    "file": "post-media/quoting-2136340344539398224-video-preview.jpg",
+    "post_id": "2136340344539398224",
+    "media_key": "13_2136340303401324544",
+    "url": "https://pbs.twimg.com/amplify_video_thumb/2136340303401324544/img/yU_UN7irPDKQsMe7.jpg",
+    "relationship": "[preview image of video attached to later post by same author quoting the main post]",
+    "download_url": "https://pbs.twimg.com/amplify_video_thumb/2136340303401324544/img/yU_UN7irPDKQsMe7?format=jpg&name=orig",
+    "bytes": 314751,
+    "sha256": "9c6df764be197be967c22214812fff2c01f5c125785566fc708dc3a65702de6f",
+    "type": "photo",
+    "width": 1920,
+    "height": 1080,
+    "duration_seconds": null,
+    "over_25_mb": false
+  }
+]

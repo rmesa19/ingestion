@@ -1,0 +1,26 @@
+0 camera appearances.
+1 person running the entire pipeline.
+30 faceless YouTube uploads a month.
+Most people fail at YouTube AI automation because they paste one lazy ChatGPT prompt, slap stock footage over a robotic voice, and get demonetized under YouTube's inauthentic content policy.
+Here is the exact step-by-step AI automation blueprint that actually retains viewers and stays monetizable:
+1. Pick a High-RPM, Story-Driven Niche
+Views mean nothing if your RPM is $1. Focus on niches advertisers actually pay for:
+Finance & Business Breakdowns ($15–$30 RPM)
+AI Tools & Tech Case Studies ($10–$20 RPM)
+History, Crime & Mini-Documentaries ($12–$25 RPM)
+2. Engineer Retention Scripts (Not Generic Essays)
+Most viewers drop in the first 15 seconds. Prompt your LLM for pacing and structure, not fluff:
+Write a 1,400-word YouTube script on [Topic]. No intro greetings. Open with a 2-sentence pattern interrupt that states the stakes. Every 45 seconds, close one open loop and open the next. Write in short spoken sentences.
+Then edit the first 60 seconds yourself. That's where 70% of retention is won.
+3. The Lean Automation Stack
+Research & Scripting: Claude or ChatGPT (trained on your top 5 winning transcripts)
+Voiceover: ElevenLabs (custom pacing, subtle pauses, never default robotic settings)
+Visuals & Motion: Midjourney or Flux for key frames + Runway/Kling for 3–5s motion clips
+Editing & Captions: CapCut Pro or Premiere templates with dynamic zooms and sound design
+4. The 3 Rules That Keep Channels Growing
+Title + Thumbnail First: Never write a script until the thumbnail concept makes you want to click.
+Batch Everything: 1 day for 8–10 scripts, 1 day for voice + visuals, 2 days for assembly.
+Add Human Taste: Curate the angle, tighten the pacing, cut dead air. YouTube rewards original framing, not mass-printed slop.
+The Takeaway
+AI doesn't replace the creator — it replaces the 6-person production team.
+Automate the repetitive pipeline. Keep human control over the hook, the angle, and the packaging.
