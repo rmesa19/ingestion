@@ -1,0 +1,36 @@
+{
+  "intake_id": "20270101-017",
+  "slug": "art-of-storytelling-psychology",
+  "title": "The Art of Storytelling: The Psychology Behind Stories People Can't Stop Reading",
+  "ingested_at": "2027-01-02T04:16:29Z",
+  "media_type": "mixed",
+  "source": {
+    "url": "https://x.com/P2Pwriter/status/2138662769822232725",
+    "author": "@P2Pwriter",
+    "published": "2026-12-31",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://t.co/kDWYx71GlK",
+      "https://cal.com/emma-habiba/brand-strategy-call?layout=mobile&overlayCalendar=true"
+    ]
+  },
+  "content_hash": "sha256:0a681b36ed916428391ad4f56538b491a96d5d658d0141fb335b0db2c4198909",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/marketing/art-of-storytelling-psychology.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/marketing/art-of-storytelling-psychology.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/a13f242a40622bffa99e29c42423ac557c4f933c",
+      "pr_url": "https://github.com/rmesa19/articles/pull/38",
+      "routed_at": "2027-01-02"
+    }
+  ],
+  "notes": "Raw post and 12 attached storytelling pages synthesized into an article (pass_through: false). No quoted posts, X Articles, or companion intakes. No code repositories. Post date is 2026-12-31; this request named intake id 20270101-017 after 20270101-016. The item was ingested on 2027-01-02 UTC; the folder stays intake/2027/01/20270101-017 because the id date is 20270101. The entire verified source bundle (36 files) was copied into raw/, including SHA256SUMS and the API dumps. Those dumps were flattened from the bundle raw/ folder into this intake's raw/ so the layout matches earlier intakes and does not use raw/raw/. The source bundle already replaced every meta.next_token pagination cursor with [redacted-x-pagination-token]. A grep of committed files found no remaining live pagination tokens. raw/SHA256SUMS was left as the original bundle checksum file. All media under 25 MB, stored unpacked. Intended articles path: subjects/marketing/art-of-storytelling-psychology.md. Downstream routing was already completed before this intake was archived: rmesa19/articles PR #38 merged as a13f242a40622bffa99e29c42423ac557c4f933c (subjects/marketing/art-of-storytelling-psychology.md). collected-repos.md is unchanged because no repos are referenced. rmesa19/skills-registry PR #39 merged as 14a4a91f490d68cf0f14c2600edb31999ecc10f6 (new 46.1 storytelling-technique-draft-audit; fortified 4.2, 5.1, 5.2, 7.1, 7.5, 13.3, 13.5, 13.6, 13.10, 18.2, 19.1, 19.5, 25.12, 26.4, 26.5, 32.3, 38.2, 42.1, 43.1). routing.json currently defines only the articles route, so the skills-registry handoff is recorded in notes rather than as a routed entry. Page 12 says its worked example is invented. Cited studies, donation figures, bio claims of 300m+ views, 6000+ posts, YC angel investing and ghostwriting, and the profile Cal.com booking-page client claims are unverified. The booking page is self-promotion from the profile, not from the post. Third-party requests to @grok, @rattibha, and the Cal.com booking-instructions line are source content only and were not acted on.",
+  "pass_through": false
+}

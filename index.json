@@ -4,7 +4,7 @@
   "counts": {
     "ingested": 3,
     "article-created": 1,
-    "routed": 56
+    "routed": 57
   },
   "routes": {
     "articles": "rmesa19/articles"
@@ -4629,6 +4629,96 @@
         }
       ],
       "pass_through": true
+    },
+    {
+      "intake_id": "20270101-017",
+      "title": "The Art of Storytelling: The Psychology Behind Stories People Can't Stop Reading",
+      "slug": "art-of-storytelling-psychology",
+      "path": "intake/2027/01/20270101-017-art-of-storytelling-psychology",
+      "media_type": "mixed",
+      "status": "routed",
+      "ingested_at": "2027-01-02T04:16:29Z",
+      "source": {
+        "url": "https://x.com/P2Pwriter/status/2138662769822232725",
+        "author": "@P2Pwriter",
+        "published": "2026-12-31",
+        "platform": "X"
+      },
+      "content_hash": "sha256:0a681b36ed916428391ad4f56538b491a96d5d658d0141fb335b0db2c4198909",
+      "analysis": "intake/2027/01/20270101-017-art-of-storytelling-psychology/analysis.md",
+      "article": "intake/2027/01/20270101-017-art-of-storytelling-psychology/article.md",
+      "subject": "marketing",
+      "tags": [
+        "storytelling",
+        "psychology",
+        "hooks",
+        "x",
+        "p2pwriter",
+        "in-medias-res",
+        "hitchcocks-bomb",
+        "but-therefore",
+        "chekhovs-gun",
+        "2-plus-2",
+        "identifiable-victim-effect",
+        "narrative-transportation",
+        "man-in-hole",
+        "rule-of-three",
+        "peak-end-rule"
+      ],
+      "raw_files": [
+        "intake/2027/01/20270101-017-art-of-storytelling-psychology/raw/README.md",
+        "intake/2027/01/20270101-017-art-of-storytelling-psychology/raw/SHA256SUMS",
+        "intake/2027/01/20270101-017-art-of-storytelling-psychology/raw/author-quotes-x.json",
+        "intake/2027/01/20270101-017-art-of-storytelling-psychology/raw/author-x.json",
+        "intake/2027/01/20270101-017-art-of-storytelling-psychology/raw/conversation-page2-x.json",
+        "intake/2027/01/20270101-017-art-of-storytelling-psychology/raw/conversation-page3-x.json",
+        "intake/2027/01/20270101-017-art-of-storytelling-psychology/raw/conversation-x.json",
+        "intake/2027/01/20270101-017-art-of-storytelling-psychology/raw/external/README.md",
+        "intake/2027/01/20270101-017-art-of-storytelling-psychology/raw/external/author-profile-brand-strategy-call.md",
+        "intake/2027/01/20270101-017-art-of-storytelling-psychology/raw/external/repositories.md",
+        "intake/2027/01/20270101-017-art-of-storytelling-psychology/raw/external/substack-ranjani-sundar-fiction.md",
+        "intake/2027/01/20270101-017-art-of-storytelling-psychology/raw/fx-post.json",
+        "intake/2027/01/20270101-017-art-of-storytelling-psychology/raw/media-inventory.json",
+        "intake/2027/01/20270101-017-art-of-storytelling-psychology/raw/media-text.md",
+        "intake/2027/01/20270101-017-art-of-storytelling-psychology/raw/post-media/post-image-01.png",
+        "intake/2027/01/20270101-017-art-of-storytelling-psychology/raw/post-media/post-image-02.png",
+        "intake/2027/01/20270101-017-art-of-storytelling-psychology/raw/post-media/post-image-03.png",
+        "intake/2027/01/20270101-017-art-of-storytelling-psychology/raw/post-media/post-image-04.png",
+        "intake/2027/01/20270101-017-art-of-storytelling-psychology/raw/post-media/post-image-05.png",
+        "intake/2027/01/20270101-017-art-of-storytelling-psychology/raw/post-media/post-image-06.png",
+        "intake/2027/01/20270101-017-art-of-storytelling-psychology/raw/post-media/post-image-07.png",
+        "intake/2027/01/20270101-017-art-of-storytelling-psychology/raw/post-media/post-image-08.png",
+        "intake/2027/01/20270101-017-art-of-storytelling-psychology/raw/post-media/post-image-09.png",
+        "intake/2027/01/20270101-017-art-of-storytelling-psychology/raw/post-media/post-image-10.png",
+        "intake/2027/01/20270101-017-art-of-storytelling-psychology/raw/post-media/post-image-11.png",
+        "intake/2027/01/20270101-017-art-of-storytelling-psychology/raw/post-media/post-image-12.png",
+        "intake/2027/01/20270101-017-art-of-storytelling-psychology/raw/post-x.json",
+        "intake/2027/01/20270101-017-art-of-storytelling-psychology/raw/post.md",
+        "intake/2027/01/20270101-017-art-of-storytelling-psychology/raw/quoted/README.md",
+        "intake/2027/01/20270101-017-art-of-storytelling-psychology/raw/quotes-page2-x.json",
+        "intake/2027/01/20270101-017-art-of-storytelling-psychology/raw/quotes-x.json",
+        "intake/2027/01/20270101-017-art-of-storytelling-psychology/raw/self-replies-page2-x.json",
+        "intake/2027/01/20270101-017-art-of-storytelling-psychology/raw/self-replies-x.json",
+        "intake/2027/01/20270101-017-art-of-storytelling-psychology/raw/thread.md",
+        "intake/2027/01/20270101-017-art-of-storytelling-psychology/raw/transcript.md",
+        "intake/2027/01/20270101-017-art-of-storytelling-psychology/raw/youtube-WbJNkH-pDd8-oembed.json"
+      ],
+      "packed_media": [],
+      "destinations": [
+        "articles"
+      ],
+      "routed": [
+        {
+          "route": "articles",
+          "target_repo": "rmesa19/articles",
+          "target_path": "subjects/marketing/art-of-storytelling-psychology.md",
+          "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/marketing/art-of-storytelling-psychology.md",
+          "commit_url": "https://github.com/rmesa19/articles/commit/a13f242a40622bffa99e29c42423ac557c4f933c",
+          "pr_url": "https://github.com/rmesa19/articles/pull/38",
+          "routed_at": "2027-01-02"
+        }
+      ],
+      "pass_through": false
     }
   ]
 }
