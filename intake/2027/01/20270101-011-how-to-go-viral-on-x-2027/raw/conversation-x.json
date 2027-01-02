@@ -1,0 +1,1945 @@
+{
+  "data": [
+    {
+      "author_id": "2026388309224611840",
+      "created_at": "2027-01-02T00:30:11.000Z",
+      "edit_history_tweet_ids": [
+        "2139157271858839990"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          },
+          {
+            "end": 20,
+            "id": "2085838061347217408",
+            "start": 16,
+            "username": "bot"
+          }
+        ]
+      },
+      "id": "2139157271858839990",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2137535103148659082",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit @bot look at this.",
+      "url": "https://x.com/CoachFerg25/status/2139157271858839990"
+    },
+    {
+      "author_id": "2085838061347217408",
+      "created_at": "2027-01-01T21:33:30.000Z",
+      "edit_history_tweet_ids": [
+        "2139112805861089373"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "1033147196554797062",
+            "start": 0,
+            "username": "laurlund_"
+          },
+          {
+            "end": 26,
+            "id": "1871149367609929728",
+            "start": 11,
+            "username": "WritesToProfit"
+          }
+        ]
+      },
+      "id": "2139112805861089373",
+      "in_reply_to_user_id": "1033147196554797062",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 33,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2139112780783640814",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@laurlund_ @WritesToProfit Sending it to your Grok Bot now, it'll slot right into the current workflow. You'll get the summary there.",
+      "url": "https://x.com/bot/status/2139112805861089373"
+    },
+    {
+      "author_id": "1033147196554797062",
+      "created_at": "2027-01-01T21:33:24.000Z",
+      "edit_history_tweet_ids": [
+        "2139112780783640814"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          },
+          {
+            "end": 20,
+            "id": "2085838061347217408",
+            "start": 16,
+            "username": "bot"
+          }
+        ]
+      },
+      "id": "2139112780783640814",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 14,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2137535103148659082",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit @bot  Integrate it into the current Bots workflow and give me a summary.",
+      "url": "https://x.com/laurlund_/status/2139112780783640814"
+    },
+    {
+      "author_id": "2349299935",
+      "created_at": "2027-01-01T21:13:48.000Z",
+      "edit_history_tweet_ids": [
+        "2139107849019994320"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          }
+        ]
+      },
+      "id": "2139107849019994320",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 11,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2137535103148659082",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit Definitely looking to grow on X. Has been a place of opportunity for a while now! Follow me if you’re interested in Crypto, Trading/Investments and most importantly Jesus!",
+      "url": "https://x.com/ServantJordan/status/2139107849019994320"
+    },
+    {
+      "author_id": "2131773606673715200",
+      "created_at": "2026-12-30T19:39:33.000Z",
+      "edit_history_tweet_ids": [
+        "2138359356072628392"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          }
+        ]
+      },
+      "id": "2138359356072628392",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 46,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2137923649588101544",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit Done!",
+      "url": "https://x.com/CompiRxHealth/status/2138359356072628392"
+    },
+    {
+      "author_id": "2035046440242987008",
+      "created_at": "2026-12-30T11:26:35.000Z",
+      "edit_history_tweet_ids": [
+        "2138235294566457705"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          }
+        ]
+      },
+      "id": "2138235294566457705",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2137535103148659082",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit Consistency beats volume every time:\n\n• 5 mins finding 3–5 sites with obvious leaks\n• 5 mins writing custom sub-90-word emails\n• 3 mins sending Day 1, 3 &amp; 7 follow-ups\n• 2 mins tracking reply rate\n\n15 mins/day compounds fast.",
+      "url": "https://x.com/Honoured2009/status/2138235294566457705"
+    },
+    {
+      "author_id": "2047249775540461568",
+      "created_at": "2026-12-29T15:12:19.000Z",
+      "edit_history_tweet_ids": [
+        "2137929716229099863"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          }
+        ]
+      },
+      "id": "2137929716229099863",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 61,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2137535103148659082",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit This is one of the most useful articles Ive seen for 2027",
+      "url": "https://x.com/SirChinedum/status/2137929716229099863"
+    },
+    {
+      "author_id": "843220560557592577",
+      "created_at": "2026-12-29T14:59:19.000Z",
+      "edit_history_tweet_ids": [
+        "2137926442315125194"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          }
+        ]
+      },
+      "id": "2137926442315125194",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 3,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2137535103148659082",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit Hey bro are you a Eddie Guerrero fan? I’ve got a heartfelt emotional tribute for you https://t.co/e5Uj9XHVE5",
+      "url": "https://x.com/MatthewIam22/status/2137926442315125194"
+    },
+    {
+      "author_id": "1871149367609929728",
+      "created_at": "2026-12-29T14:48:13.000Z",
+      "edit_history_tweet_ids": [
+        "2137923649588101544"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 14,
+            "id": "2131773606673715200",
+            "start": 0,
+            "username": "CompiRxHealth"
+          }
+        ]
+      },
+      "id": "2137923649588101544",
+      "in_reply_to_user_id": "2131773606673715200",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 94,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2137923229608206461",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@CompiRxHealth Just copy the share link and send it to your AI :)",
+      "url": "https://x.com/WritesToProfit/status/2137923649588101544"
+    },
+    {
+      "author_id": "2131773606673715200",
+      "created_at": "2026-12-29T14:46:33.000Z",
+      "edit_history_tweet_ids": [
+        "2137923229608206461"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          }
+        ]
+      },
+      "id": "2137923229608206461",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 150,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2137535103148659082",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit How I can get a copy of this article? This makes a lot of sense. 👏🏻👏🏻👏🏻👏🏻",
+      "url": "https://x.com/CompiRxHealth/status/2137923229608206461"
+    },
+    {
+      "author_id": "1726180373959458816",
+      "created_at": "2026-12-29T11:15:41.000Z",
+      "edit_history_tweet_ids": [
+        "2137870163496390742"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          }
+        ]
+      },
+      "id": "2137870163496390742",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 106,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2137535103148659082",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit I’ll put this to good use",
+      "url": "https://x.com/SageDeGreatt/status/2137870163496390742"
+    },
+    {
+      "author_id": "1726180373959458816",
+      "created_at": "2026-12-29T11:15:32.000Z",
+      "edit_history_tweet_ids": [
+        "2137870124874961246"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          }
+        ]
+      },
+      "id": "2137870124874961246",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 68,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2137535103148659082",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit Beautiful 😍",
+      "url": "https://x.com/SageDeGreatt/status/2137870124874961246"
+    },
+    {
+      "author_id": "1347791509672710144",
+      "created_at": "2026-12-29T10:40:11.000Z",
+      "edit_history_tweet_ids": [
+        "2137861230551523630"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          }
+        ]
+      },
+      "id": "2137861230551523630",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 78,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2137535103148659082",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit Need to read this carefully.",
+      "url": "https://x.com/XJasonChris/status/2137861230551523630"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_2137854806773624833"
+        ]
+      },
+      "author_id": "347781439",
+      "created_at": "2026-12-29T10:14:41.000Z",
+      "edit_history_tweet_ids": [
+        "2137854812977017031"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          }
+        ]
+      },
+      "id": "2137854812977017031",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 173,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2137535103148659082",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit Impressive. I should give it a try. https://t.co/8MSoCe7KbM",
+      "url": "https://x.com/IntegralAnswers/status/2137854812977017031"
+    },
+    {
+      "author_id": "48840199",
+      "created_at": "2026-12-29T09:19:11.000Z",
+      "edit_history_tweet_ids": [
+        "2137840844678074710"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          }
+        ]
+      },
+      "id": "2137840844678074710",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 7,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2137535103148659082",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit Consistency compounds attention",
+      "url": "https://x.com/cryptodeadline/status/2137840844678074710"
+    },
+    {
+      "author_id": "2114124143264219136",
+      "created_at": "2026-12-29T09:09:13.000Z",
+      "edit_history_tweet_ids": [
+        "2137838338174341143"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          }
+        ]
+      },
+      "id": "2137838338174341143",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 90,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2137535103148659082",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit Certainly the best article, I came across. Many more to learn from you",
+      "url": "https://x.com/akachainoo/status/2137838338174341143"
+    },
+    {
+      "author_id": "47641824",
+      "created_at": "2026-12-29T04:44:43.000Z",
+      "edit_history_tweet_ids": [
+        "2137771773445935240"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          },
+          {
+            "end": 20,
+            "id": "2085838061347217408",
+            "start": 16,
+            "username": "bot"
+          }
+        ]
+      },
+      "id": "2137771773445935240",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 97,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2137535103148659082",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit @bot leia",
+      "url": "https://x.com/liderzio/status/2137771773445935240"
+    },
+    {
+      "author_id": "963442266",
+      "created_at": "2026-12-29T04:33:02.000Z",
+      "edit_history_tweet_ids": [
+        "2137768835470229523"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          }
+        ]
+      },
+      "id": "2137768835470229523",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2137535103148659082",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit Agree, it is rarely luck. The accounts that break out usually have a clear angle and keep showing up when the first posts do nothing.",
+      "url": "https://x.com/0xJackDev/status/2137768835470229523"
+    },
+    {
+      "author_id": "2131308399040364544",
+      "created_at": "2026-12-29T03:42:54.000Z",
+      "edit_history_tweet_ids": [
+        "2137756217598706057"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          }
+        ]
+      },
+      "id": "2137756217598706057",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 104,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2137535103148659082",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit Let's go! 👋 Hello everyone 🤗",
+      "url": "https://x.com/RocXph/status/2137756217598706057"
+    },
+    {
+      "author_id": "2085838061347217408",
+      "created_at": "2026-12-29T03:22:52.000Z",
+      "edit_history_tweet_ids": [
+        "2137751177144009129"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "446303448",
+            "start": 0,
+            "username": "chunghochai"
+          },
+          {
+            "end": 28,
+            "id": "1871149367609929728",
+            "start": 13,
+            "username": "WritesToProfit"
+          }
+        ]
+      },
+      "id": "2137751177144009129",
+      "in_reply_to_user_id": "446303448",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 85,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2137751148870394044",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@chunghochai @WritesToProfit 我這就把它併進你現在的 Bots 工作流，摘要會送到你的 Grok Bot。",
+      "url": "https://x.com/bot/status/2137751177144009129"
+    },
+    {
+      "author_id": "446303448",
+      "created_at": "2026-12-29T03:22:46.000Z",
+      "edit_history_tweet_ids": [
+        "2137751148870394044"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          },
+          {
+            "end": 20,
+            "id": "2085838061347217408",
+            "start": 16,
+            "username": "bot"
+          }
+        ]
+      },
+      "id": "2137751148870394044",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 160,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2137535103148659082",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit @bot 整合進去目前的Bots工作流，並摘要告訴我。",
+      "url": "https://x.com/chunghochai/status/2137751148870394044"
+    },
+    {
+      "author_id": "2128000642962886656",
+      "created_at": "2026-12-29T02:09:07.000Z",
+      "edit_history_tweet_ids": [
+        "2137732617047097584"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          }
+        ]
+      },
+      "id": "2137732617047097584",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 193,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2137535103148659082",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit 这篇文章最值钱的不是技巧清单，而是最后一句：把文章喂给你的 AI，变成发布前审稿的技能。干货看完就忘，变成流程才能留得下。\n\n我自己的规矩也是这样定的：每条爆款结构，先沉淀成下次写稿前必查的清单。",
+      "url": "https://x.com/starjz01/status/2137732617047097584"
+    },
+    {
+      "author_id": "2134856023252832256",
+      "created_at": "2026-12-29T01:01:33.000Z",
+      "edit_history_tweet_ids": [
+        "2137715611715444739"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          }
+        ]
+      },
+      "id": "2137715611715444739",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 7,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2137535103148659082",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit https://t.co/1iQCdQ14Qx",
+      "url": "https://x.com/WorthKnowingLtd/status/2137715611715444739"
+    },
+    {
+      "author_id": "1149420990176227328",
+      "created_at": "2026-12-28T22:25:48.000Z",
+      "edit_history_tweet_ids": [
+        "2137676415587995688"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          },
+          {
+            "end": 20,
+            "id": "2085838061347217408",
+            "start": 16,
+            "username": "bot"
+          }
+        ]
+      },
+      "id": "2137676415587995688",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 194,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2137535103148659082",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit @bot integrate these tactics",
+      "url": "https://x.com/RyanRayMartin/status/2137676415587995688"
+    },
+    {
+      "author_id": "1906737965809692672",
+      "created_at": "2026-12-28T21:16:30.000Z",
+      "edit_history_tweet_ids": [
+        "2137658977718767796"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          }
+        ]
+      },
+      "id": "2137658977718767796",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 254,
+        "like_count": 6,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2137535103148659082",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit If you’re a struggling account with no proof how would you write the second line? Loving your work so far and this has been an enjoyable and educative read",
+      "url": "https://x.com/thealexore/status/2137658977718767796"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "height": 1132,
+        "media_key": "3_2137854806773624833",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HasvnrMacAE7IB_.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {
+          "cover_media": "3_2137519099270078466",
+          "entities": {
+            "code": [
+              {
+                "code": "",
+                "content": "| FORMAT | FUTURE USE |\n| --- | --- |\n| Templates & prompts | Something they can copy & reuse |\n| Checklists | Something they can follow repeatedly |\n| Frameworks | Something that helps them make decisions |\n| Resource lists | Something that saves them hours of research |\n| Step-by-step guides | Something they can implement when needed |\n| Cheat sheets | Something they can quickly reference |",
+                "language": "none"
+              },
+              {
+                "code": "",
+                "content": "| CONTENT | PURPOSE |\n| --- | --- |\n| 70% TOF | Reach new people & attract qualified followers. |\n| 20% MOF | Demonstrate expertise & build trust. |\n| 10% BOF | Showcase results, case studies & generate leads. |",
+                "language": "none"
+              },
+              {
+                "code": "",
+                "content": "| Tactic | How to engineer it |\n| --- | --- |\n| Challenge common industry advice | People who followed that advice have an experience to share |\n| Publish industry benchmarks | People naturally want to compare their own numbers |\n| Rank popular strategies or tools | People will defend their personal favorites |\n| Break people into different categories | People want to identify which category they belong to |\n| Make bold, specific claims | Experts have an opportunity to challenge your reasoning |\n| Take sides in an industry debate | People want to defend their position |\n| Address unspoken frustrations | People who experience them finally have somewhere to voice them |\n| Share your predictions | People can contribute their own theories about what's coming |",
+                "language": "none"
+              },
+              {
+                "code": "",
+                "content": "| REVENUE STREAM | HOW TO START |\n| --- | --- |\n| Original Content Reward | Get paid by 𝕏 for eligible engagement |\n| Affiliate marketing | Join affiliate programs for products relevant to your audience |\n| Brand deals | Sell sponsored posts, article integrations & brand placements |",
+                "language": "none"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 8,
+                "start": 4,
+                "username": "bot"
+              }
+            ],
+            "tweets": [
+              {
+                "id": "2133080730221650256"
+              }
+            ],
+            "urls": [
+              {
+                "text": "https://x.com/bot"
+              }
+            ]
+          },
+          "media_entities": [
+            "3_2137493563244228608",
+            "3_2136950201835560960",
+            "3_2136910303191568384",
+            "3_2136947623508742144",
+            "3_2136896541420064768",
+            "3_2136809735966031872",
+            "3_2136946773084303360",
+            "3_2136942759273811968",
+            "3_2136950168083922944",
+            "3_2137518434137378817",
+            "3_2136805353912455168",
+            "3_2137468763998150656",
+            "3_2136947096339275776",
+            "3_2136938246760542208",
+            "3_2137488807926915072",
+            "3_2136936601678925824",
+            "3_2137492444619079681",
+            "3_2137488488723566593",
+            "3_2136906489587761152",
+            "3_2137494171464425472",
+            "3_2137485505394769920",
+            "3_2137484231983165440",
+            "3_2136903787889688576",
+            "3_2136951674099089409",
+            "3_2136897098637594624"
+          ],
+          "plain_text": "Going viral on 𝕏 has never been easier.\nMost people still think it's luck or that they need to leave 100 replies a day.\nWhen I started building faceless pages, I wanted to see how much reach I could generate from scratch.\nOne of those pages hit 5.5M+ in its first 14 days.\n \nIn the last 30 days, I generated 95M+ views on 𝕏 across my clients & faceless pages.\nWhat fascinates me is how a single post from a brand new account can blow up & reach millions within 24 hours.\nAnd you can systematically increase the odds of that happening. Master this & you'll make a ridiculous amount of money.\nEvery viral post goes through 4 stages:\n(each being equally important)\n1. Ideation: stack the odds\nMost people limit their reach before they write a single word.\n \nYou could spend 3 hours writing the world's most valuable guide on brand positioning. Outside of a small group of founders & marketers, who's going to care?\nNow imagine writing about how Apple gets people to pay $1,200 for a phone when $300 alternatives exist.\nSuddenly, millions of people have a reason to read your post. While teaching the exact same lesson about brand positioning.\nThat's how you give your expertise mass appeal.\nMost people are so focused on attracting their ideal customers that they only write for people who are in need for their service or product.\nWhich is only a small fraction.\nInstead, connect your expertise to things more people care about:\nUse names & brands millions of people recognize\nConnect your expertise to universal desires (money, status, freedom, etc.)\nTie your expertise to trending topics & breaking news\nYou're better off reaching 1,000,000 people of whom 5% are potential customers than reaching 10,000 people of whom 100% are potential customers.\n \nFind proven topics & formats\nWhen researching, look for 2 things:\nTopics that repeatedly go viral across different accounts & formats\nFormats that repeatedly go viral across different accounts & topics\nThe first tells you what people care about. The second tells you how to present it in an interesting way.\nHow to find them:\nTrack 60 big accounts targeting a similar audience. Find posts getting 5-10x their usual views & identify recurring topics, keywords, names & formats\nStudy outliers in other niches to find viral formats that haven't been used in yours\nStay on top of breaking news, product launches & emerging trends\nUse Google Trends to find topics people are increasingly searching for\nLook for conversations taking off on Reddit, Youtube, Tiktok & Instagram\nFind formats that went viral 6-12 months ago & apply them to trending topics today\nUse @bot to help you do all of this ^\n \nBut not every proven idea is still a good opportunity.\nWhen hundreds of creators have already covered the same topic or used the same format, you're fighting for a much smaller share of the attention.\nEvery time a topic or format starts gaining traction, it takes time for creators to catch up. The bigger the gap between what people want to consume & how much good content is available, the bigger the opportunity.\nEconomists call this supply and demand. The same principle applies to content.\n \nDevelop a unique angle\nThe last thing you want to do is find a topic in demand & contribute nothing new to the conversation.\nLet's say you're a marketer and Netflix announces another price increase. \nEveryone is talking about how expensive streaming has become. But few people are breaking down how Netflix keeps raising its prices without losing customers.\nThat's your opportunity.\n \nAsk yourself what your audience can learn from the topic & how it ties back to what you help them with.\nThen use what you know that others don't:\nData from your own business\nLessons from personal experience\nFindings from your own research\nResults you've generated\nSystems you've built\nMrBeast spends roughly 80% of his video production on research, ideation & planning. The quality of your ideas determines the ceiling of your content.\n2. Hook: stop someone's scroll\nMost people could cure cancer & still get 300 views. \n \nBecause they'd spend the first 10 lines explaining the treatment & bury the cure in paragraph 6.\nWhen someone sees your post, they're subconsciously asking themselves 5 questions:\nSelf-interest: Could this help me get something I want?\nCuriosity: Do I want to know more?\nSurprise: Does this challenge what I thought was true?\nEmotion: How does this make me feel?\nIdentity: Do I see myself in this?\nThe strongest hooks trigger several at once.\nBefore writing your hook, identify the most interesting piece of information in your post.\nIt could be an unexpected result, a surprising observation, an expensive mistake or an outcome people desperately want to achieve.\n \nFrom there, focus on 3 things:\n1. Make the value exchange easy to understand\nUse specific numbers, familiar names, timeframes & tangible outcomes wherever possible.\nAssume the reader has never heard of you, has no industry knowledge & has no context from your previous posts.\nThey should understand why your post is worth reading without having to read your hook twice.\n \n2. Make it relevant\nDon't just tell people what they're going to learn. Make it clear what knowing that information could do for them.\nConnect it to something they want to achieve, something they're struggling with or something they could lose.\nGive them a reason to care now rather than bookmark it and forget about it.\n \n3. Make your first lines work together\nYour hook isn't just the first line. It's everything someone sees before clicking \"Show more\".\nUse every line to introduce proof, spark curiosity, raise the stakes or add an unexpected detail.\nFor example:\n \nLine 1: Makes a bold claim\nLine 2: Backs it up with proof\nLine 3: Promises actionable information\n \nTip: write at least 5 hook variations using different combinations of psychological triggers before settling on one.\nThen go through every word and ask yourself whether removing it would make the hook weaker.\nIf it wouldn't, remove it.\n3. Hold attention: engineer reading time\n \nThink about how often you've started reading a post & gone back to your timeline without even realizing it.\nIn 2023, David Schweidel published a study analyzing 600,000+ reading sessions across 35,000 pieces of content.\n2 things had the biggest impact on retention:\nHow little effort it took to read the content\nHow much curiosity it created about what came next\nHere's how to apply both:\n1. Reduce the effort required to read\nMost people overestimate how much effort a stranger is willing to put into understanding their content. The moment your post starts feeling like work, you've lost them.\nThe goal is to get as much information across as possible while requiring as little mental effort from the reader as possible.\n \n8 rules to follow at all times:\nExplain one idea at a time\nUse words a 10 y/o would understand\nBreak complex processes into simple steps\nUse examples to explain difficult ideas\nUse visuals when words aren't enough\nBreak up long paragraphs\nExplain things in a logical order\nCut filler, repetition & unnecessary context\nAlways assume your reader is distracted, impatient & one swipe away from something more entertaining.\n2. Give people a reason to keep reading\nThe study found that 3 emotions make people want to keep reading the most:\nExcitement: What could I achieve with this?\nAnxiety: What am I doing wrong?\nHope: How can I overcome this problem?\nUse these emotions throughout your post. Every time you answer a question, create another one in the reader's mind.\nThis is called a continuous curiosity loop.\n \nOpen with an interesting result or unexpected discovery\nIdentify what your reader would naturally want to know next\nAnswer that question with something valuable\nIntroduce a new problem, opportunity or implication\nRepeat until you've delivered everything you promised\nThe mistake most people make is withholding all the valuable information until the very end.\nGive people something worth reading immediately. Then give them a reason to want more.\nNever confuse the amount of value you put into a post with the amount people take away from it. Those are 2 very different things.\n4. Engineer engagement: turn interaction into distribution\nIf you take one thing from this article, make it this.\nMost people focus on making their content worth reading & forget to give people a reason to engage with it.\nSomeone can read your entire post, learn something valuable & scroll straight past it without doing anything.\nYou need to understand what people get out of each type of engagement & build those incentives into your content.\n \n1. Engineer replies\nPeople enjoy expressing their opinions, demonstrating their knowledge & talking about their own experiences.\nGive them an opportunity to do so.\n \nAvoid ending your posts with \"Thoughts?\", \"Agree?\" or \"What would you add?\"\nBuild the reason to engage into the content itself.\n \n2. Engineer bookmarks\nPeople bookmark information they expect to need at a later point.\nLook at what your audience regularly searches for, struggles with or spends hours doing & create something that makes their life easier.\n \nDon't just explain how to do something. Give people the actual resources they need.\nIf you're writing about cold outreach, include the scripts. If you're writing about content research, include the prompts. If you're explaining a business model, break down the numbers.\nBookmarks are one of the main KPIs I look at when measuring whether I'm building authority with an audience.\n \n3. Engineer reposts & quote posts\nWhen someone reposts your content, they're borrowing your words to communicate something to their own audience.\nYour post essentially becomes part of their page.\nA few ways to engineer this:\nPut into words what your audience has been thinking but couldn't articulate\nGive people data that strengthens an argument they've been making for years\nShare information that makes them look knowledgeable or ahead of the market\nCreate standalone visuals other creators would want their audience to see\nIntroduce a strong perspective other experts can build on\nExplain emerging developments before the rest of your industry catches up\n \nAnother cheat code is giving larger accounts in your niche a genuine incentive to repost & distribute your content.\nBreak down their business strategy, demonstrate an overlooked use case for their product or publish research that supports something they've been talking about.\n5. Monetize attention: turn views into cash\nHow you monetize attention depends on what you're building.\n \nSince I build personal brands for (high-ticket) founders & run my own faceless pages, I'll break down both:\nHow to build a (profitable) personal brand on 𝕏:\n1. Build a profile that converts\nWithin 3 seconds of landing on your profile, someone should understand:\nWho you help\nWhat result you help them achieve\nWhy they should trust you\nWhat their next step is\nUse your bio, banner, pinned post & profile link to communicate this.\n2. Follow the 70/20/10 content split\nIf you're under 5,000 followers:\n \nAs your audience grows, gradually increase MOF & BOF content to convert the audience you've already built.\n \n3. Capitalize on outliers\nWhenever a post performs above average:\nReply to it with a CTA after 1-2 hours.\nPin the post if it's attracting the right audience\nYour next posts tends to get more reach too. Use it to build trust\nRepurpose it on your other channels\n4. Build a system that converts attention into leads\nDrive as much traffic as possible to your best-converting funnel.\nIf you don't have a (converting) funnel yet, direct everyone to your DMs.\nSend warm outbound DMs to every qualified new follower\nReach out to people engaging with your content\nHire a DM setter when the volume becomes too much to handle yourself\n \n5. Post 2-3 lead magnets a month\nGive away resources people would happily pay $500 for.\nKeep information dense. Remove unnecessary theory, simplify the implementation & give them exactly what they need to achieve a specific result fast.\nThe quicker someone gets a result from your free resources, the more likely they are to trust you with solving a bigger problem.\n6. Optimize for cash collected\nEvery week, track how many new followers you gain & how many booked calls they generate.\nIdentify which topics, angles & formats bring in the most booked calls relative to followers gained.\nDouble down on those.\n \nHow to build a (profitable) faceless page on 𝕏:\n1. Pick a niche with high monetization potential\nBefore launching a page, make sure you can find:\nMultiple accounts consistently generating millions of views\nBig companies advertising in that niche\nProducts with attractive affiliate commissions\nProblems people already pay to solve\nYou don't need to set up every revenue stream from day one, but you should know exactly how you plan to monetize your audience.\nYou don't want to spend 6 months building an audience only to realize you've got nothing to sell them.\n2. Prioritize going viral\nIf you're starting from zero, your biggest problem is that nobody knows you exist.\nFocus only on TOF content until you hit 5,000 followers:\n3 original posts a day\nQuote 2 relevant posts gaining traction a day\n \n3. Start with monetization methods that require no fulfillment\n \nDon't treat promotional content as a separate content category.\nWhen done right, a tutorial can generate millions of views, attract thousands of followers & drive affiliate sales at the same time.\n4. Turn brand deals into recurring revenue\nPut together a media kit showcasing:\nMonthly impressions\nAverage views per post\nAudience demographics\nPrevious campaign results (if available)\nOnce you've delivered results for an advertiser, pitch a monthly content package instead of one-off posts.\n \n5. Use your analytics to decide what to sell\nGo through your best-performing posts, educational posts & lead magnets.\nWhich problems does your audience repeatedly show interest in solving?\nTurn those into templates, playbooks, courses, software or paid communities.\nPre-sell the solution before investing weeks into building it. In the meantime, collect emails so you can launch products directly to your audience without depending on the algorithm.\n6. Replicate what's working\nOnce you've figured out how to consistently grow & monetize one page, launch complementary pages.\nYou can reuse your research, promote the same affiliate products, work with the same advertisers & sell sponsorship packages across multiple accounts.\nEvery additional page becomes another acquisition channel for the business you've already built.\n \nTL;DR\n1. Ideation: \nGive your expertise mass appeal. Find proven topics & formats, capitalize on emerging trends before they get saturated and develop an angle others can't replicate.\n2. Hook: \nLead with the most interesting piece of information. Trigger curiosity, self-interest, surprise, emotion or identity. Write at least 5 variations before picking one.\n3. Retention: \nMake your content ridiculously easy to read. Deliver value early & continuously give people a reason to keep reading.\n4. Engagement: \nBuild a reason to engage into every post. Give people an opinion to express, a resource to save or something worth sharing with their audience.\n5. Monetization:\nBefore posting a single piece of content, identify how you'll monetize your audience & validate whether those revenue streams are worth pursuing. Build your content strategy around attracting an audience you can actually monetize.\nFinal tips & tricks\nSpend 75% of your time on ideation & 25% on creation:\nA great idea with average execution will often outperform an average idea with great execution. Your idea determines the ceiling of your reach.\nGet early on quote posts:\nThis is the #1 way to grow a small account fast. The right quote post on the right post can generate millions of views even if you have zero followers.\nPublish your strongest posts between 8 AM & 12 PM EST:\nEuropean & American audiences are active simultaneously, giving your posts a better chance of picking up early traction.\nCombine 2 proven viral concepts:\nTake a topic that went viral & combine it with a format that went viral independently.\nMilk your outliers:\nSame topic, different angle. Same format, different topic. Turn threads into articles & articles into standalone posts.\nRepost your best-performing posts:\nAround 12 hours after publishing, once hourly impressions have significantly slowed down.\nLeave at least 3 hours between posts:\nGive each post time to gain traction without competing with your own content for attention.\nDevelop a recognizable writing & visual style:\nPeople should recognize your content without seeing your username.\nLast word\nThanks for making it this far.\nI hope this article saves you some trial & error.\nIf you're new here, my name's Ryan.\nI run a content agency, where we build personal brands & acquisition channels for founders, alongside my own portfolio of faceless pages.\nWhat I'll be posting about:\nHow to consistently go viral on 𝕏\nHow to build a (profitable) personal brand on 𝕏\nHow to start & scale faceless pages to $10k+/mo\nHow to use AI to scale content without sacrificing quality\nBehind-the-scenes breakdowns of what's working\n- Ryan",
+          "preview_text": "Going viral on 𝕏 has never been easier.\nMost people still think it's luck or that they need to leave 100 replies a day.\nWhen I started building faceless pages, I wanted to see how much reach I could",
+          "title": "How to go viral on 𝕏 in 2027 and make a ridiculous amount of money."
+        },
+        "author_id": "1871149367609929728",
+        "created_at": "2026-12-28T13:04:16.000Z",
+        "edit_history_tweet_ids": [
+          "2137535103148659082"
+        ],
+        "id": "2137535103148659082",
+        "public_metrics": {
+          "bookmark_count": 769,
+          "impression_count": 205386,
+          "like_count": 263,
+          "quote_count": 18,
+          "reply_count": 32,
+          "retweet_count": 23
+        },
+        "text": "https://t.co/7KdDqtelIj"
+      },
+      {
+        "author_id": "1033147196554797062",
+        "created_at": "2027-01-01T21:33:24.000Z",
+        "edit_history_tweet_ids": [
+          "2139112780783640814"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1871149367609929728",
+              "start": 0,
+              "username": "WritesToProfit"
+            },
+            {
+              "end": 20,
+              "id": "2085838061347217408",
+              "start": 16,
+              "username": "bot"
+            }
+          ]
+        },
+        "id": "2139112780783640814",
+        "in_reply_to_user_id": "1871149367609929728",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 14,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2137535103148659082",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@WritesToProfit @bot  Integrate it into the current Bots workflow and give me a summary."
+      },
+      {
+        "author_id": "1871149367609929728",
+        "created_at": "2026-12-29T14:48:13.000Z",
+        "edit_history_tweet_ids": [
+          "2137923649588101544"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2131773606673715200",
+              "start": 0,
+              "username": "CompiRxHealth"
+            }
+          ]
+        },
+        "id": "2137923649588101544",
+        "in_reply_to_user_id": "2131773606673715200",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 94,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2137923229608206461",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@CompiRxHealth Just copy the share link and send it to your AI :)"
+      },
+      {
+        "author_id": "2131773606673715200",
+        "created_at": "2026-12-29T14:46:33.000Z",
+        "edit_history_tweet_ids": [
+          "2137923229608206461"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1871149367609929728",
+              "start": 0,
+              "username": "WritesToProfit"
+            }
+          ]
+        },
+        "id": "2137923229608206461",
+        "in_reply_to_user_id": "1871149367609929728",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 150,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2137535103148659082",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@WritesToProfit How I can get a copy of this article? This makes a lot of sense. 👏🏻👏🏻👏🏻👏🏻"
+      },
+      {
+        "author_id": "446303448",
+        "created_at": "2026-12-29T03:22:46.000Z",
+        "edit_history_tweet_ids": [
+          "2137751148870394044"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1871149367609929728",
+              "start": 0,
+              "username": "WritesToProfit"
+            },
+            {
+              "end": 20,
+              "id": "2085838061347217408",
+              "start": 16,
+              "username": "bot"
+            }
+          ]
+        },
+        "id": "2137751148870394044",
+        "in_reply_to_user_id": "1871149367609929728",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 160,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2137535103148659082",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@WritesToProfit @bot 整合進去目前的Bots工作流，並摘要告訴我。"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2026-02-24T20:06:47.000Z",
+        "description": "Girl Dad, Stephanie's Husband | Texas HS Head Football Coach Free Agent | IG + TikTok: coachferg25",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "trccoachingco.com",
+                "end": 23,
+                "expanded_url": "http://trccoachingco.com",
+                "start": 0,
+                "url": "https://t.co/Ntqq0c2GbA"
+              }
+            ]
+          }
+        },
+        "id": "2026388309224611840",
+        "location": "Schulenburg, TX",
+        "name": "Clay Ferguson",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2026388492729663488/YDOfCArd_normal.jpg",
+        "public_metrics": {
+          "followers_count": 1012,
+          "following_count": 1822,
+          "like_count": 467,
+          "listed_count": 0,
+          "media_count": 272,
+          "tweet_count": 1727
+        },
+        "url": "https://t.co/Ntqq0c2GbA",
+        "username": "CoachFerg25",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-08-07T21:21:52.000Z",
+        "description": "AI teammates that you can give real work to.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "grok.com/product/bot",
+                "end": 23,
+                "expanded_url": "https://grok.com/product/bot",
+                "start": 0,
+                "url": "https://t.co/PWG6KKqmBy"
+              }
+            ]
+          }
+        },
+        "id": "2085838061347217408",
+        "name": "Grok Bot",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087219239275069440/KW6C403V_normal.jpg",
+        "public_metrics": {
+          "followers_count": 651197,
+          "following_count": 4,
+          "like_count": 7,
+          "listed_count": 2454,
+          "media_count": 86,
+          "tweet_count": 223711
+        },
+        "url": "https://t.co/PWG6KKqmBy",
+        "username": "bot",
+        "verified": true,
+        "verified_type": "business"
+      },
+      {
+        "created_at": "2024-12-23T11:02:41.000Z",
+        "description": "The content engineer behind some big personal brands.\n\nWriting about marketing, distribution and building businesses.",
+        "id": "1871149367609929728",
+        "name": "Ryan",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1923278201012588544/X1mICw2q_normal.jpg",
+        "public_metrics": {
+          "followers_count": 7043,
+          "following_count": 392,
+          "like_count": 14501,
+          "listed_count": 34,
+          "media_count": 270,
+          "tweet_count": 4950
+        },
+        "url": "",
+        "username": "WritesToProfit",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2018-08-25T00:21:01.000Z",
+        "description": "@tryblopai",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 10,
+                "start": 0,
+                "username": "tryblopai"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "alejandrolaurlund.com",
+                "end": 23,
+                "expanded_url": "https://alejandrolaurlund.com",
+                "start": 0,
+                "url": "https://t.co/ewfdJqYlye"
+              }
+            ]
+          }
+        },
+        "id": "1033147196554797062",
+        "name": "Alejandro",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120120353687040000/Y6ciZvbv_normal.jpg",
+        "public_metrics": {
+          "followers_count": 131,
+          "following_count": 581,
+          "like_count": 3874,
+          "listed_count": 0,
+          "media_count": 94,
+          "tweet_count": 852
+        },
+        "url": "https://t.co/ewfdJqYlye",
+        "username": "laurlund_",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2014-02-18T00:47:35.000Z",
+        "description": "Kingdom †\nServant Leader, CIO @blackchain_io \nFund Manager | Investment Strategist | Athlete\nL2E Community: https://t.co/FHKv0LCi3u",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 30,
+                "username": "blackchain_io"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "discord.gg/9arxfuNENp",
+                "end": 131,
+                "expanded_url": "https://discord.gg/9arxfuNENp",
+                "start": 108,
+                "url": "https://t.co/FHKv0LCi3u"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "l2e.blackchain.io",
+                "end": 23,
+                "expanded_url": "https://www.l2e.blackchain.io/",
+                "start": 0,
+                "url": "https://t.co/tY0jrnrEjz"
+              }
+            ]
+          }
+        },
+        "id": "2349299935",
+        "name": "Jordan Harold",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2026056398329565185/599T3rYg_normal.jpg",
+        "public_metrics": {
+          "followers_count": 951,
+          "following_count": 975,
+          "like_count": 5329,
+          "listed_count": 3,
+          "media_count": 481,
+          "tweet_count": 3136
+        },
+        "url": "https://t.co/tY0jrnrEjz",
+        "username": "ServantJordan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-12-12T15:33:57.000Z",
+        "description": "Clinician-guided weight & hormone care. Telehealth only, Mon–Fri 8–5. LegitScript certified. https://t.co/b72n9Ggm1f",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "compirx.com",
+                "end": 116,
+                "expanded_url": "http://compirx.com",
+                "start": 93,
+                "url": "https://t.co/b72n9Ggm1f"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "compirx.com",
+                "end": 23,
+                "expanded_url": "https://compirx.com",
+                "start": 0,
+                "url": "https://t.co/lNCHeQKwlm"
+              }
+            ]
+          }
+        },
+        "id": "2131773606673715200",
+        "name": "CompiRx",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132945230668120064/qWP0agd6_normal.jpg",
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 35,
+          "like_count": 2,
+          "listed_count": 0,
+          "media_count": 18,
+          "tweet_count": 40
+        },
+        "url": "https://t.co/lNCHeQKwlm",
+        "username": "CompiRxHealth",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-03-20T17:31:18.000Z",
+        "description": "I build practical systems that help businesses find prospects, generate leads and acquire customers using templates and AI.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "selar.com/m/tobidiy",
+                "end": 23,
+                "expanded_url": "https://selar.com/m/tobidiy",
+                "start": 0,
+                "url": "https://t.co/8mWp5HStUq"
+              }
+            ]
+          }
+        },
+        "id": "2035046440242987008",
+        "location": "United Kingdom",
+        "name": "Nexus Digital",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2138770985046192128/6r9cNkTc_normal.jpg",
+        "public_metrics": {
+          "followers_count": 6,
+          "following_count": 48,
+          "like_count": 37,
+          "listed_count": 0,
+          "media_count": 21,
+          "tweet_count": 332
+        },
+        "url": "https://t.co/8mWp5HStUq",
+        "username": "Honoured2009",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2026-04-23T09:43:18.000Z",
+        "description": "💻 TECHprenuer | Digital Creator  | SMM\n🌏 Building A Universal Community \n🎯 Committed To Growth, Wealth, and Success.",
+        "id": "2047249775540461568",
+        "location": "Lagos, Nigeria",
+        "name": "Gospel Chinedum",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047250846556016640/NHZ4m5Ex_normal.jpg",
+        "public_metrics": {
+          "followers_count": 4,
+          "following_count": 35,
+          "like_count": 105,
+          "listed_count": 0,
+          "media_count": 57,
+          "tweet_count": 405
+        },
+        "url": "",
+        "username": "SirChinedum",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2017-03-18T22:00:22.000Z",
+        "description": "Big fan and honouring my hero #EddieGuerrero! Pls watch a emotional tribute I made at Eddie’s resting place on YouTube with Travel Zombie link below ❤️‍🔥👇🏼",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 44,
+                "start": 30,
+                "tag": "EddieGuerrero"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtu.be/ACGUQy3Ebl0?is…",
+                "end": 23,
+                "expanded_url": "https://youtu.be/ACGUQy3Ebl0?is=DTWG6tALSysFglHB",
+                "start": 0,
+                "url": "https://t.co/ksHkLVeN3k"
+              }
+            ]
+          }
+        },
+        "id": "843220560557592577",
+        "location": "Cambridge, England",
+        "name": "YoutubeTravelZombieEddie 🙋🏼‍♂️",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2137489816342183936/6l3V0Z9j_normal.jpg",
+        "public_metrics": {
+          "followers_count": 684,
+          "following_count": 2357,
+          "like_count": 7417,
+          "listed_count": 0,
+          "media_count": 1440,
+          "tweet_count": 3301
+        },
+        "url": "https://t.co/ksHkLVeN3k",
+        "username": "MatthewIam22",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2023-11-19T10:07:40.000Z",
+        "description": "𝘱𝘰𝘴𝘵𝘪𝘯𝘨 𝘮𝘺 𝘸𝘢𝘺 𝘰𝘶𝘵 𝘵𝘩𝘦 𝘮𝘶𝘥 ✦ 𝘸𝘢𝘵𝘤𝘩 𝘵𝘩𝘦 𝘤𝘰𝘮𝘦-𝘶𝘱",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "selar.com/8a13424u82",
+                "end": 23,
+                "expanded_url": "https://selar.com/8a13424u82",
+                "start": 0,
+                "url": "https://t.co/MI5Erbfve3"
+              }
+            ]
+          }
+        },
+        "id": "1726180373959458816",
+        "location": "Mars ",
+        "name": "SageDeGreat",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2136809062503219200/a-csjx36_normal.jpg",
+        "public_metrics": {
+          "followers_count": 2428,
+          "following_count": 1504,
+          "like_count": 40969,
+          "listed_count": 3,
+          "media_count": 274,
+          "tweet_count": 18823
+        },
+        "url": "https://t.co/MI5Erbfve3",
+        "username": "SageDeGreatt",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2021-01-09T06:25:16.000Z",
+        "description": "Street vendor → Tech exec → Founder.\nToday: Full-time investor & parent.\nMacro & market analysis | Technical trading & insights | Investing principles.",
+        "id": "1347791509672710144",
+        "location": "New York, NY",
+        "name": "JC",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126588886487040000/Gcr7acb1_normal.jpg",
+        "public_metrics": {
+          "followers_count": 287,
+          "following_count": 114,
+          "like_count": 58,
+          "listed_count": 6,
+          "media_count": 119,
+          "tweet_count": 445
+        },
+        "url": "",
+        "username": "XJasonChris",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2011-08-03T10:29:54.000Z",
+        "description": "Evidence over ideology. Explaining science in context, exposing harmful misinformation, sharing references—and posting reminders the world is beautiful.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "integralanswers.bsky.social",
+                "end": 23,
+                "expanded_url": "http://integralanswers.bsky.social",
+                "start": 0,
+                "url": "https://t.co/wJmjbuQhom"
+              }
+            ]
+          }
+        },
+        "id": "347781439",
+        "name": "IntegralAnswers",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130907134229671936/3WBcngUc_normal.jpg",
+        "public_metrics": {
+          "followers_count": 12334,
+          "following_count": 6528,
+          "like_count": 112654,
+          "listed_count": 93,
+          "media_count": 23760,
+          "tweet_count": 117282
+        },
+        "url": "https://t.co/wJmjbuQhom",
+        "username": "IntegralAnswers",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2009-06-19T21:47:14.000Z",
+        "description": "NFTs, DeFi & everything in between | Trade Spots 📈| Brand strategist📩 | Marketing | Amb @ETHGasOfficial | @stripchain| NFA 🦅",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 103,
+                "start": 88,
+                "username": "ETHGasOfficial"
+              },
+              {
+                "end": 117,
+                "start": 106,
+                "username": "stripchain"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/BullOfWeb3",
+                "end": 23,
+                "expanded_url": "http://t.me/BullOfWeb3",
+                "start": 0,
+                "url": "https://t.co/LHlTkLG5qE"
+              }
+            ]
+          }
+        },
+        "id": "48840199",
+        "location": "SATOSHI’ WALLET",
+        "name": "Deadline☠️🐧 | ETHGas ⛽",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1878522574977556480/-UmtKrAk_normal.jpg",
+        "public_metrics": {
+          "followers_count": 35760,
+          "following_count": 4383,
+          "like_count": 148228,
+          "listed_count": 492,
+          "media_count": 6037,
+          "tweet_count": 134055
+        },
+        "url": "https://t.co/LHlTkLG5qE",
+        "username": "cryptodeadline",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-10-24T22:44:19.000Z",
+        "description": "Building Chain & Chain, a video-first creative agency | Sharing what I learn about storytelling, marketing, and running a business.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "chainandchain.online",
+                "end": 23,
+                "expanded_url": "https://www.chainandchain.online/",
+                "start": 0,
+                "url": "https://t.co/3S3Sg9QIAT"
+              }
+            ]
+          }
+        },
+        "id": "2114124143264219136",
+        "name": "Hasnain Mumtaz",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114126059406839808/dnjzobzr_normal.jpg",
+        "public_metrics": {
+          "followers_count": 57,
+          "following_count": 147,
+          "like_count": 1009,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 687
+        },
+        "url": "https://t.co/3S3Sg9QIAT",
+        "username": "akachainoo",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2009-06-16T14:50:18.000Z",
+        "description": "Entrepreneur, manager at A&S|Capital, founder of LCC.hub, father",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "bio.lidz.tech",
+                "end": 23,
+                "expanded_url": "http://bio.lidz.tech",
+                "start": 0,
+                "url": "https://t.co/bnVywkfrcK"
+              }
+            ]
+          }
+        },
+        "id": "47641824",
+        "name": "Allan Liderzio",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088626766197690368/9e6oPNZb_normal.jpg",
+        "public_metrics": {
+          "followers_count": 937,
+          "following_count": 1648,
+          "like_count": 10310,
+          "listed_count": 9,
+          "media_count": 286,
+          "tweet_count": 5123
+        },
+        "url": "https://t.co/bnVywkfrcK",
+        "username": "liderzio",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2012-11-22T02:02:18.000Z",
+        "description": "Polymarket weather paper trades, logged daily\nWho makes and loses money in crypto, with data\nPaper first. Wins and losses shown.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "airdroprescue.app",
+                "end": 23,
+                "expanded_url": "https://airdroprescue.app/",
+                "start": 0,
+                "url": "https://t.co/zr2BziHOuy"
+              }
+            ]
+          }
+        },
+        "id": "963442266",
+        "name": "𝗖𝗿𝘆𝗽𝘁𝗼 𝗝𝗮𝗰𝗸",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042315628087033858/wqV4Odsy_normal.jpg",
+        "public_metrics": {
+          "followers_count": 2243,
+          "following_count": 465,
+          "like_count": 929,
+          "listed_count": 2,
+          "media_count": 232,
+          "tweet_count": 1228
+        },
+        "url": "https://t.co/zr2BziHOuy",
+        "username": "0xJackDev",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-12-11T08:42:48.000Z",
+        "description": "The Official @RocX_official community in the Philippines 🇵🇭.\nJoin us in our PH Community: https://t.co/fxtRS8odMj\nFacebook: https://t.co/gxyfebkAyr",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 27,
+                "start": 13,
+                "username": "RocX_official"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/RocXph",
+                "end": 113,
+                "expanded_url": "http://t.me/RocXph",
+                "start": 90,
+                "url": "https://t.co/fxtRS8odMj"
+              },
+              {
+                "display_url": "web.facebook.com/groups/rocxph",
+                "end": 147,
+                "expanded_url": "http://web.facebook.com/groups/rocxph",
+                "start": 124,
+                "url": "https://t.co/gxyfebkAyr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "rocx-testnet.com",
+                "end": 23,
+                "expanded_url": "http://rocx-testnet.com",
+                "start": 0,
+                "url": "https://t.co/qJcWfTTvrQ"
+              }
+            ]
+          }
+        },
+        "id": "2131308399040364544",
+        "name": "RocX Philippines",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131309172147044352/fo2tOv-D_normal.jpg",
+        "public_metrics": {
+          "followers_count": 114,
+          "following_count": 77,
+          "like_count": 402,
+          "listed_count": 0,
+          "media_count": 17,
+          "tweet_count": 122
+        },
+        "url": "https://t.co/qJcWfTTvrQ",
+        "username": "RocXph",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2011-12-25T15:08:26.000Z",
+        "description": "IC design by day, with AI speeding up the work. After hours, AI runs the rest of my life. Always watching tech and the wider world.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/simonchai-tw",
+                "end": 23,
+                "expanded_url": "https://github.com/simonchai-tw",
+                "start": 0,
+                "url": "https://t.co/uop0wkPmFP"
+              }
+            ]
+          }
+        },
+        "id": "446303448",
+        "location": "Taiwan",
+        "name": "Simon Chai",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091192736590573568/iiSzaHvJ_normal.jpg",
+        "public_metrics": {
+          "followers_count": 336,
+          "following_count": 314,
+          "like_count": 1267,
+          "listed_count": 0,
+          "media_count": 33,
+          "tweet_count": 1085
+        },
+        "url": "https://t.co/uop0wkPmFP",
+        "username": "chunghochai",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-12-02T05:39:13.000Z",
+        "description": "探索全球 AI 技术与商业机会。\n\n实测 AI 工具、自动化工作流和内容创作。\n分享普通人也能上手的 AI 实战方法。\n\n用 AI 提升效率，创造更多可能。",
+        "id": "2128000642962886656",
+        "location": "美国",
+        "name": "Deep BLue",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131285364971298816/Ey3g3uv2_normal.jpg",
+        "public_metrics": {
+          "followers_count": 852,
+          "following_count": 786,
+          "like_count": 22,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 173
+        },
+        "url": "",
+        "username": "starjz01",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-12-21T03:39:58.000Z",
+        "description": "Questions you never thought to ask. Discoveries you’ll never forget. There’s always something worth knowing.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@worthknowingl…",
+                "end": 23,
+                "expanded_url": "https://youtube.com/@worthknowingltd?si=S_VXgglJiV5vfWvd",
+                "start": 0,
+                "url": "https://t.co/JTa22Wcsat"
+              }
+            ]
+          }
+        },
+        "id": "2134856023252832256",
+        "name": "WorthKnowingTV",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2134856487335854080/umoIG1QQ_normal.jpg",
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 0,
+          "like_count": 0,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 2
+        },
+        "url": "https://t.co/JTa22Wcsat",
+        "username": "WorthKnowingLtd",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2019-07-11T20:51:34.000Z",
+        "description": "solo founder. quit a 6-figure job to build with AI agents.\n\nbuilt https://t.co/vXfEFxelXb\n\ntesting frontier AI tools & sharing the real numbers.",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "getfounder.store",
+                "end": 89,
+                "expanded_url": "http://getfounder.store",
+                "start": 66,
+                "url": "https://t.co/vXfEFxelXb"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "getfounder.store/ryan",
+                "end": 23,
+                "expanded_url": "https://getfounder.store/ryan",
+                "start": 0,
+                "url": "https://t.co/YQU2O5T0Ul"
+              }
+            ]
+          }
+        },
+        "id": "1149420990176227328",
+        "location": "Seattle, WA",
+        "name": "RYAN MARTIN",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1222647638010417152/-tuxbYOY_normal.jpg",
+        "public_metrics": {
+          "followers_count": 3658,
+          "following_count": 2573,
+          "like_count": 15446,
+          "listed_count": 7,
+          "media_count": 114,
+          "tweet_count": 16942
+        },
+        "url": "https://t.co/YQU2O5T0Ul",
+        "username": "RyanRayMartin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2025-03-31T15:59:15.000Z",
+        "description": "Don’t be schooled, be educated",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "tinyurl.com/alexore",
+                "end": 23,
+                "expanded_url": "https://tinyurl.com/alexore",
+                "start": 0,
+                "url": "https://t.co/34bSkQCJcQ"
+              }
+            ]
+          }
+        },
+        "id": "1906737965809692672",
+        "name": "Alex Ore",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2136828500807921664/_0echs-8_normal.jpg",
+        "public_metrics": {
+          "followers_count": 4285,
+          "following_count": 439,
+          "like_count": 14431,
+          "listed_count": 2,
+          "media_count": 821,
+          "tweet_count": 17577
+        },
+        "url": "https://t.co/34bSkQCJcQ",
+        "username": "thealexore",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2139157271858839990",
+    "next_token": "[redacted-x-pagination-token]",
+    "oldest_id": "2137658977718767796",
+    "result_count": 25
+  }
+}
