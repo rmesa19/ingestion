@@ -4,7 +4,7 @@
   "counts": {
     "ingested": 3,
     "article-created": 1,
-    "routed": 50
+    "routed": 52
   },
   "routes": {
     "articles": "rmesa19/articles"
@@ -4124,6 +4124,161 @@
         }
       ],
       "pass_through": false
+    },
+    {
+      "intake_id": "20270101-011",
+      "title": "How to go viral on X in 2027 and make a ridiculous amount of money.",
+      "slug": "how-to-go-viral-on-x-2027",
+      "path": "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027",
+      "media_type": "mixed",
+      "status": "routed",
+      "ingested_at": "2027-01-02T00:58:37Z",
+      "source": {
+        "url": "https://x.com/WritesToProfit/status/2137535103148659082",
+        "author": "@WritesToProfit",
+        "published": "2026-12-28",
+        "platform": "X"
+      },
+      "content_hash": "sha256:3f4088f8f9ba7f889747ed114d757e68ba37fe59a336b6f1ca50b9d7914ef52b",
+      "analysis": "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/analysis.md",
+      "article": "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/article.md",
+      "subject": "marketing",
+      "tags": [
+        "x",
+        "twitter",
+        "x-growth",
+        "hooks",
+        "faceless-pages",
+        "personal-brand",
+        "lead-magnets",
+        "affiliate-marketing",
+        "quote-posts",
+        "grok-bot",
+        "70-20-10"
+      ],
+      "raw_files": [
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/README.md",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/SHA256SUMS",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/bot-user-x.json",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/conversation-page2-x.json",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/conversation-page3-x.json",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/conversation-x.json",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/embedded-conversation-x.json",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/embedded-posts-x.json",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/embedded-self-replies-page2-x.json",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/embedded-self-replies-x.json",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/external/README.md",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/external/grok-bot-product.md",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/external/repositories.md",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/external/third-party-reply-links.md",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/fx-embedded-2133080730221650256.json",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/fx-post.json",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/media-inventory.json",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/media-text.md",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/post-article-plain.txt",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/post-media/embedded-2133080730221650256-image-01.jpg",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/post-media/embedded-reply-2133188040093032901-gif.mp4",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/post-media/post-article-01.jpg",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/post-media/post-article-02.jpg",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/post-media/post-article-03.png",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/post-media/post-article-04.jpg",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/post-media/post-article-05.jpg",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/post-media/post-article-06.jpg",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/post-media/post-article-07.jpg",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/post-media/post-article-08.jpg",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/post-media/post-article-09.jpg",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/post-media/post-article-10.jpg",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/post-media/post-article-11.jpg",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/post-media/post-article-12.png",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/post-media/post-article-13.jpg",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/post-media/post-article-14.jpg",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/post-media/post-article-15.jpg",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/post-media/post-article-16.jpg",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/post-media/post-article-17.jpg",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/post-media/post-article-18.jpg",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/post-media/post-article-19.jpg",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/post-media/post-article-20.jpg",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/post-media/post-article-21.jpg",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/post-media/post-article-22.jpg",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/post-media/post-article-23.jpg",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/post-media/post-article-24.jpg",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/post-media/post-article-25.jpg",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/post-media/post-article-cover.png",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/post-media/reply-2137854812977017031-image-01.jpg",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/post-x.json",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/post.md",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/quoted/embedded-posts.md",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/reply-links-and-long-replies-x.json",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/self-replies-page2-x.json",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/self-replies-x.json",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/thread.md",
+        "intake/2027/01/20270101-011-how-to-go-viral-on-x-2027/raw/transcript.md"
+      ],
+      "packed_media": [],
+      "destinations": [
+        "articles"
+      ],
+      "routed": [
+        {
+          "route": "articles",
+          "target_repo": "rmesa19/articles",
+          "target_path": "subjects/marketing/how-to-go-viral-on-x-2027.md",
+          "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/marketing/how-to-go-viral-on-x-2027.md",
+          "commit_url": "https://github.com/rmesa19/articles/commit/8ecfde763b938f28fe34b8b1a8803c42c0218c59",
+          "pr_url": "https://github.com/rmesa19/articles/pull/35",
+          "routed_at": "2027-01-02"
+        }
+      ],
+      "pass_through": false
+    },
+    {
+      "intake_id": "20270101-012",
+      "title": "Grok Bot is the closest thing to AGI for content on X: 11 bots to build",
+      "slug": "writestoprofit-grok-bot-content-roles",
+      "path": "intake/2027/01/20270101-012-writestoprofit-grok-bot-content-roles",
+      "media_type": "mixed",
+      "status": "routed",
+      "ingested_at": "2027-01-02T00:58:37Z",
+      "source": {
+        "url": "https://x.com/WritesToProfit/status/2133080730221650256",
+        "author": "@WritesToProfit",
+        "published": "2026-12-16",
+        "platform": "X"
+      },
+      "content_hash": "sha256:1364f81d6cc2e9b2637afc4600d84d604d8af20c991141bc549e81fc2200531f",
+      "analysis": "intake/2027/01/20270101-012-writestoprofit-grok-bot-content-roles/analysis.md",
+      "article": null,
+      "subject": null,
+      "tags": [],
+      "raw_files": [
+        "intake/2027/01/20270101-012-writestoprofit-grok-bot-content-roles/raw/README.md",
+        "intake/2027/01/20270101-012-writestoprofit-grok-bot-content-roles/raw/external/README.md",
+        "intake/2027/01/20270101-012-writestoprofit-grok-bot-content-roles/raw/external/grok-bot-product.md",
+        "intake/2027/01/20270101-012-writestoprofit-grok-bot-content-roles/raw/external/repositories.md",
+        "intake/2027/01/20270101-012-writestoprofit-grok-bot-content-roles/raw/media-inventory.json",
+        "intake/2027/01/20270101-012-writestoprofit-grok-bot-content-roles/raw/media-text.md",
+        "intake/2027/01/20270101-012-writestoprofit-grok-bot-content-roles/raw/post-media/embedded-2133080730221650256-image-01.jpg",
+        "intake/2027/01/20270101-012-writestoprofit-grok-bot-content-roles/raw/post-media/embedded-reply-2133188040093032901-gif.mp4",
+        "intake/2027/01/20270101-012-writestoprofit-grok-bot-content-roles/raw/quoted/embedded-posts.md",
+        "intake/2027/01/20270101-012-writestoprofit-grok-bot-content-roles/raw/thread.md",
+        "intake/2027/01/20270101-012-writestoprofit-grok-bot-content-roles/raw/transcript.md"
+      ],
+      "packed_media": [],
+      "destinations": [
+        "articles"
+      ],
+      "routed": [
+        {
+          "route": "articles",
+          "target_repo": "rmesa19/articles",
+          "target_path": "subjects/ai-agents/writestoprofit-grok-bot-content-roles.md",
+          "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/ai-agents/writestoprofit-grok-bot-content-roles.md",
+          "commit_url": "https://github.com/rmesa19/articles/commit/8ecfde763b938f28fe34b8b1a8803c42c0218c59",
+          "pr_url": "https://github.com/rmesa19/articles/pull/35",
+          "routed_at": "2027-01-02"
+        }
+      ],
+      "pass_through": true
     }
   ]
 }

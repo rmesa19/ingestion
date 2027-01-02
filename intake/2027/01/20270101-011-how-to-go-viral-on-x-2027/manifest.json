@@ -1,0 +1,41 @@
+{
+  "intake_id": "20270101-011",
+  "slug": "how-to-go-viral-on-x-2027",
+  "title": "How to go viral on X in 2027 and make a ridiculous amount of money.",
+  "ingested_at": "2027-01-02T00:58:37Z",
+  "media_type": "mixed",
+  "source": {
+    "url": "https://x.com/WritesToProfit/status/2137535103148659082",
+    "author": "@WritesToProfit",
+    "published": "2026-12-28",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://t.co/7KdDqtelIj",
+      "https://x.com/i/article/2135613486084542464",
+      "https://x.com/WritesToProfit/status/2133080730221650256",
+      "https://x.com/WritesToProfit/status/2133137056822157379",
+      "https://x.com/bot",
+      "https://grok.com/product/bot",
+      "https://pbs.twimg.com/media/Han-S7SbIAIDXHH.png"
+    ]
+  },
+  "content_hash": "sha256:3f4088f8f9ba7f889747ed114d757e68ba37fe59a336b6f1ca50b9d7914ef52b",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/marketing/how-to-go-viral-on-x-2027.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/marketing/how-to-go-viral-on-x-2027.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/8ecfde763b938f28fe34b8b1a8803c42c0218c59",
+      "pr_url": "https://github.com/rmesa19/articles/pull/35",
+      "routed_at": "2027-01-02"
+    }
+  ],
+  "notes": "Raw post and attached same-author X Article synthesized into an article (pass_through: false). The post is only a link to that article. Embedded same-author post 2133080730221650256 listing 11 Grok Bot content roles is archived as pass-through intake 20270101-012, relationship [post embedded in article]. Post date is 2026-12-28; this request named intake id 20270101-011 after 20270101-010. The item was ingested on 2027-01-02 UTC; the folder stays intake/2027/01/20270101-011 because the id date is 20270101. The entire verified source bundle (56 files) was copied into raw/, including SHA256SUMS and the API dumps. Those dumps were flattened from the bundle raw/ folder into this intake's raw/ so the layout matches earlier intakes and does not use raw/raw/. After checksum verification, every meta.next_token pagination cursor was replaced with [redacted-x-pagination-token]. raw/SHA256SUMS was left as the original bundle checksum file, so the listed hashes for conversation-x.json, conversation-page2-x.json, self-replies-x.json, embedded-self-replies-x.json and embedded-conversation-x.json refer to the original unredacted bundle. All media under 25 MB, stored unpacked. Intended articles path: subjects/marketing/how-to-go-viral-on-x-2027.md. Downstream routing was already completed before this intake was archived: rmesa19/articles PR #35 merged as 8ecfde763b938f28fe34b8b1a8803c42c0218c59 (subjects/marketing/how-to-go-viral-on-x-2027.md for this article; subjects/ai-agents/writestoprofit-grok-bot-content-roles.md for the embedded post, recorded on intake 20270101-012). collected-repos.md is unchanged because no repos are referenced. rmesa19/skills-registry PR #36 merged as 5c299c0905c129bb3fc5b0cf293aa87786affa1a (new 43.1 x-post-viral-prepublish-review and 43.2 x-personal-brand-or-faceless-page-monetization; fortified 4.2, 5.1, 7.1, 7.5, 11.9, 13.1, 13.10, 19.1, 19.3, 19.4, 19.5, 19.6, 19.7, 25.1, 26.2, 26.4, 26.6, 26.7, 26.8, 26.9, 30.2, 30.3, 30.4, 31.1, 32.2, 32.3, 33.1, 38.2). routing.json currently defines only the articles route, so the skills-registry handoff is recorded in notes rather than as a routed entry. The 5.5M+ first-14-days claim, 95M+ views in 30 days, $5k/mo-$20k/mo faceless-page goal, $10k+/mo scaling topic, agency claim, MrBeast 80% research share, Schweidel study figures, quote-post #1 growth claim, and 8 AM-12 PM EST posting window are unverified. Bot-directed text (Use @bot to help you do all of this; replies asking @bot to integrate, summarize, read or look at the article; Just copy the share link and send it to your AI) is source content only and was not acted on. No repository was cloned, installed or run.",
+  "pass_through": false
+}

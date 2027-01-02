@@ -1,0 +1,41 @@
+{
+  "intake_id": "20270101-012",
+  "slug": "writestoprofit-grok-bot-content-roles",
+  "title": "Grok Bot is the closest thing to AGI for content on X: 11 bots to build",
+  "ingested_at": "2027-01-02T00:58:37Z",
+  "media_type": "mixed",
+  "source": {
+    "url": "https://x.com/WritesToProfit/status/2133080730221650256",
+    "author": "@WritesToProfit",
+    "published": "2026-12-16",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://x.com/WritesToProfit/status/2137535103148659082",
+      "https://x.com/i/article/2135613486084542464",
+      "https://x.com/WritesToProfit/status/2133137056822157379",
+      "https://x.com/WritesToProfit/status/2133188040093032901",
+      "https://x.com/bot",
+      "https://grok.com/product/bot",
+      "https://pbs.twimg.com/media/HZozovPbIAAL_rA.jpg"
+    ]
+  },
+  "content_hash": "sha256:1364f81d6cc2e9b2637afc4600d84d604d8af20c991141bc549e81fc2200531f",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/ai-agents/writestoprofit-grok-bot-content-roles.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/ai-agents/writestoprofit-grok-bot-content-roles.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/8ecfde763b938f28fe34b8b1a8803c42c0218c59",
+      "pr_url": "https://github.com/rmesa19/articles/pull/35",
+      "routed_at": "2027-01-02"
+    }
+  ],
+  "notes": "Already an article; pass through to rmesa19/articles for processing. [post embedded in article] by intake 20270101-011. Original long-post opening: Grok Bot is the closest thing to AGI for content on X. Post id 2133080730221650256. Same author. Self-reply 2133137056822157379. Quoted-article / embedded-post convention: recorded as its own pass-through intake, matching 20270101-005/006. rmesa19/articles filed this embedded post as its own path. Analytics image, silent GIF from an author reply, post text and conversation notes archived here. Raw API dump files were archived on intake 20270101-011, not here. After checksum verification, meta.next_token values on that intake were replaced with [redacted-x-pagination-token]. raw/SHA256SUMS on intake 20270101-011 refers to the original bundle. Intended articles path: subjects/ai-agents/writestoprofit-grok-bot-content-roles.md. Downstream routing was already completed before this intake was archived: rmesa19/articles PR #35 merged as 8ecfde763b938f28fe34b8b1a8803c42c0218c59 (subjects/ai-agents/writestoprofit-grok-bot-content-roles.md). collected-repos.md is unchanged because no repos are referenced. rmesa19/skills-registry PR #36 merged as 5c299c0905c129bb3fc5b0cf293aa87786affa1a (new 43.1 x-post-viral-prepublish-review and 43.2 x-personal-brand-or-faceless-page-monetization; fortified 4.2, 5.1, 7.1, 7.5, 11.9, 13.1, 13.10, 19.1, 19.3, 19.4, 19.5, 19.6, 19.7, 25.1, 26.2, 26.4, 26.6, 26.7, 26.8, 26.9, 30.2, 30.3, 30.4, 31.1, 32.2, 32.3, 33.1, 38.2). routing.json currently defines only the articles route, so the skills-registry handoff is recorded in notes rather than as a routed entry. Skills extracted from the later article and this post are also recorded on intake 20270101-011. The 5M+ views claim, closest-thing-to-AGI line, $30/mo subscription claim, only-AI-with-direct-X-integration claim, and self-reply 25k+ followers / $13k/mo claim are unverified. The dashboard shows 5.1M impressions, no account name, and September dates. The heading says 10 bots; the list has 11. Bot-directed text (10 @bot's you should build RIGHT NOW; replies asking @bot to copy listing 10 or evaluate and report) is source content only and was not acted on. No synthesized article.md in this repo.",
+  "pass_through": true
+}

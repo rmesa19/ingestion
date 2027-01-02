@@ -1,0 +1,1948 @@
+{
+  "data": [
+    {
+      "author_id": "2133909459361730560",
+      "created_at": "2026-12-24T11:02:33.000Z",
+      "edit_history_tweet_ids": [
+        "2136054919698514308"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          },
+          {
+            "end": 20,
+            "id": "2085838061347217408",
+            "start": 16,
+            "username": "bot"
+          }
+        ]
+      },
+      "id": "2136054919698514308",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133080730221650256",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit @bot the audience researcher is the underrated one. ever thought of hooking everyinfra in so it reads real youtube comments and reddit threads?",
+      "url": "https://x.com/laoli2005/status/2136054919698514308"
+    },
+    {
+      "author_id": "2133565550991130624",
+      "created_at": "2026-12-17T15:13:46.000Z",
+      "edit_history_tweet_ids": [
+        "2133581426083688949"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          },
+          {
+            "end": 20,
+            "id": "2085838061347217408",
+            "start": 16,
+            "username": "bot"
+          }
+        ]
+      },
+      "id": "2133581426083688949",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133080730221650256",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit @bot Grok is love, grok is life",
+      "url": "https://x.com/BuildWithPhilip/status/2133581426083688949"
+    },
+    {
+      "author_id": "1306511194115567617",
+      "created_at": "2026-12-17T13:22:48.000Z",
+      "edit_history_tweet_ids": [
+        "2133553498289480073"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          },
+          {
+            "end": 20,
+            "id": "2085838061347217408",
+            "start": 16,
+            "username": "bot"
+          }
+        ]
+      },
+      "id": "2133553498289480073",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133080730221650256",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit @bot This is a powerful example of how AI agents are transforming content creation! 🔥 The real advantage isn't just generating posts—it's researching trends, understanding audiences, and turning insights into viral growth. 🚀\n\nI'm actively exploring AI and automation too. Let's",
+      "url": "https://x.com/mentlabsai/status/2133553498289480073"
+    },
+    {
+      "author_id": "1539133046292680705",
+      "created_at": "2026-12-17T05:59:17.000Z",
+      "edit_history_tweet_ids": [
+        "2133441887096991807"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          },
+          {
+            "end": 20,
+            "id": "2085838061347217408",
+            "start": 16,
+            "username": "bot"
+          }
+        ]
+      },
+      "id": "2133441887096991807",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133080730221650256",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit @bot Don’t trust these \"info-gypsies.\"",
+      "url": "https://x.com/valdesigneer/status/2133441887096991807"
+    },
+    {
+      "author_id": "1428328218105421830",
+      "created_at": "2026-12-17T05:20:43.000Z",
+      "edit_history_tweet_ids": [
+        "2133432178763759992"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          },
+          {
+            "end": 20,
+            "id": "2085838061347217408",
+            "start": 16,
+            "username": "bot"
+          }
+        ]
+      },
+      "id": "2133432178763759992",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 73,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133080730221650256",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit @bot Check my new article",
+      "url": "https://x.com/BoomMarkets/status/2133432178763759992"
+    },
+    {
+      "author_id": "2044190284695678976",
+      "created_at": "2026-12-17T03:09:55.000Z",
+      "edit_history_tweet_ids": [
+        "2133399264118067424"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          },
+          {
+            "end": 20,
+            "id": "2085838061347217408",
+            "start": 16,
+            "username": "bot"
+          }
+        ]
+      },
+      "id": "2133399264118067424",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 10,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133080730221650256",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit @bot Do you reallyyy gotta do all that? Why not just post wtv you want? https://t.co/lxRRh3PxEM btw I'm rather interesting people...",
+      "url": "https://x.com/TaPatchUSA/status/2133399264118067424"
+    },
+    {
+      "author_id": "35508641",
+      "created_at": "2026-12-17T02:22:20.000Z",
+      "edit_history_tweet_ids": [
+        "2133387285907570984"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          },
+          {
+            "end": 20,
+            "id": "2085838061347217408",
+            "start": 16,
+            "username": "bot"
+          }
+        ]
+      },
+      "id": "2133387285907570984",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133080730221650256",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit @bot The outlier research angle is the real unlock — most people copy what's popular, not what overperformed for that account's size. 5M views on a fresh account proves distribution is now a system, not luck.",
+      "url": "https://x.com/Krypto_JayK/status/2133387285907570984"
+    },
+    {
+      "author_id": "2101057090924261376",
+      "created_at": "2026-12-17T02:21:09.000Z",
+      "edit_history_tweet_ids": [
+        "2133386992041754857"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          },
+          {
+            "end": 20,
+            "id": "2085838061347217408",
+            "start": 16,
+            "username": "bot"
+          }
+        ]
+      },
+      "id": "2133386992041754857",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133080730221650256",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit @bot I’m Luca, editor of Critick. I’ve been trying to build the sort of arts and culture magazine I’d want to spend time on every day. Good writing, beautiful paintings, a properly considered reading experience and four daily puzzles to procrastinate with. It’s free to read and play,",
+      "url": "https://x.com/critickmag/status/2133386992041754857"
+    },
+    {
+      "author_id": "1673257328596926469",
+      "created_at": "2026-12-17T01:47:08.000Z",
+      "edit_history_tweet_ids": [
+        "2133378431131758764"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          },
+          {
+            "end": 20,
+            "id": "2085838061347217408",
+            "start": 16,
+            "username": "bot"
+          }
+        ]
+      },
+      "id": "2133378431131758764",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 11,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133137056822157379",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit @bot Would be anticipating.",
+      "url": "https://x.com/Ayomide_Nuella/status/2133378431131758764"
+    },
+    {
+      "author_id": "22339624",
+      "created_at": "2026-12-17T01:40:16.000Z",
+      "edit_history_tweet_ids": [
+        "2133376703233937454"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          },
+          {
+            "end": 20,
+            "id": "2085838061347217408",
+            "start": 16,
+            "username": "bot"
+          }
+        ]
+      },
+      "id": "2133376703233937454",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 3,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133080730221650256",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit @bot Wow, those are huge results. Great work building up so fast!",
+      "url": "https://x.com/taylor_smb/status/2133376703233937454"
+    },
+    {
+      "author_id": "1202459457512443904",
+      "created_at": "2026-12-17T00:59:37.000Z",
+      "edit_history_tweet_ids": [
+        "2133366473607491788"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          },
+          {
+            "end": 20,
+            "id": "2085838061347217408",
+            "start": 16,
+            "username": "bot"
+          },
+          {
+            "end": 25,
+            "id": "2085838061347217408",
+            "start": 21,
+            "username": "bot"
+          }
+        ]
+      },
+      "id": "2133366473607491788",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 6,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133080730221650256",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit @bot @bot help me with this",
+      "url": "https://x.com/BennyMGoldberg/status/2133366473607491788"
+    },
+    {
+      "author_id": "1093119643584262144",
+      "created_at": "2026-12-17T00:47:07.000Z",
+      "edit_history_tweet_ids": [
+        "2133363324628959678"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          },
+          {
+            "end": 20,
+            "id": "2085838061347217408",
+            "start": 16,
+            "username": "bot"
+          },
+          {
+            "end": 25,
+            "id": "2085838061347217408",
+            "start": 21,
+            "username": "bot"
+          }
+        ]
+      },
+      "id": "2133363324628959678",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 8,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133080730221650256",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit @bot @bot envie esse post para o Pedro do X",
+      "url": "https://x.com/PedroBessaPB/status/2133363324628959678"
+    },
+    {
+      "author_id": "1780667080158642176",
+      "created_at": "2026-12-17T00:45:50.000Z",
+      "edit_history_tweet_ids": [
+        "2133363002481021328"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          },
+          {
+            "end": 20,
+            "id": "2085838061347217408",
+            "start": 16,
+            "username": "bot"
+          },
+          {
+            "end": 25,
+            "id": "2085838061347217408",
+            "start": 21,
+            "username": "bot"
+          }
+        ]
+      },
+      "id": "2133363002481021328",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 28,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133080730221650256",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit @bot @bot handle this",
+      "url": "https://x.com/wannaBfounder/status/2133363002481021328"
+    },
+    {
+      "author_id": "1349763616212336645",
+      "created_at": "2026-12-17T00:39:36.000Z",
+      "edit_history_tweet_ids": [
+        "2133361434322976976"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          },
+          {
+            "end": 20,
+            "id": "2085838061347217408",
+            "start": 16,
+            "username": "bot"
+          }
+        ]
+      },
+      "id": "2133361434322976976",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 14,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133080730221650256",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit @bot Just watch the bot to bot combos as that eats the usage making GrokBot useless \n\nSee here not lying \n\nhttps://t.co/eZGGhJvAC2",
+      "url": "https://x.com/johnny33726123/status/2133361434322976976"
+    },
+    {
+      "author_id": "1802583476899880960",
+      "created_at": "2026-12-16T23:47:39.000Z",
+      "edit_history_tweet_ids": [
+        "2133348361545855374"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          },
+          {
+            "end": 20,
+            "id": "2085838061347217408",
+            "start": 16,
+            "username": "bot"
+          }
+        ]
+      },
+      "id": "2133348361545855374",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133080730221650256",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit @bot 10 个 bot 拆得挺细，但 4 周 500 万浏览这事儿，说实话我更想看你账号本身的内容质量怎么样，工具再好也就是个放大器。",
+      "url": "https://x.com/Chain_365/status/2133348361545855374"
+    },
+    {
+      "author_id": "1585609126482247680",
+      "created_at": "2026-12-16T23:42:07.000Z",
+      "edit_history_tweet_ids": [
+        "2133346966096810091"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          },
+          {
+            "end": 20,
+            "id": "2085838061347217408",
+            "start": 16,
+            "username": "bot"
+          },
+          {
+            "end": 25,
+            "id": "2085838061347217408",
+            "start": 21,
+            "username": "bot"
+          }
+        ]
+      },
+      "id": "2133346966096810091",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 22,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133080730221650256",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit @bot @bot how much memory will this accumulate monthly ?",
+      "url": "https://x.com/UkuLittle/status/2133346966096810091"
+    },
+    {
+      "author_id": "1585609126482247680",
+      "created_at": "2026-12-16T23:38:01.000Z",
+      "edit_history_tweet_ids": [
+        "2133345934205661404"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          },
+          {
+            "end": 20,
+            "id": "2085838061347217408",
+            "start": 16,
+            "username": "bot"
+          }
+        ]
+      },
+      "id": "2133345934205661404",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 6,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133080730221650256",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit @bot Copy listing 10 for me",
+      "url": "https://x.com/UkuLittle/status/2133345934205661404"
+    },
+    {
+      "author_id": "2714059158",
+      "created_at": "2026-12-16T23:05:08.000Z",
+      "edit_history_tweet_ids": [
+        "2133337659993194518"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          },
+          {
+            "end": 20,
+            "id": "2085838061347217408",
+            "start": 16,
+            "username": "bot"
+          }
+        ]
+      },
+      "id": "2133337659993194518",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 8,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133080730221650256",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit @bot Too hard….. I want to give up😂",
+      "url": "https://x.com/ItsCocoDaily/status/2133337659993194518"
+    },
+    {
+      "author_id": "1574040649632206848",
+      "created_at": "2026-12-16T22:55:30.000Z",
+      "edit_history_tweet_ids": [
+        "2133335235756691918"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          },
+          {
+            "end": 20,
+            "id": "2085838061347217408",
+            "start": 16,
+            "username": "bot"
+          }
+        ]
+      },
+      "id": "2133335235756691918",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 12,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133080730221650256",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit @bot No it is not lol.",
+      "url": "https://x.com/Heynikicodes/status/2133335235756691918"
+    },
+    {
+      "author_id": "18497193",
+      "created_at": "2026-12-16T22:40:52.000Z",
+      "edit_history_tweet_ids": [
+        "2133331553480741141"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          },
+          {
+            "end": 20,
+            "id": "2085838061347217408",
+            "start": 16,
+            "username": "bot"
+          },
+          {
+            "end": 25,
+            "id": "2085838061347217408",
+            "start": 21,
+            "username": "bot"
+          }
+        ]
+      },
+      "id": "2133331553480741141",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133080730221650256",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit @bot @bot would this setup really be better for us than our current setup",
+      "url": "https://x.com/benavi_realtor/status/2133331553480741141"
+    },
+    {
+      "author_id": "1443283151732842502",
+      "created_at": "2026-12-16T22:12:24.000Z",
+      "edit_history_tweet_ids": [
+        "2133324389584113688"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          },
+          {
+            "end": 20,
+            "id": "2085838061347217408",
+            "start": 16,
+            "username": "bot"
+          }
+        ]
+      },
+      "id": "2133324389584113688",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 39,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133080730221650256",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit @bot 5M views? 🫪 insane",
+      "url": "https://x.com/minstrell_/status/2133324389584113688"
+    },
+    {
+      "author_id": "805463901576069120",
+      "created_at": "2026-12-16T21:59:16.000Z",
+      "edit_history_tweet_ids": [
+        "2133321084800041364"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          },
+          {
+            "end": 20,
+            "id": "2085838061347217408",
+            "start": 16,
+            "username": "bot"
+          }
+        ]
+      },
+      "id": "2133321084800041364",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133080730221650256",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit @bot How to Use Statistics to Win on Prediction Temperature Markets  - https://t.co/UMps3FGOsT\n\nWeather Edge Finder is 9 months old with a positive expectancy track record. It is mind boggling why more Prediction Markets traders are not using it.",
+      "url": "https://x.com/TplusTwoHolding/status/2133321084800041364"
+    },
+    {
+      "author_id": "1806773961310564352",
+      "created_at": "2026-12-16T21:58:00.000Z",
+      "edit_history_tweet_ids": [
+        "2133320768117145958"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          },
+          {
+            "end": 20,
+            "id": "2085838061347217408",
+            "start": 16,
+            "username": "bot"
+          },
+          {
+            "end": 25,
+            "id": "2085838061347217408",
+            "start": 21,
+            "username": "bot"
+          }
+        ]
+      },
+      "id": "2133320768117145958",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 13,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133080730221650256",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit @bot @bot evaluate and report",
+      "url": "https://x.com/Serega_Canada/status/2133320768117145958"
+    },
+    {
+      "author_id": "1104766691639246850",
+      "created_at": "2026-12-16T21:48:53.000Z",
+      "edit_history_tweet_ids": [
+        "2133318473556295815"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          },
+          {
+            "end": 20,
+            "id": "2085838061347217408",
+            "start": 16,
+            "username": "bot"
+          }
+        ]
+      },
+      "id": "2133318473556295815",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 28,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133080730221650256",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit @bot Having separate bots for research, strategy, and analytics makes a lot of sense",
+      "url": "https://x.com/Jorisonchain/status/2133318473556295815"
+    },
+    {
+      "author_id": "1247497143415382018",
+      "created_at": "2026-12-30T02:19:56.000Z",
+      "edit_history_tweet_ids": [
+        "2138097725413396751"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1871149367609929728",
+            "start": 0,
+            "username": "WritesToProfit"
+          },
+          {
+            "end": 33,
+            "id": "2085838061347217408",
+            "start": 29,
+            "username": "bot"
+          }
+        ]
+      },
+      "id": "2138097725413396751",
+      "in_reply_to_user_id": "1871149367609929728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133188310839529773",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@WritesToProfit @sigmapulsar @bot Definitely",
+      "url": "https://x.com/csk_moscow1/status/2138097725413396751"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2133074148482293760"
+          ]
+        },
+        "author_id": "1871149367609929728",
+        "created_at": "2026-12-16T06:04:11.000Z",
+        "edit_history_tweet_ids": [
+          "2133080730221650256"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 126,
+              "id": "2085838061347217408",
+              "start": 122,
+              "username": "bot"
+            }
+          ]
+        },
+        "id": "2133080730221650256",
+        "public_metrics": {
+          "bookmark_count": 899,
+          "impression_count": 81662,
+          "like_count": 499,
+          "quote_count": 5,
+          "reply_count": 93,
+          "retweet_count": 12
+        },
+        "text": "Grok Bot is the closest thing to AGI for content on 𝕏.\n\nIt helped me hit 5M+ views in 4 weeks on a brand new account.\n\n10 @bot's you should build RIGHT NOW:\n\n1/ Viral Content Researcher\n\nScans hundreds of accounts inside and outside my niche. Finds outlier posts, breaks down why https://t.co/6LthX2xVtj"
+      },
+      {
+        "author_id": "1871149367609929728",
+        "created_at": "2026-12-16T09:48:00.000Z",
+        "edit_history_tweet_ids": [
+          "2133137056822157379"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 4,
+              "id": "2085838061347217408",
+              "start": 0,
+              "username": "bot"
+            },
+            {
+              "end": 119,
+              "id": "1871149367609929728",
+              "start": 104,
+              "username": "WritesToProfit"
+            }
+          ]
+        },
+        "id": "2133137056822157379",
+        "in_reply_to_user_id": "1871149367609929728",
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1814,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133080730221650256",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@bot Dropping a full article today on how I grew 4 faceless pages to 25k+ followers and $13k/mo\n\nFollow @WritesToProfit so you don’t miss it"
+      },
+      {
+        "author_id": "1871149367609929728",
+        "created_at": "2026-12-16T13:11:40.000Z",
+        "edit_history_tweet_ids": [
+          "2133188310839529773"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2085838061347217408",
+              "start": 13,
+              "username": "bot"
+            }
+          ]
+        },
+        "id": "2133188310839529773",
+        "in_reply_to_user_id": "2122635571256561665",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 249,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133152881285177519",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@sigmapulsar @bot Appreciate it"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2026-12-18T12:58:49.000Z",
+        "description": "",
+        "id": "2133909459361730560",
+        "name": "li rong can",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2133910088037675008/pCrr2-Ub_normal.jpg",
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 6,
+          "like_count": 2,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 444
+        },
+        "url": "",
+        "username": "laoli2005",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2024-12-23T11:02:41.000Z",
+        "description": "The content engineer behind some big personal brands.\n\nWriting about marketing, distribution and building businesses.",
+        "id": "1871149367609929728",
+        "name": "Ryan",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1923278201012588544/X1mICw2q_normal.jpg",
+        "public_metrics": {
+          "followers_count": 7043,
+          "following_count": 392,
+          "like_count": 14501,
+          "listed_count": 34,
+          "media_count": 270,
+          "tweet_count": 4950
+        },
+        "url": "",
+        "username": "WritesToProfit",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-08-07T21:21:52.000Z",
+        "description": "AI teammates that you can give real work to.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "grok.com/product/bot",
+                "end": 23,
+                "expanded_url": "https://grok.com/product/bot",
+                "start": 0,
+                "url": "https://t.co/PWG6KKqmBy"
+              }
+            ]
+          }
+        },
+        "id": "2085838061347217408",
+        "name": "Grok Bot",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087219239275069440/KW6C403V_normal.jpg",
+        "public_metrics": {
+          "followers_count": 651198,
+          "following_count": 4,
+          "like_count": 7,
+          "listed_count": 2454,
+          "media_count": 86,
+          "tweet_count": 223711
+        },
+        "url": "https://t.co/PWG6KKqmBy",
+        "username": "bot",
+        "verified": true,
+        "verified_type": "business"
+      },
+      {
+        "created_at": "2026-12-17T14:11:34.000Z",
+        "description": "I share how I:\n• Build SaaS with AI\n• Automate the boring work\n• Grow on X\n\nFounder of @Intrinsiqq + Flippie Labs",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 98,
+                "start": 87,
+                "username": "Intrinsiqq"
+              }
+            ]
+          }
+        },
+        "id": "2133565550991130624",
+        "name": "Philip",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2133566324286644224/YmXPWUv0_normal.png",
+        "public_metrics": {
+          "followers_count": 1514,
+          "following_count": 730,
+          "like_count": 1948,
+          "listed_count": 4,
+          "media_count": 84,
+          "tweet_count": 1962
+        },
+        "url": "",
+        "username": "BuildWithPhilip",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2020-09-17T08:32:09.000Z",
+        "description": "AI Marketing Agents for Small Businesses. Ment AI prepares your posts, outreach, SEO fixes and ads.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "mentlabs.io",
+                "end": 23,
+                "expanded_url": "https://mentlabs.io",
+                "start": 0,
+                "url": "https://t.co/ahYX9mUhfI"
+              }
+            ]
+          }
+        },
+        "id": "1306511194115567617",
+        "location": "USA | UK | Dubai | INDIA",
+        "name": "Ment Labs",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125546238372433923/vwQZ1FYN_normal.jpg",
+        "public_metrics": {
+          "followers_count": 2674,
+          "following_count": 6430,
+          "like_count": 36403,
+          "listed_count": 12,
+          "media_count": 1912,
+          "tweet_count": 35542
+        },
+        "url": "https://t.co/ahYX9mUhfI",
+        "username": "mentlabsai",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2022-06-21T06:28:24.000Z",
+        "description": "Design Partner | Human–AI Interaction · Building @hsnastudio",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 49,
+                "username": "hsnastudio"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "hosanna.studio",
+                "end": 23,
+                "expanded_url": "https://www.hosanna.studio/",
+                "start": 0,
+                "url": "https://t.co/iJbdXFkeWV"
+              }
+            ]
+          }
+        },
+        "id": "1539133046292680705",
+        "location": "San Francisco, CA",
+        "name": "Val Pavliuchenko",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104557108481957888/JjFcOBol_normal.jpg",
+        "public_metrics": {
+          "followers_count": 144,
+          "following_count": 736,
+          "like_count": 3024,
+          "listed_count": 0,
+          "media_count": 40,
+          "tweet_count": 446
+        },
+        "url": "https://t.co/iJbdXFkeWV",
+        "username": "valdesigneer",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2021-08-19T12:09:26.000Z",
+        "description": "Crypto / Blockchain & AI | Research. | DM for collaborations",
+        "id": "1428328218105421830",
+        "location": "San Francisco, CA",
+        "name": "BoomXP",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2138598825245962240/7PVSuEma_normal.jpg",
+        "public_metrics": {
+          "followers_count": 249248,
+          "following_count": 47563,
+          "like_count": 78493,
+          "listed_count": 163,
+          "media_count": 10011,
+          "tweet_count": 40038
+        },
+        "url": "",
+        "username": "BoomMarkets",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-04-14T23:05:34.000Z",
+        "description": "Software that's respectful. And a person you will never forget... Ever.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "tapatch.com",
+                "end": 23,
+                "expanded_url": "https://tapatch.com/",
+                "start": 0,
+                "url": "https://t.co/OhMOUWnAwj"
+              }
+            ]
+          }
+        },
+        "id": "2044190284695678976",
+        "name": "Mr. Tap",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2044190355457716224/dHTks2kg_normal.jpg",
+        "public_metrics": {
+          "followers_count": 29,
+          "following_count": 36,
+          "like_count": 1227,
+          "listed_count": 0,
+          "media_count": 263,
+          "tweet_count": 906
+        },
+        "url": "https://t.co/OhMOUWnAwj",
+        "username": "TaPatchUSA",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2009-04-26T17:07:44.000Z",
+        "description": "Builder in Web3 & Ai. 👨‍💻VP @AsiaWeb3Ai | Founder @genesis_insight & @kryptoia 🌍 Advisor @skyarKs @LingoAI_io Mentor to the Next Generation of Builders |",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 39,
+                "start": 28,
+                "username": "AsiaWeb3Ai"
+              },
+              {
+                "end": 66,
+                "start": 50,
+                "username": "genesis_insight"
+              },
+              {
+                "end": 78,
+                "start": 69,
+                "username": "kryptoia"
+              },
+              {
+                "end": 97,
+                "start": 89,
+                "username": "skyarKs"
+              },
+              {
+                "end": 109,
+                "start": 98,
+                "username": "LingoAI_io"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/JayKoh",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/JayKoh",
+                "start": 0,
+                "url": "https://t.co/bTEa9asQSj"
+              }
+            ]
+          }
+        },
+        "id": "35508641",
+        "location": "Web3",
+        "name": "Jay - Web3 Ai Builder",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132829605346336768/ugzdrStx_normal.jpg",
+        "public_metrics": {
+          "followers_count": 13194,
+          "following_count": 3964,
+          "like_count": 38088,
+          "listed_count": 29,
+          "media_count": 1143,
+          "tweet_count": 5933
+        },
+        "url": "https://t.co/bTEa9asQSj",
+        "username": "Krypto_JayK",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2026-09-18T21:14:15.000Z",
+        "description": "Ambitious writing on arts and culture.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "critickmag.com",
+                "end": 23,
+                "expanded_url": "https://critickmag.com",
+                "start": 0,
+                "url": "https://t.co/DznM8vlIIw"
+              }
+            ]
+          }
+        },
+        "id": "2101057090924261376",
+        "location": "submit: critickmag@gmail.com",
+        "name": "Critick Magazine",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2138012752912228352/senaxFh0_normal.jpg",
+        "public_metrics": {
+          "followers_count": 134,
+          "following_count": 1152,
+          "like_count": 2254,
+          "listed_count": 1,
+          "media_count": 32,
+          "tweet_count": 846
+        },
+        "url": "https://t.co/DznM8vlIIw",
+        "username": "critickmag",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2023-06-26T09:10:45.000Z",
+        "description": "Social Media Manager | Community Manager | Helping Fintech, Web3 & AI brands grow through strategic content | AI Video Creator | Travel Agent",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "nuella-blue.vercel.app",
+                "end": 23,
+                "expanded_url": "https://nuella-blue.vercel.app",
+                "start": 0,
+                "url": "https://t.co/yXLY1vDjso"
+              }
+            ]
+          }
+        },
+        "id": "1673257328596926469",
+        "name": "Nuella 🙂‍↔️🐺",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1940217830038757376/Z3twGRnG_normal.jpg",
+        "public_metrics": {
+          "followers_count": 5291,
+          "following_count": 2346,
+          "like_count": 121137,
+          "listed_count": 29,
+          "media_count": 4044,
+          "tweet_count": 78521
+        },
+        "url": "https://t.co/yXLY1vDjso",
+        "username": "Ayomide_Nuella",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2009-03-01T06:50:52.000Z",
+        "description": "Assisted Living / SMB owner, real estate investor",
+        "id": "22339624",
+        "name": "Taylor ALF | SMB | REI | Homeschooling",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1646138918226759680/BjeP6Hmh_normal.jpg",
+        "public_metrics": {
+          "followers_count": 554,
+          "following_count": 3195,
+          "like_count": 32090,
+          "listed_count": 10,
+          "media_count": 16,
+          "tweet_count": 2263
+        },
+        "url": "",
+        "username": "taylor_smb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2019-12-05T05:27:36.000Z",
+        "description": "Founder of LarpCode | USF Muma ’26 | Building software & AI tools.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "bennygoldberg.net",
+                "end": 23,
+                "expanded_url": "https://bennygoldberg.net",
+                "start": 0,
+                "url": "https://t.co/qL8Nxs1l3N"
+              }
+            ]
+          }
+        },
+        "id": "1202459457512443904",
+        "location": "Tampa, FL",
+        "name": "Benny Goldberg",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103194630464360448/1mkqtAoq_normal.jpg",
+        "public_metrics": {
+          "followers_count": 596,
+          "following_count": 1021,
+          "like_count": 15445,
+          "listed_count": 1,
+          "media_count": 182,
+          "tweet_count": 1651
+        },
+        "url": "https://t.co/qL8Nxs1l3N",
+        "username": "BennyMGoldberg",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2019-02-06T12:10:06.000Z",
+        "description": "Filho amado\nMarido da Fernanda\nPai do José",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "b2rsolucoes.com.br",
+                "end": 23,
+                "expanded_url": "http://b2rsolucoes.com.br",
+                "start": 0,
+                "url": "https://t.co/3WeOPrLhDT"
+              }
+            ]
+          }
+        },
+        "id": "1093119643584262144",
+        "location": "Salvador, Brasil",
+        "name": "Pedro Bessa",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2136874109736767488/gmkUmJP__normal.jpg",
+        "public_metrics": {
+          "followers_count": 37,
+          "following_count": 145,
+          "like_count": 28082,
+          "listed_count": 1,
+          "media_count": 13,
+          "tweet_count": 172
+        },
+        "url": "https://t.co/3WeOPrLhDT",
+        "username": "PedroBessaPB",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2024-04-17T18:38:32.000Z",
+        "description": "idf officer res (infantry+drones) // ai engineer // preach human dynamism and agency // failed, almost succeeded, kind of succeeded, got it 🦅\n@columbia",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 151,
+                "start": 142,
+                "username": "columbia"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "substack.com/@theindyleader",
+                "end": 23,
+                "expanded_url": "https://substack.com/@theindyleader",
+                "start": 0,
+                "url": "https://t.co/KaL4c9gmpk"
+              }
+            ]
+          }
+        },
+        "id": "1780667080158642176",
+        "location": "MIA/NYC/IDF/TLV",
+        "name": "Ariel Nurieli",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079469543097819136/I6XoLAaB_normal.jpg",
+        "public_metrics": {
+          "followers_count": 202,
+          "following_count": 225,
+          "like_count": 1537,
+          "listed_count": 1,
+          "media_count": 98,
+          "tweet_count": 1341
+        },
+        "url": "https://t.co/KaL4c9gmpk",
+        "username": "wannaBfounder",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2021-01-14T17:01:47.000Z",
+        "description": "",
+        "id": "1349763616212336645",
+        "name": "Yeet_76",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1349763798496735233/VcBH3csm_normal.jpg",
+        "public_metrics": {
+          "followers_count": 34,
+          "following_count": 257,
+          "like_count": 6540,
+          "listed_count": 0,
+          "media_count": 66,
+          "tweet_count": 1964
+        },
+        "url": "",
+        "username": "johnny33726123",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2024-06-17T06:06:56.000Z",
+        "description": "",
+        "id": "1802583476899880960",
+        "name": "Web3链上探秘",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1802584566005428224/95JgcmWv_normal.jpg",
+        "public_metrics": {
+          "followers_count": 350,
+          "following_count": 393,
+          "like_count": 13,
+          "listed_count": 2,
+          "media_count": 14,
+          "tweet_count": 251
+        },
+        "url": "",
+        "username": "Chain_365",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2022-10-27T13:07:22.000Z",
+        "description": "🇺🇸Daily patriotic videos / God / Family/ Country/Travel hacks/Southeast Asia/Digital art/Trendy topics/Random Videos/🚫DM",
+        "id": "1585609126482247680",
+        "name": "little uku",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039700361792167936/G7MqaHSw_normal.jpg",
+        "public_metrics": {
+          "followers_count": 4850,
+          "following_count": 6197,
+          "like_count": 12866,
+          "listed_count": 4,
+          "media_count": 2530,
+          "tweet_count": 11317
+        },
+        "url": "",
+        "username": "UkuLittle",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2014-08-07T08:45:56.000Z",
+        "description": "🇨🇦 Based in Montreal, Canada\n💼 Tax & Accounting | Life Insurance Advisor\n📈 Investments\n📦 Amazon business\n🤖 AI & Everyday Life\n☕ Forever curious",
+        "id": "2714059158",
+        "location": "Montréal, Québec",
+        "name": "Coco Daily",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132264895404003328/HqeG_rH8_normal.jpg",
+        "public_metrics": {
+          "followers_count": 2082,
+          "following_count": 1003,
+          "like_count": 753,
+          "listed_count": 6,
+          "media_count": 155,
+          "tweet_count": 2992
+        },
+        "url": "",
+        "username": "ItsCocoDaily",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2022-09-25T14:18:39.000Z",
+        "description": "Just coding my way through Life",
+        "id": "1574040649632206848",
+        "name": "Niki",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2133616166224699392/J56Ui3KE_normal.jpg",
+        "public_metrics": {
+          "followers_count": 2,
+          "following_count": 11,
+          "like_count": 90,
+          "listed_count": 0,
+          "media_count": 45,
+          "tweet_count": 321
+        },
+        "url": "",
+        "username": "Heynikicodes",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2008-12-31T03:12:12.000Z",
+        "description": "Full Time Realtor  & Dad \nSouth Florida real® estate, property management & AI/tech. Sharing the real numbers, deals & systems behind running both.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "benavirealty.com",
+                "end": 23,
+                "expanded_url": "http://benavirealty.com",
+                "start": 0,
+                "url": "https://t.co/P65heUbM6K"
+              }
+            ]
+          }
+        },
+        "id": "18497193",
+        "location": "Boca Raton, FL",
+        "name": "Itamar Ben-Avi | South FL Real Estate & Tech",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128237473079668736/fyTjnADq_normal.jpg",
+        "public_metrics": {
+          "followers_count": 175,
+          "following_count": 549,
+          "like_count": 233,
+          "listed_count": 6,
+          "media_count": 79,
+          "tweet_count": 491
+        },
+        "url": "https://t.co/P65heUbM6K",
+        "username": "benavi_realtor",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2021-09-29T18:34:58.000Z",
+        "description": "Helping Web3 & AI brands grow globally, w/ local expertise in Turkey market.\n\nCo-Founder @LabyrnthCo \nHead of Partnerships @ninjasquadnft\nPrev. Growth @KGeN_io",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 100,
+                "start": 89,
+                "username": "LabyrnthCo"
+              },
+              {
+                "end": 137,
+                "start": 123,
+                "username": "ninjasquadnft"
+              },
+              {
+                "end": 159,
+                "start": 151,
+                "username": "KGeN_io"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Minaa50",
+                "end": 23,
+                "expanded_url": "https://t.me/Minaa50",
+                "start": 0,
+                "url": "https://t.co/atBph7w0rK"
+              }
+            ]
+          }
+        },
+        "id": "1443283151732842502",
+        "name": "Minaa",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131108808868900865/__E_6RD9_normal.jpg",
+        "public_metrics": {
+          "followers_count": 33461,
+          "following_count": 5149,
+          "like_count": 155315,
+          "listed_count": 172,
+          "media_count": 1745,
+          "tweet_count": 163797
+        },
+        "url": "https://t.co/atBph7w0rK",
+        "username": "minstrell_",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2016-12-04T17:28:53.000Z",
+        "description": "Partner with the principals behind a portfolio of companies, driving sustainable small business and enterprise growth and value creation.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "TplusTwoHoldings.com",
+                "end": 23,
+                "expanded_url": "http://TplusTwoHoldings.com",
+                "start": 0,
+                "url": "https://t.co/O4ve2oOJCi"
+              }
+            ]
+          }
+        },
+        "id": "805463901576069120",
+        "location": "Learn more at",
+        "name": "TplusTwoHoldings, LLC.",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130478289940553728/qVf-QlSa_normal.jpg",
+        "public_metrics": {
+          "followers_count": 61761,
+          "following_count": 11427,
+          "like_count": 56417,
+          "listed_count": 327,
+          "media_count": 14236,
+          "tweet_count": 81099
+        },
+        "url": "https://t.co/O4ve2oOJCi",
+        "username": "TplusTwoHolding",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2024-06-28T19:39:18.000Z",
+        "description": "Building in public on X : daily numbers, wins and flops. 900 ➡️2.5k in a month, next stop 10k. Dad in Barrie 🇨🇦 Free tools for creators below",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "serega-snapshot-card.netlify.app",
+                "end": 23,
+                "expanded_url": "https://serega-snapshot-card.netlify.app",
+                "start": 0,
+                "url": "https://t.co/ksAAEQd0wt"
+              }
+            ]
+          }
+        },
+        "id": "1806773961310564352",
+        "location": "Barrie, Ontario",
+        "name": "SeregaCanada 🇨🇦",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132825397771313152/rutfjatQ_normal.jpg",
+        "public_metrics": {
+          "followers_count": 2973,
+          "following_count": 1960,
+          "like_count": 21466,
+          "listed_count": 6,
+          "media_count": 873,
+          "tweet_count": 13281
+        },
+        "url": "https://t.co/ksAAEQd0wt",
+        "username": "Serega_Canada",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2019-03-10T15:31:19.000Z",
+        "description": "",
+        "id": "1104766691639246850",
+        "name": "Joris",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132552847480745985/VU2Q90eB_normal.jpg",
+        "public_metrics": {
+          "followers_count": 232863,
+          "following_count": 10163,
+          "like_count": 59080,
+          "listed_count": 38,
+          "media_count": 6,
+          "tweet_count": 1868
+        },
+        "url": "",
+        "username": "Jorisonchain",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2020-04-07T12:11:26.000Z",
+        "description": "Oil and Gas |Chelsea FC | 🏀 Sneakers|\n Environmentalists| Crypto | PR |Promotion|Ads \n\nmosesdebe112@gmail.com",
+        "id": "1247497143415382018",
+        "name": "Csk Moscow",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2138588331113902080/2wK-GYX7_normal.jpg",
+        "public_metrics": {
+          "followers_count": 1022,
+          "following_count": 3324,
+          "like_count": 18389,
+          "listed_count": 0,
+          "media_count": 251,
+          "tweet_count": 6000
+        },
+        "url": "",
+        "username": "csk_moscow1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2138097725413396751",
+    "next_token": "[redacted-x-pagination-token]",
+    "oldest_id": "2133318473556295815",
+    "result_count": 25
+  }
+}
