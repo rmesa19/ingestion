@@ -4,7 +4,7 @@
   "counts": {
     "ingested": 3,
     "article-created": 1,
-    "routed": 52
+    "routed": 54
   },
   "routes": {
     "articles": "rmesa19/articles"
@@ -4275,6 +4275,159 @@
           "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/ai-agents/writestoprofit-grok-bot-content-roles.md",
           "commit_url": "https://github.com/rmesa19/articles/commit/8ecfde763b938f28fe34b8b1a8803c42c0218c59",
           "pr_url": "https://github.com/rmesa19/articles/pull/35",
+          "routed_at": "2027-01-02"
+        }
+      ],
+      "pass_through": true
+    },
+    {
+      "intake_id": "20270101-013",
+      "title": "If you want to get rich with AI UGC ads in 2027",
+      "slug": "ai-ugc-ad-desk-pipeline",
+      "path": "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline",
+      "media_type": "mixed",
+      "status": "routed",
+      "ingested_at": "2027-01-02T01:03:43Z",
+      "source": {
+        "url": "https://x.com/sakatayasha/status/2138873133448978458",
+        "author": "@sakatayasha",
+        "published": "2027-01-01",
+        "platform": "X"
+      },
+      "content_hash": "sha256:96d8ba5453a44ef2964c10266389c66f318d89ed233c0f9a1ea3c71e50d453a6",
+      "analysis": "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/analysis.md",
+      "article": "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/article.md",
+      "subject": "marketing",
+      "tags": [
+        "ai-ugc",
+        "ai-ugc-ad-desk",
+        "muse-video-2",
+        "nano-banana-3",
+        "claude-opus-5-6",
+        "character-sheet",
+        "video-edit",
+        "hook-testing",
+        "sakatayasha"
+      ],
+      "raw_files": [
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/README.md",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/SHA256SUMS",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/conversation-page2-x.json",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/conversation-page3-x.json",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/conversation-x.json",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/external/README.md",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/external/repositories.md",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/external/sakata-telegram.md",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/fx-post.json",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/fx-quoted.json",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/media-inventory.json",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/media-text.md",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/post-media/post-01.jpg",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/post-media/post-02.jpg",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/post-media/post-03.jpg",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/post-media/post-04.jpg",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/post-media/post-05.jpg",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/post-media/post-06.jpg",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/post-media/post-07.jpg",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/post-media/post-08.jpg",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/post-media/quoted-article-01.jpg",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/post-media/quoted-article-02.jpg",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/post-media/quoted-article-cover.jpg",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/post-media/quoted-article-video-01.mp4",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/post-media/quoted-article-video-02.mp4",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/post-media/quoted-article-video-03.mp4",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/post-media/quoted-article-video-04.mp4",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/post-media/quoted-article-video-05.mp4",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/post-media/quoted-article-video-06.mp4",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/post-media/quoted-article-video-07.mp4",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/post-media/reply-2137422475722179071-01.mp4",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/post-x.json",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/post.md",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/quoted/2137421204214665634-article-plain.txt",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/quoted/2137421204214665634-article.md",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/quoted/embedded-posts.md",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/quoted-conversation-page2-x.json",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/quoted-conversation-page3-x.json",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/quoted-conversation-x.json",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/quoted-x.json",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/self-replies-page2-x.json",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/self-replies-x.json",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/thread.md",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/transcript-whisper.json",
+        "intake/2027/01/20270101-013-ai-ugc-ad-desk-pipeline/raw/transcript.md"
+      ],
+      "packed_media": [],
+      "destinations": [
+        "articles"
+      ],
+      "routed": [
+        {
+          "route": "articles",
+          "target_repo": "rmesa19/articles",
+          "target_path": "subjects/marketing/ai-ugc-ad-desk-pipeline.md",
+          "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/marketing/ai-ugc-ad-desk-pipeline.md",
+          "commit_url": "https://github.com/rmesa19/articles/commit/3f567fbc0a5e1e5f932ef401097a5828ea335332",
+          "pr_url": "https://github.com/rmesa19/articles/pull/36",
+          "routed_at": "2027-01-02"
+        }
+      ],
+      "pass_through": false
+    },
+    {
+      "intake_id": "20270101-014",
+      "title": "Muse Video 2 Killed UGC Creators",
+      "slug": "muse-video-2-killed-ugc-creators",
+      "path": "intake/2027/01/20270101-014-muse-video-2-killed-ugc-creators",
+      "media_type": "mixed",
+      "status": "routed",
+      "ingested_at": "2027-01-02T01:03:43Z",
+      "source": {
+        "url": "https://x.com/sakatayasha/status/2137421204214665634",
+        "author": "@sakatayasha",
+        "published": "2026-12-28",
+        "platform": "X"
+      },
+      "content_hash": "sha256:449460b0ff074ede9f6d6cea649cafae3551976c8d6b58b97c93d5d63e0c0cbe",
+      "analysis": "intake/2027/01/20270101-014-muse-video-2-killed-ugc-creators/analysis.md",
+      "article": null,
+      "subject": null,
+      "tags": [],
+      "raw_files": [
+        "intake/2027/01/20270101-014-muse-video-2-killed-ugc-creators/raw/README.md",
+        "intake/2027/01/20270101-014-muse-video-2-killed-ugc-creators/raw/external/README.md",
+        "intake/2027/01/20270101-014-muse-video-2-killed-ugc-creators/raw/external/repositories.md",
+        "intake/2027/01/20270101-014-muse-video-2-killed-ugc-creators/raw/external/sakata-telegram.md",
+        "intake/2027/01/20270101-014-muse-video-2-killed-ugc-creators/raw/media-inventory.json",
+        "intake/2027/01/20270101-014-muse-video-2-killed-ugc-creators/raw/media-text.md",
+        "intake/2027/01/20270101-014-muse-video-2-killed-ugc-creators/raw/post-media/quoted-article-01.jpg",
+        "intake/2027/01/20270101-014-muse-video-2-killed-ugc-creators/raw/post-media/quoted-article-02.jpg",
+        "intake/2027/01/20270101-014-muse-video-2-killed-ugc-creators/raw/post-media/quoted-article-cover.jpg",
+        "intake/2027/01/20270101-014-muse-video-2-killed-ugc-creators/raw/post-media/quoted-article-video-01.mp4",
+        "intake/2027/01/20270101-014-muse-video-2-killed-ugc-creators/raw/post-media/quoted-article-video-02.mp4",
+        "intake/2027/01/20270101-014-muse-video-2-killed-ugc-creators/raw/post-media/quoted-article-video-03.mp4",
+        "intake/2027/01/20270101-014-muse-video-2-killed-ugc-creators/raw/post-media/quoted-article-video-04.mp4",
+        "intake/2027/01/20270101-014-muse-video-2-killed-ugc-creators/raw/post-media/quoted-article-video-05.mp4",
+        "intake/2027/01/20270101-014-muse-video-2-killed-ugc-creators/raw/post-media/quoted-article-video-06.mp4",
+        "intake/2027/01/20270101-014-muse-video-2-killed-ugc-creators/raw/post-media/quoted-article-video-07.mp4",
+        "intake/2027/01/20270101-014-muse-video-2-killed-ugc-creators/raw/post-media/reply-2137422475722179071-01.mp4",
+        "intake/2027/01/20270101-014-muse-video-2-killed-ugc-creators/raw/quoted/2137421204214665634-article-plain.txt",
+        "intake/2027/01/20270101-014-muse-video-2-killed-ugc-creators/raw/quoted/2137421204214665634-article.md",
+        "intake/2027/01/20270101-014-muse-video-2-killed-ugc-creators/raw/quoted/embedded-posts.md",
+        "intake/2027/01/20270101-014-muse-video-2-killed-ugc-creators/raw/thread.md",
+        "intake/2027/01/20270101-014-muse-video-2-killed-ugc-creators/raw/transcript.md"
+      ],
+      "packed_media": [],
+      "destinations": [
+        "articles"
+      ],
+      "routed": [
+        {
+          "route": "articles",
+          "target_repo": "rmesa19/articles",
+          "target_path": "subjects/marketing/muse-video-2-killed-ugc-creators.md",
+          "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/marketing/muse-video-2-killed-ugc-creators.md",
+          "commit_url": "https://github.com/rmesa19/articles/commit/3f567fbc0a5e1e5f932ef401097a5828ea335332",
+          "pr_url": "https://github.com/rmesa19/articles/pull/36",
           "routed_at": "2027-01-02"
         }
       ],

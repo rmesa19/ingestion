@@ -1,0 +1,111 @@
+For the past three years, every performance marketer ran the same playbook on Meta Ads, TikTok, and Reels: find UGC creators, ship them products, wait two weeks, pay hundreds per video, and hope two out of ten hooks actually convert to something.
+
+That workflow does not work anymore.
+
+Here is why Muse Video 2 is taking over paid UGC and the exact step-by-step workflow and copy-paste prompts to build it yourself:
+ 
+1. Why Traditional UGC Is Losing on Paid Ads
+
+Paid social rewards one thing above everything else: creative testing velocity.
+
+With human UGC creators, testing 15 hooks across 3 personas means juggling contracts, shipping delays, missed briefs, and thousands of dollars before you even launch a campaign.
+
+With Muse Video 2, a single operator can:
+Lock one consistent virtual creator identity and put her in a bedroom, a kitchen, a car, a gym, or outdoors in minutes.
+Test 10 different ad hooks, angles, and scripts in an afternoon instead of a month.
+Generate native spoken audio and lip-sync in the same pass
+
+When your ad creative looks indistinguishable from a real person filming on an iPhone, the audience doesn't care how it was made. They only care whether it stops the scroll.
+ 
+2. The Economics: Why Muse Video 2 Specifically
+
+A lot of video models can make pretty cinematic shots. Almost none of them do unedited smartphone realism cheaply enough to run at ad-testing scale.
+
+Here is how top video models compare on API pricing (Artificial Analysis):
+•⁠  ⁠Muse Video 2:  $4.80/min ⁠ (~⁠ $0.80 ⁠ per 10s clip)
+•⁠  ⁠Kling 4.5: ⁠ $14.76/min ⁠ (~⁠ $2.46 ⁠ per 10s clip)
+•⁠  ⁠Seedance 2.6: $37.32/min ⁠ (~⁠ $6.22 ⁠ per 10s clip)
+ 
+
+At roughly $0.80 per 10-second clip, you can generate dozens of ad variations for less than the shipping cost of one physical product sample. And Muse Video 2 naturally holds everyday daylight, micro-expressions, and casual handheld motion.
+ 
+3. Five Real-World UGC Formats That Pass the Scroll Test
+
+Earlier AI video fell apart the moment you left a static studio portrait. These five everyday formats now work reliably in Muse Video 2:
+
+1.⁠ ⁠Bedroom / Living Room Talking Hook: Flat daylight, natural pauses, direct eye contact, and readable room clutter.
+2.⁠ ⁠Lifestyle & Car / Café Talking Clip: Holding a coffee cup or filming from a parked car without hands warping.
+3.⁠ ⁠Gym & Fitness Motion (With Subtitles): Real movement, natural gym lighting, and native voice synced to captions.
+4.⁠ ⁠Reference-to-Outdoor Walking POV: Keeping the same face while swapping outfit, hair, and location on a moving phone camera.
+5.⁠ ���Multi-Shot Cinematic Lifestyle: Smooth camera pushes, wind, and natural skin texture for higher-ticket brand ads.
+ 
+ 
+4. The Exact Workflow (Step by Step)
+
+Most people get AI slop because they type one vague prompt straight into a video model. Getting real-life UGC takes a clean three-step pipeline.
+
+Step 1: Lock the Face With a 4K Character Sheet
+Before generating a single video, build a multi-angle, multi-expression 4K character sheet using Nano Banana 3. This keeps your creator's face, hair, and proportions locked across every ad variation you make later.
+
+ 
+Copy-Paste Character Sheet Prompt (Nano Banana 3 · 4K · 3:2):
+
+ 
+
+ 
+Step 2: Generate Raw Phone-Camera UGC in Muse Video 2
+
+Upload your character sheet into Muse Video 2 (⁠ generate ⁠ mode) and write your prompt like a camera operator, not a movie director.
+
+The 1st rule to kill the AI look: ban cinematic words. Never write cinematic bokeh, golden hour glow, ultra-detailed 8K,  or studio rim light. Those words trigger the fake, animated look. Describe an ordinary room, flat daylight, and a phone camera.
+
+ 
+
+Copy-Paste Talking UGC Prompt (Muse Video 2 · 9:16 · 10–12s · Native Audio On):
+
+ 
+
+Pro tip for Meta & Reels: Fitness and active-motion UGC converts even better when you transcribe the native voice and burn in clean word-synced subtitles in the lower third.
+ 
+ 
+Step 3: Scale Across New Personas and Direct Exact Performances
+
+Once your workflow works for one persona, repeat Step 1 to spin up a completely different creator for another niche or audience and use ⁠ video_edit ⁠ mode whenever you want to match a winning ad's exact timing, head tilts, blinks, and lip-sync frame for frame.
+
+ 
+ 
+
+Copy-Paste ⁠ video_edit ⁠ Prompt (Muse Video 2 · ⁠ video_edit ⁠ mode):
+
+ 
+ 
+5. Bonus: Taking One Reference Photo Outdoors (And Into Cinema)
+
+Muse Video 2 isn't limited to static talking heads. You can upload a single reference photo, swap only the clothes and hair, and put the exact same person into a handheld walking POV.
+ 
+
+Copy-Paste Walking POV Reference-Swap Prompt (Muse Video 2 · 9:16 · 10s · Reference Image Attached):
+
+ 
+
+ 
+
+Copy-Paste Multi-Shot Cinematic Prompt (Muse Video 2 · 16:9 · 12s):
+
+ 
+
+ 
+6. Five Prompt Rules That Separate Real UGC From AI Slop
+
+If your clips still look slightly animated, fix these five things:
+
+1.⁠ ⁠Keep the background ordinary and mostly in focus.
+2.⁠ ⁠Use flat, natural indoor daylight.
+3.⁠ ⁠Describe real human imperfections.
+4.⁠ ⁠Keep scripts tight (20–28 words per 10 seconds).
+5.⁠ ⁠Lock identity with a character sheet first.
+
+ 
+Human creators with real personality and loyal audiences aren't disappearing. What is dying fast is generic, scripted, $500-a-clip paid-ad UGC where brands just needed a believable face reading a hook on an iPhone.
+
+Bookmark this article so you don't lose the prompts and workflow

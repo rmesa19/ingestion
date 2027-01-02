@@ -1,0 +1,105 @@
+{
+  "small.en_vad": {
+    "post-media/quoted-article-video-01.mp4": [],
+    "post-media/quoted-article-video-02.mp4": [
+      {
+        "start": 0.0,
+        "end": 24.56,
+        "text": "Honestly, I stopped $100 for UGC shoots last",
+        "no_speech_prob": 0.11893066763877869,
+        "avg_logprob": -0.4720595916112264
+      }
+    ],
+    "post-media/quoted-article-video-03.mp4": [
+      {
+        "start": 2.93,
+        "end": 3.43,
+        "text": "Same face",
+        "no_speech_prob": 0.0051420582458376884,
+        "avg_logprob": -0.743379553159078
+      },
+      {
+        "start": 3.43,
+        "end": 9.93,
+        "text": "Same face, completely different room, different",
+        "no_speech_prob": 0.0051420582458376884,
+        "avg_logprob": -0.743379553159078
+      }
+    ],
+    "post-media/quoted-article-video-04.mp4": [
+      {
+        "start": 0.02,
+        "end": 12.01,
+        "text": "R R R R I R R R-",
+        "no_speech_prob": 0.00439554313197732,
+        "avg_logprob": -0.9150260145013983
+      }
+    ],
+    "post-media/quoted-article-video-05.mp4": [
+      {
+        "start": 0.0,
+        "end": 6.0,
+        "text": "If you run paid S ads",
+        "no_speech_prob": 0.021650712937116623,
+        "avg_logprob": -0.7768180635240343
+      }
+    ],
+    "post-media/quoted-article-video-06.mp4": [],
+    "post-media/quoted-article-video-07.mp4": []
+  },
+  "small.en_no_vad": {},
+  "chunked_denoised": {
+    "post-media/quoted-article-video-02.mp4": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Honestly, I stopped paying $500 for UGC shoots last month.",
+        "no_speech_prob": 0.031,
+        "avg_logprob": -0.092
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Everything you are watching right now was made on my laptop in 10 minutes.",
+        "no_speech_prob": 0.001,
+        "avg_logprob": -0.03
+      }
+    ]
+  },
+  "chunked_denoised_second_run": {
+    "post-media/quoted-article-video-05.mp4": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "If you run paid ads and you are still waiting two weeks for creator videos to come back",
+        "no_speech_prob": 0.047,
+        "avg_logprob": -0.153
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "You are already",
+        "no_speech_prob": 0.087,
+        "avg_logprob": -0.392
+      }
+    ],
+    "post-media/quoted-article-video-03.mp4": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Same-",
+        "no_speech_prob": 0.336,
+        "avg_logprob": -1.699
+      }
+    ]
+  },
+  "video05_overlapping_tail": [
+    {
+      "start": 4,
+      "end": 10,
+      "text": "your videos to come back you are already behind look how real this phone looks",
+      "avg_logprob": -0.418,
+      "no_speech_prob": 0.081
+    }
+  ]
+}
