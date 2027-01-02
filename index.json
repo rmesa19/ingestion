@@ -4,7 +4,7 @@
   "counts": {
     "ingested": 3,
     "article-created": 1,
-    "routed": 54
+    "routed": 56
   },
   "routes": {
     "articles": "rmesa19/articles"
@@ -4428,6 +4428,203 @@
           "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/marketing/muse-video-2-killed-ugc-creators.md",
           "commit_url": "https://github.com/rmesa19/articles/commit/3f567fbc0a5e1e5f932ef401097a5828ea335332",
           "pr_url": "https://github.com/rmesa19/articles/pull/36",
+          "routed_at": "2027-01-02"
+        }
+      ],
+      "pass_through": true
+    },
+    {
+      "intake_id": "20270101-015",
+      "title": "I got monetized on X in 17 days. My first payout was $5,364.22",
+      "slug": "i-got-monetized-on-x-17-days-first-payout",
+      "path": "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout",
+      "media_type": "mixed",
+      "status": "routed",
+      "ingested_at": "2027-01-02T02:53:52Z",
+      "source": {
+        "url": "https://x.com/ektelligence/status/2139068584588681237",
+        "author": "@ektelligence",
+        "published": "2027-01-01",
+        "platform": "X"
+      },
+      "content_hash": "sha256:d05bac92c7b39a33f9d97b5f7106dee0546528b46beda8bfce2b0dd8870eecf5",
+      "analysis": "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/analysis.md",
+      "article": "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/article.md",
+      "subject": "marketing",
+      "tags": [
+        "x",
+        "twitter",
+        "x-growth",
+        "original-content-rewards",
+        "monetization",
+        "bookmarks",
+        "eye-tracking",
+        "browser-games",
+        "ektelligence",
+        "ai-openings",
+        "reddit-trends"
+      ],
+      "raw_files": [
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/README.md",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/SHA256SUMS",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/author-quotes-x.json",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/conversation-page2-x.json",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/conversation-page3-x.json",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/conversation-page4-x.json",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/conversation-x.json",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/deeper-embedded-posts-x.json",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/embedded-direct-self-replies-2-x.json",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/embedded-direct-self-replies-x.json",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/embedded-posts-x.json",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/embedded-self-replies-x.json",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/external/README.md",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/external/repositories.md",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/external/tidecrest-ride.md",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/external/x-content-monetization-standards.md",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/external/x-creators-original-content-rewards.md",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/external/x-original-content-rewards-creator-studio.md",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/external/x-original-content-rewards.md",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/external/yellow-shift-nyc-credits.txt",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/external/yellow-shift-nyc.md",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/fx-embedded-2137832259935993974.json",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/fx-post.json",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/main-article-plain.txt",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/main-direct-self-replies-x.json",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/media-inventory.json",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/media-text.md",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/post-media/embedded-2134406108261605439-video-01.mp4",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/post-media/embedded-2137250763890192756-video-01.mp4",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/post-media/embedded-2137832259935993974-article-01.jpg",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/post-media/embedded-2137832259935993974-article-02.jpg",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/post-media/embedded-2137832259935993974-article-03.jpg",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/post-media/embedded-2137832259935993974-article-cover.jpg",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/post-media/nested-2134486204766990632-video-01.mp4",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/post-media/nested-2134630859353522610-video-01.mp4",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/post-media/nested-2134891149429268797-image-01.jpg",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/post-media/nested-2136195033225462181-video-01.mp4",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/post-media/nested-2136384569020653960-image-01.jpg",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/post-media/nested-2136863282883608896-image-01.jpg",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/post-media/nested-2136863282883608896-image-02.jpg",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/post-media/post-article-01.jpg",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/post-media/post-article-02.jpg",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/post-media/post-article-cover.jpg",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/post-x.json",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/post.md",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/quoted/2137832259935993974-article-plain.txt",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/quoted/2137832259935993974-article.md",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/quoted/embedded-posts.md",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/quotes-x.json",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/self-replies-page2-x.json",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/self-replies-page3-x.json",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/self-replies-x.json",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/thread.md",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/tidecrest-ride.html",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/transcript-whisper.json",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/transcript.md",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/x-creators-original-content-rewards-x.json",
+        "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/yellow-shift-nyc.html"
+      ],
+      "packed_media": [
+        {
+          "original_path": "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/post-media/embedded-2137214749595324881-video-01.mp4",
+          "mime_type": "video/mp4",
+          "size_bytes": 50166384,
+          "sha256": "7f1179694e2304671458b8101115e63603b5307630c137836f77169840a70b5c",
+          "method": "gzip+binary",
+          "parts": [
+            "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/encoded/embedded-2137214749595324881-video-01.mp4.part001",
+            "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/encoded/embedded-2137214749595324881-video-01.mp4.part002",
+            "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/encoded/embedded-2137214749595324881-video-01.mp4.part003"
+          ]
+        },
+        {
+          "original_path": "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/post-media/embedded-2137914947170685301-video-01.mp4",
+          "mime_type": "video/mp4",
+          "size_bytes": 65081346,
+          "sha256": "4a12ff5f3e94b9e5ee562d2b2af8a26cc828e390f7d671dd6c1fef41e4d67b57",
+          "method": "gzip+binary",
+          "parts": [
+            "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/encoded/embedded-2137914947170685301-video-01.mp4.part001",
+            "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/encoded/embedded-2137914947170685301-video-01.mp4.part002",
+            "intake/2027/01/20270101-015-i-got-monetized-on-x-17-days-first-payout/raw/encoded/embedded-2137914947170685301-video-01.mp4.part003"
+          ]
+        }
+      ],
+      "destinations": [
+        "articles"
+      ],
+      "routed": [
+        {
+          "route": "articles",
+          "target_repo": "rmesa19/articles",
+          "target_path": "subjects/marketing/i-got-monetized-on-x-17-days-first-payout.md",
+          "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/marketing/i-got-monetized-on-x-17-days-first-payout.md",
+          "commit_url": "https://github.com/rmesa19/articles/commit/e5c8849dd5e4c1c6fae9cfb3ba6fea8fd06fdc5c",
+          "pr_url": "https://github.com/rmesa19/articles/pull/37",
+          "routed_at": "2027-01-02"
+        }
+      ],
+      "pass_through": false
+    },
+    {
+      "intake_id": "20270101-016",
+      "title": "How I got monetized on X in 17 days",
+      "slug": "how-i-got-monetized-on-x-in-17-days",
+      "path": "intake/2027/01/20270101-016-how-i-got-monetized-on-x-in-17-days",
+      "media_type": "mixed",
+      "status": "routed",
+      "ingested_at": "2027-01-02T02:53:52Z",
+      "source": {
+        "url": "https://x.com/ektelligence/status/2137832259935993974",
+        "author": "@ektelligence",
+        "published": "2026-12-29",
+        "platform": "X"
+      },
+      "content_hash": "sha256:54bd84511ef7508e637576146ceb70cebb1f771b27baa2f66436fc3909746436",
+      "analysis": "intake/2027/01/20270101-016-how-i-got-monetized-on-x-in-17-days/analysis.md",
+      "article": null,
+      "subject": null,
+      "tags": [],
+      "raw_files": [
+        "intake/2027/01/20270101-016-how-i-got-monetized-on-x-in-17-days/raw/README.md",
+        "intake/2027/01/20270101-016-how-i-got-monetized-on-x-in-17-days/raw/external/README.md",
+        "intake/2027/01/20270101-016-how-i-got-monetized-on-x-in-17-days/raw/external/repositories.md",
+        "intake/2027/01/20270101-016-how-i-got-monetized-on-x-in-17-days/raw/external/x-content-monetization-standards.md",
+        "intake/2027/01/20270101-016-how-i-got-monetized-on-x-in-17-days/raw/external/x-creators-original-content-rewards.md",
+        "intake/2027/01/20270101-016-how-i-got-monetized-on-x-in-17-days/raw/external/x-original-content-rewards-creator-studio.md",
+        "intake/2027/01/20270101-016-how-i-got-monetized-on-x-in-17-days/raw/external/x-original-content-rewards.md",
+        "intake/2027/01/20270101-016-how-i-got-monetized-on-x-in-17-days/raw/media-inventory.json",
+        "intake/2027/01/20270101-016-how-i-got-monetized-on-x-in-17-days/raw/media-text.md",
+        "intake/2027/01/20270101-016-how-i-got-monetized-on-x-in-17-days/raw/post-media/embedded-2134406108261605439-video-01.mp4",
+        "intake/2027/01/20270101-016-how-i-got-monetized-on-x-in-17-days/raw/post-media/embedded-2137832259935993974-article-01.jpg",
+        "intake/2027/01/20270101-016-how-i-got-monetized-on-x-in-17-days/raw/post-media/embedded-2137832259935993974-article-02.jpg",
+        "intake/2027/01/20270101-016-how-i-got-monetized-on-x-in-17-days/raw/post-media/embedded-2137832259935993974-article-03.jpg",
+        "intake/2027/01/20270101-016-how-i-got-monetized-on-x-in-17-days/raw/post-media/embedded-2137832259935993974-article-cover.jpg",
+        "intake/2027/01/20270101-016-how-i-got-monetized-on-x-in-17-days/raw/post-media/nested-2134486204766990632-video-01.mp4",
+        "intake/2027/01/20270101-016-how-i-got-monetized-on-x-in-17-days/raw/post-media/nested-2134630859353522610-video-01.mp4",
+        "intake/2027/01/20270101-016-how-i-got-monetized-on-x-in-17-days/raw/post-media/nested-2134891149429268797-image-01.jpg",
+        "intake/2027/01/20270101-016-how-i-got-monetized-on-x-in-17-days/raw/post-media/nested-2136195033225462181-video-01.mp4",
+        "intake/2027/01/20270101-016-how-i-got-monetized-on-x-in-17-days/raw/post-media/nested-2136384569020653960-image-01.jpg",
+        "intake/2027/01/20270101-016-how-i-got-monetized-on-x-in-17-days/raw/post-media/nested-2136863282883608896-image-01.jpg",
+        "intake/2027/01/20270101-016-how-i-got-monetized-on-x-in-17-days/raw/post-media/nested-2136863282883608896-image-02.jpg",
+        "intake/2027/01/20270101-016-how-i-got-monetized-on-x-in-17-days/raw/quoted/2137832259935993974-article-plain.txt",
+        "intake/2027/01/20270101-016-how-i-got-monetized-on-x-in-17-days/raw/quoted/2137832259935993974-article.md",
+        "intake/2027/01/20270101-016-how-i-got-monetized-on-x-in-17-days/raw/quoted/embedded-posts.md",
+        "intake/2027/01/20270101-016-how-i-got-monetized-on-x-in-17-days/raw/thread.md",
+        "intake/2027/01/20270101-016-how-i-got-monetized-on-x-in-17-days/raw/transcript.md"
+      ],
+      "packed_media": [],
+      "destinations": [
+        "articles"
+      ],
+      "routed": [
+        {
+          "route": "articles",
+          "target_repo": "rmesa19/articles",
+          "target_path": "subjects/marketing/how-i-got-monetized-on-x-in-17-days.md",
+          "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/marketing/how-i-got-monetized-on-x-in-17-days.md",
+          "commit_url": "https://github.com/rmesa19/articles/commit/e5c8849dd5e4c1c6fae9cfb3ba6fea8fd06fdc5c",
+          "pr_url": "https://github.com/rmesa19/articles/pull/37",
           "routed_at": "2027-01-02"
         }
       ],

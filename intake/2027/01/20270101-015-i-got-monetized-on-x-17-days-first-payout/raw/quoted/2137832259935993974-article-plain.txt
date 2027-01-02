@@ -1,0 +1,72 @@
+On Christmas Day I had over 30 million impressions on X and I still couldn’t apply for monetization.
+I was 82 verified followers short.
+I’d cleared the impressions requirement, but my progress update that afternoon said 418 out of 500.
+I started posting on December 10 and showed up every day. On December 26, my 17th day, I got into X’s Original Content Rewards program.
+I wish I could tell you exactly where those last 82 came from. My post analytics don’t tell me which new followers were verified. But I went back through my posts and found something I’d have bet money against.
+The post I almost overlooked
+I posted a driving game on Christmas Day. I also wrote a few lines about being stuck at 418 verified followers.
+When I checked both on December 29, the game had 2.2 million impressions. The little update had 7,300.
+Guess which one brought in more followers.
+ 
+33 for the update. 31 for the game. That’s the total number of new follows X attributed to each post.
+The game even got 6,000 profile visits. The update got 611. So I opened both sets of replies.
+Under the game, people were asking for the link. Fair enough. I’d shown them something they wanted to play and I didn’t have a playable link ready.
+Under the update, someone asked, “Can you teach us?” Someone else was already waiting for the breakdown.
+I’d spent hours on the game. The thing somebody wanted me to teach them was sitting in a few lines I’d written about a problem I hadn’t even solved yet.
+Now, before I post anything, I ask myself what would someone want from me next? If it’s a link, I try to have it ready. If it’s an explanation, I’ve just found my next post.
+What the 17 days actually looked like
+By the end of December 26, I’d published 183 posts. My dashboard showed 33.8M impressions and 21.1K profile visits.
+ 
+If you saw 175 posts in my announcement, I wrote that earlier on the 26th. I posted eight more times that day.
+The two tallest green bars on the top chart are December 20 and 21. Those two days accounted for 92% of all my impressions.
+On Friday, December 18, I put up 10 posts. The entire account got 293 impressions that day. Two days later I put up 12 and got 25.2 million.
+I’m telling you this because “post 10 times a day” would be a ridiculous lesson to take from my chart. I got a huge break on one post. Here’s the part of the process you can actually repeat.
+How I found things worth posting
+I write about AI and tech. I spent a lot of time on X and Reddit looking at what people were already watching, saving and arguing about.
+When I found a fresh post with 100K+ views, I’d open the author’s profile. What did their last 10 posts usually do? Had a smaller account tried the same format and got people talking too?
+A post with 120K views on an account that usually gets 800 interests me more than a million views on an account that gets a million every Tuesday.
+Then I’d read the replies and try to finish this sentence in my notes.
+People stopped scrolling because they wanted to find out ______.
+For my biggest post, the trend was AI eye tracking. The question was much simpler. Did he look?
+I opened with “babe i didn’t even look”. That clip passed 30 million views. You could understand the whole argument before you even pressed play. I drew an estimated line of sight for the joke. You can’t measure someone’s exact gaze from a clip.
+My follow-up started with “part 2”. It got about 24K views. Later that day I flipped who was looking. That one passed 350K.
+Now I write the follow-up as if the reader missed the original. Most of them probably did.
+How to turn one reply into three posts
+Say you review phones. You see a popular camera comparison and half the replies say, “Try it at night.”
+Take a $300 phone and a $1,200 phone outside after dinner. Get a friend to help you photograph your dog running past the same streetlight at the same time. Show the photos side by side and hide the phone names.
+Here’s the first line I’d use.
+One phone costs $300. The other costs $1,200. Which one got my dog’s face in focus?
+Then show the answer, the prices and the shots that came out blurry. You’ve got a comparison people can play along with and a useful answer for someone shopping for a phone.
+If it’s a busy week, schedule that comparison in X ahead of time. A few days later, share the settings that fixed the blur. For the third post, try shooting video on the same walk. Does the same phone win?
+Leave the original creator’s clip where you found it. Borrow the question. Do the test yourself.
+What I used AI for
+I tried short questions, rankings, memes, games, simulations and long posts like this one. I used AI to brainstorm and tried Grok for text posts too.
+My most used prompt was probably “do better.” Here’s a much more useful one you can steal.
+I write about [topic]. Here are three questions people keep asking in the replies. For each one, give me a test I can run myself this weekend. Tell me what to measure, what could make the test unfair and what evidence I should show. Leave the result blank until I’ve done it.
+I’d spend money on one AI plan at most for this. You can do the same exercise in your notes app.
+I’d also keep two kinds of feedback separate. If someone says “this is trash,” I can live with that. If three people say “I can’t tell which photo is which,” I need bigger labels.
+What to check when the views come in
+Open Post Analytics on your biggest post this week. Now open it on one that answered a specific question. Give both a few days before comparing them.
+Look at New follows, Profile visits and Bookmarks. Here’s how I’d decide what to do next.
+Lots of views, few profile visits. Read the replies. If people keep asking how you did it, show the steps in a separate post.
+Lots of profile visits, few follows. Read your bio and pinned post together. Would someone who loved today’s post know what they’ll get next week?
+Lots of bookmarks. Try the advice yourself a week later. Share what held up and what you’d change.
+For posts of very different sizes, I use new follows ÷ impressions × 10,000. A post with five follows from 2,000 impressions works out to 25 follows per 10K. Compare that with your own posts over time.
+My first 17-day breakdown had 152 new follows and 866 bookmarks when I checked on December 29. I published it after I got in. That’s why I wanted to write the longer version.
+What X asked me for when I applied
+Open Creator Studio → Original Content Rewards and check your own progress. The two numbers I watched were 500 verified followers and 500,000 Home Timeline impressions from verified users in 90 days. Impressions on replies don’t count toward that second number.
+The 33.8M on my dashboard is total account impressions. Creator Studio tracks the smaller group that counts for eligibility. In my case, the box still unchecked was verified followers.
+Check X’s program requirements for eligible countries, age, account type, subscription and account standing. Complete your profile, verify your email and switch on two-factor authentication.
+One thing I worried about myself was account age. X’s general monetization standards list three months of activity. I can tell you when I got approved. I can’t tell you how X applied that rule to my account or promise you the same timeline.
+When I applied, the screen that made me stop was Select Your Posts (0/10).
+X gave me a list to choose from. Replies and reposts were excluded. I had to choose ten posts before I could continue. Your biggest post might not even be on the list.
+ 
+I’d go through the whole list once before ticking anything. If you built something, show it working. If you ran an experiment, explain how you got the result. If you’re sharing advice, show the experience behind it.
+Once I had ten selected, I reviewed the Creator Agreement, accepted it and submitted the application. I’d check the status in Creator Studio directly. If you’re waiting for an email, you might already have an answer there.
+Approval and getting paid are separate steps. Follow the identity and payout instructions shown for your country. Outside the US, X directs creators to Stripe. If your application is declined, X allows one appeal. After an unsuccessful appeal, the current rules allow you to reapply after 42 days if you’re still eligible.
+The exercise I’d do tonight
+Open your last 20 original posts. Pick the ten you’d be happy to show a reviewer.
+Next to each one, write one sentence beginning with “The part I did myself was…”
+If only six come to mind, pick one of the other four. What could you add to it tomorrow that only you could show? A screenshot, an actual cost, a mistake, the result a week later?
+That’s the post I’d work on first.
+And if you’re looking at 293 impressions tonight, that was my entire Friday.

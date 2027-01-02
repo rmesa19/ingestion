@@ -1,0 +1,1343 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/ektelligence/status/2137832259935993974",
+    "id": "2137832259935993974",
+    "text": "got so many DMs asking how i got monetized on X in 𝟭𝟳 𝗱𝗮𝘆𝘀, and can we please get a detailed post.\n\nso here’s the full playbook. https://x.com/i/article/2137824789649633280",
+    "raw_text": {
+      "text": "got so many DMs asking how i got monetized on X in 𝟭𝟳 𝗱𝗮𝘆𝘀, and can we please get a detailed post.\n\nso here’s the full playbook. https://t.co/2V9zo4PpkD",
+      "display_text_range": [
+        0,
+        152
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            129,
+            152
+          ],
+          "original": "https://t.co/2V9zo4PpkD",
+          "replacement": "https://x.com/i/article/2137824789649633280",
+          "display": "x.com/i/article/2137…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "ektelligence",
+      "url": "https://x.com/ektelligence",
+      "id": "2130740550022434816",
+      "followers": 2437,
+      "following": 892,
+      "likes": 3731,
+      "media_count": 195,
+      "name": "Ekta",
+      "description": "soft thoughts & hard code\n\nbuilding http://featurd.me",
+      "raw_description": {
+        "text": "soft thoughts & hard code\n\nbuilding https://t.co/OEaUnKbuqY",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              36,
+              59
+            ],
+            "original": "https://t.co/OEaUnKbuqY",
+            "replacement": "http://featurd.me",
+            "display": "featurd.me"
+          }
+        ]
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2130740550022434816/1796998938",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2130744325227356160/wA8F510D_200x200.jpg",
+      "joined": "Wed Dec 09 19:10:24 +0000 2026",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 12,
+    "retweets": 1,
+    "likes": 50,
+    "bookmarks": 57,
+    "quotes": 1,
+    "created_at": "Tue Dec 29 08:45:04 +0000 2026",
+    "created_timestamp": 1798533904,
+    "possibly_sensitive": false,
+    "views": 7818,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "article": {
+      "created_at": "2026-12-29T08:45:04.000Z",
+      "modified_at": "2026-12-29T08:45:04.000Z",
+      "id": "2137824789649633280",
+      "title": "How I got monetized on X in 17 days",
+      "preview_text": "On Christmas Day I had over 30 million impressions on X and I still couldn’t apply for monetization.\nI was 82 verified followers short.\nI’d cleared the impressions requirement, but my progress update",
+      "cover_media": {
+        "id": "QXBpTWVkaWE6DAAFCgABHasakOraMAAKAAIdkek9uJuQAAAA",
+        "media_id": "2137831657835212800",
+        "media_info": {
+          "__typename": "ApiImage",
+          "color_info": {
+            "palette": [
+              {
+                "percentage": 60.6,
+                "rgb": {
+                  "blue": 202,
+                  "green": 67,
+                  "red": 35
+                }
+              },
+              {
+                "percentage": 21.35,
+                "rgb": {
+                  "blue": 222,
+                  "green": 236,
+                  "red": 240
+                }
+              },
+              {
+                "percentage": 4.78,
+                "rgb": {
+                  "blue": 81,
+                  "green": 238,
+                  "red": 237
+                }
+              },
+              {
+                "percentage": 4.27,
+                "rgb": {
+                  "blue": 200,
+                  "green": 156,
+                  "red": 141
+                }
+              },
+              {
+                "percentage": 1.82,
+                "rgb": {
+                  "blue": 197,
+                  "green": 106,
+                  "red": 80
+                }
+              }
+            ]
+          },
+          "original_img_height": 960,
+          "original_img_url": "https://pbs.twimg.com/media/HasakOraMAAJ6nl.jpg",
+          "original_img_width": 2400
+        },
+        "media_key": "3_2137831657835212800"
+      },
+      "content": {
+        "blocks": [
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 27,
+                "offset": 23,
+                "style": "Bold"
+              }
+            ],
+            "key": "1gm48",
+            "text": "On Christmas Day I had over 30 million impressions on X and I still couldn’t apply for monetization.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 28,
+                "offset": 6,
+                "style": "Bold"
+              }
+            ],
+            "key": "112gf",
+            "text": "I was 82 verified followers short.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 0,
+                "length": 30,
+                "offset": 48
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "5hgij",
+            "text": "I’d cleared the impressions requirement, but my progress update that afternoon said 418 out of 500.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 1,
+                "length": 47,
+                "offset": 87
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "k3ds",
+            "text": "I started posting on December 10 and showed up every day. On December 26, my 17th day, I got into X’s Original Content Rewards program.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "aep1q",
+            "text": "I wish I could tell you exactly where those last 82 came from. My post analytics don’t tell me which new followers were verified. But I went back through my posts and found something I’d have bet money against.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "etc3r",
+            "text": "The post I almost overlooked",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 2,
+                "length": 12,
+                "offset": 11
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "arn02",
+            "text": "I posted a driving game on Christmas Day. I also wrote a few lines about being stuck at 418 verified followers.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 23,
+                "offset": 49,
+                "style": "Bold"
+              },
+              {
+                "length": 5,
+                "offset": 96,
+                "style": "Bold"
+              }
+            ],
+            "key": "at3p7",
+            "text": "When I checked both on December 29, the game had 2.2 million impressions. The little update had 7,300.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2omjq",
+            "text": "Guess which one brought in more followers.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 3,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "5gvt",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 35,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "3mjfr",
+            "text": "33 for the update. 31 for the game. That’s the total number of new follows X attributed to each post.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 20,
+                "offset": 18,
+                "style": "Bold"
+              },
+              {
+                "length": 3,
+                "offset": 55,
+                "style": "Bold"
+              }
+            ],
+            "key": "fp3up",
+            "text": "The game even got 6,000 profile visits. The update got 611. So I opened both sets of replies.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d36a9",
+            "text": "Under the game, people were asking for the link. Fair enough. I’d shown them something they wanted to play and I didn’t have a playable link ready.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 4,
+                "length": 19,
+                "offset": 33
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "ci0o4",
+            "text": "Under the update, someone asked, “Can you teach us?” Someone else was already waiting for the breakdown.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fakra",
+            "text": "I’d spent hours on the game. The thing somebody wanted me to teach them was sitting in a few lines I’d written about a problem I hadn’t even solved yet.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 37,
+                "offset": 42,
+                "style": "Bold"
+              }
+            ],
+            "key": "ajfjj",
+            "text": "Now, before I post anything, I ask myself what would someone want from me next? If it’s a link, I try to have it ready. If it’s an explanation, I’ve just found my next post.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5tjp8",
+            "text": "What the 17 days actually looked like",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 9,
+                "offset": 41,
+                "style": "Bold"
+              },
+              {
+                "length": 17,
+                "offset": 72,
+                "style": "Bold"
+              },
+              {
+                "length": 20,
+                "offset": 94,
+                "style": "Bold"
+              }
+            ],
+            "key": "9subm",
+            "text": "By the end of December 26, I’d published 183 posts. My dashboard showed 33.8M impressions and 21.1K profile visits.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 5,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "5irk",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1qd4u",
+            "text": "If you saw 175 posts in my announcement, I wrote that earlier on the 26th. I posted eight more times that day.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 25,
+                "offset": 97,
+                "style": "Bold"
+              }
+            ],
+            "key": "3snit",
+            "text": "The two tallest green bars on the top chart are December 20 and 21. Those two days accounted for 92% of all my impressions.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 15,
+                "offset": 66,
+                "style": "Bold"
+              },
+              {
+                "length": 12,
+                "offset": 127,
+                "style": "Bold"
+              }
+            ],
+            "key": "c8rt0",
+            "text": "On Friday, December 18, I put up 10 posts. The entire account got 293 impressions that day. Two days later I put up 12 and got 25.2 million.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "f4m3r",
+            "text": "I’m telling you this because “post 10 times a day” would be a ridiculous lesson to take from my chart. I got a huge break on one post. Here’s the part of the process you can actually repeat.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3csc7",
+            "text": "How I found things worth posting",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bs7d5",
+            "text": "I write about AI and tech. I spent a lot of time on X and Reddit looking at what people were already watching, saving and arguing about.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 11,
+                "offset": 31,
+                "style": "Bold"
+              }
+            ],
+            "key": "4273m",
+            "text": "When I found a fresh post with 100K+ views, I’d open the author’s profile. What did their last 10 posts usually do? Had a smaller account tried the same format and got people talking too?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8b095",
+            "text": "A post with 120K views on an account that usually gets 800 interests me more than a million views on an account that gets a million every Tuesday.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "31aar",
+            "text": "Then I’d read the replies and try to finish this sentence in my notes.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7rc4s",
+            "text": "People stopped scrolling because they wanted to find out ______.",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cdbu0",
+            "text": "For my biggest post, the trend was AI eye tracking. The question was much simpler. Did he look?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 6,
+                "length": 25,
+                "offset": 14
+              }
+            ],
+            "inlineStyleRanges": [
+              {
+                "length": 16,
+                "offset": 58,
+                "style": "Bold"
+              }
+            ],
+            "key": "4u52j",
+            "text": "I opened with “babe i didn’t even look”. That clip passed 30 million views. You could understand the whole argument before you even pressed play. I drew an estimated line of sight for the joke. You can’t measure someone’s exact gaze from a clip.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 7,
+                "length": 8,
+                "offset": 26
+              },
+              {
+                "key": 8,
+                "length": 23,
+                "offset": 77
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "bdk4p",
+            "text": "My follow-up started with “part 2”. It got about 24K views. Later that day I flipped who was looking. That one passed 350K.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7re4j",
+            "text": "Now I write the follow-up as if the reader missed the original. Most of them probably did.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fdsaf",
+            "text": "How to turn one reply into three posts",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "95imf",
+            "text": "Say you review phones. You see a popular camera comparison and half the replies say, “Try it at night.”",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6hrcl",
+            "text": "Take a $300 phone and a $1,200 phone outside after dinner. Get a friend to help you photograph your dog running past the same streetlight at the same time. Show the photos side by side and hide the phone names.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "b0onn",
+            "text": "Here’s the first line I’d use.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5745s",
+            "text": "One phone costs $300. The other costs $1,200. Which one got my dog’s face in focus?",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3552k",
+            "text": "Then show the answer, the prices and the shots that came out blurry. You’ve got a comparison people can play along with and a useful answer for someone shopping for a phone.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "abfu0",
+            "text": "If it’s a busy week, schedule that comparison in X ahead of time. A few days later, share the settings that fixed the blur. For the third post, try shooting video on the same walk. Does the same phone win?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 42,
+                "offset": 54,
+                "style": "Bold"
+              }
+            ],
+            "key": "7q2rn",
+            "text": "Leave the original creator’s clip where you found it. Borrow the question. Do the test yourself.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "badim",
+            "text": "What I used AI for",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dik5",
+            "text": "I tried short questions, rankings, memes, games, simulations and long posts like this one. I used AI to brainstorm and tried Grok for text posts too.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "elkf4",
+            "text": "My most used prompt was probably “do better.” Here’s a much more useful one you can steal.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2q3d7",
+            "text": "I write about [topic]. Here are three questions people keep asking in the replies. For each one, give me a test I can run myself this weekend. Tell me what to measure, what could make the test unfair and what evidence I should show. Leave the result blank until I’ve done it.",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4baa3",
+            "text": "I’d spend money on one AI plan at most for this. You can do the same exercise in your notes app.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6o610",
+            "text": "I’d also keep two kinds of feedback separate. If someone says “this is trash,” I can live with that. If three people say “I can’t tell which photo is which,” I need bigger labels.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8am57",
+            "text": "What to check when the views come in",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 14,
+                "offset": 5,
+                "style": "Bold"
+              }
+            ],
+            "key": "ffa1o",
+            "text": "Open Post Analytics on your biggest post this week. Now open it on one that answered a specific question. Give both a few days before comparing them.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 11,
+                "offset": 8,
+                "style": "Bold"
+              },
+              {
+                "length": 14,
+                "offset": 21,
+                "style": "Bold"
+              },
+              {
+                "length": 9,
+                "offset": 40,
+                "style": "Bold"
+              }
+            ],
+            "key": "3ku1e",
+            "text": "Look at New follows, Profile visits and Bookmarks. Here’s how I’d decide what to do next.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 34,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "ari1t",
+            "text": "Lots of views, few profile visits. Read the replies. If people keep asking how you did it, show the steps in a separate post.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 36,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "bkg45",
+            "text": "Lots of profile visits, few follows. Read your bio and pinned post together. Would someone who loved today’s post know what they’ll get next week?",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 18,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "c9j3u",
+            "text": "Lots of bookmarks. Try the advice yourself a week later. Share what held up and what you’d change.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 34,
+                "offset": 41,
+                "style": "Bold"
+              }
+            ],
+            "key": "bi2bg",
+            "text": "For posts of very different sizes, I use new follows ÷ impressions × 10,000. A post with five follows from 2,000 impressions works out to 25 follows per 10K. Compare that with your own posts over time.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 9,
+                "length": 22,
+                "offset": 3
+              }
+            ],
+            "inlineStyleRanges": [
+              {
+                "length": 33,
+                "offset": 30,
+                "style": "Bold"
+              }
+            ],
+            "key": "7hpae",
+            "text": "My first 17-day breakdown had 152 new follows and 866 bookmarks when I checked on December 29. I published it after I got in. That’s why I wanted to write the longer version.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3da9g",
+            "text": "What X asked me for when I applied",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 10,
+                "length": 41,
+                "offset": 5
+              }
+            ],
+            "inlineStyleRanges": [
+              {
+                "length": 22,
+                "offset": 107,
+                "style": "Bold"
+              },
+              {
+                "length": 64,
+                "offset": 134,
+                "style": "Bold"
+              }
+            ],
+            "key": "cnnt4",
+            "text": "Open Creator Studio → Original Content Rewards and check your own progress. The two numbers I watched were 500 verified followers and 500,000 Home Timeline impressions from verified users in 90 days. Impressions on replies don’t count toward that second number.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6m96r",
+            "text": "The 33.8M on my dashboard is total account impressions. Creator Studio tracks the smaller group that counts for eligibility. In my case, the box still unchecked was verified followers.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 11,
+                "length": 24,
+                "offset": 6
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "1afpm",
+            "text": "Check X’s program requirements for eligible countries, age, account type, subscription and account standing. Complete your profile, verify your email and switch on two-factor authentication.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 12,
+                "length": 20,
+                "offset": 12
+              },
+              {
+                "key": 13,
+                "length": 30,
+                "offset": 54
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "a9lu9",
+            "text": "One thing I worried about myself was account age. X’s general monetization standards list three months of activity. I can tell you when I got approved. I can’t tell you how X applied that rule to my account or promise you the same timeline.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 24,
+                "offset": 49,
+                "style": "Bold"
+              }
+            ],
+            "key": "fcuk7",
+            "text": "When I applied, the screen that made me stop was Select Your Posts (0/10).",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7aouh",
+            "text": "X gave me a list to choose from. Replies and reposts were excluded. I had to choose ten posts before I could continue. Your biggest post might not even be on the list.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 14,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "1dv94",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ashgo",
+            "text": "I’d go through the whole list once before ticking anything. If you built something, show it working. If you ran an experiment, explain how you got the result. If you’re sharing advice, show the experience behind it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "40i61",
+            "text": "Once I had ten selected, I reviewed the Creator Agreement, accepted it and submitted the application. I’d check the status in Creator Studio directly. If you’re waiting for an email, you might already have an answer there.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 15,
+                "length": 13,
+                "offset": 248
+              }
+            ],
+            "inlineStyleRanges": [
+              {
+                "length": 45,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "1hpl3",
+            "text": "Approval and getting paid are separate steps. Follow the identity and payout instructions shown for your country. Outside the US, X directs creators to Stripe. If your application is declined, X allows one appeal. After an unsuccessful appeal, the current rules allow you to reapply after 42 days if you’re still eligible.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "f5m0k",
+            "text": "The exercise I’d do tonight",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "di53v",
+            "text": "Open your last 20 original posts. Pick the ten you’d be happy to show a reviewer.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 28,
+                "offset": 52,
+                "style": "Bold"
+              }
+            ],
+            "key": "cavuj",
+            "text": "Next to each one, write one sentence beginning with “The part I did myself was…”",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "55nsi",
+            "text": "If only six come to mind, pick one of the other four. What could you add to it tomorrow that only you could show? A screenshot, an actual cost, a mistake, the result a week later?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dli2l",
+            "text": "That’s the post I’d work on first.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ek8gg",
+            "text": "And if you’re looking at 293 impressions tonight, that was my entire Friday.",
+            "type": "unstyled"
+          }
+        ],
+        "entityMap": [
+          {
+            "key": "12",
+            "value": {
+              "data": {
+                "url": "https://x.com/ektelligence/status/2134891149429268797"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "8",
+            "value": {
+              "data": {
+                "url": "https://x.com/ektelligence/status/2134630859353522610"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "4",
+            "value": {
+              "data": {
+                "url": "https://x.com/Soniajaved666/status/2136390815635411146"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "15",
+            "value": {
+              "data": {
+                "url": "https://help.x.com/en/using-x/original-content-rewards"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "11",
+            "value": {
+              "data": {
+                "url": "https://help.x.com/en/using-x/original-content-rewards"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "9",
+            "value": {
+              "data": {
+                "url": "https://x.com/ektelligence/status/2136863282883608896"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "13",
+            "value": {
+              "data": {
+                "url": "https://help.x.com/en/rules-and-policies/content-monetization-standards"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "5",
+            "value": {
+              "data": {
+                "entityKey": "8bfba03b-77f7-48e4-ba72-4180c4e47ce2",
+                "mediaItems": [
+                  {
+                    "localMediaId": "9",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2137829732335194112"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "10",
+            "value": {
+              "data": {
+                "url": "https://x.com/i/jf/creators/original_content_rewards"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "6",
+            "value": {
+              "data": {
+                "url": "https://x.com/ektelligence/status/2134406108261605439"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "1",
+            "value": {
+              "data": {
+                "url": "https://x.com/ektelligence/status/2136810863898325383"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "14",
+            "value": {
+              "data": {
+                "entityKey": "4f72b745-0e4c-4911-8e6e-4040218d49fb",
+                "mediaItems": [
+                  {
+                    "localMediaId": "3",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2137829305367531520"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "0",
+            "value": {
+              "data": {
+                "url": "https://x.com/ektelligence/status/2136384569020653960"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "2",
+            "value": {
+              "data": {
+                "url": "https://x.com/ektelligence/status/2136195033225462181"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "7",
+            "value": {
+              "data": {
+                "url": "https://x.com/ektelligence/status/2134486204766990632"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "3",
+            "value": {
+              "data": {
+                "entityKey": "48393f28-7c9d-42fb-9c5f-09c7cda1dcfc",
+                "mediaItems": [
+                  {
+                    "localMediaId": "11",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2137829257317625856"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          }
+        ]
+      },
+      "media_entities": [
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHasYYgDasAAKAAIdkek9uJuQAAAA",
+          "media_id": "2137829257317625856",
+          "media_info": {
+            "__typename": "ApiImage",
+            "alt_text": "Two December 25 posts checked on December 29. The game recorded 2.2 million impressions and 31 new follows. The progress update recorded 7,300 impressions and 33 new follows. That works out to about 0.14 and 45.2 follows per 10,000 impressions, respectively.",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 94.61,
+                  "rgb": {
+                    "blue": 232,
+                    "green": 241,
+                    "red": 244
+                  }
+                },
+                {
+                  "percentage": 3.98,
+                  "rgb": {
+                    "blue": 107,
+                    "green": 111,
+                    "red": 112
+                  }
+                },
+                {
+                  "percentage": 0.84,
+                  "rgb": {
+                    "blue": 217,
+                    "green": 170,
+                    "red": 159
+                  }
+                },
+                {
+                  "percentage": 0.29,
+                  "rgb": {
+                    "blue": 181,
+                    "green": 193,
+                    "red": 246
+                  }
+                },
+                {
+                  "percentage": 0.11,
+                  "rgb": {
+                    "blue": 124,
+                    "green": 140,
+                    "red": 247
+                  }
+                }
+              ]
+            },
+            "original_img_height": 679,
+            "original_img_url": "https://pbs.twimg.com/media/HasYYgDasAAxj8q.jpg",
+            "original_img_width": 1200
+          },
+          "media_key": "3_2137829257317625856"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHasY0JobkAAKAAIdkek9uJuQAAAA",
+          "media_id": "2137829732335194112",
+          "media_info": {
+            "__typename": "ApiImage",
+            "alt_text": "X Analytics from December 10 to 26, 2026 shows 33.8M impressions, 103.9K engagements, 21.1K profile visits and 16.3K bookmarks. The green impression bars peak on December 20 and 21. Blue bars show daily posts.",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 90.95,
+                  "rgb": {
+                    "blue": 20,
+                    "green": 20,
+                    "red": 20
+                  }
+                },
+                {
+                  "percentage": 3.51,
+                  "rgb": {
+                    "blue": 134,
+                    "green": 92,
+                    "red": 48
+                  }
+                },
+                {
+                  "percentage": 1.25,
+                  "rgb": {
+                    "blue": 197,
+                    "green": 197,
+                    "red": 197
+                  }
+                },
+                {
+                  "percentage": 1.2,
+                  "rgb": {
+                    "blue": 207,
+                    "green": 138,
+                    "red": 68
+                  }
+                },
+                {
+                  "percentage": 1.19,
+                  "rgb": {
+                    "blue": 74,
+                    "green": 95,
+                    "red": 50
+                  }
+                }
+              ]
+            },
+            "original_img_height": 1083,
+            "original_img_url": "https://pbs.twimg.com/media/HasY0JobkAAYpyo.jpg",
+            "original_img_width": 1200
+          },
+          "media_key": "3_2137829732335194112"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHasYbTDaEAAKAAIdkek9uJuQAAAA",
+          "media_id": "2137829305367531520",
+          "media_info": {
+            "__typename": "ApiImage",
+            "alt_text": "My test for picking ten posts. Explain what you built, tested, figured out or lived through. Show a demo, the result of a test, the evidence or a personal decision.",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 95.95,
+                  "rgb": {
+                    "blue": 231,
+                    "green": 243,
+                    "red": 245
+                  }
+                },
+                {
+                  "percentage": 2.97,
+                  "rgb": {
+                    "blue": 126,
+                    "green": 132,
+                    "red": 132
+                  }
+                },
+                {
+                  "percentage": 0.89,
+                  "rgb": {
+                    "blue": 217,
+                    "green": 176,
+                    "red": 165
+                  }
+                },
+                {
+                  "percentage": 0.11,
+                  "rgb": {
+                    "blue": 53,
+                    "green": 56,
+                    "red": 54
+                  }
+                }
+              ]
+            },
+            "original_img_height": 787,
+            "original_img_url": "https://pbs.twimg.com/media/HasYbTDaEAAJ81Y.jpg",
+            "original_img_width": 1200
+          },
+          "media_key": "3_2137829305367531520"
+        }
+      ]
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  }
+}

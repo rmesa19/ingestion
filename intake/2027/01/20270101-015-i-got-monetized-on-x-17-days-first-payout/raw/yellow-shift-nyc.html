@@ -1,0 +1,101 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Yellow Shift — Midtown Taxi</title><meta property="og:title" content="Yellow Shift — 60 seconds to Grand Central">
+<meta property="og:description" content="Your passenger has a train to catch. Drive the cab from Times Square through Midtown traffic.">
+<meta property="og:type" content="website"><meta property="og:image" content="https://yellow-shift-nyc.vercel.app/cab.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://yellow-shift-nyc.vercel.app/cab.jpg"><meta name="description" content="A yellow cab, one Midtown fare and a train to catch. Drive from Times Square to Grand Central, or take a free ride through the neighborhood."><meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no, viewport-fit=cover"><meta name="theme-color" content="#0a0f13"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%23ffc522'/%3E%3Cpath d='M7 9H25M16 9V25' stroke='black' stroke-width='5'/%3E%3C/svg%3E"><link rel="preload" href="bold.ttf" as="font" type="font/ttf" crossorigin><link rel=stylesheet href="style.css?v=2"></head>
+<body>
+<svg aria-hidden="true" style="position:absolute;height:0;width:0"><defs>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+<symbol id="wheel" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.7"/><path d="M2.5 11q9.5-4 19 0m-19 .2q7.7.8 8.5 10.2m10.5-10.2q-7.7.8-8.5 10.2"/><circle cx="12" cy="12" r="1.5"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M5 3l16 9-16 9z" fill="currentColor"/></symbol>
+<symbol id="sound" viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9zm13-1q3 4 0 8m3-11q6 7 0 14"/></symbol>
+<symbol id="quiet" viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9zm13 0 6 6m-6 0 6-6"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M7 4v16M17 4v16" stroke-width="4"/></symbol>
+<symbol id="taxi" viewBox="0 0 60 60"><circle cx="30" cy="30" r="30" fill="currentColor" stroke="none"/><path d="M11 15h38v10H36v21H24V25H11z" fill="#080c10" stroke="none"/></symbol>
+</defs></svg>
+<main id="app">
+<canvas id="view" aria-label="Driving in Midtown Manhattan"></canvas><canvas id="info"></canvas>
+<div id="load" aria-live="polite"><div><svg><use href="#taxi"/></svg><strong>YELLOW SHIFT</strong><span>Starting Midtown</span><div id="meter" role="progressbar" aria-label="Loading Midtown" aria-valuemin="0" aria-valuemax="100"><i id="fill"></i></div><p id="hint"></p><div id="escape" hidden><a id="retry">Retry</a><a id="lite">Try Lite</a></div><noscript>Open this link in a browser with JavaScript enabled.</noscript></div></div>
+<section id="menu" hidden>
+<label class="config"><select id="quality" aria-label="Graphics quality" title="Graphics quality"><option value="auto">Graphics · Auto</option><option value="ultra">Graphics · Ultra</option><option value="eco">Graphics · Lite</option></select></label>
+ <div class="edition"><svg><use href="#taxi"/></svg>NEW YORK CITY <i></i></div>
+ <div class="hero">
+  <h1><span>YELLOW</span> <span>SHIFT</span></h1>
+  <p>Times Square to Grand Central. <b>60 seconds.</b></p>
+  <div class="actions">
+   <button data-action="fare" class="gold">Start fare <svg><use href="#arrow"/></svg></button>
+   <button data-action="free"><svg><use href="#wheel"/></svg>Free drive</button>
+   <button data-action="watch"><svg><use href="#play"/></svg>Watch run</button>
+  </div>
+ </div>
+ <footer><div class="hints"></div><a id="credits" href="./credits.txt" target="_blank" rel="noopener">Credits</a></footer>
+</section>
+<section id="dialog" hidden>
+ <div class="board">
+  <div class="edition"><svg><use href="#taxi"/></svg><span id="modeTitle"></span><i></i></div>
+  <h2 id="result"></h2><p id="details"></p>
+  <div class="actions"><button class="gold" id="go"><span></span><svg><use href="#arrow"/></svg></button><button data-action="restart">Restart</button><button data-action="menu">Main menu</button></div>
+  <div class="hints"></div>
+ </div>
+</section>
+<div id="top" hidden>
+ <button data-action="pause" aria-label="Pause" title="Pause (Esc)"><svg><use href="#pause"/></svg></button>
+ <button data-action="mute" aria-label="Mute" title="Mute (M)"><svg><use href="#sound"/></svg></button>
+</div>
+<div id="touch" hidden>
+ <div>
+  <button data-input="ArrowLeft" aria-label="Steer left"><svg style="transform:rotate(180deg)"><use href="#arrow"/></svg></button>
+  <button data-input="ArrowRight" aria-label="Steer right"><svg><use href="#arrow"/></svg></button>
+ </div>
+ <button data-input="ShiftLeft">Assist</button>
+ <div><button data-input="ArrowDown">Brake</button><button data-input="ArrowUp">Gas</button></div>
+</div>
+</main>
+<script>
+// Independent of the engine. Keep Retry available even on a blocked script.
+(function(){
+ const panel=document.getElementById('load'),label=panel.querySelector('span'),bar=document.getElementById('fill'),
+ hint=document.getElementById('hint'),actions=document.getElementById('escape'),retry=document.getElementById('retry'),
+ lite=document.getElementById('lite'),meter=document.getElementById('meter');
+ const current=new URL(location.href),light=new URL(location.href)
+ light.searchParams.set('graphics','eco');lite.href=light.href;
+ current.searchParams.set('retry',Date.now().toString(36));retry.href=current.href;
+ let done=false,failed=false,check,percent=0;
+ const help=setTimeout(function(){
+   if(done||failed)return;
+   actions.hidden=false;hint.textContent='Taking longer than expected? Try Lite for a smaller download.';
+ },9000);
+ function fail(text){
+   if(failed)return;
+   clearTimeout(check);clearTimeout(help);failed=true;
+   panel.hidden=false;actions.hidden=false;meter.hidden=true;
+   label.textContent='Start interrupted';hint.textContent=text;
+ }
+ function progress(p,txt){
+   if(done||failed)return;
+   clearTimeout(check);check=setTimeout(function(){fail('The download stopped. Check your connection and try again.')},35000);
+   p=Math.floor(Math.min(p,100));if(p<percent)return;
+   percent=p;label.textContent=txt+'  ·  '+p+'%';bar.style.width=p+'%';meter.setAttribute('aria-valuenow',p)
+ }
+ window.ysBoot={progress:progress,fail:fail,finish:function(){
+   if(failed)return;
+   clearTimeout(help);clearTimeout(check);done=true;panel.hidden=true
+ }};
+ const c=document.getElementById('view');
+ c.addEventListener('webglcontextlost',function(){
+   fail('The browser ran out of graphics resources. Close other tabs and retry in Lite.')
+ });
+ window.addEventListener('error',function(ev){
+   if(!done&&(ev.target.id==='engine'||ev.error))fail('Game files could not start. Refresh or try Lite.');
+ },true);
+ progress(1,'Starting Midtown');
+ let gl=null;
+ try{gl=c.getContext('webgl2',{alpha:false,antialias:false,powerPreference:'high-performance'})}catch(e){}
+ if(!gl){
+  lite.hidden=true;fail('This browser has WebGL 2 turned off. Open the link in Chrome or Safari with hardware acceleration enabled.');return;
+ }
+ const script=document.createElement('script');
+ script.id='engine';script.src='city-4e871f2928b2.js'+(current.searchParams.has('retry')&&location.search.indexOf('retry=')!==-1?'?reload='+Date.now():'');
+ script.onerror=function(){fail('Game files didn’t download. Check your connection and retry.')}
+ document.head.appendChild(script);
+})();
+</script></body></html>

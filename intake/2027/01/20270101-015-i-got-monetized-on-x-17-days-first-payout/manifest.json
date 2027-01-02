@@ -1,0 +1,46 @@
+{
+  "intake_id": "20270101-015",
+  "slug": "i-got-monetized-on-x-17-days-first-payout",
+  "title": "I got monetized on X in 17 days. My first payout was $5,364.22",
+  "ingested_at": "2027-01-02T02:53:52Z",
+  "media_type": "mixed",
+  "source": {
+    "url": "https://x.com/ektelligence/status/2139068584588681237",
+    "author": "@ektelligence",
+    "published": "2027-01-01",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://t.co/oVU4VOrMOY",
+      "https://x.com/i/article/2139065977623216128",
+      "https://x.com/ektelligence/status/2134406108261605439",
+      "https://x.com/ektelligence/status/2137250763890192756",
+      "https://x.com/ektelligence/status/2137214749595324881",
+      "https://x.com/ektelligence/status/2137914947170685301",
+      "https://x.com/ektelligence/status/2136810863898325383",
+      "https://x.com/ektelligence/status/2137832259935993974",
+      "https://x.com/i/article/2137824789649633280",
+      "https://tidecrest-ride.vercel.app/",
+      "https://yellow-shift-nyc.vercel.app/",
+      "https://help.x.com/en/using-x/original-content-rewards"
+    ]
+  },
+  "content_hash": "sha256:d05bac92c7b39a33f9d97b5f7106dee0546528b46beda8bfce2b0dd8870eecf5",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/marketing/i-got-monetized-on-x-17-days-first-payout.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/marketing/i-got-monetized-on-x-17-days-first-payout.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/e5c8849dd5e4c1c6fae9cfb3ba6fea8fd06fdc5c",
+      "pr_url": "https://github.com/rmesa19/articles/pull/37",
+      "routed_at": "2027-01-02"
+    }
+  ],
+  "notes": "Raw post and attached same-author X Article synthesized into an article (pass_through: false). Linked same-author X Article 2137824789649633280 (post 2137832259935993974) \"How I got monetized on X in 17 days\" is archived as pass-through intake 20270101-016, relationship [article linked within post]. Post date is 2027-01-01; this request named intake id 20270101-015 after 20270101-014. The item was ingested on 2027-01-02 UTC; the folder stays intake/2027/01/20270101-015 because the id date is 20270101. The entire verified source bundle (60 files) was copied into raw/, including SHA256SUMS and the API dumps. Those dumps were flattened from the bundle raw/ folder into this intake's raw/ so the layout matches earlier intakes and does not use raw/raw/. The source bundle already replaced every meta.next_token pagination cursor with [redacted-x-pagination-token]. A grep of committed files found no remaining live pagination tokens. raw/SHA256SUMS was left as the original bundle checksum file. Two videos exceeded 25 MB and were packed into raw/encoded/: post-media/embedded-2137214749595324881-video-01.mp4 (50,166,384 bytes) and post-media/embedded-2137914947170685301-video-01.mp4 (65,081,346 bytes). unpack_media.py --verify-only printed OK. Intended articles path: subjects/marketing/i-got-monetized-on-x-17-days-first-payout.md. Downstream routing was already completed before this intake was archived: rmesa19/articles PR #37 merged as e5c8849dd5e4c1c6fae9cfb3ba6fea8fd06fdc5c (subjects/marketing/i-got-monetized-on-x-17-days-first-payout.md for this post; subjects/marketing/how-i-got-monetized-on-x-in-17-days.md for the linked article, recorded on intake 20270101-016). That change also added microsoft/Microsoft-Rocketbox, ch-bas/rocketbox-threejs and jpt/barlow to collected-repos.md, and updated mrdoob/three.js (credited by the taxi game, not Ekta's). rmesa19/skills-registry PR #38 merged as a58790c711a82cd3af8e8b3f1205b1effcd96f60 (new 45.1 x-original-content-rewards-readiness-check, 45.2 x-post-outcome-scorecard and 45.3 browser-minigame-as-x-post; fortified 2.2, 4.2, 5.1, 7.1, 7.5, 13.1, 13.2, 13.6, 13.10, 17.3, 19.1, 19.2, 19.4, 19.6, 19.7, 20.1, 21.4, 25.14, 26.2, 26.4, 26.6, 26.8, 26.9, 30.1, 30.2, 32.2, 32.3, 38.2, 39.1, 43.1, 43.2). routing.json currently defines only the articles route, so the skills-registry handoff is recorded in notes rather than as a routed entry. The $5,364.22 payout, analytics, 17-day timeline versus X's ~3-month activity guideline, 92% of impressions from two days, and views before approval are unverified. The eye-tracking videos are labeled SIMULATED SIGHTLINE. Sample AI prompts and the third-party @bot analyze-this reply are source content only and were not acted on. No repository was cloned, installed or run.",
+  "pass_through": false
+}
