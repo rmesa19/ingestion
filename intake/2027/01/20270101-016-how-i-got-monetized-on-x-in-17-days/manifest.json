@@ -1,0 +1,46 @@
+{
+  "intake_id": "20270101-016",
+  "slug": "how-i-got-monetized-on-x-in-17-days",
+  "title": "How I got monetized on X in 17 days",
+  "ingested_at": "2027-01-02T02:53:52Z",
+  "media_type": "mixed",
+  "source": {
+    "url": "https://x.com/ektelligence/status/2137832259935993974",
+    "author": "@ektelligence",
+    "published": "2026-12-29",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://x.com/i/article/2137824789649633280",
+      "https://t.co/2V9zo4PpkD",
+      "https://x.com/ektelligence/status/2139068584588681237",
+      "https://x.com/ektelligence/status/2134891149429268797",
+      "https://x.com/ektelligence/status/2134630859353522610",
+      "https://x.com/Soniajaved666/status/2136390815635411146",
+      "https://x.com/ektelligence/status/2136863282883608896",
+      "https://x.com/ektelligence/status/2136384569020653960",
+      "https://x.com/ektelligence/status/2136195033225462181",
+      "https://x.com/ektelligence/status/2134486204766990632",
+      "https://x.com/ektelligence/status/2134406108261605439",
+      "https://x.com/ektelligence/status/2136810863898325383"
+    ]
+  },
+  "content_hash": "sha256:54bd84511ef7508e637576146ceb70cebb1f771b27baa2f66436fc3909746436",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/marketing/how-i-got-monetized-on-x-in-17-days.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/marketing/how-i-got-monetized-on-x-in-17-days.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/e5c8849dd5e4c1c6fae9cfb3ba6fea8fd06fdc5c",
+      "pr_url": "https://github.com/rmesa19/articles/pull/37",
+      "routed_at": "2027-01-02"
+    }
+  ],
+  "notes": "Already an article; pass through to rmesa19/articles for processing. [article linked within post] by intake 20270101-015. Original article title: How I got monetized on X in 17 days. Article id 2137824789649633280. Post id 2137832259935993974. Same author. Linked-article convention: recorded as its own pass-through intake, matching 20270101-013/014. rmesa19/articles filed this linked article as its own path. Cover, three inline images, linked-post media, article text and conversation notes archived here. Raw API dump files were archived on intake 20270101-015, not here. The source bundle already replaced meta.next_token values with [redacted-x-pagination-token]. raw/SHA256SUMS on intake 20270101-015 refers to the original bundle. No file on this intake is over 25 MB. The two oversized videos linked from the later January 1 article were packed on intake 20270101-015, not copied here. Intended articles path: subjects/marketing/how-i-got-monetized-on-x-in-17-days.md. Downstream routing was already completed before this intake was archived: rmesa19/articles PR #37 merged as e5c8849dd5e4c1c6fae9cfb3ba6fea8fd06fdc5c (subjects/marketing/how-i-got-monetized-on-x-in-17-days.md). That change also added microsoft/Microsoft-Rocketbox, ch-bas/rocketbox-threejs and jpt/barlow to collected-repos.md, and updated mrdoob/three.js. rmesa19/skills-registry PR #38 merged as a58790c711a82cd3af8e8b3f1205b1effcd96f60 (new 45.1 x-original-content-rewards-readiness-check, 45.2 x-post-outcome-scorecard and 45.3 browser-minigame-as-x-post; fortified 2.2, 4.2, 5.1, 7.1, 7.5, 13.1, 13.2, 13.6, 13.10, 17.3, 19.1, 19.2, 19.4, 19.6, 19.7, 20.1, 21.4, 25.14, 26.2, 26.4, 26.6, 26.8, 26.9, 30.1, 30.2, 32.2, 32.3, 38.2, 39.1, 43.1, 43.2). routing.json currently defines only the articles route, so the skills-registry handoff is recorded in notes rather than as a routed entry. Skills extracted from the later post and this article are also recorded on intake 20270101-015. Account totals, follow rates, 92% of impressions from two days, and the 17-day timeline versus X's ~3-month activity guideline are unverified. Sample AI prompts are source content only and were not acted on. No synthesized article.md in this repo.",
+  "pass_through": true
+}

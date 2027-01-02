@@ -1,0 +1,927 @@
+{
+  "data": [
+    {
+      "author_id": "2092253890247020544",
+      "conversation_id": "2139176174412804203",
+      "created_at": "2027-01-02T01:45:18.000Z",
+      "display_text_range": [
+        0,
+        23
+      ],
+      "edit_controls": {
+        "editable_until": "2027-01-02T02:45:18.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_post_ids": [
+        "2139176174412804203"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/i/status/21390…",
+            "end": 47,
+            "expanded_url": "https://twitter.com/i/status/2139068584588681237",
+            "start": 24,
+            "url": "https://t.co/3kbrb2c4vD"
+          }
+        ]
+      },
+      "id": "2139176174412804203",
+      "lang": "ko",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 16,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "repost_count": 0
+      },
+      "referenced_posts": [
+        {
+          "id": "2139068584588681237",
+          "type": "quoted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "내 눈을 의심해도 되는거야?\n5364달러? https://t.co/3kbrb2c4vD",
+      "url": "https://x.com/Um_believable_/status/2139176174412804203"
+    },
+    {
+      "author_id": "2122035834602082304",
+      "conversation_id": "2139174263743824059",
+      "created_at": "2027-01-02T01:37:43.000Z",
+      "display_text_range": [
+        0,
+        279
+      ],
+      "edit_controls": {
+        "editable_until": "2027-01-02T02:37:43.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_post_ids": [
+        "2139174263743824059"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/ektelligence/s…",
+            "end": 303,
+            "expanded_url": "https://twitter.com/ektelligence/status/2139068584588681237",
+            "start": 280,
+            "url": "https://t.co/YRepT7CBR6"
+          }
+        ]
+      },
+      "id": "2139174263743824059",
+      "lang": "en",
+      "note_tweet": {
+        "text": "What I love about Ekta's story is that she's not just chasing views. She's building things, experimenting, and sharing what she learns along the way.\n\nI'm on a similar adventure with my six AI teammates and a little duck. Curious to see where our own creative journey takes us in 2027! 🐥🌺"
+      },
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 18,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 2,
+        "repost_count": 0
+      },
+      "referenced_posts": [
+        {
+          "id": "2139068584588681237",
+          "type": "quoted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "What I love about Ekta's story is that she's not just chasing views. She's building things, experimenting, and sharing what she learns along the way.\n\nI'm on a similar adventure with my six AI teammates and a little duck. Curious to see where our own creative journey takes us in https://t.co/YRepT7CBR6",
+      "url": "https://x.com/Yvonnewish/status/2139174263743824059"
+    },
+    {
+      "author_id": "1714199221191270400",
+      "conversation_id": "2139167658558001356",
+      "created_at": "2027-01-02T01:11:28.000Z",
+      "display_text_range": [
+        0,
+        59
+      ],
+      "edit_controls": {
+        "editable_until": "2027-01-02T02:11:28.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_post_ids": [
+        "2139167658558001356"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/i/status/21390…",
+            "end": 83,
+            "expanded_url": "https://twitter.com/i/status/2139068584588681237",
+            "start": 60,
+            "url": "https://t.co/7JmFB2GeLE"
+          }
+        ]
+      },
+      "id": "2139167658558001356",
+      "lang": "ko",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 133,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 1,
+        "repost_count": 0
+      },
+      "referenced_posts": [
+        {
+          "id": "2139068584588681237",
+          "type": "quoted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "조회수 3천만이면 내가 얼마나 엑스에 시간을 쏟아야 하는것인가.\n우리나라 계정��선 정말 어려운 일일듯 ㅠㅠ https://t.co/7JmFB2GeLE",
+      "url": "https://x.com/quente_egg/status/2139167658558001356"
+    },
+    {
+      "author_id": "1121786923205292035",
+      "conversation_id": "2139165336146710613",
+      "created_at": "2027-01-02T01:02:14.000Z",
+      "display_text_range": [
+        0,
+        36
+      ],
+      "edit_controls": {
+        "editable_until": "2027-01-02T02:02:14.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_post_ids": [
+        "2139165336146710613"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/ektelligence/s…",
+            "end": 60,
+            "expanded_url": "https://twitter.com/ektelligence/status/2139068584588681237",
+            "start": 37,
+            "url": "https://t.co/Ykdoc3qipK"
+          }
+        ]
+      },
+      "id": "2139165336146710613",
+      "lang": "zh",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 116,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 5,
+        "repost_count": 0
+      },
+      "referenced_posts": [
+        {
+          "id": "2139068584588681237",
+          "type": "quoted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "这个人粉丝只有2000多\n\n而他的帖子曝光都是过千\n\n好内容➕英区太平洋 https://t.co/Ykdoc3qipK",
+      "url": "https://x.com/gugu401435/status/2139165336146710613"
+    },
+    {
+      "author_id": "2108112777948651520",
+      "conversation_id": "2139161837656748355",
+      "created_at": "2027-01-02T00:48:20.000Z",
+      "display_text_range": [
+        0,
+        66
+      ],
+      "edit_controls": {
+        "editable_until": "2027-01-02T01:48:20.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_post_ids": [
+        "2139161837656748355"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/ektelligence/s…",
+            "end": 90,
+            "expanded_url": "https://twitter.com/ektelligence/status/2139068584588681237",
+            "start": 67,
+            "url": "https://t.co/tnEj8oJEV4"
+          }
+        ]
+      },
+      "id": "2139161837656748355",
+      "lang": "zh",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 131,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "repost_count": 0
+      },
+      "referenced_posts": [
+        {
+          "id": "2139068584588681237",
+          "type": "quoted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "我靠！\n她17天开通收益\n第一笔就5364美元\n\n她3000万浏览那条\n是开通前6天发的\n一分钱没赚到\n\n她说秘诀是问AI找热门趋势 https://t.co/tnEj8oJEV4",
+      "url": "https://x.com/linluanr98V/status/2139161837656748355"
+    },
+    {
+      "author_id": "2106420083837050880",
+      "conversation_id": "2139157355405382052",
+      "created_at": "2027-01-02T00:30:31.000Z",
+      "display_text_range": [
+        0,
+        47
+      ],
+      "edit_controls": {
+        "editable_until": "2027-01-02T01:30:31.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_post_ids": [
+        "2139157355405382052"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/ektelligence/s…",
+            "end": 71,
+            "expanded_url": "https://twitter.com/ektelligence/status/2139068584588681237",
+            "start": 48,
+            "url": "https://t.co/C4zx0RpAB9"
+          }
+        ]
+      },
+      "id": "2139157355405382052",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 9,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "repost_count": 0
+      },
+      "referenced_posts": [
+        {
+          "id": "2139068584588681237",
+          "type": "quoted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "It’s hard for me to believe that this is true 😅 https://t.co/C4zx0RpAB9",
+      "url": "https://x.com/wuxiaoqian888/status/2139157355405382052"
+    },
+    {
+      "author_id": "2111664513082859520",
+      "conversation_id": "2139154951414984770",
+      "created_at": "2027-01-02T00:20:58.000Z",
+      "display_text_range": [
+        0,
+        103
+      ],
+      "edit_controls": {
+        "editable_until": "2027-01-02T01:20:58.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_post_ids": [
+        "2139154951414984770"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/i/status/21390…",
+            "end": 127,
+            "expanded_url": "https://twitter.com/i/status/2139068584588681237",
+            "start": 104,
+            "url": "https://t.co/0NIl0Wz2Da"
+          }
+        ]
+      },
+      "id": "2139154951414984770",
+      "lang": "in",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 142,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 2,
+        "repost_count": 0
+      },
+      "referenced_posts": [
+        {
+          "id": "2139068584588681237",
+          "type": "quoted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "Adakah yang lebih cepat dari ini?\n\nDalam waktu 17 hari sudah bsia monetize dengan angka yang fantastis. https://t.co/0NIl0Wz2Da",
+      "url": "https://x.com/BapakBahagia26/status/2139154951414984770"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_2139134294450671616"
+        ]
+      },
+      "author_id": "1717527832828493824",
+      "conversation_id": "2139134299177885701",
+      "created_at": "2027-01-01T22:58:54.000Z",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "edit_controls": {
+        "editable_until": "2027-01-01T23:58:54.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_post_ids": [
+        "2139134299177885701"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/L2K5cZY3MM",
+            "end": 23,
+            "expanded_url": "https://x.com/MrAdityaParab/status/2139134299177885701/photo/1",
+            "media_key": "3_2139134294450671616",
+            "start": 0,
+            "url": "https://t.co/L2K5cZY3MM"
+          },
+          {
+            "display_url": "x.com/ektelligence/s…",
+            "end": 47,
+            "expanded_url": "https://twitter.com/ektelligence/status/2139068584588681237",
+            "start": 24,
+            "url": "https://t.co/KCJq5LSmXS"
+          }
+        ]
+      },
+      "id": "2139134299177885701",
+      "lang": "zxx",
+      "media_metadata": [
+        {
+          "media_key": "3_2139134294450671616"
+        }
+      ],
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 19,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "repost_count": 0
+      },
+      "referenced_posts": [
+        {
+          "id": "2139068584588681237",
+          "type": "quoted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "https://t.co/L2K5cZY3MM https://t.co/KCJq5LSmXS",
+      "url": "https://x.com/MrAdityaParab/status/2139134299177885701"
+    },
+    {
+      "author_id": "2130536696471027712",
+      "conversation_id": "2139131901193355490",
+      "created_at": "2027-01-01T22:49:23.000Z",
+      "display_text_range": [
+        0,
+        44
+      ],
+      "edit_controls": {
+        "editable_until": "2027-01-01T23:49:23.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_post_ids": [
+        "2139131901193355490"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 16,
+            "id": "2130319302049857536",
+            "start": 3,
+            "username": "NOBLETECHGUY"
+          }
+        ]
+      },
+      "id": "2139131901193355490",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "repost_count": 1
+      },
+      "referenced_posts": [
+        {
+          "id": "2139131224006295664",
+          "type": "reposted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "RT @NOBLETECHGUY: Seeeeeeeeeeeeeeeee\nMutual!",
+      "url": "https://x.com/omoobabloggers_/status/2139131901193355490"
+    },
+    {
+      "author_id": "2130319302049857536",
+      "conversation_id": "2139131224006295664",
+      "created_at": "2027-01-01T22:46:41.000Z",
+      "display_text_range": [
+        0,
+        26
+      ],
+      "edit_controls": {
+        "editable_until": "2027-01-01T23:46:41.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_post_ids": [
+        "2139131224006295664"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/ektelligence/s…",
+            "end": 50,
+            "expanded_url": "https://twitter.com/ektelligence/status/2139068584588681237",
+            "start": 27,
+            "url": "https://t.co/iivea1vy7i"
+          }
+        ]
+      },
+      "id": "2139131224006295664",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 37,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 0,
+        "repost_count": 1
+      },
+      "referenced_posts": [
+        {
+          "id": "2139068584588681237",
+          "type": "quoted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "Seeeeeeeeeeeeeeeee\nMutual! https://t.co/iivea1vy7i",
+      "url": "https://x.com/NOBLETECHGUY/status/2139131224006295664"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "height": 913,
+        "media_key": "3_2139134294450671616",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha-7TqOWkAAaYHR.jpg",
+        "width": 1290
+      }
+    ],
+    "posts": [
+      {
+        "article": {
+          "cover_media": "3_2139067926909255680",
+          "entities": {
+            "urls": [
+              {
+                "text": "https://x.com/ektelligence/status/2137832259935993974"
+              },
+              {
+                "text": "https://x.com/ektelligence/status/2137914947170685301"
+              },
+              {
+                "text": "https://x.com/ektelligence/status/2137214749595324881"
+              },
+              {
+                "text": "https://x.com/ektelligence/status/2137250763890192756"
+              },
+              {
+                "text": "https://x.com/ektelligence/status/2136810863898325383"
+              },
+              {
+                "text": "https://x.com/ektelligence/status/2134406108261605439"
+              },
+              {
+                "text": "https://help.x.com/en/using-x/original-content-rewards"
+              }
+            ]
+          },
+          "media_entities": [
+            "3_2139067394345803776",
+            "3_2139067534225952768"
+          ],
+          "plain_text": "The funny thing about my first X payout is that I published my biggest post six days before I was monetized.\nI started posting on December 10. On December 20, I posted a video that went on to pass 30 million views. On December 26, X approved me for Original Content Rewards.\nOn January 1, I opened my dashboard and saw $5,364.22.\n \nI’m very happy I get to share that screenshot. I also know exactly what I’d do if I saw it on somebody else’s account.\nI’d open their profile, find their biggest post and try to work out what a million views was worth.\nThat math falls apart on my own account. My dashboard shows one payment. It doesn’t give me a dollar amount for each post. And a lot of those views came in before I was approved.\nWhat I can show you is how I found ideas, what I actually asked AI to help me with, and why I’d make another version of a post that got just 15K impressions.\nWhy I picked AI and tech\nI can spend hours trying to get a yellow taxi to look right on a wet street. I have very little interest in writing a summary of every new AI release.\nIf you scroll through my AI account, you’ll find a lot of taxis, bikes and wrestling.\nPeople who build things want to know how I made the game. People who couldn’t care less about the model want to see if the cab makes the turn. I like having both in the same conversation.\nDoes X pay more for AI and tech? I think it’s a great niche for this platform. But I’ve only got one account and one payout. I haven’t seen X publish a rate card that puts tech first.\nX’s rules say that qualified impressions come from Premium accounts seeing at least half your post in their Home Timeline. Each account counts once per post. Your public view count includes a lot more than that.\nIf you’re picking a niche, try writing down three things you’d enjoy testing even if nobody paid you this week. Now ask yourself which of those you could show someone who has never used the tool.\nIf you love cooking, for example, give AI a photo of what’s left in your fridge. Make the meal. Show the one ingredient it assumed you had, what you used instead and whether you’d eat it again. I’d read that over another list of 20 AI tools.\nHow I go from a trend to something I can post\nI kept seeing people build cities you could drive through. I watched the actual clips on X, then looked at gameplay on Reddit. The part I kept coming back to was recognizing a place from behind the wheel.\nSo I picked New York. Yellow cab, wet streets, a passenger trying to catch a train at Grand Central. Now I had a reason to drive somewhere.\nOn X, I’d start with a search like \"built a game\" filter:videos min_faves:100 and narrow it to the past week. On Reddit, sort a community you know by Top for the week. Then I do three things.\nFind two people doing it independently. Open the original posts. Check when they went up and how they compare with the creator’s usual posts. I’ve seen the same footage on two big accounts. That’s one example.\nWatch once without the caption. Write down the exact second you got interested. For a driving video, was it the skyline or the moment a truck blocked the lane?\nClose both tabs. Write down what you can make, test or show yourself. If the post falls apart without downloading someone else’s clip, I’d keep looking.\nI’d use the same approach with text. If everyone’s posting that a new tool saves hours, I want to see somebody time the job they already do, including the time they spend fixing the output.\nWhat I actually do with AI\nI’ve spent a ridiculous amount of time typing “make it more realistic.” Here’s what I wish I’d typed sooner.\nFor the New York taxi game, we considered three openings. A camera facing the cab hid the road. A high camera made the cab look tiny. The low view behind one corner let you see the taxi and the delivery truck blocking its lane at the same time.\nWe tested two of those angles in motion. You could tell why the driver had to move left before reading a word.\nHere’s the prompt I’d use to get there faster next time.\nI’m making [idea] for [audience]. Give me three different openings. Each one should show a different action. For each one, tell me what a stranger can understand in two seconds with the sound off, what might confuse them and the quickest way I can test it. Don’t write the full post yet.\nThen I give it the rough version and ask a much shorter question.\nWhat am I asking the viewer to believe that I haven’t actually shown?\nIn one of my bike videos, the rider took a shortcut and went through the road. I only caught it later. Better graphics would’ve given me a prettier bike going through a prettier road.\nNow I want to see the takeoff, daylight under both wheels and the landing in the same shot.\nIf you write tutorials, do the same thing with your steps. Give AI the draft and the screenshots. Ask it to find the first step a beginner couldn’t complete using only what you gave them. Go back and do that step yourself.\nThe 15K post I’d make again\nI posted a downhill bike game and a WWE breakdown 2 hours and 23 minutes apart. Here’s what my Post Analytics showed on December 29.\n \nThe wrestling clip got about 16 times as many impressions. It brought in one extra follower.\nThe bike post was a joke about how my dad claimed he cycled to school. You could play the game from the link. It got 219 bookmarks and 17 shares.\nI don’t know why each person saved it. But if I’m deciding whether it’s worth spending another evening making something playable, that’s a pretty good reason to try again.\nFor the taxi post, I checked a different number. By my December 30 check, X showed 2,000 link clicks from 47,652 impressions. That’s about four clicks per 100 impressions. I don’t know how many people finished the drive.\nBefore you open analytics, decide what you hoped someone would do. If you shared a template, check whether people opened it. If you wrote a guide, look at saves and where readers got stuck. If you wanted people to come back, check new follows. I’d spend my next evening fixing whichever part lost them.\nWhat I’d do with one evening and one AI subscription\nI’ve tried Grok for text posts and used AI to brainstorm and build demos. I’d pick one tool to start. I’d only pay for a bigger plan once I could name the limit I kept hitting.\nFirst 15 minutes. Find two recent posts in your niche that hold your attention. Write one question they leave unanswered.\nNext 15 minutes. Give AI that question and your actual limits. Tell it what you have, how much time you can spend and what you can record. Pick the idea you can prove tonight.\nNext 45 minutes. Run the test. Keep the ugly first attempt. Put it next to the fix. That comparison might be the entire post.\nLast 15 minutes. Cut the introduction. Put the result or the mistake in the first line. Test your link on a phone. If tomorrow is packed, use X’s scheduler.\nTwo days later. Open the analytics. Find one specific criticism you can reproduce. Ignore the guy who just says it sucks. If the game hangs on the loading screen, I need to fix it.\nI wrote the full 17-day application walkthrough separately, including how I chose the ten posts X asked me to submit.\nIf I had to start again tonight, I’d probably post the bike going through the road.\nThen I’d try to get both wheels off the ground and show you the difference.",
+          "preview_text": "The funny thing about my first X payout is that I published my biggest post six days before I was monetized.\nI started posting on December 10. On December 20, I posted a video that went on to pass 30",
+          "title": "I got monetized on X in 17 days. My first payout was $5,364.22"
+        },
+        "article_title": {
+          "title": "I got monetized on X in 17 days. My first payout was $5,364.22"
+        },
+        "author_id": "2130740550022434816",
+        "conversation_id": "2139068584588681237",
+        "created_at": "2027-01-01T18:37:47.000Z",
+        "display_text_range": [
+          0,
+          234
+        ],
+        "edit_controls": {
+          "editable_until": "2027-01-01T19:37:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_post_ids": [
+          "2139068584588681237"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/i/article/2139…",
+              "end": 234,
+              "expanded_url": "https://x.com/i/article/2139065977623216128",
+              "start": 211,
+              "status": 404,
+              "unwound_url": "https://x.com/i/article/2139065977623216128",
+              "url": "https://t.co/oVU4VOrMOY"
+            }
+          ]
+        },
+        "id": "2139068584588681237",
+        "lang": "en",
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 270,
+          "impression_count": 21979,
+          "like_count": 203,
+          "quote_count": 11,
+          "reply_count": 56,
+          "repost_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "i got monetized on X in 𝟭𝟳 𝗱𝗮𝘆𝘀. my first payout was $𝟱,𝟯𝟲𝟰.𝟮𝟮\n\nthe funny part? my 30M-view post went up 6 days before i got approved\n\nhere’s how i find trends, what i ask AI and why i’d make the 15K post again https://t.co/oVU4VOrMOY"
+      },
+      {
+        "author_id": "2130319302049857536",
+        "conversation_id": "2139131224006295664",
+        "created_at": "2027-01-01T22:46:41.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2027-01-01T23:46:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_post_ids": [
+          "2139131224006295664"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ektelligence/s…",
+              "end": 50,
+              "expanded_url": "https://twitter.com/ektelligence/status/2139068584588681237",
+              "start": 27,
+              "url": "https://t.co/iivea1vy7i"
+            }
+          ]
+        },
+        "id": "2139131224006295664",
+        "lang": "en",
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 37,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 0,
+          "repost_count": 1
+        },
+        "referenced_posts": [
+          {
+            "id": "2139068584588681237",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Seeeeeeeeeeeeeeeee\nMutual! https://t.co/iivea1vy7i"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2026-08-25T14:13:40.000Z",
+        "description": "교육 / 자기계발\n크리스천\n현직 초, 중, 고 학원 원장\n성적보다 오래 가는 공부 습관과 어른들의 자기관리\n대한민국을 사랑하는 사람\nNo DMs",
+        "id": "2092253890247020544",
+        "name": "엄빌리버블🇰🇷",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2136668303603171328/8wdqhq4W_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3419,
+          "following_count": 5421,
+          "like_count": 17773,
+          "listed_count": 4,
+          "media_count": 792,
+          "post_count": 18718
+        },
+        "url": "",
+        "username": "Um_believable_",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-11-15T18:38:30.000Z",
+        "description": "AI Creator | Life Coach | Podcaster\n✦ Creator of Between Dreams, a moonlit garden\n✦ Exploring AI, art & mindful living 🌺",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "dreams.yvonnewonderland.com",
+                "end": 23,
+                "expanded_url": "https://dreams.yvonnewonderland.com/",
+                "start": 0,
+                "url": "https://t.co/Er61DPwnMc"
+              }
+            ]
+          }
+        },
+        "id": "2122035834602082304",
+        "name": "Yvonne",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2135556251191046144/t9BQqB3i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 914,
+          "following_count": 1665,
+          "like_count": 1151,
+          "listed_count": 0,
+          "media_count": 60,
+          "post_count": 838
+        },
+        "url": "https://t.co/Er61DPwnMc",
+        "username": "Yvonnewish",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2023-10-17T08:38:51.000Z",
+        "description": "이것 저것 관심 많은 ENFJ \n글쓰기로 밥 벌어 먹기 위해 오늘도 씁니다.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/quente_egg",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/quente_egg",
+                "start": 0,
+                "url": "https://t.co/xH6ykGPIS6"
+              }
+            ]
+          }
+        },
+        "id": "1714199221191270400",
+        "name": "글굽는 계란빵",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1769502198936027136/G6o3Ghkv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5759,
+          "following_count": 3031,
+          "like_count": 33164,
+          "listed_count": 17,
+          "media_count": 4878,
+          "post_count": 42126
+        },
+        "url": "https://t.co/xH6ykGPIS6",
+        "username": "quente_egg",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2019-04-26T14:43:39.000Z",
+        "description": "无神论者｜📰国际时事&Ai&科技&热点追踪\nmuse邀请码：57WI41",
+        "id": "1121786923205292035",
+        "name": "郭艾艾（增肌版）～",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115709187334270976/l1IWBJN7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2932,
+          "following_count": 3568,
+          "like_count": 12993,
+          "listed_count": 1,
+          "media_count": 90,
+          "post_count": 3687
+        },
+        "url": "",
+        "username": "gugu401435",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-10-08T08:30:59.000Z",
+        "description": "AI会改变世界",
+        "id": "2108112777948651520",
+        "name": "Lenna 林乱",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131271777854885888/KLMLDyBg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6334,
+          "following_count": 4123,
+          "like_count": 6260,
+          "listed_count": 3,
+          "media_count": 894,
+          "post_count": 6487
+        },
+        "url": "",
+        "username": "linluanr98V",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-10-03T16:25:20.000Z",
+        "description": "Learn from excellent people!",
+        "id": "2106420083837050880",
+        "location": "🇭🇰",
+        "name": "X.wu",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2139057054237007872/wji6_wwr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 821,
+          "following_count": 157,
+          "like_count": 1439,
+          "listed_count": 1,
+          "media_count": 1,
+          "post_count": 804
+        },
+        "url": "",
+        "username": "wuxiaoqian888",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-10-18T03:47:07.000Z",
+        "description": "Old soul, new account. BapakBahagia reborn. Tetap waras di dunia yang makin random. ☕😎",
+        "id": "2111664513082859520",
+        "location": "Denpasar, Bali",
+        "name": "BapakBahagiaReborn",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111665735609286656/P6pCGCmZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2898,
+          "following_count": 2575,
+          "like_count": 6462,
+          "listed_count": 0,
+          "media_count": 437,
+          "post_count": 6611
+        },
+        "url": "",
+        "username": "BapakBahagia26",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2023-10-26T13:05:30.000Z",
+        "description": "Fasting, Fasting Focused Lifestyle, Fitness, Crypto, Technology, Programming, Artificial Intelligence, Web3, Spirituality, Law of Assumptions, Transurfing",
+        "id": "1717527832828493824",
+        "location": "Planet Earth",
+        "name": "Aditya Parab",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072960904107261952/6V6-Lf4w_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 213,
+          "following_count": 80,
+          "like_count": 160,
+          "listed_count": 0,
+          "media_count": 15,
+          "post_count": 176
+        },
+        "url": "",
+        "username": "MrAdityaParab",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-12-09T05:36:47.000Z",
+        "description": "Yo welcome to the House of Memes 🏠😂\nWe stay real 💯 and we stay active 😎\nNo fake positivity, just pure chaotic funny content.  my old account was suspended",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com",
+                "end": 23,
+                "expanded_url": "http://x.com",
+                "start": 0,
+                "url": "https://t.co/twYv4WWoTB"
+              }
+            ]
+          }
+        },
+        "id": "2130536696471027712",
+        "location": "Abuja, Nigeria",
+        "name": "omoobabloggers",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132942848966205440/SGbZWM1D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1477,
+          "following_count": 1456,
+          "like_count": 11108,
+          "listed_count": 0,
+          "media_count": 94,
+          "post_count": 14598
+        },
+        "url": "https://t.co/twYv4WWoTB",
+        "username": "omoobabloggers_",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-12-08T15:12:14.000Z",
+        "description": "A CYBER TECH $AVY || Ñetwork $ecurity || JUST A $IMPLE TECH GUY",
+        "entities": {
+          "description": {
+            "cashtags": [
+              {
+                "end": 17,
+                "start": 13,
+                "tag": "AVY"
+              },
+              {
+                "end": 37,
+                "start": 29,
+                "tag": "ecurity"
+              },
+              {
+                "end": 54,
+                "start": 48,
+                "tag": "IMPLE"
+              }
+            ]
+          }
+        },
+        "id": "2130319302049857536",
+        "name": "NOBLE TECH",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131440534921076736/dEwxKM_R_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1726,
+          "following_count": 2546,
+          "like_count": 1648,
+          "listed_count": 2,
+          "media_count": 24,
+          "post_count": 1510
+        },
+        "url": "",
+        "username": "NOBLETECHGUY",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  },
+  "meta": {
+    "next_token": "[redacted-x-pagination-token]",
+    "result_count": 10
+  }
+}

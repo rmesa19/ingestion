@@ -1,0 +1,785 @@
+{
+  "data": [
+    {
+      "attachments": {
+        "media_keys": [
+          "13_2134405920251871232"
+        ]
+      },
+      "author_id": "2130740550022434816",
+      "conversation_id": "2134406108261605439",
+      "created_at": "2026-12-19T21:50:46.000Z",
+      "display_text_range": [
+        0,
+        57
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-19T22:50:46.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_post_ids": [
+        "2134406108261605439"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/inmjxVPYjd",
+            "end": 81,
+            "expanded_url": "https://x.com/ektelligence/status/2134406108261605439/video/1",
+            "media_key": "13_2134405920251871232",
+            "start": 58,
+            "url": "https://t.co/inmjxVPYjd"
+          }
+        ]
+      },
+      "id": "2134406108261605439",
+      "lang": "en",
+      "media_metadata": [
+        {
+          "media_key": "13_2134405920251871232"
+        }
+      ],
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 11624,
+        "impression_count": 31056821,
+        "like_count": 45142,
+        "quote_count": 1072,
+        "reply_count": 1289,
+        "repost_count": 1650
+      },
+      "reply_settings": "everyone",
+      "text": "\"babe i didn't even look\"\n\nastra 6.3 - oops, caught in 4K https://t.co/inmjxVPYjd",
+      "url": "https://x.com/ektelligence/status/2134406108261605439"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "13_2137219397379100673"
+        ]
+      },
+      "author_id": "2130740550022434816",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Television shows from around the world",
+            "id": "3",
+            "name": "TV Shows"
+          },
+          "entity": {
+            "description": "With Jimmy Smith, Byron Saxton, and Corey Graves. \n\nPhoto via @WWE",
+            "id": "10000504528",
+            "name": "WWE Monday Night RAW"
+          }
+        },
+        {
+          "domain": {
+            "description": "Television shows from around the world",
+            "id": "3",
+            "name": "TV Shows"
+          },
+          "entity": {
+            "description": "With Michael Cole and Pat McAfee. \n\nPhoto via @WWE",
+            "id": "10001837063",
+            "name": "WWE Friday Night SmackDown"
+          }
+        },
+        {
+          "domain": {
+            "description": "Types of sports, like soccer and basketball",
+            "id": "11",
+            "name": "Sport"
+          },
+          "entity": {
+            "description": "Fighting",
+            "id": "1047520229192912896",
+            "name": "Combat sports"
+          }
+        },
+        {
+          "domain": {
+            "description": "",
+            "id": "26",
+            "name": "Sports League"
+          },
+          "entity": {
+            "description": "WWE",
+            "id": "852587148666589184",
+            "name": "WWE"
+          }
+        },
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+            "id": "1557696940178935808",
+            "name": "Gaming Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to sports nutrition, athletic apparel, sports apps, fitness venues",
+            "id": "1557697289971322880",
+            "name": "Sports & Fitness Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "839544341584474112",
+            "name": "Wrestling"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Sports",
+            "id": "847900493514891265",
+            "name": "Sports"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "WWE",
+            "id": "852587148666589184",
+            "name": "WWE"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Fighting",
+            "id": "1047520229192912896",
+            "name": "Combat sports"
+          }
+        }
+      ],
+      "conversation_id": "2137250763890192756",
+      "created_at": "2026-12-27T18:14:24.000Z",
+      "display_text_range": [
+        0,
+        90
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-27T19:14:24.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_post_ids": [
+        "2137250763890192756"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/PSl3fDrcar",
+            "end": 114,
+            "expanded_url": "https://x.com/ektelligence/status/2137250763890192756/video/1",
+            "media_key": "13_2137219397379100673",
+            "start": 91,
+            "url": "https://t.co/PSl3fDrcar"
+          }
+        ]
+      },
+      "id": "2137250763890192756",
+      "lang": "en",
+      "media_metadata": [
+        {
+          "media_key": "13_2137219397379100673"
+        }
+      ],
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 160,
+        "impression_count": 323774,
+        "like_count": 336,
+        "quote_count": 61,
+        "reply_count": 35,
+        "repost_count": 12
+      },
+      "reply_settings": "everyone",
+      "text": "i asked opus 5.6 to find out if WWE is scripted\n\nwinner got assisted by the guy who lost 💀 https://t.co/PSl3fDrcar",
+      "url": "https://x.com/ektelligence/status/2137250763890192756"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "13_2136907124592746496"
+        ]
+      },
+      "author_id": "2130740550022434816",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+            "id": "1557696940178935808",
+            "name": "Gaming Business"
+          }
+        }
+      ],
+      "conversation_id": "2137214749595324881",
+      "created_at": "2026-12-27T15:51:18.000Z",
+      "display_text_range": [
+        0,
+        108
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-27T16:51:18.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_post_ids": [
+        "2137214749595324881"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Would you risk the 18 m jump? Ride the caldera and beat the rider in red.",
+            "display_url": "tidecrest-ride.vercel.app",
+            "end": 108,
+            "expanded_url": "https://tidecrest-ride.vercel.app/",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2137214796391137280/ZhVIpHVQ?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2137214796391137280/ZhVIpHVQ?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 85,
+            "status": 200,
+            "title": "TIDECREST · Caldera",
+            "unwound_url": "https://tidecrest-ride.vercel.app/",
+            "url": "https://t.co/LijFf3jrQC"
+          },
+          {
+            "display_url": "pic.x.com/RU93BuBfC9",
+            "end": 132,
+            "expanded_url": "https://x.com/ektelligence/status/2137214749595324881/video/1",
+            "media_key": "13_2136907124592746496",
+            "start": 109,
+            "url": "https://t.co/RU93BuBfC9"
+          }
+        ]
+      },
+      "id": "2137214749595324881",
+      "lang": "en",
+      "media_metadata": [
+        {
+          "media_key": "13_2136907124592746496"
+        }
+      ],
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 214,
+        "impression_count": 16115,
+        "like_count": 264,
+        "quote_count": 2,
+        "reply_count": 22,
+        "repost_count": 17
+      },
+      "reply_settings": "everyone",
+      "text": "asked opus 5.6 to recreate how my dad claims he cycled to \n\nschool 💀\n\nplay it here - https://t.co/LijFf3jrQC https://t.co/RU93BuBfC9",
+      "url": "https://x.com/ektelligence/status/2137214749595324881"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "13_2137823008077336576"
+        ]
+      },
+      "author_id": "2130740550022434816",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+            "id": "1557696940178935808",
+            "name": "Gaming Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Cities around the world",
+            "id": "156",
+            "name": "Cities"
+          },
+          "entity": {
+            "description": "New York City",
+            "id": "907978531350519809",
+            "name": "New York City"
+          }
+        }
+      ],
+      "conversation_id": "2137914947170685301",
+      "created_at": "2026-12-29T14:13:38.000Z",
+      "display_text_range": [
+        0,
+        122
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-29T15:13:38.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_post_ids": [
+        "2137914947170685301"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Your passenger has a train to catch. Drive the cab from Times Square through Midtown traffic.",
+            "display_url": "yellow-shift-nyc.vercel.app",
+            "end": 122,
+            "expanded_url": "https://yellow-shift-nyc.vercel.app/",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2137914952937848832/agzMid_q?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2137914952937848832/agzMid_q?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 99,
+            "status": 200,
+            "title": "Yellow Shift — 60 seconds to Grand Central",
+            "unwound_url": "https://yellow-shift-nyc.vercel.app/",
+            "url": "https://t.co/RFuNgewZOF"
+          },
+          {
+            "display_url": "pic.x.com/X3gN7nAvqD",
+            "end": 146,
+            "expanded_url": "https://x.com/ektelligence/status/2137914947170685301/video/1",
+            "media_key": "13_2137823008077336576",
+            "start": 123,
+            "url": "https://t.co/X3gN7nAvqD"
+          }
+        ]
+      },
+      "id": "2137914947170685301",
+      "lang": "en",
+      "media_metadata": [
+        {
+          "media_key": "13_2137823008077336576"
+        }
+      ],
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 848,
+        "impression_count": 84830,
+        "like_count": 1108,
+        "quote_count": 11,
+        "reply_count": 110,
+        "repost_count": 87
+      },
+      "reply_settings": "everyone",
+      "text": "Opus 5.6 + Blender + Three.js\n\n6 hours of work\n\nRecreated New York City as a game💀\n\nplay it here - https://t.co/RFuNgewZOF https://t.co/X3gN7nAvqD",
+      "url": "https://x.com/ektelligence/status/2137914947170685301"
+    },
+    {
+      "author_id": "2130740550022434816",
+      "conversation_id": "2136810863898325383",
+      "created_at": "2026-12-26T13:06:24.000Z",
+      "display_text_range": [
+        0,
+        278
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-26T14:06:24.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_post_ids": [
+        "2136810863898325383"
+      ],
+      "id": "2136810863898325383",
+      "lang": "en",
+      "note_tweet": {
+        "text": "i just got enrolled in X’s Original Content Rewards program 🥳\n\ni joined X on december 10, 2026 and haven’t missed a single day since.\n\n17 days.\n175 posts.\n1,633 replies.\n33.2M impressions.\n\nand finally, i'm in.\n\nhere’s the entire application process and what i’d recommend doing differently if you're applying soon.\n\n1. X asks you to select 10 posts\n\nCreator Studio → Original Content Rewards → Next.\n\nyou’ll see “Select Your Posts (0/10)”\n\nhere’s what you should know.\n\n• X gives you a list of posts to choose from.\n• replies and reposts are excluded.\n• your most viral post might not even be available.\n• you need to select all 10 before proceeding.\n\n2. choose your posts carefully\n\nmy advice? ignore the view counts for a minute.\n\nprioritize posts that showcase:\n\n• something you personally built\n• research you conducted\n• your own experiments and findings\n• personal experiences\n• original opinions and analysis  \n\ni’d happily choose a 2K-view original post over a 2M-view recycled video.\n\n3. what X looks for\n\naccording to its published guidelines:\n\n• originality and meaningful contributions\n• account standing and policy violations\n• copied or minimally modified content\n• artificial engagement and engagement groups\n• misleading content and automated activity  \n\nyour 10 selected posts are only part of the application. keep the rest of your account in good standing too.\n\n4. the Creator Agreement\n\nonce you select 10/10, X shows you an agreement.\n\nsome important things you’re agreeing to:\n\n• publish original content\n• use Quote or Video React when sharing others’ work\n• never download and reupload someone else’s content\n• never coordinate engagement to inflate reach\n• never use AI to automate posts or replies  \n\n5. submit your application\n\naccept the terms → Submit.\n\nyour status changes to Application Under Review.\n\nkeep checking Creator Studio. don't rely entirely on email notifications.\n\n6. if you're approved\n\ncomplete your identity verification and payout setup.\n\n• minimum payout — $30\n• payout frequency — every 2 weeks\n• international creators — Stripe\n• US creators — X Money  \n\n7. if you're rejected\n\nyou get one appeal.\n\nif that fails, you can reapply after 42 days, provided you're still eligible.\n\nmy biggest advice\n\neveryone is busy chasing 500 verified followers and 500K verified impressions.\n\nbut open your profile right now.\n\nif X asked you to submit 10 genuinely original posts today, could you?\n\nif you get stuck at 6, start working on the other 4.\n\ndon't wait until you're eligible.\n\nalways happy to help :)"
+      },
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 192,
+        "impression_count": 20357,
+        "like_count": 235,
+        "quote_count": 2,
+        "reply_count": 73,
+        "repost_count": 8
+      },
+      "reply_settings": "everyone",
+      "text": "i just got enrolled in X’s Original Content Rewards program 🥳\n\ni joined X on december 10, 2026 and haven’t missed a single day since.\n\n17 days.\n175 posts.\n1,633 replies.\n33.2M impressions.\n\nand finally, i'm in.\n\nhere’s the entire application process and what i’d recommend doing",
+      "url": "https://x.com/ektelligence/status/2136810863898325383"
+    },
+    {
+      "article": {
+        "cover_media": "3_2137831657835212800",
+        "entities": {
+          "urls": [
+            {
+              "text": "https://x.com/ektelligence/status/2134891149429268797"
+            },
+            {
+              "text": "https://x.com/ektelligence/status/2134630859353522610"
+            },
+            {
+              "text": "https://x.com/Soniajaved666/status/2136390815635411146"
+            },
+            {
+              "text": "https://help.x.com/en/using-x/original-content-rewards"
+            },
+            {
+              "text": "https://help.x.com/en/using-x/original-content-rewards"
+            },
+            {
+              "text": "https://x.com/ektelligence/status/2136863282883608896"
+            },
+            {
+              "text": "https://help.x.com/en/rules-and-policies/content-monetization-standards"
+            },
+            {
+              "text": "https://x.com/i/jf/creators/original_content_rewards"
+            },
+            {
+              "text": "https://x.com/ektelligence/status/2134406108261605439"
+            },
+            {
+              "text": "https://x.com/ektelligence/status/2136810863898325383"
+            },
+            {
+              "text": "https://x.com/ektelligence/status/2136384569020653960"
+            },
+            {
+              "text": "https://x.com/ektelligence/status/2136195033225462181"
+            },
+            {
+              "text": "https://x.com/ektelligence/status/2134486204766990632"
+            }
+          ]
+        },
+        "media_entities": [
+          "3_2137829257317625856",
+          "3_2137829732335194112",
+          "3_2137829305367531520"
+        ],
+        "plain_text": "On Christmas Day I had over 30 million impressions on X and I still couldn’t apply for monetization.\nI was 82 verified followers short.\nI’d cleared the impressions requirement, but my progress update that afternoon said 418 out of 500.\nI started posting on December 10 and showed up every day. On December 26, my 17th day, I got into X’s Original Content Rewards program.\nI wish I could tell you exactly where those last 82 came from. My post analytics don’t tell me which new followers were verified. But I went back through my posts and found something I’d have bet money against.\nThe post I almost overlooked\nI posted a driving game on Christmas Day. I also wrote a few lines about being stuck at 418 verified followers.\nWhen I checked both on December 29, the game had 2.2 million impressions. The little update had 7,300.\nGuess which one brought in more followers.\n \n33 for the update. 31 for the game. That’s the total number of new follows X attributed to each post.\nThe game even got 6,000 profile visits. The update got 611. So I opened both sets of replies.\nUnder the game, people were asking for the link. Fair enough. I’d shown them something they wanted to play and I didn’t have a playable link ready.\nUnder the update, someone asked, “Can you teach us?” Someone else was already waiting for the breakdown.\nI’d spent hours on the game. The thing somebody wanted me to teach them was sitting in a few lines I’d written about a problem I hadn’t even solved yet.\nNow, before I post anything, I ask myself what would someone want from me next? If it’s a link, I try to have it ready. If it’s an explanation, I’ve just found my next post.\nWhat the 17 days actually looked like\nBy the end of December 26, I’d published 183 posts. My dashboard showed 33.8M impressions and 21.1K profile visits.\n \nIf you saw 175 posts in my announcement, I wrote that earlier on the 26th. I posted eight more times that day.\nThe two tallest green bars on the top chart are December 20 and 21. Those two days accounted for 92% of all my impressions.\nOn Friday, December 18, I put up 10 posts. The entire account got 293 impressions that day. Two days later I put up 12 and got 25.2 million.\nI’m telling you this because “post 10 times a day” would be a ridiculous lesson to take from my chart. I got a huge break on one post. Here’s the part of the process you can actually repeat.\nHow I found things worth posting\nI write about AI and tech. I spent a lot of time on X and Reddit looking at what people were already watching, saving and arguing about.\nWhen I found a fresh post with 100K+ views, I’d open the author’s profile. What did their last 10 posts usually do? Had a smaller account tried the same format and got people talking too?\nA post with 120K views on an account that usually gets 800 interests me more than a million views on an account that gets a million every Tuesday.\nThen I’d read the replies and try to finish this sentence in my notes.\nPeople stopped scrolling because they wanted to find out ______.\nFor my biggest post, the trend was AI eye tracking. The question was much simpler. Did he look?\nI opened with “babe i didn’t even look”. That clip passed 30 million views. You could understand the whole argument before you even pressed play. I drew an estimated line of sight for the joke. You can’t measure someone’s exact gaze from a clip.\nMy follow-up started with “part 2”. It got about 24K views. Later that day I flipped who was looking. That one passed 350K.\nNow I write the follow-up as if the reader missed the original. Most of them probably did.\nHow to turn one reply into three posts\nSay you review phones. You see a popular camera comparison and half the replies say, “Try it at night.”\nTake a $300 phone and a $1,200 phone outside after dinner. Get a friend to help you photograph your dog running past the same streetlight at the same time. Show the photos side by side and hide the phone names.\nHere’s the first line I’d use.\nOne phone costs $300. The other costs $1,200. Which one got my dog’s face in focus?\nThen show the answer, the prices and the shots that came out blurry. You’ve got a comparison people can play along with and a useful answer for someone shopping for a phone.\nIf it’s a busy week, schedule that comparison in X ahead of time. A few days later, share the settings that fixed the blur. For the third post, try shooting video on the same walk. Does the same phone win?\nLeave the original creator’s clip where you found it. Borrow the question. Do the test yourself.\nWhat I used AI for\nI tried short questions, rankings, memes, games, simulations and long posts like this one. I used AI to brainstorm and tried Grok for text posts too.\nMy most used prompt was probably “do better.” Here’s a much more useful one you can steal.\nI write about [topic]. Here are three questions people keep asking in the replies. For each one, give me a test I can run myself this weekend. Tell me what to measure, what could make the test unfair and what evidence I should show. Leave the result blank until I’ve done it.\nI’d spend money on one AI plan at most for this. You can do the same exercise in your notes app.\nI’d also keep two kinds of feedback separate. If someone says “this is trash,” I can live with that. If three people say “I can’t tell which photo is which,” I need bigger labels.\nWhat to check when the views come in\nOpen Post Analytics on your biggest post this week. Now open it on one that answered a specific question. Give both a few days before comparing them.\nLook at New follows, Profile visits and Bookmarks. Here’s how I’d decide what to do next.\nLots of views, few profile visits. Read the replies. If people keep asking how you did it, show the steps in a separate post.\nLots of profile visits, few follows. Read your bio and pinned post together. Would someone who loved today’s post know what they’ll get next week?\nLots of bookmarks. Try the advice yourself a week later. Share what held up and what you’d change.\nFor posts of very different sizes, I use new follows ÷ impressions × 10,000. A post with five follows from 2,000 impressions works out to 25 follows per 10K. Compare that with your own posts over time.\nMy first 17-day breakdown had 152 new follows and 866 bookmarks when I checked on December 29. I published it after I got in. That’s why I wanted to write the longer version.\nWhat X asked me for when I applied\nOpen Creator Studio → Original Content Rewards and check your own progress. The two numbers I watched were 500 verified followers and 500,000 Home Timeline impressions from verified users in 90 days. Impressions on replies don’t count toward that second number.\nThe 33.8M on my dashboard is total account impressions. Creator Studio tracks the smaller group that counts for eligibility. In my case, the box still unchecked was verified followers.\nCheck X’s program requirements for eligible countries, age, account type, subscription and account standing. Complete your profile, verify your email and switch on two-factor authentication.\nOne thing I worried about myself was account age. X’s general monetization standards list three months of activity. I can tell you when I got approved. I can’t tell you how X applied that rule to my account or promise you the same timeline.\nWhen I applied, the screen that made me stop was Select Your Posts (0/10).\nX gave me a list to choose from. Replies and reposts were excluded. I had to choose ten posts before I could continue. Your biggest post might not even be on the list.\n \nI’d go through the whole list once before ticking anything. If you built something, show it working. If you ran an experiment, explain how you got the result. If you’re sharing advice, show the experience behind it.\nOnce I had ten selected, I reviewed the Creator Agreement, accepted it and submitted the application. I’d check the status in Creator Studio directly. If you’re waiting for an email, you might already have an answer there.\nApproval and getting paid are separate steps. Follow the identity and payout instructions shown for your country. Outside the US, X directs creators to Stripe. If your application is declined, X allows one appeal. After an unsuccessful appeal, the current rules allow you to reapply after 42 days if you’re still eligible.\nThe exercise I’d do tonight\nOpen your last 20 original posts. Pick the ten you’d be happy to show a reviewer.\nNext to each one, write one sentence beginning with “The part I did myself was…”\nIf only six come to mind, pick one of the other four. What could you add to it tomorrow that only you could show? A screenshot, an actual cost, a mistake, the result a week later?\nThat’s the post I’d work on first.\nAnd if you’re looking at 293 impressions tonight, that was my entire Friday.",
+        "preview_text": "On Christmas Day I had over 30 million impressions on X and I still couldn’t apply for monetization.\nI was 82 verified followers short.\nI’d cleared the impressions requirement, but my progress update",
+        "title": "How I got monetized on X in 17 days"
+      },
+      "article_title": {
+        "title": "How I got monetized on X in 17 days"
+      },
+      "author_id": "2130740550022434816",
+      "conversation_id": "2137832259935993974",
+      "created_at": "2026-12-29T08:45:04.000Z",
+      "display_text_range": [
+        0,
+        152
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-29T09:45:04.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_post_ids": [
+        "2137832259935993974"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/i/article/2137…",
+            "end": 152,
+            "expanded_url": "https://x.com/i/article/2137824789649633280",
+            "start": 129,
+            "status": 404,
+            "unwound_url": "https://x.com/i/article/2137824789649633280",
+            "url": "https://t.co/2V9zo4PpkD"
+          }
+        ]
+      },
+      "id": "2137832259935993974",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 57,
+        "impression_count": 7816,
+        "like_count": 50,
+        "quote_count": 1,
+        "reply_count": 12,
+        "repost_count": 1
+      },
+      "reply_settings": "everyone",
+      "text": "got so many DMs asking how i got monetized on X in 𝟭𝟳 𝗱𝗮𝘆𝘀, and can we please get a detailed post.\n\nso here’s the full playbook. https://t.co/2V9zo4PpkD",
+      "url": "https://x.com/ektelligence/status/2137832259935993974"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 12579,
+        "height": 1170,
+        "media_key": "13_2134405920251871232",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2134405920251871232/img/xS82R6tJsVLangQF.jpg",
+        "public_metrics": {
+          "view_count": 14278095
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2134405920251871232/vid/avc1/414x360/RVCTb1_qSMsYGSy6.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2134405920251871232/pl/9ejFa6kzLC8IDQOb.m3u8?v=6ca"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2134405920251871232/vid/avc1/1350x1170/nc6YTchKjiS00wEc.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2134405920251871232/vid/avc1/830x720/P3jW-1Krb49qQYS_.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2134405920251871232/vid/avc1/310x270/-4pGOpE_DX10D2NJ.mp4"
+          }
+        ],
+        "width": 1350
+      },
+      {
+        "duration_ms": 17533,
+        "height": 1080,
+        "media_key": "13_2137219397379100673",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2137219397379100673/img/4LKNevB0DzfiLWXd.jpg",
+        "public_metrics": {
+          "view_count": 151823
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2137219397379100673/vid/avc1/640x360/LQkWrjxe-kdcg_bw.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2137219397379100673/vid/avc1/1280x720/r7cdxJ5qpEvc4n6K.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2137219397379100673/vid/avc1/1920x1080/3H3QlWyPUvDj6tD4.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2137219397379100673/pl/RFiJqJoj4GzJwD_W.m3u8"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2137219397379100673/vid/avc1/480x270/CQuP-jzyo-w9ppoO.mp4"
+          }
+        ],
+        "width": 1920
+      },
+      {
+        "duration_ms": 48000,
+        "height": 1080,
+        "media_key": "13_2136907124592746496",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136907124592746496/img/IcAIEhPGb5EqkqrB.jpg",
+        "public_metrics": {
+          "view_count": 6109
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2136907124592746496/vid/avc1/1920x1080/2SwVwtkUdQuyGW3j.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2136907124592746496/vid/avc1/640x360/fdD70OSi-sWKyCvz.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2136907124592746496/pl/g-9O139dI8t5YDhW.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2136907124592746496/vid/avc1/1280x720/sHxRkUnYp2P7pvo-.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2136907124592746496/vid/avc1/480x270/u13rZ6_SFJTmO7HQ.mp4"
+          }
+        ],
+        "width": 1920
+      },
+      {
+        "duration_ms": 48950,
+        "height": 1080,
+        "media_key": "13_2137823008077336576",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2137823008077336576/img/hfRmZ7eRJab-3Miz.jpg",
+        "public_metrics": {
+          "view_count": 32199
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2137823008077336576/vid/avc1/1920x1080/VA2nOXcDC1d7CUxI.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2137823008077336576/pl/N7M_4-D6j8qhJHO_.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2137823008077336576/vid/avc1/640x360/4e3pKj4OoCvFegh4.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2137823008077336576/vid/avc1/1280x720/9ebhLjUffRa49XAY.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2137823008077336576/vid/avc1/480x270/Ac7yXHackKeg95ft.mp4"
+          }
+        ],
+        "width": 1920
+      },
+      {
+        "height": 960,
+        "media_key": "3_2137831657835212800",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HasakOraMAAJ6nl.jpg",
+        "width": 2400
+      },
+      {
+        "alt_text": "Two December 25 posts checked on December 29. The game recorded 2.2 million impressions and 31 new follows. The progress update recorded 7,300 impressions and 33 new follows. That works out to about 0.14 and 45.2 follows per 10,000 impressions, respectively.",
+        "height": 679,
+        "media_key": "3_2137829257317625856",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HasYYgDasAAxj8q.jpg",
+        "width": 1200
+      },
+      {
+        "alt_text": "X Analytics from December 10 to 26, 2026 shows 33.8M impressions, 103.9K engagements, 21.1K profile visits and 16.3K bookmarks. The green impression bars peak on December 20 and 21. Blue bars show daily posts.",
+        "height": 1083,
+        "media_key": "3_2137829732335194112",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HasY0JobkAAYpyo.jpg",
+        "width": 1200
+      },
+      {
+        "alt_text": "My test for picking ten posts. Explain what you built, tested, figured out or lived through. Show a demo, the result of a test, the evidence or a personal decision.",
+        "height": 787,
+        "media_key": "3_2137829305367531520",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HasYbTDaEAAJ81Y.jpg",
+        "width": 1200
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2026-12-09T19:10:24.000Z",
+        "description": "soft thoughts & hard code\n\nbuilding https://t.co/OEaUnKbuqY",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "featurd.me",
+                "end": 59,
+                "expanded_url": "http://featurd.me",
+                "start": 36,
+                "url": "https://t.co/OEaUnKbuqY"
+              }
+            ]
+          }
+        },
+        "id": "2130740550022434816",
+        "name": "Ekta",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130744325227356160/wA8F510D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2437,
+          "following_count": 892,
+          "like_count": 3731,
+          "listed_count": 27,
+          "media_count": 195,
+          "post_count": 2873
+        },
+        "url": "",
+        "username": "ektelligence",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  },
+  "meta": {
+    "result_count": 6
+  }
+}

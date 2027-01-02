@@ -1,0 +1,2614 @@
+{
+  "data": [
+    {
+      "author_id": "1031976766867365888",
+      "conversation_id": "2139068584588681237",
+      "created_at": "2027-01-02T02:24:58.000Z",
+      "display_text_range": [
+        14,
+        27
+      ],
+      "edit_controls": {
+        "editable_until": "2027-01-02T03:24:58.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139186154402631880"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "2130740550022434816",
+            "start": 0,
+            "username": "ektelligence"
+          }
+        ]
+      },
+      "id": "2139186154402631880",
+      "in_reply_to_user_id": "2130740550022434816",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 6,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2139068584588681237",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@ektelligence How you do it",
+      "url": "https://x.com/s_estore/status/2139186154402631880"
+    },
+    {
+      "author_id": "2078337945262804992",
+      "conversation_id": "2139068584588681237",
+      "created_at": "2027-01-02T02:14:51.000Z",
+      "display_text_range": [
+        14,
+        106
+      ],
+      "edit_controls": {
+        "editable_until": "2027-01-02T03:14:51.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139183611295490324"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "2130740550022434816",
+            "start": 0,
+            "username": "ektelligence"
+          }
+        ]
+      },
+      "id": "2139183611295490324",
+      "in_reply_to_user_id": "2130740550022434816",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 5,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2139068584588681237",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@ektelligence I am genuinely motivated. Looking forward to connecting and growing together. God Bless You.",
+      "url": "https://x.com/askrajdip/status/2139183611295490324"
+    },
+    {
+      "author_id": "1720566252077187072",
+      "conversation_id": "2139068584588681237",
+      "created_at": "2027-01-02T02:05:45.000Z",
+      "display_text_range": [
+        14,
+        19
+      ],
+      "edit_controls": {
+        "editable_until": "2027-01-02T03:05:45.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139181318944518472"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "2130740550022434816",
+            "start": 0,
+            "username": "ektelligence"
+          }
+        ]
+      },
+      "id": "2139181318944518472",
+      "in_reply_to_user_id": "2130740550022434816",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 5,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2139068584588681237",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@ektelligence Sure…",
+      "url": "https://x.com/culturefever/status/2139181318944518472"
+    },
+    {
+      "author_id": "1638214700004704256",
+      "conversation_id": "2139068584588681237",
+      "created_at": "2027-01-02T02:03:30.000Z",
+      "display_text_range": [
+        14,
+        103
+      ],
+      "edit_controls": {
+        "editable_until": "2027-01-02T03:03:30.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139180753124839821"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "2130740550022434816",
+            "start": 0,
+            "username": "ektelligence"
+          }
+        ]
+      },
+      "id": "2139180753124839821",
+      "in_reply_to_user_id": "2130740550022434816",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 12,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2139068584588681237",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@ektelligence That 30M-view post predating approval separates audience reach from platform monetization",
+      "url": "https://x.com/RixFenix/status/2139180753124839821"
+    },
+    {
+      "author_id": "2133747839297781760",
+      "conversation_id": "2139068584588681237",
+      "created_at": "2027-01-02T01:38:32.000Z",
+      "display_text_range": [
+        31,
+        260
+      ],
+      "edit_controls": {
+        "editable_until": "2027-01-02T02:38:32.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139174472389411071"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 16,
+            "id": "2129624918547419136",
+            "start": 0,
+            "username": "sideprojectguyx"
+          },
+          {
+            "end": 30,
+            "id": "2130740550022434816",
+            "start": 17,
+            "username": "ektelligence"
+          }
+        ]
+      },
+      "id": "2139174472389411071",
+      "in_reply_to_user_id": "2129624918547419136",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2139158538299875831",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@sideprojectguyx @ektelligence This year I'm doubling down on the Cheyenne rentals and the AI systems that run the guest side — plus actually showing the numbers here instead of just talking about it. What's the side project you're most excited to share first?",
+      "url": "https://x.com/SunnyRaestays/status/2139174472389411071"
+    },
+    {
+      "author_id": "2122035834602082304",
+      "conversation_id": "2139068584588681237",
+      "created_at": "2027-01-02T01:34:41.000Z",
+      "display_text_range": [
+        14,
+        213
+      ],
+      "edit_controls": {
+        "editable_until": "2027-01-02T02:34:41.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139173500523106433"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "2130740550022434816",
+            "start": 0,
+            "username": "ektelligence"
+          }
+        ]
+      },
+      "id": "2139173500523106433",
+      "in_reply_to_user_id": "2130740550022434816",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2139068584588681237",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@ektelligence Congratulations on such an incredible start! I'm building my own creative world with six AI teammates and a little duck. I'm curious to learn how you turn trends into something genuinely your own. 🐥🌺",
+      "url": "https://x.com/Yvonnewish/status/2139173500523106433"
+    },
+    {
+      "author_id": "1688225009016426496",
+      "conversation_id": "2139068584588681237",
+      "created_at": "2027-01-02T01:31:18.000Z",
+      "display_text_range": [
+        14,
+        29
+      ],
+      "edit_controls": {
+        "editable_until": "2027-01-02T02:31:18.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139172648810938800"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "2130740550022434816",
+            "start": 0,
+            "username": "ektelligence"
+          }
+        ]
+      },
+      "id": "2139172648810938800",
+      "in_reply_to_user_id": "2130740550022434816",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 7,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2139068584588681237",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@ektelligence Congratulations",
+      "url": "https://x.com/TheDecoder_/status/2139172648810938800"
+    },
+    {
+      "author_id": "77950095",
+      "conversation_id": "2139068584588681237",
+      "created_at": "2027-01-02T00:58:54.000Z",
+      "display_text_range": [
+        14,
+        45
+      ],
+      "edit_controls": {
+        "editable_until": "2027-01-02T01:58:54.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139164498078650397"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "2130740550022434816",
+            "start": 0,
+            "username": "ektelligence"
+          }
+        ]
+      },
+      "id": "2139164498078650397",
+      "in_reply_to_user_id": "2130740550022434816",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2139068584588681237",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@ektelligence Great progress for sure amazing",
+      "url": "https://x.com/zanyzillion/status/2139164498078650397"
+    },
+    {
+      "author_id": "2129624918547419136",
+      "conversation_id": "2139068584588681237",
+      "created_at": "2027-01-02T00:57:00.000Z",
+      "display_text_range": [
+        28,
+        61
+      ],
+      "edit_controls": {
+        "editable_until": "2027-01-02T01:57:00.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139164016979120499"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "1271607954379325441",
+            "start": 0,
+            "username": "CPASuperHero"
+          },
+          {
+            "end": 27,
+            "id": "2130740550022434816",
+            "start": 14,
+            "username": "ektelligence"
+          }
+        ]
+      },
+      "id": "2139164016979120499",
+      "in_reply_to_user_id": "1271607954379325441",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 15,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2139161515840209074",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@CPASuperHero @ektelligence I guess luck and consistency both",
+      "url": "https://x.com/sideprojectguyx/status/2139164016979120499"
+    },
+    {
+      "author_id": "2135952688370315264",
+      "conversation_id": "2139068584588681237",
+      "created_at": "2027-01-02T00:55:20.000Z",
+      "display_text_range": [
+        14,
+        67
+      ],
+      "edit_controls": {
+        "editable_until": "2027-01-02T01:55:20.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139163597687463946"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "2130740550022434816",
+            "start": 0,
+            "username": "ektelligence"
+          }
+        ]
+      },
+      "id": "2139163597687463946",
+      "in_reply_to_user_id": "2130740550022434816",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2139068584588681237",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@ektelligence Nice work. Growth like that in 17 days is impressive.",
+      "url": "https://x.com/JINXING8899/status/2139163597687463946"
+    },
+    {
+      "author_id": "1641511092022284288",
+      "conversation_id": "2139068584588681237",
+      "created_at": "2027-01-02T00:54:47.000Z",
+      "display_text_range": [
+        14,
+        68
+      ],
+      "edit_controls": {
+        "editable_until": "2027-01-02T01:54:47.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139163461477425428"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "2130740550022434816",
+            "start": 0,
+            "username": "ektelligence"
+          }
+        ]
+      },
+      "id": "2139163461477425428",
+      "in_reply_to_user_id": "2130740550022434816",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 19,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2139068584588681237",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@ektelligence ha, so the viral post was basically your audition tape",
+      "url": "https://x.com/TCL7788/status/2139163461477425428"
+    },
+    {
+      "author_id": "1271607954379325441",
+      "conversation_id": "2139068584588681237",
+      "created_at": "2027-01-02T00:47:03.000Z",
+      "display_text_range": [
+        31,
+        103
+      ],
+      "edit_controls": {
+        "editable_until": "2027-01-02T01:47:03.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139161515840209074"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "2130740550022434816",
+            "start": 0,
+            "username": "ektelligence"
+          },
+          {
+            "end": 30,
+            "id": "2129624918547419136",
+            "start": 14,
+            "username": "sideprojectguyx"
+          }
+        ]
+      },
+      "id": "2139161515840209074",
+      "in_reply_to_user_id": "2130740550022434816",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 17,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2139079669433729465",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@ektelligence @sideprojectguyx I am seeing high variability in these payouts.\n\nWhat's the secret sauce?",
+      "url": "https://x.com/CPASuperHero/status/2139161515840209074"
+    },
+    {
+      "author_id": "2129624918547419136",
+      "conversation_id": "2139068584588681237",
+      "created_at": "2027-01-02T00:35:13.000Z",
+      "display_text_range": [
+        29,
+        124
+      ],
+      "edit_controls": {
+        "editable_until": "2027-01-02T01:35:13.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139158538299875831"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 14,
+            "id": "2133747839297781760",
+            "start": 0,
+            "username": "SunnyRaestays"
+          },
+          {
+            "end": 28,
+            "id": "2130740550022434816",
+            "start": 15,
+            "username": "ektelligence"
+          }
+        ]
+      },
+      "id": "2139158538299875831",
+      "in_reply_to_user_id": "2133747839297781760",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 6,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2139148676912337217",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@SunnyRaestays @ektelligence Mostly this account, by sharing all kinds of side projects. What are you focusing on this year?",
+      "url": "https://x.com/sideprojectguyx/status/2139158538299875831"
+    },
+    {
+      "author_id": "2126420576025636864",
+      "conversation_id": "2139068584588681237",
+      "created_at": "2027-01-02T00:34:18.000Z",
+      "display_text_range": [
+        14,
+        35
+      ],
+      "edit_controls": {
+        "editable_until": "2027-01-02T01:34:18.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139158308195889615"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "2130740550022434816",
+            "start": 0,
+            "username": "ektelligence"
+          }
+        ]
+      },
+      "id": "2139158308195889615",
+      "in_reply_to_user_id": "2130740550022434816",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 3,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2139068584588681237",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@ektelligence This is 🐐 level stuff",
+      "url": "https://x.com/HariBlitzwork/status/2139158308195889615"
+    },
+    {
+      "author_id": "1496963575348350988",
+      "conversation_id": "2139068584588681237",
+      "created_at": "2027-01-02T00:31:07.000Z",
+      "display_text_range": [
+        14,
+        22
+      ],
+      "edit_controls": {
+        "editable_until": "2027-01-02T01:31:07.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139157506865721569"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "2130740550022434816",
+            "start": 0,
+            "username": "ektelligence"
+          }
+        ]
+      },
+      "id": "2139157506865721569",
+      "in_reply_to_user_id": "2130740550022434816",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 22,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2139068584588681237",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@ektelligence Bullshit",
+      "url": "https://x.com/GhostofWhitman/status/2139157506865721569"
+    },
+    {
+      "author_id": "1880264460163772416",
+      "conversation_id": "2139068584588681237",
+      "created_at": "2027-01-02T00:30:22.000Z",
+      "display_text_range": [
+        14,
+        32
+      ],
+      "edit_controls": {
+        "editable_until": "2027-01-02T01:30:22.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139157314376696298"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "2130740550022434816",
+            "start": 0,
+            "username": "ektelligence"
+          }
+        ]
+      },
+      "id": "2139157314376696298",
+      "in_reply_to_user_id": "2130740550022434816",
+      "lang": "in",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 7,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2139068584588681237",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@ektelligence when yaaa seginiii",
+      "url": "https://x.com/markizusss/status/2139157314376696298"
+    },
+    {
+      "author_id": "2106420083837050880",
+      "conversation_id": "2139068584588681237",
+      "created_at": "2027-01-02T00:29:35.000Z",
+      "display_text_range": [
+        14,
+        194
+      ],
+      "edit_controls": {
+        "editable_until": "2027-01-02T01:29:35.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139157117168648342"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "2130740550022434816",
+            "start": 0,
+            "username": "ektelligence"
+          }
+        ]
+      },
+      "id": "2139157117168648342",
+      "in_reply_to_user_id": "2130740550022434816",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 5,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2139068584588681237",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@ektelligence It‘s hard for me to imagine that it’s true! But I think it should be true! It‘s meaningless to lie to us! Can you share how you seized the opportunity? Or how did you know about X?",
+      "url": "https://x.com/wuxiaoqian888/status/2139157117168648342"
+    },
+    {
+      "author_id": "1492399930660757507",
+      "conversation_id": "2139068584588681237",
+      "created_at": "2027-01-02T00:28:13.000Z",
+      "display_text_range": [
+        14,
+        37
+      ],
+      "edit_controls": {
+        "editable_until": "2027-01-02T01:28:13.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139156775500947892"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "2130740550022434816",
+            "start": 0,
+            "username": "ektelligence"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "x.com/bhatnagarX/sta…",
+            "end": 37,
+            "expanded_url": "https://x.com/bhatnagarX/status/2139062600134475894?I9=BtMYgXZJsTEgQKKH_uQ&s=19",
+            "start": 14,
+            "url": "https://t.co/lgQcsjVvLP"
+          }
+        ]
+      },
+      "id": "2139156775500947892",
+      "in_reply_to_user_id": "2130740550022434816",
+      "lang": "qme",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 6,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2139062600134475894",
+          "type": "quoted"
+        },
+        {
+          "id": "2139068584588681237",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@ektelligence https://t.co/lgQcsjVvLP",
+      "url": "https://x.com/bhatnagarX/status/2139156775500947892"
+    },
+    {
+      "author_id": "2137558115499315200",
+      "conversation_id": "2139068584588681237",
+      "created_at": "2027-01-02T00:07:58.000Z",
+      "display_text_range": [
+        14,
+        87
+      ],
+      "edit_controls": {
+        "editable_until": "2027-01-02T01:07:58.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139151679924629569"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "2130740550022434816",
+            "start": 0,
+            "username": "ektelligence"
+          }
+        ]
+      },
+      "id": "2139151679924629569",
+      "in_reply_to_user_id": "2130740550022434816",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 12,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2139068584588681237",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@ektelligence X doesn’t monetize you until your account is 90 days old at the earliest…",
+      "url": "https://x.com/TrumpAccountGuy/status/2139151679924629569"
+    },
+    {
+      "author_id": "2133747839297781760",
+      "conversation_id": "2139068584588681237",
+      "created_at": "2027-01-01T23:56:31.000Z",
+      "display_text_range": [
+        25,
+        139
+      ],
+      "edit_controls": {
+        "editable_until": "2027-01-02T00:56:31.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139148798664581384"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "1857318697398124544",
+            "start": 0,
+            "username": "16_shazeb"
+          },
+          {
+            "end": 24,
+            "id": "2130740550022434816",
+            "start": 11,
+            "username": "ektelligence"
+          }
+        ]
+      },
+      "id": "2139148798664581384",
+      "in_reply_to_user_id": "1857318697398124544",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2139096082961576235",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@16_shazeb @ektelligence The 50/50 account handover pitch is elite negotiation, I respect it. What would you post if she actually said yes?",
+      "url": "https://x.com/SunnyRaestays/status/2139148798664581384"
+    },
+    {
+      "author_id": "2133747839297781760",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Real world events. ",
+            "id": "29",
+            "name": "Events [Entity Service]"
+          },
+          "entity": {
+            "description": "This entity includes all conversations for New Years Eve for all years.",
+            "id": "1319305164751163393",
+            "name": "New Years Eve"
+          }
+        },
+        {
+          "domain": {
+            "description": "Holidays like Christmas or Halloween",
+            "id": "119",
+            "name": "Holiday"
+          },
+          "entity": {
+            "description": "This entity includes all conversations for New Years Eve for all years.",
+            "id": "1319305164751163393",
+            "name": "New Years Eve"
+          }
+        }
+      ],
+      "conversation_id": "2139068584588681237",
+      "created_at": "2027-01-01T23:56:02.000Z",
+      "display_text_range": [
+        31,
+        128
+      ],
+      "edit_controls": {
+        "editable_until": "2027-01-02T00:56:02.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139148676912337217"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 16,
+            "id": "2129624918547419136",
+            "start": 0,
+            "username": "sideprojectguyx"
+          },
+          {
+            "end": 30,
+            "id": "2130740550022434816",
+            "start": 17,
+            "username": "ektelligence"
+          }
+        ]
+      },
+      "id": "2139148676912337217",
+      "in_reply_to_user_id": "2129624918547419136",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2139079403330289990",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@sideprojectguyx @ektelligence Back in business is the best kind of New Year post — what are you growing first this time around?",
+      "url": "https://x.com/SunnyRaestays/status/2139148676912337217"
+    },
+    {
+      "author_id": "2133747839297781760",
+      "conversation_id": "2139068584588681237",
+      "created_at": "2027-01-01T23:55:31.000Z",
+      "display_text_range": [
+        29,
+        155
+      ],
+      "edit_controls": {
+        "editable_until": "2027-01-02T00:55:31.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139148547736109539"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 14,
+            "id": "2136051030857007104",
+            "start": 0,
+            "username": "TheAuthor2027"
+          },
+          {
+            "end": 28,
+            "id": "2130740550022434816",
+            "start": 15,
+            "username": "ektelligence"
+          }
+        ]
+      },
+      "id": "2139148547736109539",
+      "in_reply_to_user_id": "2136051030857007104",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2139074118544937467",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@TheAuthor2027 @ektelligence 10% understood and still working on it is honestly the whole creator game in one sentence. Which piece are you tackling first?",
+      "url": "https://x.com/SunnyRaestays/status/2139148547736109539"
+    },
+    {
+      "author_id": "2133747839297781760",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "id": "1676746772255850496",
+            "name": "Threads (Meta)"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1453808088054525953",
+            "name": "Meta"
+          }
+        }
+      ],
+      "conversation_id": "2139068584588681237",
+      "created_at": "2027-01-01T23:54:35.000Z",
+      "display_text_range": [
+        25,
+        180
+      ],
+      "edit_controls": {
+        "editable_until": "2027-01-02T00:54:35.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139148309986234843"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "2082084748193574912",
+            "start": 0,
+            "username": "Dasola02a"
+          },
+          {
+            "end": 24,
+            "id": "2130740550022434816",
+            "start": 11,
+            "username": "ektelligence"
+          }
+        ]
+      },
+      "id": "2139148309986234843",
+      "in_reply_to_user_id": "2082084748193574912",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2139077270832845082",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@Dasola02a @ektelligence 30% understood and one idea that sticks is a better haul than most threads — that 2-second opening rewired how I start posts too. What do you create about?",
+      "url": "https://x.com/SunnyRaestays/status/2139148309986234843"
+    },
+    {
+      "author_id": "2133747839297781760",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Real world events. ",
+            "id": "29",
+            "name": "Events [Entity Service]"
+          },
+          "entity": {
+            "id": "2089731543006613504",
+            "name": "test (us,en)"
+          }
+        },
+        {
+          "domain": {
+            "description": "Real world events. ",
+            "id": "29",
+            "name": "Events [Entity Service]"
+          },
+          "entity": {
+            "id": "2089732538029793280",
+            "name": "test (other,en)"
+          }
+        }
+      ],
+      "conversation_id": "2139068584588681237",
+      "created_at": "2027-01-01T23:53:57.000Z",
+      "display_text_range": [
+        26,
+        159
+      ],
+      "edit_controls": {
+        "editable_until": "2027-01-02T00:53:57.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139148150388777448"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "1880862989936676864",
+            "start": 0,
+            "username": "data_guy16"
+          },
+          {
+            "end": 25,
+            "id": "2130740550022434816",
+            "start": 12,
+            "username": "ektelligence"
+          }
+        ]
+      },
+      "id": "2139148150388777448",
+      "in_reply_to_user_id": "1880862989936676864",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2139084532624265409",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@data_guy16 @ektelligence That exact mix — skeptical and inspired at once — is how most good experiments start. What part of her playbook would you test first?",
+      "url": "https://x.com/SunnyRaestays/status/2139148150388777448"
+    },
+    {
+      "author_id": "2114469511592329216",
+      "conversation_id": "2139068584588681237",
+      "created_at": "2027-01-01T23:53:42.000Z",
+      "display_text_range": [
+        14,
+        52
+      ],
+      "edit_controls": {
+        "editable_until": "2027-01-02T00:53:42.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139148087583227916"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "2130740550022434816",
+            "start": 0,
+            "username": "ektelligence"
+          }
+        ]
+      },
+      "id": "2139148087583227916",
+      "in_reply_to_user_id": "2130740550022434816",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 6,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2139068584588681237",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@ektelligence Congratulations! Keep up the hard work",
+      "url": "https://x.com/AaronDavis1367/status/2139148087583227916"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {
+          "cover_media": "3_2139067926909255680",
+          "entities": {
+            "urls": [
+              {
+                "text": "https://x.com/ektelligence/status/2137832259935993974"
+              },
+              {
+                "text": "https://x.com/ektelligence/status/2137914947170685301"
+              },
+              {
+                "text": "https://x.com/ektelligence/status/2137214749595324881"
+              },
+              {
+                "text": "https://x.com/ektelligence/status/2137250763890192756"
+              },
+              {
+                "text": "https://x.com/ektelligence/status/2136810863898325383"
+              },
+              {
+                "text": "https://x.com/ektelligence/status/2134406108261605439"
+              },
+              {
+                "text": "https://help.x.com/en/using-x/original-content-rewards"
+              }
+            ]
+          },
+          "media_entities": [
+            "3_2139067394345803776",
+            "3_2139067534225952768"
+          ],
+          "plain_text": "The funny thing about my first X payout is that I published my biggest post six days before I was monetized.\nI started posting on December 10. On December 20, I posted a video that went on to pass 30 million views. On December 26, X approved me for Original Content Rewards.\nOn January 1, I opened my dashboard and saw $5,364.22.\n \nI’m very happy I get to share that screenshot. I also know exactly what I’d do if I saw it on somebody else’s account.\nI’d open their profile, find their biggest post and try to work out what a million views was worth.\nThat math falls apart on my own account. My dashboard shows one payment. It doesn’t give me a dollar amount for each post. And a lot of those views came in before I was approved.\nWhat I can show you is how I found ideas, what I actually asked AI to help me with, and why I’d make another version of a post that got just 15K impressions.\nWhy I picked AI and tech\nI can spend hours trying to get a yellow taxi to look right on a wet street. I have very little interest in writing a summary of every new AI release.\nIf you scroll through my AI account, you’ll find a lot of taxis, bikes and wrestling.\nPeople who build things want to know how I made the game. People who couldn’t care less about the model want to see if the cab makes the turn. I like having both in the same conversation.\nDoes X pay more for AI and tech? I think it’s a great niche for this platform. But I’ve only got one account and one payout. I haven’t seen X publish a rate card that puts tech first.\nX’s rules say that qualified impressions come from Premium accounts seeing at least half your post in their Home Timeline. Each account counts once per post. Your public view count includes a lot more than that.\nIf you’re picking a niche, try writing down three things you’d enjoy testing even if nobody paid you this week. Now ask yourself which of those you could show someone who has never used the tool.\nIf you love cooking, for example, give AI a photo of what’s left in your fridge. Make the meal. Show the one ingredient it assumed you had, what you used instead and whether you’d eat it again. I’d read that over another list of 20 AI tools.\nHow I go from a trend to something I can post\nI kept seeing people build cities you could drive through. I watched the actual clips on X, then looked at gameplay on Reddit. The part I kept coming back to was recognizing a place from behind the wheel.\nSo I picked New York. Yellow cab, wet streets, a passenger trying to catch a train at Grand Central. Now I had a reason to drive somewhere.\nOn X, I’d start with a search like \"built a game\" filter:videos min_faves:100 and narrow it to the past week. On Reddit, sort a community you know by Top for the week. Then I do three things.\nFind two people doing it independently. Open the original posts. Check when they went up and how they compare with the creator’s usual posts. I’ve seen the same footage on two big accounts. That’s one example.\nWatch once without the caption. Write down the exact second you got interested. For a driving video, was it the skyline or the moment a truck blocked the lane?\nClose both tabs. Write down what you can make, test or show yourself. If the post falls apart without downloading someone else’s clip, I’d keep looking.\nI’d use the same approach with text. If everyone’s posting that a new tool saves hours, I want to see somebody time the job they already do, including the time they spend fixing the output.\nWhat I actually do with AI\nI’ve spent a ridiculous amount of time typing “make it more realistic.” Here’s what I wish I’d typed sooner.\nFor the New York taxi game, we considered three openings. A camera facing the cab hid the road. A high camera made the cab look tiny. The low view behind one corner let you see the taxi and the delivery truck blocking its lane at the same time.\nWe tested two of those angles in motion. You could tell why the driver had to move left before reading a word.\nHere’s the prompt I’d use to get there faster next time.\nI’m making [idea] for [audience]. Give me three different openings. Each one should show a different action. For each one, tell me what a stranger can understand in two seconds with the sound off, what might confuse them and the quickest way I can test it. Don’t write the full post yet.\nThen I give it the rough version and ask a much shorter question.\nWhat am I asking the viewer to believe that I haven’t actually shown?\nIn one of my bike videos, the rider took a shortcut and went through the road. I only caught it later. Better graphics would’ve given me a prettier bike going through a prettier road.\nNow I want to see the takeoff, daylight under both wheels and the landing in the same shot.\nIf you write tutorials, do the same thing with your steps. Give AI the draft and the screenshots. Ask it to find the first step a beginner couldn’t complete using only what you gave them. Go back and do that step yourself.\nThe 15K post I’d make again\nI posted a downhill bike game and a WWE breakdown 2 hours and 23 minutes apart. Here’s what my Post Analytics showed on December 29.\n \nThe wrestling clip got about 16 times as many impressions. It brought in one extra follower.\nThe bike post was a joke about how my dad claimed he cycled to school. You could play the game from the link. It got 219 bookmarks and 17 shares.\nI don’t know why each person saved it. But if I’m deciding whether it’s worth spending another evening making something playable, that’s a pretty good reason to try again.\nFor the taxi post, I checked a different number. By my December 30 check, X showed 2,000 link clicks from 47,652 impressions. That’s about four clicks per 100 impressions. I don’t know how many people finished the drive.\nBefore you open analytics, decide what you hoped someone would do. If you shared a template, check whether people opened it. If you wrote a guide, look at saves and where readers got stuck. If you wanted people to come back, check new follows. I’d spend my next evening fixing whichever part lost them.\nWhat I’d do with one evening and one AI subscription\nI’ve tried Grok for text posts and used AI to brainstorm and build demos. I’d pick one tool to start. I’d only pay for a bigger plan once I could name the limit I kept hitting.\nFirst 15 minutes. Find two recent posts in your niche that hold your attention. Write one question they leave unanswered.\nNext 15 minutes. Give AI that question and your actual limits. Tell it what you have, how much time you can spend and what you can record. Pick the idea you can prove tonight.\nNext 45 minutes. Run the test. Keep the ugly first attempt. Put it next to the fix. That comparison might be the entire post.\nLast 15 minutes. Cut the introduction. Put the result or the mistake in the first line. Test your link on a phone. If tomorrow is packed, use X’s scheduler.\nTwo days later. Open the analytics. Find one specific criticism you can reproduce. Ignore the guy who just says it sucks. If the game hangs on the loading screen, I need to fix it.\nI wrote the full 17-day application walkthrough separately, including how I chose the ten posts X asked me to submit.\nIf I had to start again tonight, I’d probably post the bike going through the road.\nThen I’d try to get both wheels off the ground and show you the difference.",
+          "preview_text": "The funny thing about my first X payout is that I published my biggest post six days before I was monetized.\nI started posting on December 10. On December 20, I posted a video that went on to pass 30",
+          "title": "I got monetized on X in 17 days. My first payout was $5,364.22"
+        },
+        "author_id": "2130740550022434816",
+        "conversation_id": "2139068584588681237",
+        "created_at": "2027-01-01T18:37:47.000Z",
+        "display_text_range": [
+          0,
+          234
+        ],
+        "edit_controls": {
+          "editable_until": "2027-01-01T19:37:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2139068584588681237"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/i/article/2139…",
+              "end": 234,
+              "expanded_url": "https://x.com/i/article/2139065977623216128",
+              "start": 211,
+              "status": 404,
+              "unwound_url": "https://x.com/i/article/2139065977623216128",
+              "url": "https://t.co/oVU4VOrMOY"
+            }
+          ]
+        },
+        "id": "2139068584588681237",
+        "lang": "en",
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 270,
+          "impression_count": 21979,
+          "like_count": 203,
+          "quote_count": 11,
+          "reply_count": 56,
+          "retweet_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "i got monetized on X in 𝟭𝟳 𝗱𝗮𝘆𝘀. my first payout was $𝟱,𝟯𝟲𝟰.𝟮𝟮\n\nthe funny part? my 30M-view post went up 6 days before i got approved\n\nhere’s how i find trends, what i ask AI and why i’d make the 15K post again https://t.co/oVU4VOrMOY"
+      },
+      {
+        "author_id": "2129624918547419136",
+        "conversation_id": "2139068584588681237",
+        "created_at": "2027-01-02T00:35:13.000Z",
+        "display_text_range": [
+          29,
+          124
+        ],
+        "edit_controls": {
+          "editable_until": "2027-01-02T01:35:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2139158538299875831"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2133747839297781760",
+              "start": 0,
+              "username": "SunnyRaestays"
+            },
+            {
+              "end": 28,
+              "id": "2130740550022434816",
+              "start": 15,
+              "username": "ektelligence"
+            }
+          ]
+        },
+        "id": "2139158538299875831",
+        "in_reply_to_user_id": "2133747839297781760",
+        "lang": "en",
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2139148676912337217",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SunnyRaestays @ektelligence Mostly this account, by sharing all kinds of side projects. What are you focusing on this year?"
+      },
+      {
+        "author_id": "1271607954379325441",
+        "conversation_id": "2139068584588681237",
+        "created_at": "2027-01-02T00:47:03.000Z",
+        "display_text_range": [
+          31,
+          103
+        ],
+        "edit_controls": {
+          "editable_until": "2027-01-02T01:47:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2139161515840209074"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2130740550022434816",
+              "start": 0,
+              "username": "ektelligence"
+            },
+            {
+              "end": 30,
+              "id": "2129624918547419136",
+              "start": 14,
+              "username": "sideprojectguyx"
+            }
+          ]
+        },
+        "id": "2139161515840209074",
+        "in_reply_to_user_id": "2130740550022434816",
+        "lang": "en",
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 17,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2139079669433729465",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ektelligence @sideprojectguyx I am seeing high variability in these payouts.\n\nWhat's the secret sauce?"
+      },
+      {
+        "author_id": "2130740550022434816",
+        "conversation_id": "2139068584588681237",
+        "created_at": "2027-01-01T19:21:50.000Z",
+        "display_text_range": [
+          17,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2027-01-01T20:21:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2139079669433729465"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2129624918547419136",
+              "start": 0,
+              "username": "sideprojectguyx"
+            }
+          ]
+        },
+        "id": "2139079669433729465",
+        "in_reply_to_user_id": "2129624918547419136",
+        "lang": "en",
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 256,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2139079403330289990",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sideprojectguyx thanks, you got this"
+      },
+      {
+        "author_id": "2133747839297781760",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for New Years Eve for all years.",
+              "id": "1319305164751163393",
+              "name": "New Years Eve"
+            }
+          },
+          {
+            "domain": {
+              "description": "Holidays like Christmas or Halloween",
+              "id": "119",
+              "name": "Holiday"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for New Years Eve for all years.",
+              "id": "1319305164751163393",
+              "name": "New Years Eve"
+            }
+          }
+        ],
+        "conversation_id": "2139068584588681237",
+        "created_at": "2027-01-01T23:56:02.000Z",
+        "display_text_range": [
+          31,
+          128
+        ],
+        "edit_controls": {
+          "editable_until": "2027-01-02T00:56:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2139148676912337217"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2129624918547419136",
+              "start": 0,
+              "username": "sideprojectguyx"
+            },
+            {
+              "end": 30,
+              "id": "2130740550022434816",
+              "start": 17,
+              "username": "ektelligence"
+            }
+          ]
+        },
+        "id": "2139148676912337217",
+        "in_reply_to_user_id": "2129624918547419136",
+        "lang": "en",
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2139079403330289990",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sideprojectguyx @ektelligence Back in business is the best kind of New Year post — what are you growing first this time around?"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2139060862006788096"
+          ]
+        },
+        "author_id": "1492399930660757507",
+        "conversation_id": "2139062600134475894",
+        "created_at": "2027-01-01T18:14:00.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2027-01-01T19:14:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2139062600134475894"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/iEsVnvBgAd",
+              "end": 73,
+              "expanded_url": "https://x.com/bhatnagarX/status/2139062600134475894/video/1",
+              "media_key": "13_2139060862006788096",
+              "start": 50,
+              "url": "https://t.co/iEsVnvBgAd"
+            }
+          ]
+        },
+        "id": "2139062600134475894",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2139060862006788096"
+          }
+        ],
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 445,
+          "like_count": 12,
+          "quote_count": 3,
+          "reply_count": 11,
+          "retweet_count": 8
+        },
+        "reply_settings": "everyone",
+        "text": "meanwhile i'm just here providing the impressions https://t.co/iEsVnvBgAd"
+      },
+      {
+        "author_id": "1857318697398124544",
+        "conversation_id": "2139068584588681237",
+        "created_at": "2027-01-01T20:27:03.000Z",
+        "display_text_range": [
+          14,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2027-01-01T21:27:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2139096082961576235"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2130740550022434816",
+              "start": 0,
+              "username": "ektelligence"
+            }
+          ]
+        },
+        "id": "2139096082961576235",
+        "in_reply_to_user_id": "2130740550022434816",
+        "lang": "en",
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 489,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2139068584588681237",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ektelligence Wait, is this reallll? 😭 I'm kinda thinking of giving you my X account to monetize it and we just split the revenue 50/50 lmao."
+      },
+      {
+        "author_id": "2129624918547419136",
+        "conversation_id": "2139068584588681237",
+        "created_at": "2027-01-01T19:20:46.000Z",
+        "display_text_range": [
+          14,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2027-01-01T20:20:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2139079403330289990"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2130740550022434816",
+              "start": 0,
+              "username": "ektelligence"
+            }
+          ]
+        },
+        "id": "2139079403330289990",
+        "in_reply_to_user_id": "2130740550022434816",
+        "lang": "en",
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 290,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2139068584588681237",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ektelligence Congratulations. I’m also back in business now. Will try to grow as much as possible"
+      },
+      {
+        "author_id": "2136051030857007104",
+        "conversation_id": "2139068584588681237",
+        "created_at": "2027-01-01T18:59:46.000Z",
+        "display_text_range": [
+          14,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2027-01-01T19:59:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2139074118544937467"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2130740550022434816",
+              "start": 0,
+              "username": "ektelligence"
+            }
+          ]
+        },
+        "id": "2139074118544937467",
+        "in_reply_to_user_id": "2130740550022434816",
+        "lang": "en",
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 586,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2139068584588681237",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ektelligence Respect. I do only understand 10%. But I am working on it."
+      },
+      {
+        "author_id": "2082084748193574912",
+        "conversation_id": "2139068584588681237",
+        "created_at": "2027-01-01T19:12:18.000Z",
+        "display_text_range": [
+          14,
+          100
+        ],
+        "edit_controls": {
+          "editable_until": "2027-01-01T20:12:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2139077270832845082"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2130740550022434816",
+              "start": 0,
+              "username": "ektelligence"
+            }
+          ]
+        },
+        "id": "2139077270832845082",
+        "in_reply_to_user_id": "2130740550022434816",
+        "lang": "en",
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 234,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2139068584588681237",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ektelligence I only understand like 30% but I learnt something. The 2 seconds opening part hit me 😭"
+      },
+      {
+        "author_id": "1880862989936676864",
+        "conversation_id": "2139068584588681237",
+        "created_at": "2027-01-01T19:41:09.000Z",
+        "display_text_range": [
+          14,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2027-01-01T20:41:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2139084532624265409"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2130740550022434816",
+              "start": 0,
+              "username": "ektelligence"
+            }
+          ]
+        },
+        "id": "2139084532624265409",
+        "in_reply_to_user_id": "2130740550022434816",
+        "lang": "en",
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 564,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2139068584588681237",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ektelligence This sounds too good to be true, at the same time inspirational"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2018-08-21T18:50:09.000Z",
+        "description": "Independent Trader | Shadow Entry Creator\nAuthor & Founder, SJ. Kiu Publishing | Writer exploring trading, mindset & human behaviour.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "share.google/cFrvxfp2rEFb0I…",
+                "end": 23,
+                "expanded_url": "https://share.google/cFrvxfp2rEFb0IY65",
+                "start": 0,
+                "url": "https://t.co/uMqROnqc6j"
+              }
+            ]
+          }
+        },
+        "id": "1031976766867365888",
+        "name": "SJ kiu",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2138935854550958080/lyHtLI36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 5,
+          "like_count": 3,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 42
+        },
+        "url": "https://t.co/uMqROnqc6j",
+        "username": "s_estore",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2026-12-09T19:10:24.000Z",
+        "description": "soft thoughts & hard code\n\nbuilding https://t.co/OEaUnKbuqY",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "featurd.me",
+                "end": 59,
+                "expanded_url": "http://featurd.me",
+                "start": 36,
+                "url": "https://t.co/OEaUnKbuqY"
+              }
+            ]
+          }
+        },
+        "id": "2130740550022434816",
+        "name": "Ekta",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130744325227356160/wA8F510D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2437,
+          "following_count": 892,
+          "like_count": 3731,
+          "listed_count": 27,
+          "media_count": 195,
+          "tweet_count": 2873
+        },
+        "url": "",
+        "username": "ektelligence",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-07-18T04:41:19.000Z",
+        "description": " \n𝗜𝗜𝗧𝗶𝗮𝗻 | 𝗜𝗻𝗱𝘂𝘀𝘁𝗿𝗶𝗮𝗹 𝗘𝗻𝗴𝗶𝗻𝗲𝗲𝗿 | \n𝗧𝗲𝗰𝗵 | 𝗪𝗲𝗯 𝗔𝗽𝗽 𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗲𝗿 | 𝗕𝘂𝗶𝗹𝗱𝗶𝗻𝗴 𝗶𝗻 𝗣𝘂𝗯𝗹𝗶𝗰",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/askrajdip",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/askrajdip",
+                "start": 0,
+                "url": "https://t.co/lJqOoXodQM"
+              }
+            ]
+          }
+        },
+        "id": "2078337945262804992",
+        "location": "Kolkata, India",
+        "name": "RajSpeaks.exe",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078340264767410176/a6qFyMuV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2725,
+          "following_count": 1719,
+          "like_count": 25683,
+          "listed_count": 2,
+          "media_count": 883,
+          "tweet_count": 19753
+        },
+        "url": "https://t.co/lJqOoXodQM",
+        "username": "askrajdip",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2023-11-03T22:19:14.000Z",
+        "description": "Cinema, music & pop culture — hidden details, sharp takes, and the stories behind what we watch.",
+        "id": "1720566252077187072",
+        "name": "Culture Fever",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1908491750772973568/_nubFUW5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7206,
+          "following_count": 490,
+          "like_count": 2497,
+          "listed_count": 6,
+          "media_count": 1629,
+          "tweet_count": 3790
+        },
+        "url": "",
+        "username": "culturefever",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2023-03-21T16:23:32.000Z",
+        "description": "AI · crypto\nWatching what really changes our lives\n我们关注真正改变生活的事物",
+        "id": "1638214700004704256",
+        "name": "RixFenix",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098324813945434112/lJjlEQDE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5701,
+          "following_count": 3513,
+          "like_count": 28963,
+          "listed_count": 4,
+          "media_count": 631,
+          "tweet_count": 21410
+        },
+        "url": "",
+        "username": "RixFenix",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-12-18T02:18:17.000Z",
+        "description": "AI runs my business: 47 products live, and a real rental as the lab.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "sunnyraestays.gumroad.com/l/wgiucq?utm_s…",
+                "end": 23,
+                "expanded_url": "https://sunnyraestays.gumroad.com/l/wgiucq?utm_source=x&utm_medium=bio&utm_campaign=str-agent-ops",
+                "start": 0,
+                "url": "https://t.co/xRH0qFdnUY"
+              }
+            ]
+          }
+        },
+        "id": "2133747839297781760",
+        "location": "Colorado & Wyoming",
+        "name": "Sunny Rae",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2139061540947189760/v4v4hRwg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 171,
+          "following_count": 1499,
+          "like_count": 67,
+          "listed_count": 0,
+          "media_count": 18,
+          "tweet_count": 1103
+        },
+        "url": "https://t.co/xRH0qFdnUY",
+        "username": "SunnyRaestays",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-12-06T17:16:26.000Z",
+        "description": "Software engineer building small projects with AI after my 9 to 5. Sharing what works, what breaks, and ideas worth shipping.",
+        "id": "2129624918547419136",
+        "location": "US",
+        "name": "The Project Guy",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2136149759555510272/h9pfB7sE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 402,
+          "following_count": 352,
+          "like_count": 208,
+          "listed_count": 0,
+          "media_count": 29,
+          "tweet_count": 342
+        },
+        "url": "",
+        "username": "sideprojectguyx",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-11-15T18:38:30.000Z",
+        "description": "AI Creator | Life Coach | Podcaster\n✦ Creator of Between Dreams, a moonlit garden\n✦ Exploring AI, art & mindful living 🌺",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "dreams.yvonnewonderland.com",
+                "end": 23,
+                "expanded_url": "https://dreams.yvonnewonderland.com/",
+                "start": 0,
+                "url": "https://t.co/Er61DPwnMc"
+              }
+            ]
+          }
+        },
+        "id": "2122035834602082304",
+        "name": "Yvonne",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2135556251191046144/t9BQqB3i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 914,
+          "following_count": 1665,
+          "like_count": 1151,
+          "listed_count": 0,
+          "media_count": 60,
+          "tweet_count": 838
+        },
+        "url": "https://t.co/Er61DPwnMc",
+        "username": "Yvonnewish",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2023-08-06T16:26:33.000Z",
+        "description": "Social Activist | A little Bit of Everything | From Humour to Technology | Social activities to Trending Stories.",
+        "id": "1688225009016426496",
+        "location": "California, USA",
+        "name": "The Decoder",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121942132537880576/AMATH51X_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15068,
+          "following_count": 10,
+          "like_count": 2288,
+          "listed_count": 25,
+          "media_count": 6,
+          "tweet_count": 338
+        },
+        "url": "",
+        "username": "TheDecoder_",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2009-09-28T07:11:58.000Z",
+        "description": "",
+        "id": "77950095",
+        "location": "United States",
+        "name": "Tradingame",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1694345286800535552/WPcwErFN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3645,
+          "following_count": 6018,
+          "like_count": 4612,
+          "listed_count": 6,
+          "media_count": 39,
+          "tweet_count": 6739
+        },
+        "url": "",
+        "username": "zanyzillion",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2020-06-13T00:59:09.000Z",
+        "description": "CPA making U.S. taxes simple.\n\nReal IRS numbers, deadlines & Tax Toons cartoons for W-2 workers, side hustlers & small business owners.\n\nNot tax advice.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "taxheroconsulting.com",
+                "end": 23,
+                "expanded_url": "http://www.taxheroconsulting.com",
+                "start": 0,
+                "url": "https://t.co/JXn3GF7TL2"
+              }
+            ]
+          }
+        },
+        "id": "1271607954379325441",
+        "location": "Chicago, IL",
+        "name": "The Tax Hero",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123129194087428096/4sUMSVd5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1447,
+          "following_count": 1088,
+          "like_count": 15020,
+          "listed_count": 23,
+          "media_count": 563,
+          "tweet_count": 11582
+        },
+        "url": "https://t.co/JXn3GF7TL2",
+        "username": "CPASuperHero",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-12-24T04:20:47.000Z",
+        "description": "Daily takes on what's trending in the US 🇺🇸\nCulture, tech, sports & tomorrow's big stories.\n🌙 Riding the wave, one post at a time.",
+        "id": "2135952688370315264",
+        "name": "Just Need Sleep",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2135958088389951488/Le7i3-Kb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5,
+          "following_count": 46,
+          "like_count": 131,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 181
+        },
+        "url": "",
+        "username": "JINXING8899",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2023-03-30T18:42:13.000Z",
+        "description": "AI｜美股｜Web3｜创业｜自由\n坚信未来5-10年，是AI最大的时代机遇。\n梭哈AI，一切向AI靠拢。\n研究AI、下注AI、用AI改变人生。",
+        "id": "1641511092022284288",
+        "location": "Georgia, USA",
+        "name": "唐凡",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103383392016646144/LCZQOMok_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9769,
+          "following_count": 7949,
+          "like_count": 36714,
+          "listed_count": 6,
+          "media_count": 94,
+          "tweet_count": 41898
+        },
+        "url": "",
+        "username": "TCL7788",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-11-27T21:01:48.000Z",
+        "description": "💯 follow back anyone who supports me. Building in AI and tech, fast and in public. Best work happens when the deadline is “please stow your laptop”",
+        "id": "2126420576025636864",
+        "location": "Frankfurt on the Main, Germany",
+        "name": "Hari Blitzwork",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130317833590677504/ZEACObKR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 202,
+          "following_count": 184,
+          "like_count": 206,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 646
+        },
+        "url": "",
+        "username": "HariBlitzwork",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2022-02-24T21:42:49.000Z",
+        "description": "Pro-Bitcoin (NOT \"Crypto\") | Pro-Deflation  | 49ers FC | Anti Digital Slavery ⚡️ l Blocked by stupid awful people",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/Bitcoin_Links",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/Bitcoin_Links",
+                "start": 0,
+                "url": "https://t.co/qOXbajUIsw"
+              }
+            ]
+          }
+        },
+        "id": "1496963575348350988",
+        "location": "Earth",
+        "name": "Richard “Dick” Whitman (🌎/21M)",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128556072285667328/dIWY9zIr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25620,
+          "following_count": 7394,
+          "like_count": 157048,
+          "listed_count": 142,
+          "media_count": 27392,
+          "tweet_count": 180602
+        },
+        "url": "https://t.co/qOXbajUIsw",
+        "username": "GhostofWhitman",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2025-01-17T14:43:05.000Z",
+        "description": "p",
+        "id": "1880264460163772416",
+        "name": "zzus",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092673822608777216/XcXJax5V_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9311,
+          "following_count": 5368,
+          "like_count": 124575,
+          "listed_count": 10,
+          "media_count": 1135,
+          "tweet_count": 233285
+        },
+        "url": "",
+        "username": "markizusss",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-10-03T16:25:20.000Z",
+        "description": "Learn from excellent people!",
+        "id": "2106420083837050880",
+        "location": "🇭🇰",
+        "name": "X.wu",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2139057054237007872/wji6_wwr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 821,
+          "following_count": 157,
+          "like_count": 1439,
+          "listed_count": 1,
+          "media_count": 1,
+          "tweet_count": 804
+        },
+        "url": "",
+        "username": "wuxiaoqian888",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2022-02-12T07:28:08.000Z",
+        "description": "Software Engineer | Building SaaS (10k+ users) | I talk about AI, TECH and STARTUPS",
+        "id": "1492399930660757507",
+        "location": "Bengaluru",
+        "name": "Harshit",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2135062513142333440/-ca2bL3Z_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 974,
+          "following_count": 228,
+          "like_count": 3749,
+          "listed_count": 7,
+          "media_count": 97,
+          "tweet_count": 990
+        },
+        "url": "",
+        "username": "bhatnagarX",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-12-28T14:36:20.000Z",
+        "description": "530A Trump Accounts — math over ragebait. Dismantling lazy takes from critics & cheerleaders with exact IRS, FAFSA & SSA receipts. Not financial advice.",
+        "id": "2137558115499315200",
+        "location": "New York, NY",
+        "name": "The Trump Account Guy",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2138082255507447808/tHoiHF1C_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 489,
+          "following_count": 171,
+          "like_count": 141,
+          "listed_count": 0,
+          "media_count": 50,
+          "tweet_count": 657
+        },
+        "url": "",
+        "username": "TrumpAccountGuy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2024-11-15T07:04:37.000Z",
+        "description": "20 · buildingmaxxing\nI build AI agents and backend apps.\nhttps://t.co/4lnFFV0l2e",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "mohammedshazeb.me",
+                "end": 80,
+                "expanded_url": "https://mohammedshazeb.me/",
+                "start": 57,
+                "url": "https://t.co/4lnFFV0l2e"
+              }
+            ]
+          }
+        },
+        "id": "1857318697398124544",
+        "location": "Room",
+        "name": "Shazeb",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039219141211742208/Zujs8bnR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 594,
+          "following_count": 489,
+          "like_count": 4256,
+          "listed_count": 0,
+          "media_count": 284,
+          "tweet_count": 2049
+        },
+        "url": "",
+        "username": "16_shazeb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-12-24T10:48:42.000Z",
+        "description": "Architectural engineer restoring forgotten buildings with AI. Follow the traveler through every room.",
+        "id": "2136051030857007104",
+        "location": "Europe",
+        "name": "JDesign",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2136054864249516032/nc-_sqKx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 43,
+          "following_count": 67,
+          "like_count": 197,
+          "listed_count": 0,
+          "media_count": 12,
+          "tweet_count": 199
+        },
+        "url": "",
+        "username": "TheAuthor2027",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-07-28T12:50:40.000Z",
+        "description": "Movie & short film clips every day 🎬🍿 Best scenes • Trailers • Emotional moments | Follow for the feels",
+        "id": "2082084748193574912",
+        "location": "Nig",
+        "name": "Dasola",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110601183060443136/SeZ_LPcM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 18601,
+          "following_count": 4842,
+          "like_count": 14828,
+          "listed_count": 7,
+          "media_count": 388,
+          "tweet_count": 15544
+        },
+        "url": "",
+        "username": "Dasola02a",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2025-01-19T06:21:11.000Z",
+        "description": "Python & data science, explained so simply a 5-year-old gets it. Then taken all the way to senior level.",
+        "id": "1880862989936676864",
+        "name": "Abhishek",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1928299938670125056/ASzuOQRN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 148,
+          "following_count": 45,
+          "like_count": 266,
+          "listed_count": 0,
+          "media_count": 358,
+          "tweet_count": 3080
+        },
+        "url": "",
+        "username": "data_guy16",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-10-25T21:30:54.000Z",
+        "description": "I make YouTube videos about the amazing things people build with AI. Always with permission and credit. Made something cool? My DMs are open.",
+        "id": "2114469511592329216",
+        "location": "Canada",
+        "name": "Aaron Davis",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2137593499734478849/fXlwn99l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12,
+          "following_count": 91,
+          "like_count": 185,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 24
+        },
+        "url": "",
+        "username": "AaronDavis1367",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2139186154402631880",
+    "next_token": "[redacted-x-pagination-token]",
+    "oldest_id": "2139148087583227916",
+    "result_count": 25
+  }
+}

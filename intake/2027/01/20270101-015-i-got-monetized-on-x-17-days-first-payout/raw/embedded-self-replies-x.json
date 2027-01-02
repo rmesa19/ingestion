@@ -1,0 +1,2523 @@
+{
+  "data": [
+    {
+      "author_id": "2130740550022434816",
+      "created_at": "2026-12-31T17:16:13.000Z",
+      "edit_history_tweet_ids": [
+        "2138685669681832387"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 7,
+            "id": "935347831916978178",
+            "start": 0,
+            "username": "chavey"
+          }
+        ]
+      },
+      "id": "2138685669681832387",
+      "in_reply_to_user_id": "935347831916978178",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 7,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138680761909743840",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@chavey done",
+      "url": "https://x.com/ektelligence/status/2138685669681832387"
+    },
+    {
+      "author_id": "2130740550022434816",
+      "created_at": "2026-12-31T08:14:58.000Z",
+      "edit_history_tweet_ids": [
+        "2138549462062764372"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 7,
+            "id": "935347831916978178",
+            "start": 0,
+            "username": "chavey"
+          }
+        ]
+      },
+      "id": "2138549462062764372",
+      "in_reply_to_user_id": "935347831916978178",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 14,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138097565354660109",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@chavey we should",
+      "url": "https://x.com/ektelligence/status/2138549462062764372"
+    },
+    {
+      "author_id": "2130740550022434816",
+      "created_at": "2026-12-31T08:14:05.000Z",
+      "edit_history_tweet_ids": [
+        "2138549239768846625"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "936185114006040576",
+            "start": 0,
+            "username": "marcin_knows"
+          }
+        ]
+      },
+      "id": "2138549239768846625",
+      "in_reply_to_user_id": "936185114006040576",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 27,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2137983284004925726",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@marcin_knows asked opus to work for 6 hours on max mode",
+      "url": "https://x.com/ektelligence/status/2138549239768846625"
+    },
+    {
+      "author_id": "2130740550022434816",
+      "created_at": "2026-12-31T08:13:47.000Z",
+      "edit_history_tweet_ids": [
+        "2138549164040737096"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "168543375",
+            "start": 0,
+            "username": "0x_kaero"
+          }
+        ]
+      },
+      "id": "2138549164040737096",
+      "in_reply_to_user_id": "168543375",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 17,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138003333134663725",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@0x_kaero free",
+      "url": "https://x.com/ektelligence/status/2138549164040737096"
+    },
+    {
+      "author_id": "2130740550022434816",
+      "created_at": "2026-12-31T08:13:43.000Z",
+      "edit_history_tweet_ids": [
+        "2138549145493541020"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "2845468070",
+            "start": 0,
+            "username": "scannerbro"
+          }
+        ]
+      },
+      "id": "2138549145493541020",
+      "in_reply_to_user_id": "2845468070",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 22,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138010135570346413",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@scannerbro they’re on mars",
+      "url": "https://x.com/ektelligence/status/2138549145493541020"
+    },
+    {
+      "author_id": "2130740550022434816",
+      "created_at": "2026-12-31T08:13:35.000Z",
+      "edit_history_tweet_ids": [
+        "2138549112794685664"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 14,
+            "id": "2137723968358666240",
+            "start": 0,
+            "username": "BeerLeagueDev"
+          }
+        ]
+      },
+      "id": "2138549112794685664",
+      "in_reply_to_user_id": "2137723968358666240",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 35,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138055727734514159",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@BeerLeagueDev thanks",
+      "url": "https://x.com/ektelligence/status/2138549112794685664"
+    },
+    {
+      "author_id": "2130740550022434816",
+      "created_at": "2026-12-31T08:13:19.000Z",
+      "edit_history_tweet_ids": [
+        "2138549045128024238"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "2128606635157225472",
+            "start": 0,
+            "username": "byotixofficial"
+          }
+        ]
+      },
+      "id": "2138549045128024238",
+      "in_reply_to_user_id": "2128606635157225472",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 50,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138062112735797386",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@byotixofficial haha",
+      "url": "https://x.com/ektelligence/status/2138549045128024238"
+    },
+    {
+      "author_id": "2130740550022434816",
+      "created_at": "2026-12-31T08:13:11.000Z",
+      "edit_history_tweet_ids": [
+        "2138549013855248818"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "809964338",
+            "start": 0,
+            "username": "fedeeeeeev"
+          }
+        ]
+      },
+      "id": "2138549013855248818",
+      "in_reply_to_user_id": "809964338",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 65,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138394475349344677",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@fedeeeeeev owiee",
+      "url": "https://x.com/ektelligence/status/2138549013855248818"
+    },
+    {
+      "author_id": "2130740550022434816",
+      "created_at": "2026-12-31T07:16:57.000Z",
+      "edit_history_tweet_ids": [
+        "2138534862328156497"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 6,
+            "id": "50138386",
+            "start": 0,
+            "username": "Osumm"
+          }
+        ]
+      },
+      "id": "2138534862328156497",
+      "in_reply_to_user_id": "50138386",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 17,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138533251228610969",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Osumm they end up taking close to 6",
+      "url": "https://x.com/ektelligence/status/2138534862328156497"
+    },
+    {
+      "author_id": "2130740550022434816",
+      "created_at": "2026-12-31T04:01:58.000Z",
+      "edit_history_tweet_ids": [
+        "2138485791236202975"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 14,
+            "id": "2138433175206445056",
+            "start": 0,
+            "username": "timthegamedev"
+          }
+        ]
+      },
+      "id": "2138485791236202975",
+      "in_reply_to_user_id": "2138433175206445056",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 41,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138446352589918485",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@timthegamedev thanks",
+      "url": "https://x.com/ektelligence/status/2138485791236202975"
+    },
+    {
+      "author_id": "2130740550022434816",
+      "created_at": "2026-12-30T13:16:52.000Z",
+      "edit_history_tweet_ids": [
+        "2138263048376963237"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 16,
+            "id": "1824819137178386432",
+            "start": 0,
+            "username": "localhostChetan"
+          }
+        ]
+      },
+      "id": "2138263048376963237",
+      "in_reply_to_user_id": "1824819137178386432",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 39,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138255816566436073",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@localhostChetan that’s the fun part",
+      "url": "https://x.com/ektelligence/status/2138263048376963237"
+    },
+    {
+      "author_id": "2130740550022434816",
+      "created_at": "2026-12-30T09:51:15.000Z",
+      "edit_history_tweet_ids": [
+        "2138211305140126207"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 8,
+            "id": "1228709382398988288",
+            "start": 0,
+            "username": "rajrk01"
+          }
+        ]
+      },
+      "id": "2138211305140126207",
+      "in_reply_to_user_id": "1228709382398988288",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 53,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138208016537428081",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@rajrk01 sure",
+      "url": "https://x.com/ektelligence/status/2138211305140126207"
+    },
+    {
+      "author_id": "2130740550022434816",
+      "created_at": "2026-12-30T09:51:00.000Z",
+      "edit_history_tweet_ids": [
+        "2138211242577887476"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "4695804800",
+            "start": 0,
+            "username": "brian_millot"
+          }
+        ]
+      },
+      "id": "2138211242577887476",
+      "in_reply_to_user_id": "4695804800",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 57,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138210317746544925",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@brian_millot thanks Brian",
+      "url": "https://x.com/ektelligence/status/2138211242577887476"
+    },
+    {
+      "author_id": "2130740550022434816",
+      "created_at": "2026-12-30T09:24:53.000Z",
+      "edit_history_tweet_ids": [
+        "2138204667238854940"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 8,
+            "id": "4290515906",
+            "start": 0,
+            "username": "shaihq_"
+          }
+        ]
+      },
+      "id": "2138204667238854940",
+      "in_reply_to_user_id": "4290515906",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 67,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138188003474612443",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@shaihq_ thanks",
+      "url": "https://x.com/ektelligence/status/2138204667238854940"
+    },
+    {
+      "author_id": "2130740550022434816",
+      "created_at": "2026-12-30T09:24:32.000Z",
+      "edit_history_tweet_ids": [
+        "2138204581507309959"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1871221270349860864",
+            "start": 0,
+            "username": "systempaglu"
+          }
+        ]
+      },
+      "id": "2138204581507309959",
+      "in_reply_to_user_id": "1871221270349860864",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 57,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138191537028653161",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@systempaglu ty",
+      "url": "https://x.com/ektelligence/status/2138204581507309959"
+    },
+    {
+      "author_id": "2130740550022434816",
+      "created_at": "2026-12-30T09:24:26.000Z",
+      "edit_history_tweet_ids": [
+        "2138204557130002814"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "1056159853704556550",
+            "start": 0,
+            "username": "RyanEls4"
+          }
+        ]
+      },
+      "id": "2138204557130002814",
+      "in_reply_to_user_id": "1056159853704556550",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 333,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138193928889491492",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@RyanEls4 will improve",
+      "url": "https://x.com/ektelligence/status/2138204557130002814"
+    },
+    {
+      "author_id": "2130740550022434816",
+      "created_at": "2026-12-30T07:50:18.000Z",
+      "edit_history_tweet_ids": [
+        "2138180863536071097"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 16,
+            "id": "1825730294529536000",
+            "start": 0,
+            "username": "Harshal16111683"
+          }
+        ]
+      },
+      "id": "2138180863536071097",
+      "in_reply_to_user_id": "1825730294529536000",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 136,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138176258790097075",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Harshal16111683 ty",
+      "url": "https://x.com/ektelligence/status/2138180863536071097"
+    },
+    {
+      "author_id": "2130740550022434816",
+      "created_at": "2026-12-30T06:39:25.000Z",
+      "edit_history_tweet_ids": [
+        "2138163027342176298"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 7,
+            "id": "2120151494162886657",
+            "start": 0,
+            "username": "Oki6qe"
+          }
+        ]
+      },
+      "id": "2138163027342176298",
+      "in_reply_to_user_id": "2120151494162886657",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 31,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138062901810503728",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Oki6qe go ahead",
+      "url": "https://x.com/ektelligence/status/2138163027342176298"
+    },
+    {
+      "author_id": "2130740550022434816",
+      "created_at": "2026-12-30T06:39:19.000Z",
+      "edit_history_tweet_ids": [
+        "2138163000184053931"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "1310221525",
+            "start": 0,
+            "username": "nawinxaviour"
+          }
+        ]
+      },
+      "id": "2138163000184053931",
+      "in_reply_to_user_id": "1310221525",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 50,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138029285118263546",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@nawinxaviour $500",
+      "url": "https://x.com/ektelligence/status/2138163000184053931"
+    },
+    {
+      "author_id": "2130740550022434816",
+      "created_at": "2026-12-30T06:12:36.000Z",
+      "edit_history_tweet_ids": [
+        "2138156279466164599"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 16,
+            "id": "2071822477827919872",
+            "start": 0,
+            "username": "iKoushikSamanta"
+          }
+        ]
+      },
+      "id": "2138156279466164599",
+      "in_reply_to_user_id": "2071822477827919872",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 31,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138154280779489358",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@iKoushikSamanta thanks for the kind words ☺️",
+      "url": "https://x.com/ektelligence/status/2138156279466164599"
+    },
+    {
+      "author_id": "2130740550022434816",
+      "created_at": "2026-12-30T03:25:19.000Z",
+      "edit_history_tweet_ids": [
+        "2138114180226121895"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "1972359729449185281",
+            "start": 0,
+            "username": "bhawarthaa"
+          }
+        ]
+      },
+      "id": "2138114180226121895",
+      "in_reply_to_user_id": "1972359729449185281",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 113,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138112674722652361",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@bhawarthaa that’s nice skill",
+      "url": "https://x.com/ektelligence/status/2138114180226121895"
+    },
+    {
+      "author_id": "2130740550022434816",
+      "created_at": "2026-12-30T03:06:59.000Z",
+      "edit_history_tweet_ids": [
+        "2138109567158653395"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "1689065190485110784",
+            "start": 0,
+            "username": "FrankiesofBR"
+          }
+        ]
+      },
+      "id": "2138109567158653395",
+      "in_reply_to_user_id": "1689065190485110784",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 248,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138080006253478244",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@FrankiesofBR haha",
+      "url": "https://x.com/ektelligence/status/2138109567158653395"
+    },
+    {
+      "author_id": "2130740550022434816",
+      "created_at": "2026-12-29T19:42:21.000Z",
+      "edit_history_tweet_ids": [
+        "2137997669486518427"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 8,
+            "id": "1426813222720581633",
+            "start": 0,
+            "username": "SYIV666"
+          }
+        ]
+      },
+      "id": "2137997669486518427",
+      "in_reply_to_user_id": "1426813222720581633",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 337,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2137993492194304407",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@SYIV666 ty",
+      "url": "https://x.com/ektelligence/status/2137997669486518427"
+    },
+    {
+      "author_id": "2130740550022434816",
+      "created_at": "2026-12-29T19:42:11.000Z",
+      "edit_history_tweet_ids": [
+        "2137997627719651648"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 14,
+            "id": "2840554557",
+            "start": 0,
+            "username": "bestbubbledev"
+          }
+        ]
+      },
+      "id": "2137997627719651648",
+      "in_reply_to_user_id": "2840554557",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 214,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2137996053416640861",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@bestbubbledev blender was used but optimised for web",
+      "url": "https://x.com/ektelligence/status/2137997627719651648"
+    },
+    {
+      "author_id": "2130740550022434816",
+      "created_at": "2026-12-29T19:41:43.000Z",
+      "edit_history_tweet_ids": [
+        "2137997509834522636"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "751050753297481728",
+            "start": 0,
+            "username": "emilschak"
+          }
+        ]
+      },
+      "id": "2137997509834522636",
+      "in_reply_to_user_id": "751050753297481728",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 174,
+        "like_count": 5,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2137996857259225548",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@emilschak thanks",
+      "url": "https://x.com/ektelligence/status/2137997509834522636"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "author_id": "935347831916978178",
+        "created_at": "2026-12-31T16:56:43.000Z",
+        "edit_history_tweet_ids": [
+          "2138680761909743840"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2130740550022434816",
+              "start": 0,
+              "username": "ektelligence"
+            }
+          ]
+        },
+        "id": "2138680761909743840",
+        "in_reply_to_user_id": "2130740550022434816",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2138549462062764372",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@ektelligence let’s do it! done on my end :)"
+      },
+      {
+        "author_id": "935347831916978178",
+        "created_at": "2026-12-30T02:19:18.000Z",
+        "edit_history_tweet_ids": [
+          "2138097565354660109"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2130740550022434816",
+              "start": 0,
+              "username": "ektelligence"
+            }
+          ]
+        },
+        "id": "2138097565354660109",
+        "in_reply_to_user_id": "2130740550022434816",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 29,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2137914947170685301",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@ektelligence super cool! also developing a game :)\n\nwe should connect!"
+      },
+      {
+        "author_id": "936185114006040576",
+        "created_at": "2026-12-29T18:45:11.000Z",
+        "edit_history_tweet_ids": [
+          "2137983284004925726"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2130740550022434816",
+              "start": 0,
+              "username": "ektelligence"
+            }
+          ]
+        },
+        "id": "2137983284004925726",
+        "in_reply_to_user_id": "2130740550022434816",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 54,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2137914947170685301",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@ektelligence The reflections and lighting is truly stunning. How did you achieve it?"
+      },
+      {
+        "author_id": "168543375",
+        "created_at": "2026-12-29T20:04:51.000Z",
+        "edit_history_tweet_ids": [
+          "2138003333134663725"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2130740550022434816",
+              "start": 0,
+              "username": "ektelligence"
+            }
+          ]
+        },
+        "id": "2138003333134663725",
+        "in_reply_to_user_id": "2130740550022434816",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 47,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2137914947170685301",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@ektelligence price for the game?"
+      },
+      {
+        "author_id": "2845468070",
+        "created_at": "2026-12-29T20:31:53.000Z",
+        "edit_history_tweet_ids": [
+          "2138010135570346413"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2130740550022434816",
+              "start": 0,
+              "username": "ektelligence"
+            }
+          ]
+        },
+        "id": "2138010135570346413",
+        "in_reply_to_user_id": "2130740550022434816",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 49,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2137914947170685301",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@ektelligence where is the traffic? people? friends?  nice work though!"
+      },
+      {
+        "author_id": "2137723968358666240",
+        "created_at": "2026-12-29T23:33:03.000Z",
+        "edit_history_tweet_ids": [
+          "2138055727734514159"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2130740550022434816",
+              "start": 0,
+              "username": "ektelligence"
+            }
+          ]
+        },
+        "id": "2138055727734514159",
+        "in_reply_to_user_id": "2130740550022434816",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 49,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2137914947170685301",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@ektelligence The environment looks so good"
+      },
+      {
+        "author_id": "2128606635157225472",
+        "created_at": "2026-12-29T23:58:25.000Z",
+        "edit_history_tweet_ids": [
+          "2138062112735797386"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2130740550022434816",
+              "start": 0,
+              "username": "ektelligence"
+            }
+          ]
+        },
+        "id": "2138062112735797386",
+        "in_reply_to_user_id": "2130740550022434816",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 63,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2137914947170685301",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@ektelligence how you got gta7 so early"
+      },
+      {
+        "author_id": "809964338",
+        "created_at": "2026-12-30T21:59:07.000Z",
+        "edit_history_tweet_ids": [
+          "2138394475349344677"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2130740550022434816",
+              "start": 0,
+              "username": "ektelligence"
+            }
+          ]
+        },
+        "id": "2138394475349344677",
+        "in_reply_to_user_id": "2130740550022434816",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 77,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2137914947170685301",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@ektelligence Imagine NYC being that clean"
+      },
+      {
+        "author_id": "50138386",
+        "created_at": "2026-12-31T07:10:33.000Z",
+        "edit_history_tweet_ids": [
+          "2138533251228610969"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2130740550022434816",
+              "start": 0,
+              "username": "ektelligence"
+            }
+          ]
+        },
+        "id": "2138533251228610969",
+        "in_reply_to_user_id": "2130740550022434816",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 25,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2137914947170685301",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@ektelligence Why is it always 6hrs of work?! 🤔"
+      },
+      {
+        "author_id": "2138433175206445056",
+        "created_at": "2026-12-31T01:25:15.000Z",
+        "edit_history_tweet_ids": [
+          "2138446352589918485"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2130740550022434816",
+              "start": 0,
+              "username": "ektelligence"
+            }
+          ]
+        },
+        "id": "2138446352589918485",
+        "in_reply_to_user_id": "2130740550022434816",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 39,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2137914947170685301",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@ektelligence sick"
+      },
+      {
+        "author_id": "1824819137178386432",
+        "created_at": "2026-12-30T12:48:08.000Z",
+        "edit_history_tweet_ids": [
+          "2138255816566436073"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2130740550022434816",
+              "start": 0,
+              "username": "ektelligence"
+            }
+          ]
+        },
+        "id": "2138255816566436073",
+        "in_reply_to_user_id": "2130740550022434816",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 40,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2137914947170685301",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@ektelligence Fabulous 🤩 \n\nBut the camera feels a bit  janky\nAnd on every collision minor or major, the car just stops 😔\n\nIt becomes almost impossible to catch the train in that short duration"
+      },
+      {
+        "author_id": "1228709382398988288",
+        "created_at": "2026-12-30T09:38:11.000Z",
+        "edit_history_tweet_ids": [
+          "2138208016537428081"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2130740550022434816",
+              "start": 0,
+              "username": "ektelligence"
+            }
+          ]
+        },
+        "id": "2138208016537428081",
+        "in_reply_to_user_id": "2130740550022434816",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 45,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2137914947170685301",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@ektelligence Hi Ekta! Can you help me. I almost completed a game but my subscription was ended. I was solo developer, looking for job. Can you help me to complete my project."
+      },
+      {
+        "author_id": "4695804800",
+        "created_at": "2026-12-30T09:47:20.000Z",
+        "edit_history_tweet_ids": [
+          "2138210317746544925"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2130740550022434816",
+              "start": 0,
+              "username": "ektelligence"
+            }
+          ]
+        },
+        "id": "2138210317746544925",
+        "in_reply_to_user_id": "2130740550022434816",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 63,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2137914947170685301",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@ektelligence thats amazing, well done"
+      },
+      {
+        "author_id": "4290515906",
+        "created_at": "2026-12-30T08:18:40.000Z",
+        "edit_history_tweet_ids": [
+          "2138188003474612443"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2130740550022434816",
+              "start": 0,
+              "username": "ektelligence"
+            }
+          ]
+        },
+        "id": "2138188003474612443",
+        "in_reply_to_user_id": "2130740550022434816",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 81,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2137914947170685301",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@ektelligence damn cool graphics"
+      },
+      {
+        "author_id": "1871221270349860864",
+        "created_at": "2026-12-30T08:32:42.000Z",
+        "edit_history_tweet_ids": [
+          "2138191537028653161"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2130740550022434816",
+              "start": 0,
+              "username": "ektelligence"
+            }
+          ]
+        },
+        "id": "2138191537028653161",
+        "in_reply_to_user_id": "2130740550022434816",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 55,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2137914947170685301",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@ektelligence Looks really cool"
+      },
+      {
+        "author_id": "1056159853704556550",
+        "created_at": "2026-12-30T08:42:13.000Z",
+        "edit_history_tweet_ids": [
+          "2138193928889491492"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2130740550022434816",
+              "start": 0,
+              "username": "ektelligence"
+            }
+          ]
+        },
+        "id": "2138193928889491492",
+        "in_reply_to_user_id": "2130740550022434816",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 379,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2137914947170685301",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@ektelligence Very cool. But the steering is very sluggish."
+      },
+      {
+        "author_id": "1825730294529536000",
+        "created_at": "2026-12-30T07:32:00.000Z",
+        "edit_history_tweet_ids": [
+          "2138176258790097075"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2130740550022434816",
+              "start": 0,
+              "username": "ektelligence"
+            }
+          ]
+        },
+        "id": "2138176258790097075",
+        "in_reply_to_user_id": "2130740550022434816",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 135,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2137914947170685301",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@ektelligence That crazzzzy shitt"
+      },
+      {
+        "author_id": "2120151494162886657",
+        "created_at": "2026-12-30T00:01:33.000Z",
+        "edit_history_tweet_ids": [
+          "2138062901810503728"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2130740550022434816",
+              "start": 0,
+              "username": "ektelligence"
+            }
+          ]
+        },
+        "id": "2138062901810503728",
+        "in_reply_to_user_id": "2130740550022434816",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 28,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2137914947170685301",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@ektelligence I can build more than this"
+      },
+      {
+        "author_id": "1310221525",
+        "created_at": "2026-12-29T21:47:58.000Z",
+        "edit_history_tweet_ids": [
+          "2138029285118263546"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2130740550022434816",
+              "start": 0,
+              "username": "ektelligence"
+            }
+          ]
+        },
+        "id": "2138029285118263546",
+        "in_reply_to_user_id": "2130740550022434816",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 49,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2137914947170685301",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@ektelligence For using claude 5.6  how it cost per month"
+      },
+      {
+        "author_id": "2071822477827919872",
+        "created_at": "2026-12-30T06:04:40.000Z",
+        "edit_history_tweet_ids": [
+          "2138154280779489358"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2130740550022434816",
+              "start": 0,
+              "username": "ektelligence"
+            }
+          ]
+        },
+        "id": "2138154280779489358",
+        "in_reply_to_user_id": "2130740550022434816",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 31,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2137832259935993974",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@ektelligence I learned a lot from you and you are doing a great job.I wish I could be like you."
+      },
+      {
+        "author_id": "1972359729449185281",
+        "created_at": "2026-12-30T03:19:20.000Z",
+        "edit_history_tweet_ids": [
+          "2138112674722652361"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2130740550022434816",
+              "start": 0,
+              "username": "ektelligence"
+            }
+          ]
+        },
+        "id": "2138112674722652361",
+        "in_reply_to_user_id": "2130740550022434816",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 119,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2137914947170685301",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@ektelligence I want to learn blender"
+      },
+      {
+        "author_id": "1689065190485110784",
+        "created_at": "2026-12-30T01:09:31.000Z",
+        "edit_history_tweet_ids": [
+          "2138080006253478244"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2130740550022434816",
+              "start": 0,
+              "username": "ektelligence"
+            }
+          ]
+        },
+        "id": "2138080006253478244",
+        "in_reply_to_user_id": "2130740550022434816",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 265,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2137914947170685301",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@ektelligence have it stop at Frankie's"
+      },
+      {
+        "author_id": "1426813222720581633",
+        "created_at": "2026-12-29T19:25:45.000Z",
+        "edit_history_tweet_ids": [
+          "2137993492194304407"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2130740550022434816",
+              "start": 0,
+              "username": "ektelligence"
+            }
+          ]
+        },
+        "id": "2137993492194304407",
+        "in_reply_to_user_id": "2130740550022434816",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 374,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2137914947170685301",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@ektelligence Wowwwww ai"
+      },
+      {
+        "author_id": "2840554557",
+        "created_at": "2026-12-29T19:35:55.000Z",
+        "edit_history_tweet_ids": [
+          "2137996053416640861"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2130740550022434816",
+              "start": 0,
+              "username": "ektelligence"
+            }
+          ]
+        },
+        "id": "2137996053416640861",
+        "in_reply_to_user_id": "2130740550022434816",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 231,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2137914947170685301",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@ektelligence So this is not just code you’ve used blender? I’m confused. I though if you use Blender game would be too heavy to play on Web."
+      },
+      {
+        "author_id": "751050753297481728",
+        "created_at": "2026-12-29T19:39:07.000Z",
+        "edit_history_tweet_ids": [
+          "2137996857259225548"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2130740550022434816",
+              "start": 0,
+              "username": "ektelligence"
+            }
+          ]
+        },
+        "id": "2137996857259225548",
+        "in_reply_to_user_id": "2130740550022434816",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 193,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2137914947170685301",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@ektelligence very cool indeed!"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2026-12-09T19:10:24.000Z",
+        "description": "soft thoughts & hard code\n\nbuilding https://t.co/OEaUnKbuqY",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "featurd.me",
+                "end": 59,
+                "expanded_url": "http://featurd.me",
+                "start": 36,
+                "url": "https://t.co/OEaUnKbuqY"
+              }
+            ]
+          }
+        },
+        "id": "2130740550022434816",
+        "name": "Ekta",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130744325227356160/wA8F510D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2437,
+          "following_count": 892,
+          "like_count": 3731,
+          "listed_count": 27,
+          "media_count": 195,
+          "tweet_count": 2873
+        },
+        "url": "",
+        "username": "ektelligence",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2017-11-28T03:21:15.000Z",
+        "description": "indie builder. building stuff on the side.",
+        "id": "935347831916978178",
+        "location": "Columbus, OH",
+        "name": "ian",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2137046007753900032/iM7aj3KT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 367,
+          "following_count": 226,
+          "like_count": 836,
+          "listed_count": 0,
+          "media_count": 12,
+          "tweet_count": 796
+        },
+        "url": "",
+        "username": "chavey",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2017-11-30T10:48:19.000Z",
+        "description": "Building micro-apps to buy a summer house (Pinpasta, Mailist, CSVtoSheets). Run with Claude Code agents, real numbers posted. Ex-Marketing Director, B2B SaaS.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "mailist.app",
+                "end": 23,
+                "expanded_url": "https://mailist.app",
+                "start": 0,
+                "url": "https://t.co/l1Ymnje8DJ"
+              }
+            ]
+          }
+        },
+        "id": "936185114006040576",
+        "location": "Poznan, Poland",
+        "name": "Marcin Michalak",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1811325294432661504/HeIbAPte_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 271,
+          "following_count": 304,
+          "like_count": 2780,
+          "listed_count": 8,
+          "media_count": 149,
+          "tweet_count": 1806
+        },
+        "url": "https://t.co/l1Ymnje8DJ",
+        "username": "marcin_knows",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2010-07-19T17:24:25.000Z",
+        "description": "AI & Tech Creator | Vibe Coding | Showcasing Games, Tools and Real AI Capabilities",
+        "id": "168543375",
+        "name": "Kaero",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110690429087670272/FON4b8vL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 31903,
+          "following_count": 313,
+          "like_count": 58112,
+          "listed_count": 296,
+          "media_count": 53,
+          "tweet_count": 200
+        },
+        "url": "",
+        "username": "0x_kaero",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2014-10-08T00:52:23.000Z",
+        "description": "SIGINT Systems Engineer  \nhttps://t.co/RJgJqY0lex",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "rfne.org",
+                "end": 49,
+                "expanded_url": "http://rfne.org",
+                "start": 26,
+                "url": "https://t.co/RJgJqY0lex"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ktc.rfne.org",
+                "end": 23,
+                "expanded_url": "http://ktc.rfne.org",
+                "start": 0,
+                "url": "https://t.co/d6wrXVpKnv"
+              }
+            ]
+          }
+        },
+        "id": "2845468070",
+        "location": "New England",
+        "name": "scannerbro",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1854351309471690768/fYEc3g4R_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 97,
+          "following_count": 335,
+          "like_count": 2014,
+          "listed_count": 1,
+          "media_count": 70,
+          "tweet_count": 900
+        },
+        "url": "https://t.co/d6wrXVpKnv",
+        "username": "scannerbro",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-12-29T01:37:15.000Z",
+        "description": "You’re not going pro. You’ve got a late game, a cooler and a rink with a bad corner. A beer league hockey game in the making.",
+        "id": "2137723968358666240",
+        "location": "Oakland, CA",
+        "name": "Beer League",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2137724784385593344/qp2ZXl7n_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6,
+          "following_count": 13,
+          "like_count": 50,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 36
+        },
+        "url": "",
+        "username": "BeerLeagueDev",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-12-03T21:47:31.000Z",
+        "description": "Creating & Developing Projects\nbyotixsupport@gmail.com/dm (dm can be used for collaborations)",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/byotix",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/byotix",
+                "start": 0,
+                "url": "https://t.co/KgrPAyFFJI"
+              }
+            ]
+          }
+        },
+        "id": "2128606635157225472",
+        "name": "byotix",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128607207461679104/TJBhW-Cl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 745,
+          "following_count": 170,
+          "like_count": 2,
+          "listed_count": 0,
+          "media_count": 50,
+          "tweet_count": 909
+        },
+        "url": "https://t.co/KgrPAyFFJI",
+        "username": "byotixofficial",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2012-09-08T01:47:17.000Z",
+        "description": "Staff Software Engineer 🇦🇷\nTypescript all the things.",
+        "id": "809964338",
+        "location": "Castelar, Argentina",
+        "name": "Fede",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1777495619705151488/hamtyqNi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1388,
+          "following_count": 959,
+          "like_count": 15222,
+          "listed_count": 4,
+          "media_count": 283,
+          "tweet_count": 5962
+        },
+        "url": "",
+        "username": "fedeeeeeev",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2009-06-23T23:25:14.000Z",
+        "description": "Online Video Editor - DOP - Augmented Reality Dev - Osumm Media Solutions - Venture Chain Capital - Veza Interactive - Schindlers Innovations - Web3D",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "vezainteractive.com",
+                "end": 23,
+                "expanded_url": "http://www.vezainteractive.com",
+                "start": 0,
+                "url": "https://t.co/o8TVOH7t0h"
+              }
+            ]
+          }
+        },
+        "id": "50138386",
+        "name": "Mmuso Mafisa",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1751947075573395456/lWeCL3lw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3301,
+          "following_count": 699,
+          "like_count": 5144,
+          "listed_count": 19,
+          "media_count": 1668,
+          "tweet_count": 8969
+        },
+        "url": "https://t.co/o8TVOH7t0h",
+        "username": "Osumm",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2026-12-31T00:33:59.000Z",
+        "description": "game dev wannabe",
+        "id": "2138433175206445056",
+        "name": "Tim",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2138440291187060737/_RWVnQmN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 44,
+          "following_count": 114,
+          "like_count": 411,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 77
+        },
+        "url": "",
+        "username": "timthegamedev",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2024-08-17T14:42:59.000Z",
+        "description": "Build, Learn, Break, Repeat",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/localhost-chet…",
+                "end": 23,
+                "expanded_url": "https://github.com/localhost-chetan",
+                "start": 0,
+                "url": "https://t.co/fmWMtJnvUy"
+              }
+            ]
+          }
+        },
+        "id": "1824819137178386432",
+        "name": "Chetan",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1988898841991733248/SNhrm06C_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32,
+          "following_count": 1101,
+          "like_count": 4697,
+          "listed_count": 0,
+          "media_count": 133,
+          "tweet_count": 741
+        },
+        "url": "https://t.co/fmWMtJnvUy",
+        "username": "localhostChetan",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2020-02-15T15:56:18.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "linkedin.com/in/rajkumarks-",
+                "end": 23,
+                "expanded_url": "https://www.linkedin.com/in/rajkumarks-",
+                "start": 0,
+                "url": "https://t.co/EFLJ8t5YCy"
+              }
+            ]
+          }
+        },
+        "id": "1228709382398988288",
+        "location": "India",
+        "name": "Raj Kumar K S",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1558310502773956609/41-qG-Dg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 726,
+          "like_count": 58,
+          "listed_count": 0,
+          "media_count": 99,
+          "tweet_count": 315
+        },
+        "url": "https://t.co/EFLJ8t5YCy",
+        "username": "rajrk01",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2016-01-02T11:49:28.000Z",
+        "description": "📹 https://t.co/OmE7Z3rVaB $3k MRR\n🚀 https://t.co/zXKbhDUhgK \n✈️ https://t.co/uF3jY0w9tO\n🎧 https://t.co/PJvDoJxtu2",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "blipix.pro",
+                "end": 25,
+                "expanded_url": "https://blipix.pro",
+                "start": 2,
+                "url": "https://t.co/OmE7Z3rVaB"
+              },
+              {
+                "display_url": "launchit.fast",
+                "end": 59,
+                "expanded_url": "https://launchit.fast",
+                "start": 36,
+                "url": "https://t.co/zXKbhDUhgK"
+              },
+              {
+                "display_url": "dirpilot.com",
+                "end": 87,
+                "expanded_url": "https://dirpilot.com",
+                "start": 64,
+                "url": "https://t.co/uF3jY0w9tO"
+              },
+              {
+                "display_url": "beatmotion.io",
+                "end": 113,
+                "expanded_url": "https://beatmotion.io",
+                "start": 90,
+                "url": "https://t.co/PJvDoJxtu2"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "launchit.fast/pricing",
+                "end": 23,
+                "expanded_url": "https://launchit.fast/pricing",
+                "start": 0,
+                "url": "https://t.co/bm2vLuVt8S"
+              }
+            ]
+          }
+        },
+        "id": "4695804800",
+        "location": "Improve you SEO & Ranking →",
+        "name": "Brian Millot",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105267728080609280/p4meYIyU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3852,
+          "following_count": 1484,
+          "like_count": 25060,
+          "listed_count": 23,
+          "media_count": 994,
+          "tweet_count": 19448
+        },
+        "url": "https://t.co/bm2vLuVt8S",
+        "username": "brian_millot",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2015-11-19T14:03:47.000Z",
+        "description": "Some random Design Engineer building things nobody needs :)",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "designengineer.fyi",
+                "end": 23,
+                "expanded_url": "https://www.designengineer.fyi/",
+                "start": 0,
+                "url": "https://t.co/Cf2OVkWQMc"
+              }
+            ]
+          }
+        },
+        "id": "4290515906",
+        "name": "Shai",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107179854554976256/0ymO3sWa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1154,
+          "following_count": 344,
+          "like_count": 907,
+          "listed_count": 7,
+          "media_count": 281,
+          "tweet_count": 1430
+        },
+        "url": "https://t.co/Cf2OVkWQMc",
+        "username": "shaihq_",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2024-12-23T15:50:32.000Z",
+        "description": "Building Streamhook https://t.co/N21fY0CUUx and Rust-first SaaS for security automation, workflow control, and distributed systems",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "streamhook.in",
+                "end": 43,
+                "expanded_url": "https://streamhook.in",
+                "start": 20,
+                "url": "https://t.co/N21fY0CUUx"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "divyamverma.com",
+                "end": 23,
+                "expanded_url": "https://divyamverma.com",
+                "start": 0,
+                "url": "https://t.co/RyQvlqa76b"
+              }
+            ]
+          }
+        },
+        "id": "1871221270349860864",
+        "location": "bengaluru",
+        "name": "Divyam Verma",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081311785009963008/BhnYCXMz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 187,
+          "following_count": 184,
+          "like_count": 485,
+          "listed_count": 0,
+          "media_count": 61,
+          "tweet_count": 597
+        },
+        "url": "https://t.co/RyQvlqa76b",
+        "username": "systempaglu",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2018-10-27T12:25:06.000Z",
+        "description": "Social Media Manager & Content Creator | Building tech audiences from zero | Open to new roles\nPortfolio 👇",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ryan-els.vercel.app",
+                "end": 23,
+                "expanded_url": "https://ryan-els.vercel.app",
+                "start": 0,
+                "url": "https://t.co/HVQhMnlerQ"
+              }
+            ]
+          }
+        },
+        "id": "1056159853704556550",
+        "location": "South Africa",
+        "name": "Ryan Els",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131392599470563328/9oencrWW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 18889,
+          "following_count": 4331,
+          "like_count": 128009,
+          "listed_count": 97,
+          "media_count": 15290,
+          "tweet_count": 115384
+        },
+        "url": "https://t.co/HVQhMnlerQ",
+        "username": "RyanEls4",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2024-08-20T03:03:26.000Z",
+        "description": "",
+        "id": "1825730294529536000",
+        "name": "Harshal",
+        "profile_image_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 5,
+          "like_count": 6,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 54
+        },
+        "url": "",
+        "username": "Harshal16111683",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-11-10T13:48:25.000Z",
+        "description": "Creative Developer | Web & Game Development | 3D Design | Animation | Digital Experiences.",
+        "id": "2120151494162886657",
+        "name": "mk",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2138021191080144896/L_N1e05S_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4,
+          "following_count": 10,
+          "like_count": 33,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 30
+        },
+        "url": "",
+        "username": "Oki6qe",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2013-03-28T11:02:27.000Z",
+        "description": "Troll vibe 😉",
+        "id": "1310221525",
+        "location": "chennai",
+        "name": "Vibe check 3.0",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1996973268411318272/z0WOHr_x_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 109,
+          "following_count": 386,
+          "like_count": 14007,
+          "listed_count": 1,
+          "media_count": 359,
+          "tweet_count": 7107
+        },
+        "url": "",
+        "username": "nawinxaviour",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2026-06-30T05:07:16.000Z",
+        "description": "I write about productivity and Al, one article every two days.",
+        "id": "2071822477827919872",
+        "location": "Midnapore",
+        "name": "Koushik Samanta",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2139111969697452032/cR32Rm4k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 945,
+          "following_count": 805,
+          "like_count": 6912,
+          "listed_count": 0,
+          "media_count": 90,
+          "tweet_count": 4088
+        },
+        "url": "",
+        "username": "iKoushikSamanta",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2025-09-28T17:56:44.000Z",
+        "description": "Lets explore in Tech, Ai, Business, Future, Life,  Space, God and beyond...😎\n\nThreads : https://t.co/I6zPBOgrV7\nYT : https://t.co/FqGMLSacRm",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "threads.com/@bhawarthaa",
+                "end": 111,
+                "expanded_url": "https://www.threads.com/@bhawarthaa",
+                "start": 88,
+                "url": "https://t.co/I6zPBOgrV7"
+              },
+              {
+                "display_url": "youtube.com/@bhawartha",
+                "end": 140,
+                "expanded_url": "https://youtube.com/@bhawartha",
+                "start": 117,
+                "url": "https://t.co/FqGMLSacRm"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/bhawarthaa",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/bhawarthaa",
+                "start": 0,
+                "url": "https://t.co/5timj9Pg60"
+              }
+            ]
+          }
+        },
+        "id": "1972359729449185281",
+        "name": "Bhawartha💎",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125603402868809728/AnJzTwn7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1802,
+          "following_count": 1003,
+          "like_count": 20170,
+          "listed_count": 5,
+          "media_count": 989,
+          "tweet_count": 18735
+        },
+        "url": "https://t.co/5timj9Pg60",
+        "username": "bhawarthaa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2023-08-09T00:05:05.000Z",
+        "description": "Best Pizza, Meatballs, & Calzones in Brooklyn ❤️🍕🇺🇸",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "FrankiesofBR.com",
+                "end": 23,
+                "expanded_url": "http://FrankiesofBR.com",
+                "start": 0,
+                "url": "https://t.co/J8K3hqdeDL"
+              }
+            ]
+          }
+        },
+        "id": "1689065190485110784",
+        "location": "Bay Ridge, Brooklyn, New York ",
+        "name": "Uncle Frankie 🍕",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1918321315770953728/fDiOAWTd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 697,
+          "following_count": 804,
+          "like_count": 19645,
+          "listed_count": 13,
+          "media_count": 1178,
+          "tweet_count": 9455
+        },
+        "url": "https://t.co/J8K3hqdeDL",
+        "username": "FrankiesofBR",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2021-08-15T07:49:28.000Z",
+        "description": "⚔️ Walking between shadows and 🕯\nBuilding in Web3\nSeeking 🕊 creating my own path\n𓂀",
+        "id": "1426813222720581633",
+        "location": "Madrid, Spain",
+        "name": "SIYV",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131611754127843328/fdeWLim5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 365,
+          "following_count": 265,
+          "like_count": 4040,
+          "listed_count": 1,
+          "media_count": 230,
+          "tweet_count": 2893
+        },
+        "url": "",
+        "username": "SYIV666",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2014-10-21T18:36:58.000Z",
+        "description": "Building a product studio run by AI bots. Some bots build my ideas, others market them. I take the blame. Every win, fail and $ posted here.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "bestbubbledev.com",
+                "end": 23,
+                "expanded_url": "http://bestbubbledev.com",
+                "start": 0,
+                "url": "https://t.co/RfwTutTkOG"
+              }
+            ]
+          }
+        },
+        "id": "2840554557",
+        "location": "NYC, NY | TBL, GE",
+        "name": "Gio Kakhiani 🏴‍☠️🇺🇦",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1501824537884823556/jLbus1je_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3646,
+          "following_count": 826,
+          "like_count": 16200,
+          "listed_count": 82,
+          "media_count": 826,
+          "tweet_count": 11660
+        },
+        "url": "https://t.co/RfwTutTkOG",
+        "username": "bestbubbledev",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2016-07-07T13:50:28.000Z",
+        "description": "25 · Building with AI after hours in Copenhagen 🇩🇰 \nSometimes thinking out loud about post-AGI society.\nDay job in Algo Trading.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "fyraftenai.dk",
+                "end": 23,
+                "expanded_url": "https://fyraftenai.dk",
+                "start": 0,
+                "url": "https://t.co/ryO8EQSnAn"
+              }
+            ]
+          }
+        },
+        "id": "751050753297481728",
+        "location": "Copenhagen",
+        "name": "Emil Schak",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2134666555791228930/qQzswxnM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1174,
+          "following_count": 943,
+          "like_count": 3276,
+          "listed_count": 2,
+          "media_count": 11,
+          "tweet_count": 2082
+        },
+        "url": "https://t.co/ryO8EQSnAn",
+        "username": "emilschak",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2138685669681832387",
+    "next_token": "[redacted-x-pagination-token]",
+    "oldest_id": "2137997509834522636",
+    "result_count": 25
+  }
+}
