@@ -1,0 +1,39 @@
+{
+  "intake_id": "20270101-014",
+  "slug": "muse-video-2-killed-ugc-creators",
+  "title": "Muse Video 2 Killed UGC Creators",
+  "ingested_at": "2027-01-02T01:03:43Z",
+  "media_type": "mixed",
+  "source": {
+    "url": "https://x.com/sakatayasha/status/2137421204214665634",
+    "author": "@sakatayasha",
+    "published": "2026-12-28",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://x.com/sakatayasha/status/2138873133448978458",
+      "https://x.com/i/article/2137406192406405120",
+      "https://t.co/bV0Wm28Ytp",
+      "https://x.com/sakatayasha/status/2137422475722179071",
+      "http://t.me/SakataYasha1"
+    ]
+  },
+  "content_hash": "sha256:449460b0ff074ede9f6d6cea649cafae3551976c8d6b58b97c93d5d63e0c0cbe",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/marketing/muse-video-2-killed-ugc-creators.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/marketing/muse-video-2-killed-ugc-creators.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/3f567fbc0a5e1e5f932ef401097a5828ea335332",
+      "pr_url": "https://github.com/rmesa19/articles/pull/36",
+      "routed_at": "2027-01-02"
+    }
+  ],
+  "notes": "Already an article; pass through to rmesa19/articles for processing. [article quoted in post] by intake 20270101-013. Original article title: Muse Video 2 Killed UGC Creators. Article id 2137406192406405120. Post id 2137421204214665634. Same author. Quoted-article convention: recorded as its own pass-through intake, matching 20270101-011/012. rmesa19/articles filed this quoted article as its own path. Cover, two character sheets, seven videos, reply GIF, article text and conversation notes archived here. Raw API dump files were archived on intake 20270101-013, not here. After checksum verification, meta.next_token values on that intake were replaced with [redacted-x-pagination-token]. raw/SHA256SUMS on intake 20270101-013 refers to the original bundle. Intended articles path: subjects/marketing/muse-video-2-killed-ugc-creators.md. Downstream routing was already completed before this intake was archived: rmesa19/articles PR #36 merged as 3f567fbc0a5e1e5f932ef401097a5828ea335332 (subjects/marketing/muse-video-2-killed-ugc-creators.md). No repos are referenced. rmesa19/skills-registry PR #37 merged as 0fc4b8d1f3aac352d37bf2f0a942c9058d021568 (new 44.1 locked-virtual-creator-character-sheet and 44.2 daily-ai-ugc-hook-test-pipeline; fortified 5.1, 6.1, 6.6, 7.1, 7.5, 13.2, 13.3, 13.4, 13.6, 13.8, 13.10, 14.5, 14.20, 16.6, 19.1, 21.3, 23.14, 24.2, 30.3, 32.2, 32.3, 34.1, 34.2, 38.2). routing.json currently defines only the articles route, so the skills-registry handoff is recorded in notes rather than as a routed entry. Skills extracted from the later post and this article are also recorded on intake 20270101-013. The title claim, Artificial Analysis prices, speed and realism claims, human-UGC cost figures, and scripted demonstration-video claims are unverified. Bot-directed text (five copy-paste prompts; Bookmark this article so you don't lose the prompts and workflow) is source content only and was not acted on. No synthesized article.md in this repo.",
+  "pass_through": true
+}

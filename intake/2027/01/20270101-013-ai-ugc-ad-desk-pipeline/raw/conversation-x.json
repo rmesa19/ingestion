@@ -1,0 +1,2316 @@
+{
+  "data": [
+    {
+      "author_id": "895814938995957760",
+      "card_uri": "https://t.co/eWfcKYJTux",
+      "conversation_id": "2138873133448978458",
+      "created_at": "2027-01-02T00:40:12.000Z",
+      "edit_controls": {
+        "editable_until": "2027-01-02T01:40:12.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139159793042325720"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 5,
+            "id": "22324727",
+            "start": 0,
+            "username": "vsmv"
+          },
+          {
+            "end": 18,
+            "id": "1532637715685990406",
+            "start": 6,
+            "username": "sakatayasha"
+          },
+          {
+            "end": 24,
+            "id": "22324727",
+            "start": 19,
+            "username": "vsmv"
+          }
+        ],
+        "urls": [
+          {
+            "description": "@sakatayasha: If you want to get rich with AI UGC ads in 2027: 1. Copy these 8 pages 2. Send them to Claude Opus 5.6 3. Tell it this: \"Read this blueprint, lock one creator with...",
+            "display_url": "threadreaderapp.com/thread/2138873…",
+            "end": 78,
+            "expanded_url": "https://threadreaderapp.com/thread/2138873133448978458.html",
+            "images": [
+              {
+                "height": 628,
+                "url": "https://pbs.twimg.com/news_img/2139159804778012672/nkfsyjct?format=jpg&name=orig",
+                "width": 1200
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2139159804778012672/nkfsyjct?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 55,
+            "status": 200,
+            "title": "Thread by @sakatayasha on Thread Reader App",
+            "unwound_url": "https://threadreaderapp.com/thread/2138873133448978458.html",
+            "url": "https://t.co/eWfcKYJTux"
+          }
+        ]
+      },
+      "id": "2139159793042325720",
+      "in_reply_to_user_id": "22324727",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 6,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2139159658057376123",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@vsmv @sakatayasha @vsmv Hi! the unroll you asked for: https://t.co/eWfcKYJTux Enjoy :) 🤖",
+      "url": "https://x.com/threadreaderapp/status/2139159793042325720"
+    },
+    {
+      "author_id": "22324727",
+      "conversation_id": "2138873133448978458",
+      "created_at": "2027-01-02T00:39:40.000Z",
+      "edit_controls": {
+        "editable_until": "2027-01-02T01:39:40.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139159658057376123"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1532637715685990406",
+            "start": 0,
+            "username": "sakatayasha"
+          },
+          {
+            "end": 29,
+            "id": "895814938995957760",
+            "start": 13,
+            "username": "threadreaderapp"
+          }
+        ]
+      },
+      "id": "2139159658057376123",
+      "in_reply_to_user_id": "1532637715685990406",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138873133448978458",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@sakatayasha @threadreaderapp unroll",
+      "url": "https://x.com/vsmv/status/2139159658057376123"
+    },
+    {
+      "author_id": "1862975017539022848",
+      "conversation_id": "2138873133448978458",
+      "created_at": "2027-01-01T23:57:02.000Z",
+      "edit_controls": {
+        "editable_until": "2027-01-02T00:57:02.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139148929149403228"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1532637715685990406",
+            "start": 0,
+            "username": "sakatayasha"
+          }
+        ]
+      },
+      "id": "2139148929149403228",
+      "in_reply_to_user_id": "1532637715685990406",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 3,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138873133448978458",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@sakatayasha Let's cook in 2027",
+      "url": "https://x.com/MrEscarfini/status/2139148929149403228"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_2139136381339283456"
+        ]
+      },
+      "author_id": "2138562699617259520",
+      "conversation_id": "2138873133448978458",
+      "created_at": "2027-01-01T23:07:43.000Z",
+      "edit_controls": {
+        "editable_until": "2027-01-02T00:07:43.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139136517943570571"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1532637715685990406",
+            "start": 0,
+            "username": "sakatayasha"
+          }
+        ],
+        "urls": [
+          {
+            "description": "OnlyFans is the social platform revolutionizing creator and fan connections. The site is inclusive of artists and content creators from all genres and allows them to monetize their content while developing authentic relationships with their fanbase.",
+            "display_url": "onlyfans.com/alt_angel_roxi…",
+            "end": 91,
+            "expanded_url": "https://onlyfans.com/alt_angel_roxie/c203",
+            "images": [
+              {
+                "height": 1200,
+                "url": "https://pbs.twimg.com/news_img/2137859523968720897/StiV6kZZ?format=jpg&name=orig",
+                "width": 1200
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2137859523968720897/StiV6kZZ?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 68,
+            "status": 200,
+            "title": "OnlyFans",
+            "unwound_url": "https://onlyfans.com/alt_angel_roxie/c203",
+            "url": "https://t.co/6DWBqLbTN6"
+          },
+          {
+            "display_url": "pic.x.com/yoMGJA99k5",
+            "end": 115,
+            "expanded_url": "https://x.com/Josvinanad0g/status/2139136517943570571/photo/1",
+            "media_key": "3_2139136381339283456",
+            "start": 92,
+            "url": "https://t.co/yoMGJA99k5"
+          }
+        ]
+      },
+      "id": "2139136517943570571",
+      "in_reply_to_user_id": "1532637715685990406",
+      "lang": "en",
+      "media_metadata": [
+        {
+          "media_key": "3_2139136381339283456"
+        }
+      ],
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 3,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138873133448978458",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@sakatayasha Not me this face + this vibe ?? It’s actually unfair 🔥\nhttps://t.co/6DWBqLbTN6 https://t.co/yoMGJA99k5",
+      "url": "https://x.com/Josvinanad0g/status/2139136517943570571"
+    },
+    {
+      "author_id": "2135855233758580736",
+      "conversation_id": "2138873133448978458",
+      "created_at": "2027-01-01T22:30:17.000Z",
+      "edit_controls": {
+        "editable_until": "2027-01-01T23:30:17.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139127097310560585"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1532637715685990406",
+            "start": 0,
+            "username": "sakatayasha"
+          }
+        ]
+      },
+      "id": "2139127097310560585",
+      "in_reply_to_user_id": "1532637715685990406",
+      "lang": "pt",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 5,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138873133448978458",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@sakatayasha Enriquecer com anúncios UGC feitos com IA e Claude. As marcas pagam por confiança e conversão, não por volume de vídeos. Quantos clientes repetiram depois do primeiro anúncio?",
+      "url": "https://x.com/IAcomFiltro/status/2139127097310560585"
+    },
+    {
+      "author_id": "1090634112199610369",
+      "conversation_id": "2138873133448978458",
+      "created_at": "2027-01-01T22:21:37.000Z",
+      "edit_controls": {
+        "editable_until": "2027-01-01T23:21:37.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139124915672592683"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1532637715685990406",
+            "start": 0,
+            "username": "sakatayasha"
+          }
+        ]
+      },
+      "id": "2139124915672592683",
+      "in_reply_to_user_id": "1532637715685990406",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 5,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138873133448978458",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@sakatayasha Thank you it really helpfull!",
+      "url": "https://x.com/Lysergicacd/status/2139124915672592683"
+    },
+    {
+      "author_id": "2137122952063713280",
+      "conversation_id": "2138873133448978458",
+      "created_at": "2027-01-01T22:04:01.000Z",
+      "edit_controls": {
+        "editable_until": "2027-01-01T23:04:01.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139120486000799919"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1532637715685990406",
+            "start": 0,
+            "username": "sakatayasha"
+          }
+        ]
+      },
+      "id": "2139120486000799919",
+      "in_reply_to_user_id": "1532637715685990406",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138873133448978458",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@sakatayasha A fake person reading a generic script to convince real people to spend real money. Brilliant.\n\nThe real business opportunity in 2027 might be fixing the damage these AI advertising gurus are doing to businesses.",
+      "url": "https://x.com/CopyBySlavisa/status/2139120486000799919"
+    },
+    {
+      "author_id": "2021100449273872384",
+      "conversation_id": "2138873133448978458",
+      "created_at": "2027-01-01T21:11:08.000Z",
+      "edit_controls": {
+        "editable_until": "2027-01-01T22:11:08.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139107176253898841"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1532637715685990406",
+            "start": 0,
+            "username": "sakatayasha"
+          }
+        ]
+      },
+      "id": "2139107176253898841",
+      "in_reply_to_user_id": "1532637715685990406",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 23,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138873133448978458",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@sakatayasha this blueprint is exactly what ive been waiting for, no overcomplicated nonsense",
+      "url": "https://x.com/musapput/status/2139107176253898841"
+    },
+    {
+      "author_id": "717623239837519872",
+      "conversation_id": "2138873133448978458",
+      "created_at": "2027-01-01T20:06:21.000Z",
+      "edit_controls": {
+        "editable_until": "2027-01-01T21:06:21.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139090874701099468"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1532637715685990406",
+            "start": 0,
+            "username": "sakatayasha"
+          }
+        ]
+      },
+      "id": "2139090874701099468",
+      "in_reply_to_user_id": "1532637715685990406",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 45,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138873133448978458",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@sakatayasha but wont meta banned the accs",
+      "url": "https://x.com/jamiemaxed/status/2139090874701099468"
+    },
+    {
+      "author_id": "2059509054121418752",
+      "conversation_id": "2138873133448978458",
+      "created_at": "2027-01-01T18:58:28.000Z",
+      "edit_controls": {
+        "editable_until": "2027-01-01T19:58:28.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139073790521004134"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1532637715685990406",
+            "start": 0,
+            "username": "sakatayasha"
+          }
+        ]
+      },
+      "id": "2139073790521004134",
+      "in_reply_to_user_id": "1532637715685990406",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 5,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138873133448978458",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@sakatayasha character sheet locking one creator is the whole game. i learned the same editing viral clips: lock the input pool first, then generation stops being a lottery",
+      "url": "https://x.com/vibeisalluneed/status/2139073790521004134"
+    },
+    {
+      "author_id": "2136656783074562048",
+      "conversation_id": "2138873133448978458",
+      "created_at": "2027-01-01T18:46:52.000Z",
+      "edit_controls": {
+        "editable_until": "2027-01-01T19:46:52.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139070871612583985"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1532637715685990406",
+            "start": 0,
+            "username": "sakatayasha"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "x.com/imtraytor/stat…",
+            "end": 69,
+            "expanded_url": "https://x.com/imtraytor/status/2139069135497970081",
+            "start": 46,
+            "url": "https://t.co/EWtorq9Ayt"
+          }
+        ]
+      },
+      "id": "2139070871612583985",
+      "in_reply_to_user_id": "1532637715685990406",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2139069135497970081",
+          "type": "quoted"
+        },
+        {
+          "id": "2138873133448978458",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@sakatayasha Step 4: get added to the docket. https://t.co/EWtorq9Ayt",
+      "url": "https://x.com/imtraytor/status/2139070871612583985"
+    },
+    {
+      "author_id": "1275105990912819200",
+      "conversation_id": "2138873133448978458",
+      "created_at": "2027-01-01T17:46:58.000Z",
+      "edit_controls": {
+        "editable_until": "2027-01-01T18:46:58.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139055797070114976"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "2091995542662365184",
+            "start": 0,
+            "username": "Israfilv2"
+          },
+          {
+            "end": 23,
+            "id": "1532637715685990406",
+            "start": 11,
+            "username": "sakatayasha"
+          }
+        ]
+      },
+      "id": "2139055797070114976",
+      "in_reply_to_user_id": "2091995542662365184",
+      "lang": "zh",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 11,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138934369427583372",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@Israfilv2 @sakatayasha 你可以固定角色脸部给他提示词",
+      "url": "https://x.com/1377067106qq/status/2139055797070114976"
+    },
+    {
+      "author_id": "2066828777997414400",
+      "conversation_id": "2138873133448978458",
+      "created_at": "2027-01-01T17:29:47.000Z",
+      "edit_controls": {
+        "editable_until": "2027-01-01T18:29:47.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139051474286195088"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1532637715685990406",
+            "start": 0,
+            "username": "sakatayasha"
+          }
+        ]
+      },
+      "id": "2139051474286195088",
+      "in_reply_to_user_id": "1532637715685990406",
+      "lang": "zh",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 3,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138873133448978458",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@sakatayasha 内容似乎没有显示出来，能补充一下吗？",
+      "url": "https://x.com/WilliamBranyqy/status/2139051474286195088"
+    },
+    {
+      "author_id": "2064651337233563648",
+      "conversation_id": "2138873133448978458",
+      "created_at": "2027-01-01T17:12:00.000Z",
+      "edit_controls": {
+        "editable_until": "2027-01-01T18:12:00.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139046996401082750"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1532637715685990406",
+            "start": 0,
+            "username": "sakatayasha"
+          }
+        ]
+      },
+      "id": "2139046996401082750",
+      "in_reply_to_user_id": "1532637715685990406",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138873133448978458",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@sakatayasha The character sheet is the unlock most people skip. Without consistency, every new hook looks like a different brand — with it, you can test angles daily and actually learn what moved the needle.",
+      "url": "https://x.com/michaelmakesads/status/2139046996401082750"
+    },
+    {
+      "author_id": "1946112035395420160",
+      "conversation_id": "2138873133448978458",
+      "created_at": "2027-01-01T16:05:31.000Z",
+      "edit_controls": {
+        "editable_until": "2027-01-01T17:05:31.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139030268568826080"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1532637715685990406",
+            "start": 0,
+            "username": "sakatayasha"
+          }
+        ]
+      },
+      "id": "2139030268568826080",
+      "in_reply_to_user_id": "1532637715685990406",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 46,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138873133448978458",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@sakatayasha this is alpha",
+      "url": "https://x.com/_Jonasweb3/status/2139030268568826080"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_2139025258631843841",
+          "3_2139025258740924416"
+        ]
+      },
+      "author_id": "2078947306712289280",
+      "conversation_id": "2138873133448978458",
+      "created_at": "2027-01-01T15:45:38.000Z",
+      "edit_controls": {
+        "editable_until": "2027-01-01T16:45:38.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139025264080236948"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1532637715685990406",
+            "start": 0,
+            "username": "sakatayasha"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/kY3I2AeAw3",
+            "end": 295,
+            "expanded_url": "https://x.com/ExecCoachAna/status/2139025264080236948/photo/1",
+            "media_key": "3_2139025258631843841",
+            "start": 272,
+            "url": "https://t.co/kY3I2AeAw3"
+          },
+          {
+            "display_url": "pic.x.com/kY3I2AeAw3",
+            "end": 295,
+            "expanded_url": "https://x.com/ExecCoachAna/status/2139025264080236948/photo/2",
+            "media_key": "3_2139025258740924416",
+            "start": 272,
+            "url": "https://t.co/kY3I2AeAw3"
+          }
+        ]
+      },
+      "id": "2139025264080236948",
+      "in_reply_to_user_id": "2078947306712289280",
+      "lang": "en",
+      "media_metadata": [
+        {
+          "media_key": "3_2139025258631843841"
+        },
+        {
+          "media_key": "3_2139025258740924416"
+        }
+      ],
+      "note_tweet": {
+        "text": "1. Go and comment on those trending Today (2nd screenshot) - if you have 5-10 min per day\n2. Have Claude fetch data via Schedule 3 times per week and reuse the ideas. \n\nTry this one today, works for any niche:“Should i quit social media for my mental health”"
+      },
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2139023911085822259",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@sakatayasha 1. Go and comment on those trending Today (2nd screenshot) - if you have 5-10 min per day\n2. Have Claude fetch data via Schedule 3 times per week and reuse the ideas. \n\nTry this one today, works for any niche:“Should i quit social media for my mental health” https://t.co/kY3I2AeAw3",
+      "url": "https://x.com/ExecCoachAna/status/2139025264080236948"
+    },
+    {
+      "author_id": "2078947306712289280",
+      "card_uri": "https://t.co/7qDfSAbLSM",
+      "conversation_id": "2138873133448978458",
+      "created_at": "2027-01-01T15:40:16.000Z",
+      "edit_controls": {
+        "editable_until": "2027-01-01T16:40:16.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139023911085822259"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1532637715685990406",
+            "start": 0,
+            "username": "sakatayasha"
+          }
+        ],
+        "urls": [
+          {
+            "description": "RISIO.ME shows what moves in your niche on TikTok, Instagram and Threads: posts, popular words and top authors. Your own topics update every 6 to 24 hours.",
+            "display_url": "RISIO.me",
+            "end": 48,
+            "expanded_url": "https://RISIO.me",
+            "images": [
+              {
+                "height": 630,
+                "url": "https://pbs.twimg.com/news_img/2139023914097360896/G_F137h8?format=jpg&name=orig",
+                "width": 1200
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2139023914097360896/G_F137h8?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 25,
+            "status": 200,
+            "title": "Early Actionable Insights for TikTok, Instagram & Threads",
+            "unwound_url": "https://RISIO.me",
+            "url": "https://t.co/7qDfSAbLSM"
+          }
+        ]
+      },
+      "id": "2139023911085822259",
+      "in_reply_to_user_id": "1532637715685990406",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 14,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138873133448978458",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@sakatayasha I would add https://t.co/7qDfSAbLSM - Claude can fetch rising (!) content trends and add them to your workflow",
+      "url": "https://x.com/ExecCoachAna/status/2139023911085822259"
+    },
+    {
+      "author_id": "1770041699039141889",
+      "conversation_id": "2138873133448978458",
+      "created_at": "2027-01-01T15:36:40.000Z",
+      "edit_controls": {
+        "editable_until": "2027-01-01T16:36:40.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139023007763116146"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1532637715685990406",
+            "start": 0,
+            "username": "sakatayasha"
+          }
+        ]
+      },
+      "id": "2139023007763116146",
+      "in_reply_to_user_id": "1532637715685990406",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 132,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138873133448978458",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@sakatayasha the character sheet part is what most people skip",
+      "url": "https://x.com/CDGalpha/status/2139023007763116146"
+    },
+    {
+      "author_id": "2105880342993436672",
+      "conversation_id": "2138873133448978458",
+      "created_at": "2027-01-01T15:28:02.000Z",
+      "edit_controls": {
+        "editable_until": "2027-01-01T16:28:02.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2139020832177627411"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1532637715685990406",
+            "start": 0,
+            "username": "sakatayasha"
+          }
+        ]
+      },
+      "id": "2139020832177627411",
+      "in_reply_to_user_id": "1532637715685990406",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138873133448978458",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@sakatayasha Adding step 4 to my workflow",
+      "url": "https://x.com/gthm_builds/status/2139020832177627411"
+    },
+    {
+      "author_id": "1784747192042811392",
+      "conversation_id": "2138873133448978458",
+      "created_at": "2027-01-01T13:32:29.000Z",
+      "edit_controls": {
+        "editable_until": "2027-01-01T14:32:29.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2138991753449353413"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1532637715685990406",
+            "start": 0,
+            "username": "sakatayasha"
+          }
+        ]
+      },
+      "id": "2138991753449353413",
+      "in_reply_to_user_id": "1532637715685990406",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 9,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138873133448978458",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@sakatayasha This is useful... thank you",
+      "url": "https://x.com/Radiantler/status/2138991753449353413"
+    },
+    {
+      "author_id": "2048476028004134913",
+      "conversation_id": "2138873133448978458",
+      "created_at": "2027-01-01T13:14:18.000Z",
+      "edit_controls": {
+        "editable_until": "2027-01-01T14:14:18.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2138987180563329238"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1532637715685990406",
+            "start": 0,
+            "username": "sakatayasha"
+          }
+        ]
+      },
+      "id": "2138987180563329238",
+      "in_reply_to_user_id": "1532637715685990406",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 3,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138873133448978458",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@sakatayasha Really nice",
+      "url": "https://x.com/Stevemarbu/status/2138987180563329238"
+    },
+    {
+      "author_id": "1415796233591996416",
+      "conversation_id": "2138873133448978458",
+      "created_at": "2027-01-01T13:12:59.000Z",
+      "edit_controls": {
+        "editable_until": "2027-01-01T14:12:59.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2138986845535154415"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1532637715685990406",
+            "start": 0,
+            "username": "sakatayasha"
+          }
+        ]
+      },
+      "id": "2138986845535154415",
+      "in_reply_to_user_id": "1532637715685990406",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 193,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138873133448978458",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@sakatayasha cluade opus 5.6 is a made up version number and \"lock one creator\" is somehow the most normal part of this. 8 pages saved as a .pdf that also probably wants a seed phrase",
+      "url": "https://x.com/maykossg/status/2138986845535154415"
+    },
+    {
+      "author_id": "57172847",
+      "conversation_id": "2138873133448978458",
+      "created_at": "2027-01-01T12:14:18.000Z",
+      "edit_controls": {
+        "editable_until": "2027-01-01T13:14:18.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2138972078569382059"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1532637715685990406",
+            "start": 0,
+            "username": "sakatayasha"
+          }
+        ]
+      },
+      "id": "2138972078569382059",
+      "in_reply_to_user_id": "1532637715685990406",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 118,
+        "like_count": 8,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138873133448978458",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@sakatayasha most will save this and never build the actual pipeline which is why it still works",
+      "url": "https://x.com/delucakeeper/status/2138972078569382059"
+    },
+    {
+      "author_id": "1532637715685990406",
+      "conversation_id": "2138873133448978458",
+      "created_at": "2027-01-01T11:23:59.000Z",
+      "edit_controls": {
+        "editable_until": "2027-01-01T12:23:59.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2138959418570264921"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "2091995542662365184",
+            "start": 0,
+            "username": "Israfilv2"
+          }
+        ]
+      },
+      "id": "2138959418570264921",
+      "in_reply_to_user_id": "2091995542662365184",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 653,
+        "like_count": 11,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138934369427583372",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@Israfilv2 99% ppl gonna skip ot",
+      "url": "https://x.com/sakatayasha/status/2138959418570264921"
+    },
+    {
+      "author_id": "2091995542662365184",
+      "conversation_id": "2138873133448978458",
+      "created_at": "2027-01-01T09:44:27.000Z",
+      "edit_controls": {
+        "editable_until": "2027-01-01T10:44:27.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2138934369427583372"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1532637715685990406",
+            "start": 0,
+            "username": "sakatayasha"
+          }
+        ]
+      },
+      "id": "2138934369427583372",
+      "in_reply_to_user_id": "1532637715685990406",
+      "lang": "en",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 825,
+        "like_count": 13,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2138873133448978458",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@sakatayasha page 3 is the one people skip. if the face changes every ad nobody buys it",
+      "url": "https://x.com/Israfilv2/status/2138934369427583372"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "height": 1258,
+        "media_key": "3_2139136381339283456",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha-9NIfXsAATyZA.jpg",
+        "width": 946
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2139025258631843841",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha9YI8JW0AEVNnC.jpg",
+        "width": 945
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2139025258740924416",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha9YI8jXQAARsx-.jpg",
+        "width": 945
+      }
+    ],
+    "tweets": [
+      {
+        "author_id": "22324727",
+        "conversation_id": "2138873133448978458",
+        "created_at": "2027-01-02T00:39:40.000Z",
+        "edit_controls": {
+          "editable_until": "2027-01-02T01:39:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2139159658057376123"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1532637715685990406",
+              "start": 0,
+              "username": "sakatayasha"
+            },
+            {
+              "end": 29,
+              "id": "895814938995957760",
+              "start": 13,
+              "username": "threadreaderapp"
+            }
+          ]
+        },
+        "id": "2139159658057376123",
+        "in_reply_to_user_id": "1532637715685990406",
+        "lang": "en",
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2138873133448978458",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sakatayasha @threadreaderapp unroll"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2138873051857268736",
+            "3_2138873062338838528",
+            "3_2138873072434429952",
+            "3_2138873082433638400",
+            "3_2138873093540192256",
+            "3_2138873103723925504",
+            "3_2138873113546985472",
+            "3_2138873123646947328"
+          ]
+        },
+        "author_id": "1532637715685990406",
+        "conversation_id": "2138873133448978458",
+        "created_at": "2027-01-01T05:41:08.000Z",
+        "edit_controls": {
+          "editable_until": "2027-01-01T06:41:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2138873133448978458"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/TnTqaa4IlA",
+              "end": 302,
+              "expanded_url": "https://x.com/sakatayasha/status/2138873133448978458/photo/1",
+              "media_key": "3_2138873051857268736",
+              "start": 279,
+              "url": "https://t.co/TnTqaa4IlA"
+            },
+            {
+              "display_url": "pic.x.com/TnTqaa4IlA",
+              "end": 302,
+              "expanded_url": "https://x.com/sakatayasha/status/2138873133448978458/photo/2",
+              "media_key": "3_2138873062338838528",
+              "start": 279,
+              "url": "https://t.co/TnTqaa4IlA"
+            },
+            {
+              "display_url": "pic.x.com/TnTqaa4IlA",
+              "end": 302,
+              "expanded_url": "https://x.com/sakatayasha/status/2138873133448978458/photo/3",
+              "media_key": "3_2138873072434429952",
+              "start": 279,
+              "url": "https://t.co/TnTqaa4IlA"
+            },
+            {
+              "display_url": "pic.x.com/TnTqaa4IlA",
+              "end": 302,
+              "expanded_url": "https://x.com/sakatayasha/status/2138873133448978458/photo/4",
+              "media_key": "3_2138873082433638400",
+              "start": 279,
+              "url": "https://t.co/TnTqaa4IlA"
+            },
+            {
+              "display_url": "pic.x.com/TnTqaa4IlA",
+              "end": 302,
+              "expanded_url": "https://x.com/sakatayasha/status/2138873133448978458/photo/5",
+              "media_key": "3_2138873093540192256",
+              "start": 279,
+              "url": "https://t.co/TnTqaa4IlA"
+            },
+            {
+              "display_url": "pic.x.com/TnTqaa4IlA",
+              "end": 302,
+              "expanded_url": "https://x.com/sakatayasha/status/2138873133448978458/photo/6",
+              "media_key": "3_2138873103723925504",
+              "start": 279,
+              "url": "https://t.co/TnTqaa4IlA"
+            },
+            {
+              "display_url": "pic.x.com/TnTqaa4IlA",
+              "end": 302,
+              "expanded_url": "https://x.com/sakatayasha/status/2138873133448978458/photo/7",
+              "media_key": "3_2138873113546985472",
+              "start": 279,
+              "url": "https://t.co/TnTqaa4IlA"
+            },
+            {
+              "display_url": "pic.x.com/TnTqaa4IlA",
+              "end": 302,
+              "expanded_url": "https://x.com/sakatayasha/status/2138873133448978458/photo/8",
+              "media_key": "3_2138873123646947328",
+              "start": 279,
+              "url": "https://t.co/TnTqaa4IlA"
+            },
+            {
+              "display_url": "x.com/sakatayasha/st…",
+              "end": 326,
+              "expanded_url": "https://twitter.com/sakatayasha/status/2137421204214665634",
+              "start": 303,
+              "url": "https://t.co/5VX7JcBv1a"
+            }
+          ]
+        },
+        "id": "2138873133448978458",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2138873051857268736"
+          },
+          {
+            "media_key": "3_2138873062338838528"
+          },
+          {
+            "media_key": "3_2138873072434429952"
+          },
+          {
+            "media_key": "3_2138873082433638400"
+          },
+          {
+            "media_key": "3_2138873093540192256"
+          },
+          {
+            "media_key": "3_2138873103723925504"
+          },
+          {
+            "media_key": "3_2138873113546985472"
+          },
+          {
+            "media_key": "3_2138873123646947328"
+          }
+        ],
+        "note_tweet": {
+          "text": "If you want to get rich with AI UGC ads in 2027:\n\n1. Copy these 8 pages\n2. Send them to Claude Opus 5.6\n3. Tell it this:\n\n\"Read this blueprint, lock one creator with a character sheet and build me a UGC ad pipeline that tests new hooks every day\"\n\nSave this before it takes over your timeline:"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1092,
+          "impression_count": 46605,
+          "like_count": 522,
+          "quote_count": 3,
+          "reply_count": 29,
+          "retweet_count": 60
+        },
+        "referenced_tweets": [
+          {
+            "id": "2137421204214665634",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "If you want to get rich with AI UGC ads in 2027:\n\n1. Copy these 8 pages\n2. Send them to Claude Opus 5.6\n3. Tell it this:\n\n\"Read this blueprint, lock one creator with a character sheet and build me a UGC ad pipeline that tests new hooks every day\"\n\nSave this before it takes over https://t.co/TnTqaa4IlA https://t.co/5VX7JcBv1a"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2139069110692597760"
+          ]
+        },
+        "author_id": "2136656783074562048",
+        "conversation_id": "2139069135497970081",
+        "created_at": "2027-01-01T18:39:58.000Z",
+        "edit_controls": {
+          "editable_until": "2027-01-01T19:39:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2139069135497970081"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1532637715685990406",
+              "start": 4,
+              "username": "sakatayasha"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/to8uL0w8iM",
+              "end": 270,
+              "expanded_url": "https://x.com/imtraytor/status/2139069135497970081/photo/1",
+              "media_key": "3_2139069110692597760",
+              "start": 247,
+              "url": "https://t.co/to8uL0w8iM"
+            }
+          ]
+        },
+        "id": "2139069135497970081",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2139069110692597760"
+          }
+        ],
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "Hey @sakatayasha, we regret to inform you that you have been suspected of using automation and/or AI in your posts.\n\nSuspiciousness: 97%\n\nReceipts: Dec 30: you posted a workout video and said the entire thing was made with AI.\n\nDMs open for tips. https://t.co/to8uL0w8iM"
+      },
+      {
+        "author_id": "2091995542662365184",
+        "conversation_id": "2138873133448978458",
+        "created_at": "2027-01-01T09:44:27.000Z",
+        "edit_controls": {
+          "editable_until": "2027-01-01T10:44:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2138934369427583372"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1532637715685990406",
+              "start": 0,
+              "username": "sakatayasha"
+            }
+          ]
+        },
+        "id": "2138934369427583372",
+        "in_reply_to_user_id": "1532637715685990406",
+        "lang": "en",
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 825,
+          "like_count": 13,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2138873133448978458",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sakatayasha page 3 is the one people skip. if the face changes every ad nobody buys it"
+      },
+      {
+        "author_id": "2078947306712289280",
+        "card_uri": "https://t.co/7qDfSAbLSM",
+        "conversation_id": "2138873133448978458",
+        "created_at": "2027-01-01T15:40:16.000Z",
+        "edit_controls": {
+          "editable_until": "2027-01-01T16:40:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2139023911085822259"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1532637715685990406",
+              "start": 0,
+              "username": "sakatayasha"
+            }
+          ],
+          "urls": [
+            {
+              "description": "RISIO.ME shows what moves in your niche on TikTok, Instagram and Threads: posts, popular words and top authors. Your own topics update every 6 to 24 hours.",
+              "display_url": "RISIO.me",
+              "end": 48,
+              "expanded_url": "https://RISIO.me",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2139023914097360896/G_F137h8?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2139023914097360896/G_F137h8?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 25,
+              "status": 200,
+              "title": "Early Actionable Insights for TikTok, Instagram & Threads",
+              "unwound_url": "https://RISIO.me",
+              "url": "https://t.co/7qDfSAbLSM"
+            }
+          ]
+        },
+        "id": "2139023911085822259",
+        "in_reply_to_user_id": "1532637715685990406",
+        "lang": "en",
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 14,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2138873133448978458",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sakatayasha I would add https://t.co/7qDfSAbLSM - Claude can fetch rising (!) content trends and add them to your workflow"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-08-11T01:11:39.000Z",
+        "description": "I'm a 🤖 to help you read threads more easily. Reply to any tweet of a thread and mention me with the \"unroll\" keyword and I'll give you a link back 😀",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ThreadReaderApp.com",
+                "end": 23,
+                "expanded_url": "https://ThreadReaderApp.com",
+                "start": 0,
+                "url": "https://t.co/pBpAT7Uy1z"
+              }
+            ]
+          }
+        },
+        "id": "895814938995957760",
+        "location": "Wherever threads are written..",
+        "name": "Thread Reader App",
+        "public_metrics": {
+          "followers_count": 767981,
+          "following_count": 4,
+          "like_count": 2024,
+          "listed_count": 2987,
+          "media_count": 5778,
+          "tweet_count": 5865393
+        },
+        "url": "https://t.co/pBpAT7Uy1z",
+        "username": "threadreaderapp",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2009-03-01T02:51:35.000Z",
+        "description": "Optimist, PMI certified, IT Entrepreneur, Farmer, Thalivar fan. ஆன்மீக அரசியலை பின்பற்றுவோம்!! கொங்குநாடு 💲💲💲",
+        "id": "22324727",
+        "location": "Bangalore",
+        "name": "Tejas",
+        "public_metrics": {
+          "followers_count": 384,
+          "following_count": 315,
+          "like_count": 4458,
+          "listed_count": 0,
+          "media_count": 4090,
+          "tweet_count": 21373
+        },
+        "url": "",
+        "username": "vsmv",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2022-06-03T08:18:25.000Z",
+        "description": "Building AI UGC | AI video | Partnered with 200+ tech brands | For business: kurokono124@gmail.com",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/SakataYasha1",
+                "end": 23,
+                "expanded_url": "http://t.me/SakataYasha1",
+                "start": 0,
+                "url": "https://t.co/pdIdclU1Ob"
+              }
+            ]
+          }
+        },
+        "id": "1532637715685990406",
+        "location": "available 24/7",
+        "name": "Sakata",
+        "public_metrics": {
+          "followers_count": 25977,
+          "following_count": 464,
+          "like_count": 133368,
+          "listed_count": 258,
+          "media_count": 8949,
+          "tweet_count": 102184
+        },
+        "url": "https://t.co/pdIdclU1Ob",
+        "username": "sakatayasha",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2024-11-30T21:40:52.000Z",
+        "description": "The One Percenter",
+        "id": "1862975017539022848",
+        "name": "Mr Escarfini",
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 14,
+          "like_count": 3,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 62
+        },
+        "url": "",
+        "username": "MrEscarfini",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2026-12-31T09:08:19.000Z",
+        "description": "Barely 18 & ultimate goth princess mode 🖤 Huge innocent eyes, pale skin. Slide into my OnlyFans right now & write me in DM how you'd kneel for me 😈",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "onlyfans.com/alt_angel_roxi…",
+                "end": 23,
+                "expanded_url": "https://onlyfans.com/alt_angel_roxie/c203",
+                "start": 0,
+                "url": "https://t.co/BopgjnIXTg"
+              }
+            ]
+          }
+        },
+        "id": "2138562699617259520",
+        "name": "Alt Tattoo Doll",
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 16,
+          "like_count": 32,
+          "listed_count": 0,
+          "media_count": 125,
+          "tweet_count": 125
+        },
+        "url": "https://t.co/BopgjnIXTg",
+        "username": "Josvinanad0g",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2026-12-23T21:50:40.000Z",
+        "description": "Novidades, ferramentas e polémicas de IA explicadas em português claro. O que é verdade, o que é exagero e o que vale a pena usar. PT + BR.",
+        "id": "2135855233758580736",
+        "location": "Portugal · Brasil",
+        "name": "IA com Filtro",
+        "public_metrics": {
+          "followers_count": 10,
+          "following_count": 24,
+          "like_count": 3,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 86
+        },
+        "url": "",
+        "username": "IAcomFiltro",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2019-01-30T15:33:30.000Z",
+        "description": "Lonesome department",
+        "id": "1090634112199610369",
+        "location": "Indonesia",
+        "name": "Acidici (✸,✸)",
+        "public_metrics": {
+          "followers_count": 65,
+          "following_count": 2184,
+          "like_count": 6246,
+          "listed_count": 6,
+          "media_count": 31,
+          "tweet_count": 1526
+        },
+        "url": "",
+        "username": "Lysergicacd",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2026-12-27T09:51:14.000Z",
+        "description": "Performance video ad copywriter for DTC brands | 6+ years of experience | 50+ brands | Website Copy | Landing pages | Product descriptions | Email sequences",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "copywritingbyslavisa.com",
+                "end": 23,
+                "expanded_url": "http://www.copywritingbyslavisa.com",
+                "start": 0,
+                "url": "https://t.co/oZoh4I152q"
+              }
+            ]
+          }
+        },
+        "id": "2137122952063713280",
+        "location": "London, England",
+        "name": "Slavisa Bogdanovic",
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 4,
+          "like_count": 1,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 14
+        },
+        "url": "https://t.co/oZoh4I152q",
+        "username": "CopyBySlavisa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-02-10T05:54:37.000Z",
+        "description": "",
+        "id": "2021100449273872384",
+        "name": "Musa Putra",
+        "public_metrics": {
+          "followers_count": 5,
+          "following_count": 5,
+          "like_count": 42,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 43
+        },
+        "url": "",
+        "username": "musapput",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2016-04-06T08:01:27.000Z",
+        "description": "aimaxxing and tech nerd.\n\nworked in game dev projects.",
+        "id": "717623239837519872",
+        "name": "jamie",
+        "public_metrics": {
+          "followers_count": 251,
+          "following_count": 733,
+          "like_count": 3240,
+          "listed_count": 0,
+          "media_count": 177,
+          "tweet_count": 2336
+        },
+        "url": "",
+        "username": "jamiemaxed",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2026-05-27T05:40:26.000Z",
+        "description": "I share what my AI agent does for me and what it messes up. Real workflows, real numbers. I love learning from you and giving back. AI Engineer/Creator, Meta TL",
+        "id": "2059509054121418752",
+        "location": "Menlo Park, CA",
+        "name": "vibeisalluneed",
+        "public_metrics": {
+          "followers_count": 4,
+          "following_count": 47,
+          "like_count": 25,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 33
+        },
+        "url": "",
+        "username": "vibeisalluneed",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2026-12-26T02:55:27.000Z",
+        "description": "I defected. Exposing 15k+ accounts running on AI & automation across X, TikTok & IG. Receipts, timestamps & % scorecards. DMs open for tips.",
+        "id": "2136656783074562048",
+        "location": "Behind the curtain",
+        "name": "Traytor",
+        "public_metrics": {
+          "followers_count": 2,
+          "following_count": 95,
+          "like_count": 30,
+          "listed_count": 0,
+          "media_count": 96,
+          "tweet_count": 176
+        },
+        "url": "",
+        "username": "imtraytor",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2020-06-22T16:39:02.000Z",
+        "description": "AI真人感出图｜服装设计｜每日学习记录",
+        "id": "1275105990912819200",
+        "name": "xinG",
+        "public_metrics": {
+          "followers_count": 14,
+          "following_count": 200,
+          "like_count": 455,
+          "listed_count": 0,
+          "media_count": 174,
+          "tweet_count": 1351
+        },
+        "url": "",
+        "username": "1377067106qq",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2026-08-24T21:10:02.000Z",
+        "description": "AI, Tech & Engineering | Founder @FairLaunchAI | Building cool stuff and working with indie devs & AI companies",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 46,
+                "start": 33,
+                "username": "FairLaunchAI"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "israfill.dev",
+                "end": 23,
+                "expanded_url": "http://israfill.dev",
+                "start": 0,
+                "url": "https://t.co/HehB7Ff0km"
+              }
+            ]
+          }
+        },
+        "id": "2091995542662365184",
+        "location": "for business →",
+        "name": "Israfil",
+        "public_metrics": {
+          "followers_count": 23150,
+          "following_count": 490,
+          "like_count": 10008,
+          "listed_count": 29,
+          "media_count": 306,
+          "tweet_count": 3164
+        },
+        "url": "https://t.co/HehB7Ff0km",
+        "username": "Israfilv2",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-06-16T10:23:12.000Z",
+        "description": "专业推特推广营销，代做用户排名，社群排名，关键词热门，自动发推软件，无禁令推特账号，推特教学，推特热门教学！\n电报：https://t.co/KTdOT4m9B4\n账号购买网站：https://t.co/iPD6NkyQAb 🧳",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/ruanruanovo",
+                "end": 81,
+                "expanded_url": "https://t.me/ruanruanovo",
+                "start": 58,
+                "url": "https://t.co/KTdOT4m9B4"
+              },
+              {
+                "display_url": "88modo.com",
+                "end": 112,
+                "expanded_url": "http://88modo.com",
+                "start": 89,
+                "url": "https://t.co/iPD6NkyQAb"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "88modo.com",
+                "end": 23,
+                "expanded_url": "http://88modo.com",
+                "start": 0,
+                "url": "https://t.co/iPD6NkyQAb"
+              }
+            ]
+          }
+        },
+        "id": "2066828777997414400",
+        "name": "MODO 营销助手 快推 速推 自动发推软件 代发 推特账号 热门 社群 排名 🎁",
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 16,
+          "like_count": 0,
+          "listed_count": 0,
+          "media_count": 33,
+          "tweet_count": 40
+        },
+        "url": "https://t.co/iPD6NkyQAb",
+        "username": "WilliamBranyqy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2026-06-10T10:11:18.000Z",
+        "description": "UGC-style ads + product visuals for Meta & TikTok | Research-led hooks, no shoot needed | DM \"ADS\" for a sample concept",
+        "id": "2064651337233563648",
+        "name": "Michael | AI Video Ads for Brands",
+        "public_metrics": {
+          "followers_count": 7,
+          "following_count": 59,
+          "like_count": 106,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 61
+        },
+        "url": "",
+        "username": "michaelmakesads",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2025-07-18T07:37:37.000Z",
+        "description": "onchain",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Jonasweb3",
+                "end": 23,
+                "expanded_url": "http://t.me/Jonasweb3",
+                "start": 0,
+                "url": "https://t.co/I2uflmCSM8"
+              }
+            ]
+          }
+        },
+        "id": "1946112035395420160",
+        "location": "Simulation ",
+        "name": "Jonas",
+        "public_metrics": {
+          "followers_count": 1387,
+          "following_count": 923,
+          "like_count": 104512,
+          "listed_count": 47,
+          "media_count": 2619,
+          "tweet_count": 27049
+        },
+        "url": "https://t.co/I2uflmCSM8",
+        "username": "_Jonasweb3",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2026-07-19T21:01:06.000Z",
+        "description": "»Executive coach for Startup series A-C founders\n»https://t.co/a74DD6ypyx co-founder\n»https://t.co/7s0r6XvIN9 founder\n»Ex-@semrush, @vidIQ; @slashapp & @Lovable\n»Neuroscience, mindset.",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 130,
+                "start": 122,
+                "username": "semrush"
+              },
+              {
+                "end": 138,
+                "start": 132,
+                "username": "vidIQ"
+              },
+              {
+                "end": 149,
+                "start": 140,
+                "username": "slashapp"
+              },
+              {
+                "end": 160,
+                "start": 152,
+                "username": "Lovable"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "RISIO.ME",
+                "end": 73,
+                "expanded_url": "http://RISIO.ME",
+                "start": 50,
+                "url": "https://t.co/a74DD6ypyx"
+              },
+              {
+                "display_url": "BHWclub.com",
+                "end": 109,
+                "expanded_url": "http://BHWclub.com",
+                "start": 86,
+                "url": "https://t.co/7s0r6XvIN9"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "theclaritycoaching.com/post/early-sta…",
+                "end": 23,
+                "expanded_url": "https://www.theclaritycoaching.com/post/early-stage-burnout",
+                "start": 0,
+                "url": "https://t.co/TYkcvqw2Dm"
+              }
+            ]
+          }
+        },
+        "id": "2078947306712289280",
+        "name": "Anastasiia",
+        "public_metrics": {
+          "followers_count": 8,
+          "following_count": 183,
+          "like_count": 178,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 164
+        },
+        "url": "https://t.co/TYkcvqw2Dm",
+        "username": "ExecCoachAna",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2024-03-19T10:56:50.000Z",
+        "description": "Exploring  Al tools, open-source repo and LLMs | 1x SMM agency founder\n\nbusiness : cdg.business@mail.grokbot.com",
+        "id": "1770041699039141889",
+        "location": "Bangladesh",
+        "name": "CDG",
+        "public_metrics": {
+          "followers_count": 8213,
+          "following_count": 1576,
+          "like_count": 145494,
+          "listed_count": 176,
+          "media_count": 2968,
+          "tweet_count": 144037
+        },
+        "url": "",
+        "username": "CDGalpha",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-10-02T04:40:39.000Z",
+        "description": "Making creative production less of a bottleneck.",
+        "id": "2105880342993436672",
+        "name": "gthm",
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 18,
+          "like_count": 4,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 4
+        },
+        "url": "",
+        "username": "gthm_builds",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2024-04-29T00:51:34.000Z",
+        "description": "here for the internet chaos, good takes, and random tech finds.",
+        "id": "1784747192042811392",
+        "name": "Radiant",
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 8,
+          "like_count": 25,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 26
+        },
+        "url": "",
+        "username": "Radiantler",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2026-04-26T18:55:57.000Z",
+        "description": "",
+        "id": "2048476028004134913",
+        "name": "Steve Markbury",
+        "public_metrics": {
+          "followers_count": 57,
+          "following_count": 1323,
+          "like_count": 8936,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 13351
+        },
+        "url": "",
+        "username": "Stevemarbu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2021-07-15T22:12:06.000Z",
+        "description": "here for the memes, staying for the opsec. don't trust anyone in your DMs.",
+        "id": "1415796233591996416",
+        "name": "cnb",
+        "public_metrics": {
+          "followers_count": 3,
+          "following_count": 20,
+          "like_count": 293,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 76
+        },
+        "url": "",
+        "username": "maykossg",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2009-07-15T23:28:40.000Z",
+        "description": "Crypto expert, iCloud recovery, web developer stolen coin & NFTs recovery, crypto withdrawal issue",
+        "id": "57172847",
+        "location": "USA",
+        "name": "De Luca",
+        "public_metrics": {
+          "followers_count": 1631,
+          "following_count": 1784,
+          "like_count": 820,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 6980
+        },
+        "url": "",
+        "username": "delucakeeper",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2139159793042325720",
+    "next_token": "[redacted-x-pagination-token]",
+    "oldest_id": "2138934369427583372",
+    "result_count": 25
+  }
+}
