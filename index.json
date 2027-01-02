@@ -3,7 +3,7 @@
   "updated": "2027-01-02",
   "counts": {
     "ingested": 3,
-    "article-created": 1,
+    "article-created": 3,
     "routed": 54
   },
   "routes": {
@@ -4432,6 +4432,77 @@
         }
       ],
       "pass_through": true
+    },
+    {
+      "intake_id": "20270102-001",
+      "title": "Checking Explainer Video Layouts Before Rendering",
+      "slug": "doorlessai-explainer-video",
+      "path": "intake/2027/01/20270102-001-doorlessai-explainer-video",
+      "media_type": "text",
+      "status": "article-created",
+      "ingested_at": "2027-01-02T01:46:42Z",
+      "source": {
+        "url": "https://github.com/doorlessai/explainer-video",
+        "author": "@doorlessai",
+        "published": null,
+        "platform": "GitHub"
+      },
+      "content_hash": "sha256:62635774d93328d61a77e2e9c401383b529bdcbd485baf6f6635c09ce11dcb80",
+      "analysis": "intake/2027/01/20270102-001-doorlessai-explainer-video/analysis.md",
+      "article": "intake/2027/01/20270102-001-doorlessai-explainer-video/article.md",
+      "subject": "ai-agents",
+      "tags": [
+        "three-js",
+        "canvas",
+        "video-production",
+        "layout-testing"
+      ],
+      "raw_files": [
+        "intake/2027/01/20270102-001-doorlessai-explainer-video/raw/explainer-video-README.md",
+        "intake/2027/01/20270102-001-doorlessai-explainer-video/raw/explainer-video-SKILL.md",
+        "intake/2027/01/20270102-001-doorlessai-explainer-video/raw/profile.md"
+      ],
+      "packed_media": [],
+      "destinations": [
+        "articles"
+      ],
+      "routed": [],
+      "pass_through": false
+    },
+    {
+      "intake_id": "20270102-002",
+      "title": "Choosing Between Generated Shots and Layered Animation in Stickman Video Director",
+      "slug": "doorlessai-stickman-video-director",
+      "path": "intake/2027/01/20270102-002-doorlessai-stickman-video-director",
+      "media_type": "text",
+      "status": "article-created",
+      "ingested_at": "2027-01-02T01:46:42Z",
+      "source": {
+        "url": "https://github.com/doorlessai/stickman-video-director",
+        "author": "@doorlessai",
+        "published": null,
+        "platform": "GitHub"
+      },
+      "content_hash": "sha256:797aaef4ab1acb8dbe50efa8b031a44653ce73ec3932bd8f4f3f683742e87c69",
+      "analysis": "intake/2027/01/20270102-002-doorlessai-stickman-video-director/analysis.md",
+      "article": "intake/2027/01/20270102-002-doorlessai-stickman-video-director/article.md",
+      "subject": "ai-agents",
+      "tags": [
+        "stickman-animation",
+        "storyboarding",
+        "video-production"
+      ],
+      "raw_files": [
+        "intake/2027/01/20270102-002-doorlessai-stickman-video-director/raw/profile.md",
+        "intake/2027/01/20270102-002-doorlessai-stickman-video-director/raw/stickman-video-director-README.md",
+        "intake/2027/01/20270102-002-doorlessai-stickman-video-director/raw/stickman-video-director-SKILL.md"
+      ],
+      "packed_media": [],
+      "destinations": [
+        "articles"
+      ],
+      "routed": [],
+      "pass_through": false
     }
   ]
 }
