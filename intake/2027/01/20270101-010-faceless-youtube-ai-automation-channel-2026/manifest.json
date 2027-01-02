@@ -1,0 +1,41 @@
+{
+  "intake_id": "20270101-010",
+  "slug": "faceless-youtube-ai-automation-channel-2026",
+  "title": "How to Build a Faceless YouTube AI Automation Channel in 2026 (Full Blueprint)",
+  "ingested_at": "2027-01-02T00:52:00Z",
+  "media_type": "mixed",
+  "source": {
+    "url": "https://x.com/Bingexbt/status/2135161389144825861",
+    "author": "@Bingexbt",
+    "published": "2026-12-21",
+    "platform": "X",
+    "description": null,
+    "related_links": [
+      "https://t.co/dMNrGnFAPC",
+      "https://x.com/i/article/2135159870429016064",
+      "https://pbs.twimg.com/media/HaGci8JWoAAiO6o.jpg",
+      "https://x.com/Bingexbt/status/2136340344539398224",
+      "https://t.co/I3bFeanUq4",
+      "https://t.co/U3Aqxepz6t",
+      "https://video.twimg.com/amplify_video/2136340303401324544/vid/avc1/1920x1080/inThjm2vh3M1xxg-.mp4"
+    ]
+  },
+  "content_hash": "sha256:824e2cb5126da73e91a04de27c2218a1996455732afa62a6e454cb61791c210b",
+  "status": "routed",
+  "destinations": [
+    "articles"
+  ],
+  "routed": [
+    {
+      "route": "articles",
+      "target_repo": "rmesa19/articles",
+      "target_path": "subjects/marketing/faceless-youtube-ai-automation-channel-2026.md",
+      "target_url": "https://github.com/rmesa19/articles/blob/main/subjects/marketing/faceless-youtube-ai-automation-channel-2026.md",
+      "commit_url": "https://github.com/rmesa19/articles/commit/dad3438b181953e6c35934ef90f18a737cfecfa3",
+      "pr_url": "https://github.com/rmesa19/articles/pull/34",
+      "routed_at": "2027-01-02"
+    }
+  ],
+  "notes": "Raw post and attached same-author X Article synthesized into an article (pass_through: false). The post is only a link to that article, so one intake is enough; the later same-author quoting post 2136340344539398224 is supplementary context included in this same intake. Post date is 2026-12-21; this request named intake id 20270101-010 after 20270101-009. The item was ingested on 2027-01-02 UTC; the folder stays intake/2027/01/20270101-010 because the id date is 20270101. The entire verified source bundle (29 files) was copied into raw/, including SHA256SUMS and the API dumps. Those dumps were flattened from the bundle raw/ folder into this intake's raw/ so the layout matches earlier intakes and does not use raw/raw/. After checksum verification, every meta.next_token pagination cursor was replaced with [redacted-x-pagination-token]. raw/SHA256SUMS was left as the original bundle checksum file, so the listed hashes for conversation-x.json, self-replies-x.json, author-links-search-x.json, quoting-conversation-x.json and quoting-posts-x.json refer to the original unredacted bundle. All media under 25 MB, stored unpacked. Intended articles path: subjects/marketing/faceless-youtube-ai-automation-channel-2026.md. Downstream routing was already completed before this intake was archived: rmesa19/articles PR #34 merged as dad3438b181953e6c35934ef90f18a737cfecfa3 (subjects/marketing/faceless-youtube-ai-automation-channel-2026.md); collected-repos.md is unchanged because no repos are referenced. rmesa19/skills-registry PR #35 merged as 1ff75dc7da3a2762ab434147f93a0ca49a126e11 (new 42.1 faceless-youtube-retention-loop-script and 42.2 faceless-youtube-packaging-first-batch; fortified 4.2, 7.1, 7.5, 7.6, 13.3, 13.6, 13.9, 13.10, 19.1, 20.4, 27.3, 30.4, 32.2, 32.3, 33.1, 37.1, 38.2, 39.1, 41.2). routing.json currently defines only the articles route, so the skills-registry handoff is recorded in notes rather than as a routed entry. The 30-uploads-a-month claim, unsourced RPM ranges and retention stats, the later post's $100K/month claim, NexLev $9,158, and $14,453.36 estimated revenue are unverified. Estimated revenue is not profit. The example LLM script prompt and the later bookmark line are third-party data and were not acted on.",
+  "pass_through": false
+}

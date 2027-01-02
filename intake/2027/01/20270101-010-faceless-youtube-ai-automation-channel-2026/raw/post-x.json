@@ -1,0 +1,94 @@
+{
+  "data": [
+    {
+      "article": {
+        "cover_media": "3_2135159822425169920",
+        "plain_text": "0 camera appearances.\n1 person running the entire pipeline.\n30 faceless YouTube uploads a month.\nMost people fail at YouTube AI automation because they paste one lazy ChatGPT prompt, slap stock footage over a robotic voice, and get demonetized under YouTube's inauthentic content policy.\nHere is the exact step-by-step AI automation blueprint that actually retains viewers and stays monetizable:\n1. Pick a High-RPM, Story-Driven Niche\nViews mean nothing if your RPM is $1. Focus on niches advertisers actually pay for:\nFinance & Business Breakdowns ($15–$30 RPM)\nAI Tools & Tech Case Studies ($10–$20 RPM)\nHistory, Crime & Mini-Documentaries ($12–$25 RPM)\n2. Engineer Retention Scripts (Not Generic Essays)\nMost viewers drop in the first 15 seconds. Prompt your LLM for pacing and structure, not fluff:\nWrite a 1,400-word YouTube script on [Topic]. No intro greetings. Open with a 2-sentence pattern interrupt that states the stakes. Every 45 seconds, close one open loop and open the next. Write in short spoken sentences.\nThen edit the first 60 seconds yourself. That's where 70% of retention is won.\n3. The Lean Automation Stack\nResearch & Scripting: Claude or ChatGPT (trained on your top 5 winning transcripts)\nVoiceover: ElevenLabs (custom pacing, subtle pauses, never default robotic settings)\nVisuals & Motion: Midjourney or Flux for key frames + Runway/Kling for 3–5s motion clips\nEditing & Captions: CapCut Pro or Premiere templates with dynamic zooms and sound design\n4. The 3 Rules That Keep Channels Growing\nTitle + Thumbnail First: Never write a script until the thumbnail concept makes you want to click.\nBatch Everything: 1 day for 8–10 scripts, 1 day for voice + visuals, 2 days for assembly.\nAdd Human Taste: Curate the angle, tighten the pacing, cut dead air. YouTube rewards original framing, not mass-printed slop.\nThe Takeaway\nAI doesn't replace the creator — it replaces the 6-person production team.\nAutomate the repetitive pipeline. Keep human control over the hook, the angle, and the packaging.",
+        "preview_text": "0 camera appearances.\n1 person running the entire pipeline.\n30 faceless YouTube uploads a month.\nMost people fail at YouTube AI automation because they paste one lazy ChatGPT prompt, slap stock",
+        "title": "How to Build a Faceless YouTube AI Automation Channel in 2026 (Full Blueprint)"
+      },
+      "article_title": {
+        "title": "How to Build a Faceless YouTube AI Automation Channel in 2026 (Full Blueprint)"
+      },
+      "author_id": "901543811247210498",
+      "conversation_id": "2135161389144825861",
+      "created_at": "2026-12-21T23:51:59.000Z",
+      "display_text_range": [
+        0,
+        23
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-22T00:51:59.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_post_ids": [
+        "2135161389144825861"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/i/article/2135…",
+            "end": 23,
+            "expanded_url": "https://x.com/i/article/2135159870429016064",
+            "start": 0,
+            "status": 404,
+            "unwound_url": "https://x.com/i/article/2135159870429016064",
+            "url": "https://t.co/dMNrGnFAPC"
+          }
+        ]
+      },
+      "id": "2135161389144825861",
+      "lang": "zxx",
+      "paid_partnership": false,
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 30,
+        "impression_count": 18167,
+        "like_count": 46,
+        "quote_count": 1,
+        "reply_count": 4,
+        "repost_count": 8
+      },
+      "reply_settings": "everyone",
+      "text": "https://t.co/dMNrGnFAPC",
+      "url": "https://x.com/Bingexbt/status/2135161389144825861"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "height": 480,
+        "media_key": "3_2135159822425169920",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaGci8JWoAAiO6o.jpg",
+        "width": 832
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-08-26T20:36:09.000Z",
+        "description": "All about AI. What it builds, what it breaks.\nbingexbt@gmail.com",
+        "id": "901543811247210498",
+        "name": ".",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126389741432033280/J6MfHruI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 213,
+          "following_count": 4,
+          "like_count": 269,
+          "listed_count": 1,
+          "media_count": 22,
+          "post_count": 288
+        },
+        "url": "",
+        "username": "Bingexbt",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  },
+  "meta": {
+    "result_count": 1
+  }
+}
